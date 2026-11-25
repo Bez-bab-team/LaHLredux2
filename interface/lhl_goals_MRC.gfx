@@ -120,7 +120,496 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_oh_how_we_laughed.dds"
 	}
 	SpriteType = {
+		name = "GFX_goal_MRC_autistic_imperium"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_autistic_imperium.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_ballad_of_the_pale_christ"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_ballad_of_the_pale_christ.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_beauty_of_labour"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_beauty_of_labour.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_because_of_him"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_because_of_him.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_black_ships_ate_the_sky"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_black_ships_ate_the_sky.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_black_thousands"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_black_thousands.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_bring_home_the_bacon"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_bring_home_the_bacon.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_carry_the_banner"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_carry_the_banner.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_cest_un_reve"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_cest_un_reve.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_concrete_fountain"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_concrete_fountain.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_corn_years"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_corn_years.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_current_93"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_current_93.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_daedalus_rising"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_daedalus_rising.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_death_is_a_drummer"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_death_is_a_drummer.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_engineers_of_blood"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_engineers_of_blood.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_face_of_god"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_face_of_god.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_fall_apart"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_fall_apart.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_fall_in_pastures"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_fall_in_pastures.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_festivals_end"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_festivals_end.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_fields_of_rape"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_fields_of_rape.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_fire_feast"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_fire_feast.dds"
+	}
+
+	SpriteType = {
 		name = "GFX_goal_MRC_flies_have_their_house"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_flies_have_their_house.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_fog_of_the_world"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_fog_of_the_world.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_folk_court"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_folk_court.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_fount_of_life"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_fount_of_life.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_get_used_to_saying_no"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_get_used_to_saying_no.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_glue_the_piggy_bank"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_glue_the_piggy_bank.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_god_of_sleep_and_his_house"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_god_of_sleep_and_his_house.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_good_morning_sun"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_good_morning_sun.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_greek_milchcow"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_greek_milchcow.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_guilty_have_no_pride"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_guilty_have_no_pride.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_hail_the_white_grain"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_hail_the_white_grain.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_hammer_and_sword"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_hammer_and_sword.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_he_said_destroy"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_he_said_destroy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_heaven_street"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_heaven_street.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_hes_disabled"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_hes_disabled.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_houses_on_hills"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_houses_on_hills.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_hundred_faces"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_hundred_faces.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_i_am_the_one"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_i_am_the_one.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_invisble_church"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_invisble_church.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_iron_destiny"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_iron_destiny.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_land_of_sun_and_steel"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_land_of_sun_and_steel.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_last_europas_kiss"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_last_europas_kiss.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_last_farewell"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_last_farewell.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_last_pound_of_flesh"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_last_pound_of_flesh.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_last_prosecution"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_last_prosecution.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_malediction"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_malediction.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_men_of_the_night"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_men_of_the_night.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_mighty_in_their_sorrow"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_mighty_in_their_sorrow.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_my_black_diary"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_my_black_diary.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_my_florida_dawn"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_my_florida_dawn.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_nature_and_organization"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_nature_and_organization.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_night_death_storm_omega"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_night_death_storm_omega.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_no_more_wars_amongst_brothers"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_no_more_wars_amongst_brothers.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_only_europa_knows"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_only_europa_knows.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_operation_hummingbird"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_operation_hummingbird.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_passing_horses"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_passing_horses.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_patripassian"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_patripassian.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_pearls_before_swine"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_pearls_before_swine.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_plan_fehu"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_plan_fehu.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_postman_is_singing"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_postman_is_singing.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_power_has_fragnance"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_power_has_fragnance.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_punishment_initiation"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_punishment_initiation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_reaping_time"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_reaping_time.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_runes_and_men"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_runes_and_men.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_satans_feast"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_satans_feast.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_serpents_play"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_serpents_play.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_song_for_douglas"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_song_for_douglas.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_sons_of_europe"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_sons_of_europe.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_spenglers_joke"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_spenglers_joke.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_st_peters_keys_all_bloody"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_st_peters_keys_all_bloody.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_stand_in_line"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_stand_in_line.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_state_feudalism"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_state_feudalism.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_sucking_up_souls"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_sucking_up_souls.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_suum_cuique"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_suum_cuique.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_tanks_of_flies"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_tanks_of_flies.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_teeth_teeth_teeth"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_teeth_teeth_teeth.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_the_black_heart"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_the_black_heart.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_the_congress"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_the_congress.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_the_final_church"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_the_final_church.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_the_honour_of_silence"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_the_honour_of_silence.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_the_only_good_neighbour"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_the_only_good_neighbour.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_the_red_face_of_god"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_the_red_face_of_god.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_we_are_the_lust"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_we_are_the_lust.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_we_drive_east"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_we_drive_east.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_why_did_the_fox_bark"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_why_did_the_fox_bark.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_MRC_break_the_black_ice"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_break_the_black_ice.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_bring_in_the_night"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_bring_in_the_night.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_enemy_within"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_enemy_within.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_going_dark"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_going_dark.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_into_the_black_sun"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_into_the_black_sun.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_kameradschaft"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_kameradschaft.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_little_black_angels"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_little_black_angels.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_november_men"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_november_men.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_smashed_to_the_bits"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_smashed_to_the_bits.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_the_wall_of_sacrifice"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_the_wall_of_sacrifice.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_there_is_no_more_sleep"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_there_is_no_more_sleep.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_till_the_living_flesh_is_burned"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_till_the_living_flesh_is_burned.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_we_said_destroy"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_we_said_destroy.dds"
 	}
 }
