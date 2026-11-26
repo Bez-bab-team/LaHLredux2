@@ -1,6 +1,8 @@
 capital = 807
 oob = "EGY_2020"
 
+recruit_character = EGY_mohamed_morsi
+
 set_research_slots = 3
 set_stability = 0.5
 set_war_support = 0.8
@@ -12,16 +14,9 @@ set_technology = {
 set_convoys = 50
 
 set_politics = {
-	ruling_party = hegemonism
+	ruling_party = national_bolshevism
 	elections_allowed = no
 }
 set_popularities = {
-	hegemonism = 100
-}
-create_country_leader = {
-	name = "Abdel-Rafea Darwish"
-	picture = "Portrait_EGY_Abdel_Rafea_Darwish.dds"
-	ideology = stratocracy
-	traits = {
-	}
+	national_bolshevism = 100
 }

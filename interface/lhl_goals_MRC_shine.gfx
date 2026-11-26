@@ -902,7 +902,7 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 	SpriteType = {
-		name = "GFX_goal_MRC_autistic_imperium_shine"
+		name = "GFX_goal_MRC_the_autistic_imperium_shine"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_autistic_imperium.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -1212,7 +1212,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_corn_years_shine"
+		name = "GFX_goal_MRC_the_corn_years_shine"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_corn_years.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -1894,7 +1894,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_hammer_and_sword_shine"
+		name = "GFX_goal_MRC_the_hammer_and_the_sword_shine"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_hammer_and_sword.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -2018,7 +2018,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_houses_on_hills_shine"
+		name = "GFX_goal_MRC_the_houses_on_hills_shine"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_houses_on_hills.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -2111,7 +2111,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_invisble_church_shine"
+		name = "GFX_goal_MRC_invisible_church_shine"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_invisble_church.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -2762,7 +2762,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_postman_is_singing_shine"
+		name = "GFX_goal_MRC_the_postman_is_singing_shine"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_postman_is_singing.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -2793,7 +2793,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_power_has_fragnance_shine"
+		name = "GFX_goal_MRC_power_has_fragrance_shine"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_power_has_fragnance.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -3413,7 +3413,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_the_only_good_neighbour_shine"
+		name = "GFX_goal_MRC_the_only_good_neighbor_shine"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_the_only_good_neighbour.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -3753,7 +3753,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_little_black_angels_shine"
+		name = "GFX_goal_MRC_little_black_angel_shine"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_little_black_angels.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -3784,7 +3784,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_november_men_shine"
+		name = "GFX_goal_MRC_the_november_men_shine"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_november_men.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -3815,7 +3815,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_smashed_to_the_bits_shine"
+		name = "GFX_goal_MRC_smashed_to_bits_shine"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_smashed_to_the_bits.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
@@ -3956,6 +3956,222 @@ spriteTypes = {
 		}
 		animation = {
 			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_we_said_destroy.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_MRC_pipes_of_gold_shine"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_pipes_of_gold.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_pipes_of_gold.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_pipes_of_gold.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_promote_homoeroticism_shine"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_promote_homoeroticism.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_promote_homoeroticism.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_promote_homoeroticism.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_something_is_coming_shine"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_something_is_comming.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_something_is_comming.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_something_is_comming.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_struggle_for_the_joy_shine"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_struggle_for_joy.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_struggle_for_joy.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_struggle_for_joy.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_symbols_of_the_sun_shine"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_symbols_of_the_sun.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_symbols_of_the_sun.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_symbols_of_the_sun.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_take_care_and_control_shine"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_take_care_and_control.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_take_care_and_control.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_take_care_and_control.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_the_last_film_shine"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_the_last_film.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_the_last_film.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/MRC/goal_MRC_the_last_film.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
 			animationrotation = 90.0
 			animationlooping = no

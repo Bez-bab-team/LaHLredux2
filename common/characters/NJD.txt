@@ -1,0 +1,138 @@
+characters={
+	NJD_tarek_bin_laden={
+		name="Tarek bin Laden"
+		portraits={
+			civilian={
+				large="gfx/leaders/NJD/Portrait_NJD_Tarek_Bin_Laden.dds"
+			}
+		}
+		country_leader={
+			ideology=neo_reaction 
+			expire="1.1.1.1"
+			id=-1
+		}
+	}
+	NJD_harouna_mahamadou={
+		name="Harouna Mahamadou"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=religious_millennialism
+			expire="2032.1.1.14"
+			id=-1
+		}
+	}
+	NJD_nnimmo_mamani={
+		name="Nnimmo Mamani"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=ultrahegelianism
+			traits={ editor national_integralist }
+			expire="2031.1.1.14"
+			id=-1
+		}
+	}
+	NJD_moustapha_ba={
+		name="Moustapha Ba"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=paternalism
+			expire="2030.1.1.14"
+			id=-1
+		}
+	}
+	NJD_aminatou_maidah={
+		name="Aminatou Maidah"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=left_greens
+			traits={ tenacious_negotiator }
+			expire="2029.1.1.14"
+			id=-1
+		}
+	}
+	NJD_zodi_weila={
+		name="Zodi Weila"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=nazbol_gang
+			expire="2028.1.1.14"
+			id=-1
+		}
+	}
+	NJD_william_gado={
+		name="William Gado"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=social_conservatism
+			traits={ quartermaster_general Kipelych }
+			expire="2027.1.1.14"
+			id=-1
+		}
+	}
+	NJD_hamidou_tandja={
+		name="Hamidou Tandja"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=nationalism
+			traits={ ideological_crusader }
+			expire="2026.1.1.14"
+			id=-1
+		}
+	}
+	NJD_karim_dayak={
+		name="Karim Dayak"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=neoluddism
+			traits={ captain_of_industry }
+			expire="2025.1.1.14"
+			id=-1
+		}
+	}
+	NJD_damoure_massaoudou={
+		name="Damoure Massaoudou"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=charismatic_dictatorship
+			traits={ armaments_organizer retired_officer }
+			expire="2040.1.1.14"
+			id=-1
+		}
+	}
+}

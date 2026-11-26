@@ -1,6 +1,8 @@
 capital = 820
 oob = "SUD_2020"
 
+recruit_character = SUD_Ahmed_Babiker
+
 set_research_slots = 3
 set_stability = 0.5
 set_war_support = 0.8
@@ -18,13 +20,4 @@ set_politics = {
 
 set_popularities = {
 	national_bolshevism  = 100
-}
-
-create_country_leader = {
-	name = "Mohamed Ali Jadin"
-	picture = "Portrait_SUD_Mohamed_Ali_Jadin.dds"
-	expire = "1953.3.1"
-	ideology = nazbol_gang
-	traits = {
-	}
 }

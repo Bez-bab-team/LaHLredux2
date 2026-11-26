@@ -209,31 +209,31 @@ shared_focus = { # Jizya
 	offset = {
 		x = 2
 		trigger = {
-			has_country_flag = NTH_shepherd_purged
+			has_country_flag = NTH_shepherd_purged_1
 		}
 	}
 	offset = {
 		x = 2
 		trigger = {
-			has_country_flag = NTH_babka_purged
+			has_country_flag = NTH_babka_purged_1
 		}
 	}
 	offset = {
 		x = 2
 		trigger = {
-			has_country_flag = NTH_pepsiman_purged
+			has_country_flag = NTH_pepsiman_purged_1
 		}
 	}
 	offset = {
 		x = 2
 		trigger = {
-			has_country_flag = NTH_attila_purged
+			has_country_flag = NTH_attila_purged_1
 		}
 	}
 
 	allow_branch = {
 		NOT = {
-			has_country_flag = NTH_jizya_purged
+			has_country_flag = NTH_jizya_purged_1
 		}
 	}
 
@@ -310,31 +310,31 @@ shared_focus = { # Shepherd
 	offset = {
 		x = -2
 		trigger = {
-			has_country_flag = NTH_jizya_purged
+			has_country_flag = NTH_jizya_purged_1
 		}
 	}
 	offset = {
 		x = 2
 		trigger = {
-			has_country_flag = NTH_babka_purged
+			has_country_flag = NTH_babka_purged_1
 		}
 	}
 	offset = {
 		x = 2
 		trigger = {
-			has_country_flag = NTH_pepsiman_purged
+			has_country_flag = NTH_pepsiman_purged_1
 		}
 	}
 	offset = {
 		x = 2
 		trigger = {
-			has_country_flag = NTH_attila_purged
+			has_country_flag = NTH_attila_purged_1
 		}
 	}
 
 	allow_branch = {
 		NOT = {
-			has_country_flag = NTH_shepherd_purged
+			has_country_flag = NTH_shepherd_purged_1
 		}
 	}
 
@@ -411,31 +411,31 @@ shared_focus = { # Babka
 	offset = {
 		x = -2
 		trigger = {
-			has_country_flag = NTH_jizya_purged
+			has_country_flag = NTH_jizya_purged_1
 		}
 	}
 	offset = {
 		x = -2
 		trigger = {
-			has_country_flag = NTH_shepherd_purged
+			has_country_flag = NTH_shepherd_purged_1
 		}
 	}
 	offset = {
 		x = 2
 		trigger = {
-			has_country_flag = NTH_pepsiman_purged
+			has_country_flag = NTH_pepsiman_purged_1
 		}
 	}
 	offset = {
 		x = 2
 		trigger = {
-			has_country_flag = NTH_attila_purged
+			has_country_flag = NTH_attila_purged_1
 		}
 	}
 
 	allow_branch = {
 		NOT = {
-			has_country_flag = NTH_babka_purged
+			has_country_flag = NTH_babka_purged_1
 		}
 	}
 
@@ -512,31 +512,31 @@ shared_focus = { # Pepsiman
 	offset = {
 		x = -2
 		trigger = {
-			has_country_flag = NTH_jizya_purged
+			has_country_flag = NTH_jizya_purged_1
 		}
 	}
 	offset = {
 		x = -2
 		trigger = {
-			has_country_flag = NTH_shepherd_purged
+			has_country_flag = NTH_shepherd_purged_1
 		}
 	}
 	offset = {
 		x = -2
 		trigger = {
-			has_country_flag = NTH_babka_purged
+			has_country_flag = NTH_babka_purged_1
 		}
 	}
 	offset = {
 		x = 2
 		trigger = {
-			has_country_flag = NTH_attila_purged
+			has_country_flag = NTH_attila_purged_1
 		}
 	}
 
 	allow_branch = {
 		NOT = {
-			has_country_flag = NTH_pepsiman_purged
+			has_country_flag = NTH_pepsiman_purged_1
 		}
 	}
 
@@ -613,31 +613,31 @@ shared_focus = { # Attila
 	offset = {
 		x = -2
 		trigger = {
-			has_country_flag = NTH_jizya_purged
+			has_country_flag = NTH_jizya_purged_1
 		}
 	}
 	offset = {
 		x = -2
 		trigger = {
-			has_country_flag = NTH_shepherd_purged
+			has_country_flag = NTH_shepherd_purged_1
 		}
 	}
 	offset = {
 		x = -2
 		trigger = {
-			has_country_flag = NTH_babka_purged
+			has_country_flag = NTH_babka_purged_1
 		}
 	}
 	offset = {
 		x = -2
 		trigger = {
-			has_country_flag = NTH_pepsiman_purged
+			has_country_flag = NTH_pepsiman_purged_1
 		}
 	}
 
 	allow_branch = {
 		NOT = {
-			has_country_flag = NTH_attila_purged
+			has_country_flag = NTH_attila_purged_1
 		}
 	}
 
@@ -707,88 +707,270 @@ shared_focus = {
 	id = NTH_selling_gallowayism
 	icon = GFX_goal_NTH_selling_gallowayism
 	cost = 4.3
+	allow_branch = {
+		has_country_flag = NTH_purge_1_done
+		has_country_flag = NTH_purge_2_done
+		NOT = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_babka_purged_1
+			}
+			OR = {
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_shepherd_purged_2
+				has_country_flag = NTH_babka_purged_2
+			}
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_selling_gallowayism"
 	}
-	x = 41
-	y = 5
+	x = 25
+	y = 9
 }
 
 shared_focus = {
 	id = NTH_newcastler_school
 	icon = GFX_goal_NTH_newcastler_school
 	cost = 4.3
+	allow_branch = {
+		has_country_flag = NTH_purge_1_done
+		has_country_flag = NTH_purge_2_done
+		NOT = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_babka_purged_1
+			}
+			OR = {
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_attila_purged_2
+				has_country_flag = NTH_babka_purged_2
+			}
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_newcastler_school"
 	}
-	x = 44
-	y = 5
+	x = 25
+	y = 9
 }
 
 shared_focus = {
 	id = NTH_sun_scorthers
 	icon = GFX_goal_NTH_sun_scorthers
 	cost = 4.3
+	allow_branch = {
+		has_country_flag = NTH_purge_1_done
+		has_country_flag = NTH_purge_2_done
+		NOT = {
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_attila_purged_1
+			}
+			OR = {
+				has_country_flag = NTH_shepherd_purged_2
+				has_country_flag = NTH_pepsiman_purged_2
+				has_country_flag = NTH_attila_purged_2
+			}	
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_sun_scorthers"
 	}
-	x = 47
-	y = 5
+	x = 25
+	y = 9
 }
 
 shared_focus = {
 	id = NTH_spirit_of_aki
 	icon = GFX_goal_NTH_spirit_of_aki
 	cost = 4.3
+	allow_branch = {
+		has_country_flag = NTH_purge_1_done
+		has_country_flag = NTH_purge_2_done
+		NOT = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_pepsiman_purged_1
+			}
+			OR = {
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_shepherd_purged_2
+				has_country_flag = NTH_pepsiman_purged_2
+			}
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_spirit_of_aki"
 	}
-	x = 41
-	y = 6
+	x = 25
+	y = 9
 }
 
 shared_focus = {
 	id = NTH_eastern_falcons
 	icon = GFX_goal_NTH_eastern_falcons
 	cost = 4.3
+	allow_branch = {
+		has_country_flag = NTH_purge_1_done
+		has_country_flag = NTH_purge_2_done
+		NOT = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_pepsiman_purged_1
+			}
+			OR = {
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_attila_purged_2
+				has_country_flag = NTH_pepsiman_purged_2
+			}
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_eastern_falcons"
 	}
-	x = 44
-	y = 6
+	x = 25
+	y = 9
 }
 
 shared_focus = {
 	id = NTH_economic_therapists
 	icon = GFX_goal_NTH_economic_therapists
 	cost = 4.3
+	allow_branch = {
+		has_country_flag = NTH_purge_1_done
+		has_country_flag = NTH_purge_2_done
+		NOT = {
+			OR = {
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_attila_purged_1
+			}
+			OR = {
+				has_country_flag = NTH_babka_purged_2
+				has_country_flag = NTH_pepsiman_purged_2
+				has_country_flag = NTH_attila_purged_2
+			}
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_economic_therapists"
 	}
-	x = 47
-	y = 6
+	x = 25
+	y = 9
 }
 
 shared_focus = {
 	id = NTH_gold_front
 	icon = GFX_goal_NTH_gold_front
 	cost = 4.3
+	allow_branch = {
+		has_country_flag = NTH_purge_1_done
+		has_country_flag = NTH_purge_2_done
+		NOT = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_attila_purged_1
+			}
+			OR = {
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_shepherd_purged_2
+				has_country_flag = NTH_attila_purged_2
+			}
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_gold_front"
 	}
-	x = 41
-	y = 7
+	x = 25
+	y = 9
 }
 
 shared_focus = {
 	id = NTH_english_party
 	icon = GFX_goal_NTH_english_party
 	cost = 4.3
+	allow_branch = {
+		has_country_flag = NTH_purge_1_done
+		has_country_flag = NTH_purge_2_done
+		NOT = {
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_pepsiman_purged_1
+			}
+			OR = {
+				has_country_flag = NTH_shepherd_purged_2
+				has_country_flag = NTH_babka_purged_2
+				has_country_flag = NTH_pepsiman_purged_2
+			}
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_english_party"
 	}
-	x = 44
-	y = 7
+	x = 25
+	y = 9
+}
+
+shared_focus = {
+	id = NTH_military_cooperative
+	icon = GFX_goal_NTH_military_cooperative
+	cost = 4.3
+	allow_branch = {
+		has_country_flag = NTH_purge_1_done
+		has_country_flag = NTH_purge_2_done
+		NOT = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_pepsiman_purged_1
+			}
+			OR = {
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_babka_purged_2
+				has_country_flag = NTH_pepsiman_purged_2
+			}
+		}
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus NTH_military_cooperative"
+	}
+	x = 25
+	y = 9
+}
+
+shared_focus = {
+	id = NTH_labour_aristocracy
+	icon = GFX_goal_NTH_labour_aristocracy
+	cost = 4.3
+	allow_branch = {
+		has_country_flag = NTH_purge_1_done
+		has_country_flag = NTH_purge_2_done
+		NOT = {
+			OR = {
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_shepherd_purged_1
+			}
+			OR = {
+				has_country_flag = NTH_attila_purged_2
+				has_country_flag = NTH_babka_purged_2
+				has_country_flag = NTH_shepherd_purged_2
+			}
+		}
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus NTH_labour_aristocracy"
+	}
+	x = 25
+	y = 9
 }
 
 shared_focus = { # Jizya
@@ -796,37 +978,50 @@ shared_focus = { # Jizya
 	icon = GFX_goal_NTH_fair_finances
 	cost = 4.3
 
-	x = 17
+	x = 13
 	y = 8
 
 	offset = {
-		x = 2
+		x = 3
 		trigger = {
-			has_country_flag = NTH_shepherd_purged
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_shepherd_purged_2
+			}
 		}
 	}
 	offset = {
-		x = 2
+		x = 3
 		trigger = {
-			has_country_flag = NTH_babka_purged
+			OR = {
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_babka_purged_2
+			}
 		}
 	}
 	offset = {
-		x = 2
+		x = 3
 		trigger = {
-			has_country_flag = NTH_pepsiman_purged
+			OR = {
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_pepsiman_purged_2
+			}
 		}
 	}
 	offset = {
-		x = 2
+		x = 3
 		trigger = {
-			has_country_flag = NTH_attila_purged
+			OR = {
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_attila_purged_2
+			}
 		}
 	}
 
 	allow_branch = {
 		NOT = {
-			has_country_flag = NTH_jizya_purged
+			has_country_flag = NTH_jizya_purged_1
+			has_country_flag = NTH_jizya_purged_2
 		}
 	}
 
@@ -841,7 +1036,7 @@ shared_focus = { # Jizya
 	cost = 4.3
 
 	relative_position_id = NTH_fair_finances
-	x = -1
+	x = -2
 	y = 1
 
 	prerequisite = {
@@ -859,7 +1054,7 @@ shared_focus = { # Jizya
 	cost = 4.3
 
 	relative_position_id = NTH_fair_finances
-	x = 1
+	x = 2
 	y = 1
 
 	prerequisite = {
@@ -898,7 +1093,7 @@ shared_focus = { # Jizya
 	cost = 4.3
 
 	relative_position_id = NTH_fair_finances
-	x = -1
+	x = -2
 	y = 3
 
 	prerequisite = {
@@ -916,7 +1111,7 @@ shared_focus = { # Jizya
 	cost = 4.3
 
 	relative_position_id = NTH_fair_finances
-	x = 1
+	x = 2
 	y = 3
 
 	prerequisite = {
@@ -933,37 +1128,50 @@ shared_focus = { # Shepherd
 	icon = GFX_goal_NTH_dungeon_blocks
 	cost = 4.3
 
-	x = 21
+	x = 19
 	y = 8
 
 	offset = {
-		x = -2
+		x = -3
 		trigger = {
-			has_country_flag = NTH_jizya_purged
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_jizya_purged_2
+			}
 		}
 	}
 	offset = {
-		x = 2
+		x = 3
 		trigger = {
-			has_country_flag = NTH_babka_purged
+			OR = {
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_babka_purged_2
+			}
 		}
 	}
 	offset = {
-		x = 2
+		x = 3
 		trigger = {
-			has_country_flag = NTH_pepsiman_purged
+			OR = {
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_pepsiman_purged_2
+			}
 		}
 	}
 	offset = {
-		x = 2
+		x = 3
 		trigger = {
-			has_country_flag = NTH_attila_purged
+			OR = {
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_attila_purged_2
+			}
 		}
 	}
 
 	allow_branch = {
 		NOT = {
-			has_country_flag = NTH_shepherd_purged
+			has_country_flag = NTH_shepherd_purged_1
+			has_country_flag = NTH_shepherd_purged_2
 		}
 	}
 
@@ -978,7 +1186,7 @@ shared_focus = { # Shepherd
 	cost = 4.3
 
 	relative_position_id = NTH_dungeon_blocks
-	x = -1
+	x = -2
 	y = 1
 
 	prerequisite = {
@@ -996,7 +1204,7 @@ shared_focus = { # Shepherd
 	cost = 4.3
 
 	relative_position_id = NTH_dungeon_blocks
-	x = 1
+	x = 2
 	y = 1
 
 	prerequisite = {
@@ -1035,7 +1243,7 @@ shared_focus = { # Shepherd
 	cost = 4.3
 
 	relative_position_id = NTH_dungeon_blocks
-	x = -1
+	x = -2
 	y = 3
 
 	prerequisite = {
@@ -1053,7 +1261,7 @@ shared_focus = { # Shepherd
 	cost = 4.3
 
 	relative_position_id = NTH_dungeon_blocks
-	x = 1
+	x = 2
 	y = 3
 
 	prerequisite = {
@@ -1074,33 +1282,46 @@ shared_focus = { # Babka
 	y = 8
 
 	offset = {
-		x = -2
+		x = -3
 		trigger = {
-			has_country_flag = NTH_jizya_purged
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_jizya_purged_2
+			}
 		}
 	}
 	offset = {
-		x = -2
+		x = -3
 		trigger = {
-			has_country_flag = NTH_shepherd_purged
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_shepherd_purged_2
+			}
 		}
 	}
 	offset = {
-		x = 2
+		x = 3
 		trigger = {
-			has_country_flag = NTH_pepsiman_purged
+			OR = {
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_pepsiman_purged_2
+			}
 		}
 	}
 	offset = {
-		x = 2
+		x = 3
 		trigger = {
-			has_country_flag = NTH_attila_purged
+			OR = {
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_attila_purged_2
+			}
 		}
 	}
 
 	allow_branch = {
 		NOT = {
-			has_country_flag = NTH_babka_purged
+			has_country_flag = NTH_babka_purged_1
+			has_country_flag = NTH_babka_purged_2
 		}
 	}
 
@@ -1115,7 +1336,7 @@ shared_focus = { # Babka
 	cost = 4.3
 
 	relative_position_id = NTH_economic_acounting
-	x = -1
+	x = -2
 	y = 1
 
 	prerequisite = {
@@ -1133,7 +1354,7 @@ shared_focus = { # Babka
 	cost = 4.3
 
 	relative_position_id = NTH_economic_acounting
-	x = 1
+	x = 2
 	y = 1
 
 	prerequisite = {
@@ -1172,7 +1393,7 @@ shared_focus = { # Babka
 	cost = 4.3
 
 	relative_position_id = NTH_economic_acounting
-	x = -1
+	x = -2
 	y = 3
 
 	prerequisite = {
@@ -1190,7 +1411,7 @@ shared_focus = { # Babka
 	cost = 4.3
 
 	relative_position_id = NTH_economic_acounting
-	x = 1
+	x = 2
 	y = 3
 
 	prerequisite = {
@@ -1207,37 +1428,50 @@ shared_focus = { # Pepsiman
 	icon = GFX_goal_NTH_ironside
 	cost = 4.3
 
-	x = 29
+	x = 31
 	y = 8
 
 	offset = {
-		x = -2
+		x = -3
 		trigger = {
-			has_country_flag = NTH_jizya_purged
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_jizya_purged_2
+			}
 		}
 	}
 	offset = {
-		x = -2
+		x = -3
 		trigger = {
-			has_country_flag = NTH_shepherd_purged
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_shepherd_purged_2
+			}
 		}
 	}
 	offset = {
-		x = -2
+		x = -3
 		trigger = {
-			has_country_flag = NTH_babka_purged
+			OR = {
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_babka_purged_2
+			}
 		}
 	}
 	offset = {
-		x = 2
+		x = 3
 		trigger = {
-			has_country_flag = NTH_attila_purged
+			OR = {
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_attila_purged_2
+			}
 		}
 	}
 
 	allow_branch = {
 		NOT = {
-			has_country_flag = NTH_pepsiman_purged
+			has_country_flag = NTH_pepsiman_purged_1
+			has_country_flag = NTH_pepsiman_purged_2
 		}
 	}
 
@@ -1252,7 +1486,7 @@ shared_focus = { # Pepsiman
 	cost = 4.3
 
 	relative_position_id = NTH_ironside
-	x = -1
+	x = -2
 	y = 1
 
 	prerequisite = {
@@ -1270,7 +1504,7 @@ shared_focus = { # Pepsiman
 	cost = 4.3
 
 	relative_position_id = NTH_ironside
-	x = 1
+	x = 2
 	y = 1
 
 	prerequisite = {
@@ -1309,7 +1543,7 @@ shared_focus = { # Pepsiman
 	cost = 4.3
 
 	relative_position_id = NTH_ironside
-	x = -1
+	x = -2
 	y = 3
 
 	prerequisite = {
@@ -1327,7 +1561,7 @@ shared_focus = { # Pepsiman
 	cost = 4.3
 
 	relative_position_id = NTH_ironside
-	x = 1
+	x = 2
 	y = 3
 
 	prerequisite = {
@@ -1344,37 +1578,50 @@ shared_focus = { # Attila
 	icon = GFX_goal_NTH_central_council_of_trade_unions
 	cost = 4.3
 
-	x = 33
+	x = 37
 	y = 8
 
 	offset = {
-		x = -2
+		x = -3
 		trigger = {
-			has_country_flag = NTH_jizya_purged
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_jizya_purged_2
+			}
 		}
 	}
 	offset = {
-		x = -2
+		x = -3
 		trigger = {
-			has_country_flag = NTH_shepherd_purged
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_shepherd_purged_2
+			}
 		}
 	}
 	offset = {
-		x = -2
+		x = -3
 		trigger = {
-			has_country_flag = NTH_babka_purged
+			OR = {
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_babka_purged_2
+			}
 		}
 	}
 	offset = {
-		x = -2
+		x = -3
 		trigger = {
-			has_country_flag = NTH_pepsiman_purged
+			OR = {
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_pepsiman_purged_2
+			}
 		}
 	}
 
 	allow_branch = {
 		NOT = {
-			has_country_flag = NTH_attila_purged
+			has_country_flag = NTH_attila_purged_1
+			has_country_flag = NTH_attila_purged_2
 		}
 	}
 
@@ -1389,7 +1636,7 @@ shared_focus = { # Attila
 	cost = 4.3
 
 	relative_position_id = NTH_central_council_of_trade_unions
-	x = -1
+	x = -2
 	y = 1
 
 	prerequisite = {
@@ -1407,7 +1654,7 @@ shared_focus = { # Attila
 	cost = 4.3
 
 	relative_position_id = NTH_central_council_of_trade_unions
-	x = 1
+	x = 2
 	y = 1
 
 	prerequisite = {
@@ -1446,7 +1693,7 @@ shared_focus = { # Attila
 	cost = 4.3
 
 	relative_position_id = NTH_central_council_of_trade_unions
-	x = -1
+	x = -2
 	y = 3
 
 	prerequisite = {
@@ -1464,7 +1711,7 @@ shared_focus = { # Attila
 	cost = 4.3
 
 	relative_position_id = NTH_central_council_of_trade_unions
-	x = 1
+	x = 2
 	y = 3
 
 	prerequisite = {
@@ -1476,30 +1723,9 @@ shared_focus = { # Attila
 	}
 }
 
-shared_focus = {
-	id = NTH_military_cooperative
-	icon = GFX_goal_NTH_military_cooperative
-	cost = 4.3
-	completion_reward = {
-		log = "[GetDateText]: [Root.GetName]: Focus NTH_military_cooperative"
-	}
-	x = 41
-	y = 9
-}
 
 shared_focus = {
-	id = NTH_labour_aristocracy
-	icon = GFX_goal_NTH_labour_aristocracy
-	cost = 4.3
-	completion_reward = {
-		log = "[GetDateText]: [Root.GetName]: Focus NTH_labour_aristocracy"
-	}
-	x = 44
-	y = 9
-}
-
-shared_focus = {
-	id = NTH_good_night_left_side
+	id = NTH_good_night_left_side #Jizya
 	icon = GFX_goal_NTH_good_night_left_side
 	cost = 4.3
 	completion_reward = {
@@ -1507,10 +1733,65 @@ shared_focus = {
 	}
 	x = 13
 	y = 12
+
+	offset = {
+		x = 3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_shepherd_purged_2
+				has_country_flag = NTH_shepherd_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = 3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_babka_purged_2
+				has_country_flag = NTH_babka_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = 3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_pepsiman_purged_2
+				has_country_flag = NTH_pepsiman_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = 3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_attila_purged_2
+				has_country_flag = NTH_attila_purged_3
+			}
+		}
+	}
+
+	allow_branch = {
+		NOT = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_jizya_purged_3
+			}
+		}
+	}
+
 }
 
 shared_focus = {
-	id = NTH_pocket_boroughs
+	id = NTH_pocket_boroughs #Jizya
 	icon = GFX_goal_NTH_pocket_boroughs
 	cost = 4.3
 	prerequisite = {
@@ -1519,12 +1800,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_pocket_boroughs"
 	}
-	x = 12
-	y = 13
+	relative_position_id = NTH_good_night_left_side
+	x = -1
+	y = 1
 }
 
 shared_focus = {
-	id = NTH_bank_of_credit_and_commerce
+	id = NTH_bank_of_credit_and_commerce #Jizya
 	icon = GFX_goal_NTH_bank_of_credit_and_commerce
 	cost = 4.3
 	prerequisite = {
@@ -1533,26 +1815,28 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_bank_of_credit_and_commerce"
 	}
-	x = 14
-	y = 13
+	relative_position_id = NTH_good_night_left_side
+	x = 1
+	y = 1
 }
 
 shared_focus = {
-	id = NTH_break_down_apperances
+	id = NTH_break_down_apperances #Jizya
 	icon = GFX_goal_NTH_break_down_apperances
 	cost = 4.3
 	prerequisite = {
-		focus = NTH_bank_of_credit_and_commerce
+		focus = NTH_pocket_boroughs
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_break_down_apperances"
 	}
-	x = 11
-	y = 14
+	relative_position_id = NTH_good_night_left_side
+	x = -2
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_simplified_english
+	id = NTH_simplified_english #Jizya
 	icon = GFX_goal_NTH_simplified_english
 	cost = 4.3
 	prerequisite = {
@@ -1564,26 +1848,28 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_simplified_english"
 	}
-	x = 13
-	y = 14
+	relative_position_id = NTH_good_night_left_side
+	x = 0
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_curry_cricket_and_chips
+	id = NTH_curry_cricket_and_chips #Jizya
 	icon = GFX_goal_NTH_curry_cricket_and_chips
 	cost = 4.3
 	prerequisite = {
-		focus = NTH_pocket_boroughs
+		focus = NTH_bank_of_credit_and_commerce
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_curry_cricket_and_chips"
 	}
-	x = 15
-	y = 14
+	relative_position_id = NTH_good_night_left_side
+	x = 2
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_economic_empowerment
+	id = NTH_economic_empowerment #Jizya
 	icon = GFX_goal_NTH_economic_empowerment
 	cost = 4.3
 	prerequisite = {
@@ -1592,18 +1878,16 @@ shared_focus = {
 	prerequisite = {
 		focus = NTH_simplified_english
 	}
-	prerequisite = {
-		focus = NTH_curry_cricket_and_chips
-	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_economic_empowerment"
 	}
-	x = 11
-	y = 15
+	relative_position_id = NTH_good_night_left_side
+	x = -2
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_wolf_cubs
+	id = NTH_wolf_cubs #Jizya
 	icon = GFX_goal_NTH_wolf_cubs
 	cost = 4.3
 	prerequisite = {
@@ -1618,17 +1902,15 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_wolf_cubs"
 	}
-	x = 13
-	y = 15
+	relative_position_id = NTH_good_night_left_side
+	x = 0
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_plan_zero
+	id = NTH_plan_zero #Jizya
 	icon = GFX_goal_NTH_plan_zero
 	cost = 4.3
-	prerequisite = {
-		focus = NTH_break_down_apperances
-	}
 	prerequisite = {
 		focus = NTH_simplified_english
 	}
@@ -1638,12 +1920,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_plan_zero"
 	}
-	x = 15
-	y = 15
+	relative_position_id = NTH_good_night_left_side
+	x = 2
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_new_historical_community
+	id = NTH_new_historical_community #Jizya
 	icon = GFX_goal_NTH_new_historical_community
 	cost = 4.3
 	prerequisite = {
@@ -1658,12 +1941,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_new_historical_community"
 	}
-	x = 13
-	y = 16
+	relative_position_id = NTH_good_night_left_side
+	x = 0
+	y = 4
 }
 
 shared_focus = {
-	id = NTH_rational_rationing
+	id = NTH_rational_rationing #Shepherd
 	icon = GFX_goal_NTH_rational_rationing
 	cost = 4.3
 	completion_reward = {
@@ -1671,10 +1955,65 @@ shared_focus = {
 	}
 	x = 19
 	y = 12
+
+	offset = {
+		x = -3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_jizya_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = 3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_babka_purged_2
+				has_country_flag = NTH_babka_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = 3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_pepsiman_purged_2
+				has_country_flag = NTH_pepsiman_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = 3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_attila_purged_2
+				has_country_flag = NTH_attila_purged_3
+			}
+		}
+	}
+
+	allow_branch = {
+		NOT = {
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_shepherd_purged_2
+				has_country_flag = NTH_shepherd_purged_3
+			}
+		}
+	}
+
 }
 
 shared_focus = {
-	id = NTH_shock_constructions
+	id = NTH_shock_constructions #Shepherd
 	icon = GFX_goal_NTH_shock_constructions
 	cost = 4.3
 	prerequisite = {
@@ -1683,12 +2022,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_shock_constructions"
 	}
-	x = 18
-	y = 13
+	relative_position_id = NTH_rational_rationing
+	x = -1
+	y = 1
 }
 
 shared_focus = {
-	id = NTH_unorthodox_studies
+	id = NTH_unorthodox_studies #Shepherd
 	icon = GFX_goal_NTH_unorthodox_studies
 	cost = 4.3
 	prerequisite = {
@@ -1697,12 +2037,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_unorthodox_studies"
 	}
-	x = 20
-	y = 13
+	relative_position_id = NTH_rational_rationing
+	x = 1
+	y = 1
 }
 
 shared_focus = {
-	id = NTH_party_management
+	id = NTH_party_management #Shepherd
 	icon = GFX_goal_NTH_party_management
 	cost = 4.3
 	prerequisite = {
@@ -1711,26 +2052,31 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_party_management"
 	}
-	x = 17
-	y = 14
+	relative_position_id = NTH_rational_rationing
+	x = -2
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_rural_systematization
+	id = NTH_rural_systematization #Shepherd
 	icon = GFX_goal_NTH_rural_systematization
 	cost = 4.3
 	prerequisite = {
 		focus = NTH_party_management
 	}
+	prerequisite = {
+		focus = NTH_neo_tailorism
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_rural_systematization"
 	}
-	x = 17
-	y = 15
+	relative_position_id = NTH_rational_rationing
+	x = -2
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_neo_tailorism
+	id = NTH_neo_tailorism #Shepherd
 	icon = GFX_goal_NTH_neo_tailorism
 	cost = 4.3
 	prerequisite = {
@@ -1742,12 +2088,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_neo_tailorism"
 	}
-	x = 19
-	y = 14
+	relative_position_id = NTH_rational_rationing
+	x = 0
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_repasportisation
+	id = NTH_repasportisation #Shepherd
 	icon = GFX_goal_NTH_repasportisation
 	cost = 4.3
 	prerequisite = {
@@ -1756,26 +2103,31 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_repasportisation"
 	}
-	x = 21
-	y = 14
+	relative_position_id = NTH_rational_rationing
+	x = 2
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_reform_through_labour
+	id = NTH_reform_through_labour #Shepherd
 	icon = GFX_goal_NTH_reform_through_labour
 	cost = 4.3
+	prerequisite = {
+		focus = NTH_neo_tailorism
+	}
 	prerequisite = {
 		focus = NTH_repasportisation
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_reform_through_labour"
 	}
-	x = 21
-	y = 15
+	relative_position_id = NTH_rational_rationing
+	x = 2
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_decree_on_children
+	id = NTH_decree_on_children #Shepherd
 	icon = GFX_goal_NTH_decree_on_children
 	cost = 4.3
 	prerequisite = {
@@ -1790,12 +2142,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_decree_on_children"
 	}
-	x = 19
-	y = 15
+	relative_position_id = NTH_rational_rationing
+	x = 0
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_tunnel_rats
+	id = NTH_tunnel_rats #Shepherd
 	icon = GFX_goal_NTH_tunnel_rats
 	cost = 4.3
 	prerequisite = {
@@ -1810,12 +2163,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_tunnel_rats"
 	}
-	x = 19
-	y = 16
+	relative_position_id = NTH_rational_rationing
+	x = 0
+	y = 4
 }
 
 shared_focus = {
-	id = NTH_township_and_village_enterprises
+	id = NTH_township_and_village_enterprises #Babka
 	icon = GFX_goal_NTH_township_and_village_enterprises
 	cost = 4.3
 	completion_reward = {
@@ -1823,10 +2177,65 @@ shared_focus = {
 	}
 	x = 25
 	y = 12
+
+	offset = {
+		x = -3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_jizya_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = -3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_shepherd_purged_2
+				has_country_flag = NTH_shepherd_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = 3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_pepsiman_purged_2
+				has_country_flag = NTH_pepsiman_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = 3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_attila_purged_2
+				has_country_flag = NTH_attila_purged_3
+			}
+		}
+	}
+
+	allow_branch = {
+		NOT = {
+			OR = {
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_babka_purged_2
+				has_country_flag = NTH_babka_purged_3
+			}
+		}
+	}
+
 }
 
 shared_focus = {
-	id = NTH_harness_the_machinery
+	id = NTH_harness_the_machinery #Babka
 	icon = GFX_goal_NTH_harness_the_machinery
 	cost = 4.3
 	prerequisite = {
@@ -1835,12 +2244,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_harness_the_machinery"
 	}
-	x = 24
-	y = 13
+	relative_position_id = NTH_township_and_village_enterprises
+	x = -1
+	y = 1
 }
 
 shared_focus = {
-	id = NTH_enduring_commitment
+	id = NTH_enduring_commitment #Babka
 	icon = GFX_goal_NTH_enduring_commitment
 	cost = 4.3
 	prerequisite = {
@@ -1849,12 +2259,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_enduring_commitment"
 	}
-	x = 26
-	y = 13
+	relative_position_id = NTH_township_and_village_enterprises
+	x = 1
+	y = 1
 }
 
 shared_focus = {
-	id = NTH_albionet
+	id = NTH_albionet #Babka
 	icon = GFX_goal_NTH_albionet
 	cost = 4.3
 	prerequisite = {
@@ -1863,27 +2274,32 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_albionet"
 	}
-	x = 23
-	y = 14
+	relative_position_id = NTH_township_and_village_enterprises
+	x = -2
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_following_the_tigers
+	id = NTH_following_the_tigers #Babka
 	icon = GFX_goal_NTH_following_the_tigers
 	cost = 4.3
 	prerequisite = {
 		focus = NTH_albionet
 	}
+	prerequisite = {
+		focus = NTH_workhouses
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_following_the_tigers"
 	}
-	x = 23
-	y = 15
+	relative_position_id = NTH_township_and_village_enterprises
+	x = -2
+	y = 3
 }
 
 
 shared_focus = {
-	id = NTH_workhouses
+	id = NTH_workhouses #Babka
 	icon = GFX_goal_NTH_workhouses
 	cost = 4.3
 	prerequisite = {
@@ -1895,12 +2311,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_workhouses"
 	}
-	x = 25
-	y = 14
+	relative_position_id = NTH_township_and_village_enterprises
+	x = 0
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_rich_is_glorious
+	id = NTH_rich_is_glorious #Babka
 	icon = GFX_goal_NTH_rich_is_glorious
 	cost = 4.3
 	prerequisite = {
@@ -1909,26 +2326,31 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_rich_is_glorious"
 	}
-	x = 27
-	y = 14
+	relative_position_id = NTH_township_and_village_enterprises
+	x = 2
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_memories_of_atlantism
+	id = NTH_memories_of_atlantism #Babka
 	icon = GFX_goal_NTH_memories_of_atlantism
 	cost = 4.3
+	prerequisite = {
+		focus = NTH_workhouses
+	}
 	prerequisite = {
 		focus = NTH_rich_is_glorious
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_memories_of_atlantism"
 	}
-	x = 27
-	y = 15
+	relative_position_id = NTH_township_and_village_enterprises
+	x = 2
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_national_chemical_companies
+	id = NTH_national_chemical_companies #Babka
 	icon = GFX_goal_NTH_national_chemical_companies
 	cost = 4.3
 	prerequisite = {
@@ -1943,12 +2365,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_national_chemical_companies"
 	}
-	x = 25
-	y = 15
+	relative_position_id = NTH_township_and_village_enterprises
+	x = 0
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_senior_service
+	id = NTH_senior_service #Babka
 	icon = GFX_goal_NTH_senior_service
 	cost = 4.3
 	prerequisite = {
@@ -1963,12 +2386,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_senior_service"
 	}
-	x = 25
-	y = 16
+	relative_position_id = NTH_township_and_village_enterprises
+	x = 0
+	y = 4
 }
 
 shared_focus = {
-	id = NTH_gold_brick_towns
+	id = NTH_gold_brick_towns #Pepsiman
 	icon = GFX_goal_NTH_gold_brick_towns
 	cost = 4.3
 	completion_reward = {
@@ -1976,10 +2400,65 @@ shared_focus = {
 	}
 	x = 31
 	y = 12
+
+	offset = {
+		x = -3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_jizya_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = -3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_shepherd_purged_2
+				has_country_flag = NTH_shepherd_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = -3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_babka_purged_2
+				has_country_flag = NTH_babka_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = 3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_attila_purged_2
+				has_country_flag = NTH_attila_purged_3
+			}
+		}
+	}
+
+	allow_branch = {
+		NOT = {
+			OR = {
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_pepsiman_purged_2
+				has_country_flag = NTH_pepsiman_purged_3
+			}
+		}
+	}
+
 }
 
 shared_focus = {
-	id = NTH_keep_the_powder_dry
+	id = NTH_keep_the_powder_dry #Pepsiman
 	icon = GFX_goal_NTH_keep_the_powder_dry
 	cost = 4.3
 	prerequisite = {
@@ -1988,12 +2467,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_keep_the_powder_dry"
 	}
-	x = 30
-	y = 13
+	relative_position_id = NTH_gold_brick_towns
+	x = -1
+	y = 1
 }
 
 shared_focus = {
-	id = NTH_cromwell_miliary_academy
+	id = NTH_cromwell_miliary_academy #Pepsiman
 	icon = GFX_goal_NTH_cromwell_miliary_academy
 	cost = 4.3
 	prerequisite = {
@@ -2002,12 +2482,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_cromwell_miliary_academy"
 	}
-	x = 32
-	y = 13
+	relative_position_id = NTH_gold_brick_towns
+	x = 1
+	y = 1
 }
 
 shared_focus = {
-	id = NTH_republican_citizens_militia
+	id = NTH_republican_citizens_militia #Pepsiman
 	icon = GFX_goal_NTH_republican_citizens_militia
 	cost = 4.3
 	prerequisite = {
@@ -2016,12 +2497,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_republican_citizens_militia"
 	}
-	x = 29
-	y = 14
+	relative_position_id = NTH_gold_brick_towns
+	x = -2
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_glass_of_water
+	id = NTH_glass_of_water #Pepsiman
 	icon = GFX_goal_NTH_glass_of_water
 	cost = 4.3
 	prerequisite = {
@@ -2033,12 +2515,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_glass_of_water"
 	}
-	x = 31
-	y = 14
+	relative_position_id = NTH_gold_brick_towns
+	x = 0
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_intercity_express
+	id = NTH_intercity_express #Pepsiman
 	icon = GFX_goal_NTH_intercity_express
 	cost = 4.3
 	prerequisite = {
@@ -2050,12 +2533,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_intercity_express"
 	}
-	x = 29
-	y = 15
+	relative_position_id = NTH_gold_brick_towns
+	x = -2
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_defence_scientific_laboratory
+	id = NTH_defence_scientific_laboratory #Pepsiman
 	icon = GFX_goal_NTH_defence_scientific_laboratory
 	cost = 4.3
 	prerequisite = {
@@ -2064,14 +2548,18 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_defence_scientific_laboratory"
 	}
-	x = 33
-	y = 14
+	relative_position_id = NTH_gold_brick_towns
+	x = 2
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_avalanche_strategy
+	id = NTH_avalanche_strategy #Pepsiman
 	icon = GFX_goal_NTH_avalanche_strategy
 	cost = 4.3
+	prerequisite = {
+		focus = NTH_republican_citizens_militia
+	}
 	prerequisite = {
 		focus = NTH_glass_of_water
 	}
@@ -2081,26 +2569,31 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_avalanche_strategy"
 	}
-	x = 31
-	y = 15
+	relative_position_id = NTH_gold_brick_towns
+	x = 0
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_to_triumph_and_return
+	id = NTH_to_triumph_and_return #Pepsiman
 	icon = GFX_goal_NTH_to_triumph_and_return
 	cost = 4.3
+	prerequisite = {
+		focus = NTH_glass_of_water
+	}
 	prerequisite = {
 		focus = NTH_defence_scientific_laboratory
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_to_triumph_and_return"
 	}
-	x = 33
-	y = 15
+	relative_position_id = NTH_gold_brick_towns
+	x = 2
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_operation_spartacus
+	id = NTH_operation_spartacus #Pepsiman
 	icon = GFX_goal_NTH_operation_spartacus
 	cost = 4.3
 	prerequisite = {
@@ -2115,12 +2608,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_operation_spartacus"
 	}
-	x = 31
-	y = 16
+	relative_position_id = NTH_gold_brick_towns
+	x = 0
+	y = 4
 }
 
 shared_focus = {
-	id = NTH_farm_and_factory_comradeship
+	id = NTH_farm_and_factory_comradeship #Attila
 	icon = GFX_goal_NTH_farm_and_factory_comradeship
 	cost = 4.3
 	completion_reward = {
@@ -2128,10 +2622,65 @@ shared_focus = {
 	}
 	x = 37
 	y = 12
+
+	offset = {
+		x = -3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_jizya_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = -3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_shepherd_purged_2
+				has_country_flag = NTH_shepherd_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = -3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_babka_purged_2
+				has_country_flag = NTH_babka_purged_3
+			}
+		}
+	}
+
+	offset = {
+		x = -3
+		trigger = {
+			OR = {
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_pepsiman_purged_2
+				has_country_flag = NTH_pepsiman_purged_3
+			}
+		}
+	}
+
+	allow_branch = {
+		NOT = {
+			OR = {
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_attila_purged_2
+				has_country_flag = NTH_attila_purged_3
+			}
+		}
+	}
+
 }
 
 shared_focus = {
-	id = NTH_sanatoriums
+	id = NTH_sanatoriums #Attila
 	icon = GFX_goal_NTH_sanatoriums
 	cost = 4.3
 	prerequisite = {
@@ -2140,12 +2689,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_sanatoriums"
 	}
-	x = 36
-	y = 13
+	relative_position_id = NTH_farm_and_factory_comradeship
+	x = -1
+	y = 1
 }
 
 shared_focus = {
-	id = NTH_state_security_bureau
+	id = NTH_state_security_bureau #Attila
 	icon = GFX_goal_NTH_state_security_bureau
 	cost = 4.3
 	prerequisite = {
@@ -2154,12 +2704,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_state_security_bureau"
 	}
-	x = 38
-	y = 13
+	relative_position_id = NTH_farm_and_factory_comradeship
+	x = 1
+	y = 1
 }
 
 shared_focus = {
-	id = NTH_albionean_classicism
+	id = NTH_albionean_classicism #Attila
 	icon = GFX_goal_NTH_albionean_classicism
 	cost = 4.3
 	prerequisite = {
@@ -2168,12 +2719,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_albionean_classicism"
 	}
-	x = 35
-	y = 14
+	relative_position_id = NTH_farm_and_factory_comradeship
+	x = -2
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_spectre_of_neoliberalism
+	id = NTH_spectre_of_neoliberalism #Attila
 	icon = GFX_goal_NTH_spectre_of_neoliberalism
 	cost = 4.3
 	prerequisite = {
@@ -2185,12 +2737,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_spectre_of_neoliberalism"
 	}
-	x = 37
-	y = 14
+	relative_position_id = NTH_farm_and_factory_comradeship
+	x = 0
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_manchestergrad
+	id = NTH_manchestergrad #Attila
 	icon = GFX_goal_NTH_manchestergrad
 	cost = 4.3
 	prerequisite = {
@@ -2202,12 +2755,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_manchestergrad"
 	}
-	x = 35
-	y = 15
+	relative_position_id = NTH_farm_and_factory_comradeship
+	x = -2
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_my_dear_droogs
+	id = NTH_my_dear_droogs #Attila
 	icon = GFX_goal_NTH_my_dear_droogs
 	cost = 4.3
 	prerequisite = {
@@ -2222,12 +2776,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_my_dear_droogs"
 	}
-	x = 37
-	y = 15
+	relative_position_id = NTH_farm_and_factory_comradeship
+	x = 0
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_the_paramount_art
+	id = NTH_the_paramount_art #Attila
 	icon = GFX_goal_NTH_the_paramount_art
 	cost = 4.3
 	prerequisite = {
@@ -2236,12 +2791,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_the_paramount_art"
 	}
-	x = 39
-	y = 14
+	relative_position_id = NTH_farm_and_factory_comradeship
+	x = 2
+	y = 2
 }
 
 shared_focus = {
-	id = NTH_scientific_eurasianism
+	id = NTH_scientific_eurasianism #Attila
 	icon = GFX_goal_NTH_scientific_eurasianism
 	cost = 4.3
 	prerequisite = {
@@ -2253,12 +2809,13 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_scientific_eurasianism"
 	}
-	x = 39
-	y = 15
+	relative_position_id = NTH_farm_and_factory_comradeship
+	x = 2
+	y = 3
 }
 
 shared_focus = {
-	id = NTH_cursed_years
+	id = NTH_cursed_years #Attila
 	icon = GFX_goal_NTH_cursed_years
 	cost = 4.3
 	prerequisite = {
@@ -2273,14 +2830,26 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_cursed_years"
 	}
-	x = 37
-	y = 16
+	relative_position_id = NTH_farm_and_factory_comradeship
+	x = 0
+	y = 4
 }
 
 shared_focus = {
-	id = NTH_english_thaw
+	id = NTH_english_thaw #Babka
 	icon = GFX_goal_NTH_english_thaw
 	cost = 4.3
+	allow_branch = {
+		NOT = {
+			OR = {
+				has_country_flag = NTH_babka_purged_1
+				has_country_flag = NTH_babka_purged_2
+				has_country_flag = NTH_babka_purged_3
+				has_country_flag = NTH_babka_purged_4
+			}
+		}
+	}
+
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_english_thaw"
 	}
@@ -2289,7 +2858,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_homes_privatisation
+	id = NTH_homes_privatisation #Babka
 	icon = GFX_goal_NTH_homes_privatisation
 	cost = 4.3
 	prerequisite = {
@@ -2303,7 +2872,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_pearls_of_albion
+	id = NTH_pearls_of_albion #Babka
 	icon = GFX_goal_NTH_pearls_of_albion
 	cost = 4.3
 	prerequisite = {
@@ -2317,11 +2886,14 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_new_london_club
+	id = NTH_new_london_club #Babka
 	icon = GFX_goal_NTH_new_london_club
 	cost = 4.3
 	prerequisite = {
 		focus = NTH_pearls_of_albion
+	}
+	prerequisite = {
+		focus = NTH_black_trade_laws
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_new_london_club"
@@ -2331,7 +2903,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_state_inquiry
+	id = NTH_state_inquiry #Babka
 	icon = GFX_goal_NTH_state_inquiry
 	cost = 4.3
 	prerequisite = {
@@ -2348,11 +2920,14 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_one_nation_three_systems
+	id = NTH_one_nation_three_systems #Babka
 	icon = GFX_goal_NTH_one_nation_three_systems
 	cost = 4.3
 	prerequisite = {
 		focus = NTH_new_london_club
+	}
+	prerequisite = {
+		focus = NTH_talents_for_export
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_one_nation_three_systems"
@@ -2362,7 +2937,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_black_trade_laws
+	id = NTH_black_trade_laws #Babka
 	icon = GFX_goal_NTH_black_trade_laws
 	cost = 4.3
 	prerequisite = {
@@ -2376,7 +2951,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_talents_for_export
+	id = NTH_talents_for_export #Babka
 	icon = GFX_goal_NTH_talents_for_export
 	cost = 4.3
 	prerequisite = {
@@ -2393,7 +2968,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_super_apps
+	id = NTH_super_apps #Babka
 	icon = GFX_goal_NTH_super_apps
 	cost = 4.3
 	prerequisite = {
@@ -2407,7 +2982,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_hedging_diplomacy
+	id = NTH_hedging_diplomacy #Babka
 	icon = GFX_goal_NTH_hedging_diplomacy
 	cost = 4.3
 	prerequisite = {
@@ -2415,9 +2990,6 @@ shared_focus = {
 	}
 	prerequisite = {
 		focus = NTH_talents_for_export
-	}
-	prerequisite = {
-		focus = NTH_super_apps
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_hedging_diplomacy"
@@ -2427,9 +2999,12 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_public_rating
+	id = NTH_public_rating #Babka
 	icon = GFX_goal_NTH_public_rating
 	cost = 4.3
+	prerequisite = {
+		focus = NTH_talents_for_export
+	}
 	prerequisite = {
 		focus = NTH_super_apps
 	}
@@ -2441,7 +3016,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_trafalgar_square_speech
+	id = NTH_trafalgar_square_speech #Babka
 	icon = GFX_goal_NTH_trafalgar_square_speech
 	cost = 4.3
 	prerequisite = {
@@ -2464,9 +3039,20 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_finalize_affirmitive_action
+	id = NTH_finalize_affirmitive_action #Jizya
 	icon = GFX_goal_NTH_finalize_affirmitive_action
 	cost = 4.3
+	allow_branch = {
+		NOT = {
+			OR = {
+				has_country_flag = NTH_jizya_purged_1
+				has_country_flag = NTH_jizya_purged_2
+				has_country_flag = NTH_jizya_purged_3
+				has_country_flag = NTH_jizya_purged_4
+			}
+		}
+	}
+
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_finalize_affirmitive_action"
 	}
@@ -2475,7 +3061,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_substance_free_generation
+	id = NTH_substance_free_generation #Jizya
 	icon = GFX_goal_NTH_substance_free_generation
 	cost = 4.3
 	prerequisite = {
@@ -2489,7 +3075,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_pink_tide
+	id = NTH_pink_tide #Jizya
 	icon = GFX_goal_NTH_pink_tide
 	cost = 4.3
 	prerequisite = {
@@ -2503,11 +3089,14 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_international_duty
+	id = NTH_international_duty #Jizya
 	icon = GFX_goal_NTH_international_duty
 	cost = 4.3
 	prerequisite = {
 		focus = NTH_pink_tide
+	}
+	prerequisite = {
+		focus = NTH_national_confession
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_international_duty"
@@ -2517,7 +3106,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_global_talent_fund
+	id = NTH_global_talent_fund #Jizya
 	icon = GFX_goal_NTH_global_talent_fund
 	cost = 4.3
 	prerequisite = {
@@ -2534,7 +3123,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_national_confession
+	id = NTH_national_confession #Jizya
 	icon = GFX_goal_NTH_national_confession
 	cost = 4.3
 	prerequisite = {
@@ -2548,7 +3137,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_mastering_the_streets
+	id = NTH_mastering_the_streets #Jizya
 	icon = GFX_goal_NTH_mastering_the_streets
 	cost = 4.3
 	prerequisite = {
@@ -2565,7 +3154,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_adress_the_celtic_chauvinism
+	id = NTH_adress_the_celtic_chauvinism #Jizya
 	icon = GFX_goal_NTH_adress_the_celtic_chauvinism
 	cost = 4.3
 	prerequisite = {
@@ -2582,9 +3171,12 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_the_fifth_political_theory
+	id = NTH_the_fifth_political_theory #Jizya
 	icon = GFX_goal_NTH_the_fifth_political_theory
 	cost = 4.3
+	prerequisite = {
+		focus = NTH_international_duty
+	}
 	prerequisite = {
 		focus = NTH_mastering_the_streets
 	}
@@ -2596,7 +3188,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_respect_the_tongues
+	id = NTH_respect_the_tongues #Jizya
 	icon = GFX_goal_NTH_respect_the_tongues
 	cost = 4.3
 	prerequisite = {
@@ -2610,7 +3202,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_deconolonized_symbols
+	id = NTH_deconolonized_symbols #Jizya
 	icon = GFX_goal_NTH_deconolonized_symbols
 	cost = 4.3
 	prerequisite = {
@@ -2627,7 +3219,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_the_occidental_wind
+	id = NTH_the_occidental_wind #Jizya
 	icon = GFX_goal_NTH_the_occidental_wind
 	cost = 4.3
 	prerequisite = {
@@ -2650,9 +3242,20 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_the_great_shepherd
+	id = NTH_the_great_shepherd #Shepherd
 	icon = GFX_goal_NTH_the_great_shepherd
 	cost = 4.3
+	allow_branch = {
+		NOT = {
+			OR = {
+				has_country_flag = NTH_shepherd_purged_1
+				has_country_flag = NTH_shepherd_purged_2
+				has_country_flag = NTH_shepherd_purged_3
+				has_country_flag = NTH_shepherd_purged_4
+			}
+		}
+	}
+
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_the_great_shepherd"
 	}
@@ -2661,7 +3264,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_one_republic_one_law
+	id = NTH_one_republic_one_law #Shepherd
 	icon = GFX_goal_NTH_one_republic_one_law
 	cost = 4.3
 	prerequisite = {
@@ -2675,11 +3278,14 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_great_proletarian_nation
+	id = NTH_great_proletarian_nation #Shepherd
 	icon = GFX_goal_NTH_great_proletarian_nation
 	cost = 4.3
 	prerequisite = {
 		focus = NTH_one_republic_one_law
+	}
+	prerequisite = {
+		focus = NTH_the_bloody_code
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_great_proletarian_nation"
@@ -2689,11 +3295,14 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_residual_peoples
+	id = NTH_residual_peoples #Shepherd
 	icon = GFX_goal_NTH_residual_peoples
 	cost = 4.3
 	prerequisite = {
 		focus = NTH_great_proletarian_nation
+	}
+	prerequisite = {
+		focus = NTH_little_raj
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_residual_peoples"
@@ -2703,7 +3312,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_the_bloody_code
+	id = NTH_the_bloody_code #Shepherd
 	icon = GFX_goal_NTH_the_bloody_code
 	cost = 4.3
 	prerequisite = {
@@ -2717,7 +3326,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_little_raj
+	id = NTH_little_raj #Shepherd
 	icon = GFX_goal_NTH_little_raj
 	cost = 4.3
 	prerequisite = {
@@ -2734,7 +3343,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_people_s_palace
+	id = NTH_people_s_palace #Shepherd
 	icon = GFX_goal_NTH_people_s_palace
 	cost = 4.3
 	prerequisite = {
@@ -2748,7 +3357,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_close_the_country
+	id = NTH_close_the_country #Shepherd
 	icon = GFX_goal_NTH_close_the_country
 	cost = 4.3
 	prerequisite = {
@@ -2756,9 +3365,6 @@ shared_focus = {
 	}
 	prerequisite = {
 		focus = NTH_little_raj
-	}
-	prerequisite = {
-		focus = NTH_people_s_palace
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_close_the_country"
@@ -2768,9 +3374,12 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_all_british_metropoliten
+	id = NTH_all_british_metropoliten #Shepherd
 	icon = GFX_goal_NTH_all_british_metropoliten
 	cost = 4.3
+	prerequisite = {
+		focus = NTH_little_raj
+	}
 	prerequisite = {
 		focus = NTH_people_s_palace
 	}
@@ -2782,7 +3391,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_journey_to_the_core
+	id = NTH_journey_to_the_core #Shepherd
 	icon = GFX_goal_NTH_journey_to_the_core
 	cost = 4.3
 	prerequisite = {
@@ -2796,11 +3405,14 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_project_canary
+	id = NTH_project_canary #Shepherd
 	icon = GFX_goal_NTH_project_canary
 	cost = 4.3
 	prerequisite = {
 		focus = NTH_journey_to_the_core
+	}
+	prerequisite = {
+		focus = NTH_great_proletarian_nation
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_project_canary"
@@ -2810,7 +3422,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_the_big_uncle
+	id = NTH_the_big_uncle #Shepherd
 	icon = GFX_goal_NTH_the_big_uncle
 	cost = 4.3
 	prerequisite = {
@@ -2833,9 +3445,20 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_cult_of_victory
+	id = NTH_cult_of_victory #Pepsiman
 	icon = GFX_goal_NTH_cult_of_victory
 	cost = 4.3
+	allow_branch = {
+		NOT = {
+			OR = {
+				has_country_flag = NTH_pepsiman_purged_1
+				has_country_flag = NTH_pepsiman_purged_2
+				has_country_flag = NTH_pepsiman_purged_3
+				has_country_flag = NTH_pepsiman_purged_4
+			}
+		}
+	}
+
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_cult_of_victory"
 	}
@@ -2844,7 +3467,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_polish_the_boots
+	id = NTH_polish_the_boots #Pepsiman
 	icon = GFX_goal_NTH_polish_the_boots
 	cost = 4.3
 	prerequisite = {
@@ -2858,7 +3481,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_victor_s_mercy
+	id = NTH_victor_s_mercy #Pepsiman
 	icon = GFX_goal_NTH_victor_s_mercy
 	cost = 4.3
 	prerequisite = {
@@ -2872,11 +3495,14 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_house_of_nations
+	id = NTH_house_of_nations #Pepsiman
 	icon = GFX_goal_NTH_house_of_nations
 	cost = 4.3
 	prerequisite = {
 		focus = NTH_victor_s_mercy
+	}
+	prerequisite = {
+		focus = NTH_self_governing_socialism
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_house_of_nations"
@@ -2886,7 +3512,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_tankshire
+	id = NTH_tankshire #Pepsiman
 	icon = GFX_goal_NTH_tankshire
 	cost = 4.3
 	prerequisite = {
@@ -2903,7 +3529,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_self_governing_socialism
+	id = NTH_self_governing_socialism #Pepsiman
 	icon = GFX_goal_NTH_self_governing_socialism
 	cost = 4.3
 	prerequisite = {
@@ -2917,7 +3543,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_there_s_no_greater_beauty
+	id = NTH_there_s_no_greater_beauty #Pepsiman
 	icon = GFX_goal_NTH_there_s_no_greater_beauty
 	cost = 4.3
 	prerequisite = {
@@ -2934,7 +3560,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_brotherly_peoples
+	id = NTH_brotherly_peoples #Pepsiman
 	icon = GFX_goal_NTH_brotherly_peoples
 	cost = 4.3
 	prerequisite = {
@@ -2951,9 +3577,12 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_tailored_partnerships
+	id = NTH_tailored_partnerships #Pepsiman
 	icon = GFX_goal_NTH_tailored_partnerships
 	cost = 4.3
+	prerequisite = {
+		focus = NTH_house_of_nations
+	}
 	prerequisite = {
 		focus = NTH_there_s_no_greater_beauty
 	}
@@ -2965,7 +3594,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_hybrid_economy
+	id = NTH_hybrid_economy #Pepsiman
 	icon = GFX_goal_NTH_hybrid_economy
 	cost = 4.3
 	prerequisite = {
@@ -2979,7 +3608,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_delicate_industry
+	id = NTH_delicate_industry #Pepsiman
 	icon = GFX_goal_NTH_delicate_industry
 	cost = 4.3
 	prerequisite = {
@@ -2996,7 +3625,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_marshal_s_will
+	id = NTH_marshal_s_will #Pepsiman
 	icon = GFX_goal_NTH_marshal_s_will
 	cost = 4.3
 	prerequisite = {
@@ -3019,9 +3648,20 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_path_of_letovism_gallowayism
+	id = NTH_path_of_letovism_gallowayism #Attila
 	icon = GFX_goal_NTH_path_of_letovism_gallowayism
 	cost = 4.3
+	allow_branch = {
+		NOT = {
+			OR = {
+				has_country_flag = NTH_attila_purged_1
+				has_country_flag = NTH_attila_purged_2
+				has_country_flag = NTH_attila_purged_3
+				has_country_flag = NTH_attila_purged_4
+			}
+		}
+	}
+
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_path_of_letovism_gallowayism"
 	}
@@ -3030,7 +3670,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_microboroughs
+	id = NTH_microboroughs #Attila
 	icon = GFX_goal_NTH_microboroughs
 	cost = 4.3
 	prerequisite = {
@@ -3044,7 +3684,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_labour_front
+	id = NTH_labour_front #Attila
 	icon = GFX_goal_NTH_labour_front
 	cost = 4.3
 	prerequisite = {
@@ -3058,11 +3698,14 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_golden_youth
+	id = NTH_golden_youth #Attila
 	icon = GFX_goal_NTH_golden_youth
 	cost = 4.3
 	prerequisite = {
 		focus = NTH_labour_front
+	}
+	prerequisite = {
+		focus = NTH_nazbol_realism
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_golden_youth"
@@ -3072,7 +3715,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_letov_city_never_sleeps
+	id = NTH_letov_city_never_sleeps #Attila
 	icon = GFX_goal_NTH_letov_city_never_sleeps
 	cost = 4.3
 	prerequisite = {
@@ -3089,7 +3732,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_nazbol_realism
+	id = NTH_nazbol_realism #Attila
 	icon = GFX_goal_NTH_nazbol_realism
 	cost = 4.3
 	prerequisite = {
@@ -3103,11 +3746,14 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_az_buki_cy
+	id = NTH_az_buki_cy #Attila
 	icon = GFX_goal_NTH_az_buki_cy
 	cost = 4.3
 	prerequisite = {
 		focus = NTH_nazbol_realism
+	}
+	prerequisite = {
+		focus = NTH_labour_front
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus NTH_az_buki_cy"
@@ -3117,7 +3763,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_unsinkable_carrier_of_moscow
+	id = NTH_unsinkable_carrier_of_moscow #Attila
 	icon = GFX_goal_NTH_unsinkable_carrier_of_moscow
 	cost = 4.3
 	prerequisite = {
@@ -3134,9 +3780,12 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_restore_the_order
+	id = NTH_restore_the_order #Attila
 	icon = GFX_goal_NTH_restore_the_order
 	cost = 4.3
+	prerequisite = {
+		focus = NTH_golden_youth
+	}
 	prerequisite = {
 		focus = NTH_az_buki_cy
 	}
@@ -3148,7 +3797,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_autonomus_cooperative_republics
+	id = NTH_autonomus_cooperative_republics #Attila
 	icon = GFX_goal_NTH_autonomus_cooperative_republics
 	cost = 4.3
 	prerequisite = {
@@ -3162,7 +3811,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_great_albionean_forestry
+	id = NTH_great_albionean_forestry #Attila
 	icon = GFX_goal_NTH_great_albionean_forestry
 	cost = 4.3
 	prerequisite = {
@@ -3179,7 +3828,7 @@ shared_focus = {
 }
 
 shared_focus = {
-	id = NTH_great_and_forever
+	id = NTH_great_and_forever #Attila
 	icon = GFX_goal_NTH_great_and_forever
 	cost = 4.3
 	prerequisite = {

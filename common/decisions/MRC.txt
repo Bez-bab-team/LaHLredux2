@@ -27,6 +27,46 @@ MRC_debug = {
 		days_remove = 1
         complete_effect = {
             load_focus_tree = MRC_moynihan_tree
+			set_country_flag = MRC_moynihan_tree_continue
+		}
+	}
+	MRC_moynihan_tree_1_1 = {
+		cost = 0
+		days_remove = 1
+		visible = {
+			has_country_flag = MRC_moynihan_tree_continue
+		}
+        complete_effect = {
+            MRC = {
+				set_country_flag = MRC_volkhv_choice_1
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+	}
+	MRC_moynihan_tree_1_2 = {
+		cost = 0
+		days_remove = 1
+		visible = {
+			has_country_flag = MRC_moynihan_tree_continue
+		}
+        complete_effect = {
+            MRC = {
+				set_country_flag = MRC_volkhv_choice_2
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+	}
+	MRC_moynihan_tree_1_3 = {
+		cost = 0
+		days_remove = 1
+		visible = {
+			has_country_flag = MRC_moynihan_tree_continue
+		}
+        complete_effect = {
+            MRC = {
+				set_country_flag = MRC_volkhv_choice_3
+				mark_focus_tree_layout_dirty = yes
+			}
 		}
 	}
 	MRC_balance_tree_1 = {

@@ -3,16 +3,6 @@ focus_tree = {
 	default = no
 	continuous_focus_position = { x = 20 y = 4000 }
 	shared_focus = NTH_break_the_curse
-	shared_focus = NTH_good_night_left_side
-	shared_focus = NTH_rational_rationing
-	shared_focus = NTH_township_and_village_enterprises
-	shared_focus = NTH_gold_brick_towns
-	shared_focus = NTH_farm_and_factory_comradeship
-	shared_focus = NTH_finalize_affirmitive_action
-	shared_focus = NTH_the_great_shepherd
-	shared_focus = NTH_english_thaw
-	shared_focus = NTH_cult_of_victory
-	shared_focus = NTH_path_of_letovism_gallowayism
 	country = {
 		factor = 0
 		modifier = {
@@ -66,6 +56,81 @@ focus_tree = {
 	shared_focus = NTH_economic_acounting
 	shared_focus = NTH_ironside
 	shared_focus = NTH_central_council_of_trade_unions
+	#
+	shared_focus = NTH_selling_gallowayism
+	shared_focus = NTH_newcastler_school
+	shared_focus = NTH_sun_scorthers
+	shared_focus = NTH_spirit_of_aki
+	shared_focus = NTH_eastern_falcons
+	shared_focus = NTH_economic_therapists
+	shared_focus = NTH_gold_front
+	shared_focus = NTH_english_party
+	shared_focus = NTH_military_cooperative
+	shared_focus = NTH_labour_aristocracy
+	country = {
+		factor = 0
+		modifier = {
+			add = 1
+			tag = NTH
+		}
+	}
+}
+
+focus_tree = {
+	id = NTH_fourth_stage
+	default = no
+	continuous_focus_position = { x = 20 y = 4000 }
+	shared_focus = NTH_break_the_curse
+	shared_focus = NTH_international_brigades
+	shared_focus = NTH_gold_guards
+	shared_focus = NTH_england_is_not_the_king
+	shared_focus = NTH_operation_mascarade
+	shared_focus = NTH_paying_the_dues
+	shared_focus = NTH_fair_finances
+	shared_focus = NTH_dungeon_blocks
+	shared_focus = NTH_economic_acounting
+	shared_focus = NTH_ironside
+	shared_focus = NTH_central_council_of_trade_unions
+	shared_focus = NTH_good_night_left_side
+	shared_focus = NTH_rational_rationing
+	shared_focus = NTH_township_and_village_enterprises
+	shared_focus = NTH_gold_brick_towns
+	shared_focus = NTH_farm_and_factory_comradeship
+	#
+	shared_focus = NTH_selling_gallowayism
+	shared_focus = NTH_newcastler_school
+	shared_focus = NTH_sun_scorthers
+	shared_focus = NTH_spirit_of_aki
+	shared_focus = NTH_eastern_falcons
+	shared_focus = NTH_economic_therapists
+	shared_focus = NTH_gold_front
+	shared_focus = NTH_english_party
+	shared_focus = NTH_military_cooperative
+	shared_focus = NTH_labour_aristocracy
+	country = {
+		factor = 0
+		modifier = {
+			add = 1
+			tag = NTH
+		}
+	}
+}
+
+focus_tree = {
+	id = NTH_last_stage
+	default = no
+	continuous_focus_position = { x = 20 y = 4000 }
+	shared_focus = NTH_break_the_curse
+	shared_focus = NTH_international_brigades
+	shared_focus = NTH_gold_guards
+	shared_focus = NTH_england_is_not_the_king
+	shared_focus = NTH_operation_mascarade
+	shared_focus = NTH_paying_the_dues
+	shared_focus = NTH_fair_finances
+	shared_focus = NTH_dungeon_blocks
+	shared_focus = NTH_economic_acounting
+	shared_focus = NTH_ironside
+	shared_focus = NTH_central_council_of_trade_unions
 	shared_focus = NTH_good_night_left_side
 	shared_focus = NTH_rational_rationing
 	shared_focus = NTH_township_and_village_enterprises
@@ -76,6 +141,17 @@ focus_tree = {
 	shared_focus = NTH_english_thaw
 	shared_focus = NTH_cult_of_victory
 	shared_focus = NTH_path_of_letovism_gallowayism
+	#
+	shared_focus = NTH_selling_gallowayism
+	shared_focus = NTH_newcastler_school
+	shared_focus = NTH_sun_scorthers
+	shared_focus = NTH_spirit_of_aki
+	shared_focus = NTH_eastern_falcons
+	shared_focus = NTH_economic_therapists
+	shared_focus = NTH_gold_front
+	shared_focus = NTH_english_party
+	shared_focus = NTH_military_cooperative
+	shared_focus = NTH_labour_aristocracy
 	country = {
 		factor = 0
 		modifier = {

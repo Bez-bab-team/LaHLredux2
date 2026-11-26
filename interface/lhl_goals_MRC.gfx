@@ -120,7 +120,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_oh_how_we_laughed.dds"
 	}
 	SpriteType = {
-		name = "GFX_goal_MRC_autistic_imperium"
+		name = "GFX_goal_MRC_the_autistic_imperium"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_autistic_imperium.dds"
 	}
 
@@ -170,7 +170,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_corn_years"
+		name = "GFX_goal_MRC_the_corn_years"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_corn_years.dds"
 	}
 
@@ -280,7 +280,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_hammer_and_sword"
+		name = "GFX_goal_MRC_the_hammer_and_the_sword"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_hammer_and_sword.dds"
 	}
 
@@ -300,7 +300,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_houses_on_hills"
+		name = "GFX_goal_MRC_the_houses_on_hills"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_houses_on_hills.dds"
 	}
 
@@ -315,7 +315,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_invisble_church"
+		name = "GFX_goal_MRC_invisible_church"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_invisble_church.dds"
 	}
 
@@ -420,12 +420,12 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_postman_is_singing"
+		name = "GFX_goal_MRC_the_postman_is_singing"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_postman_is_singing.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_power_has_fragnance"
+		name = "GFX_goal_MRC_power_has_fragrance"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_power_has_fragnance.dds"
 	}
 
@@ -525,7 +525,7 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_the_only_good_neighbour"
+		name = "GFX_goal_MRC_the_only_good_neighbor"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_the_only_good_neighbour.dds"
 	}
 
@@ -579,17 +579,17 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_little_black_angels"
+		name = "GFX_goal_MRC_little_black_angel"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_little_black_angels.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_november_men"
+		name = "GFX_goal_MRC_the_november_men"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_november_men.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_goal_MRC_smashed_to_the_bits"
+		name = "GFX_goal_MRC_smashed_to_bits"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_smashed_to_the_bits.dds"
 	}
 
@@ -611,5 +611,39 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_goal_MRC_we_said_destroy"
 		texturefile = "gfx/interface/goals/MRC/goal_MRC_we_said_destroy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_MRC_pipes_of_gold"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_pipes_of_gold.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_promote_homoeroticism"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_promote_homoeroticism.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_something_is_coming"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_something_is_comming.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_struggle_for_the_joy"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_struggle_for_joy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_symbols_of_the_sun"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_symbols_of_the_sun.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_take_care_and_control"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_take_care_and_control.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_MRC_the_last_film"
+		texturefile = "gfx/interface/goals/MRC/goal_MRC_the_last_film.dds"
 	}
 }

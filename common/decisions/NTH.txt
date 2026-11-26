@@ -640,24 +640,11 @@ NTH_debug = {
 		fire_only_once = yes
 		complete_effect = {
 			NTH_purge_jizya_1 = yes
+			load_focus_tree = NTH_second_stage
 		}
 		visible = {
-			OR = {
-				NOT = {
-					has_country_flag =  NTH_jizya_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_shepard_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_babka_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_pepsiman_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_attila_purged_1
-				}
+			NOT = {
+				has_country_flag = NTH_purge_1_done
 			}
 		}
 	}
@@ -667,24 +654,11 @@ NTH_debug = {
 		fire_only_once = yes
 		complete_effect = {
 			NTH_purge_shepherd_1 = yes
+			load_focus_tree = NTH_second_stage
 		}
 		visible = {
-			OR = {
-				NOT = {
-					has_country_flag =  NTH_jizya_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_shepard_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_babka_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_pepsiman_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_attila_purged_1
-				}
+			NOT = {
+				has_country_flag = NTH_purge_1_done
 			}
 		}
 	}
@@ -694,24 +668,11 @@ NTH_debug = {
 		fire_only_once = yes
 		complete_effect = {
 			NTH_purge_babka_1 = yes
+			load_focus_tree = NTH_second_stage
 		}
 		visible = {
-			OR = {
-				NOT = {
-					has_country_flag =  NTH_jizya_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_shepard_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_babka_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_pepsiman_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_attila_purged_1
-				}
+			NOT = {
+				has_country_flag = NTH_purge_1_done
 			}
 		}
 	}
@@ -721,24 +682,11 @@ NTH_debug = {
 		fire_only_once = yes
 		complete_effect = {
 			NTH_purge_pepsiman_1 = yes
+			load_focus_tree = NTH_second_stage
 		}
 		visible = {
-			OR = {
-				NOT = {
-					has_country_flag =  NTH_jizya_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_shepard_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_babka_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_pepsiman_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_attila_purged_1
-				}
+			NOT = {
+				has_country_flag = NTH_purge_1_done
 			}
 		}
 	}
@@ -748,41 +696,288 @@ NTH_debug = {
 		fire_only_once = yes
 		complete_effect = {
 			NTH_purge_attila_1 = yes
+			load_focus_tree = NTH_second_stage
 		}
 		visible = {
-			OR = {
-				NOT = {
-					has_country_flag =  NTH_jizya_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_shepard_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_babka_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_pepsiman_purged_1
-				}
-				NOT = {
-					has_country_flag =  NTH_attila_purged_1
+			NOT = {
+				has_country_flag = NTH_purge_1_done
+			}
+		}
+	}
+	#
+	NTH_purge_Jizya_2 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_jizya_2 = yes
+			load_focus_tree = NTH_third_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_1_done
+			NOT = {
+				has_country_flag = NTH_purge_2_done
+				has_country_flag = NTH_jizya_purged_1
+			}
+		}
+	}
+	NTH_purge_Shepherd_2 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_shepherd_2 = yes
+			load_focus_tree = NTH_third_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_1_done
+			NOT = {
+				has_country_flag = NTH_purge_2_done
+				has_country_flag = NTH_shepherd_purged_1
+			}
+		}
+	}
+	NTH_purge_Babka_2 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_babka_2 = yes
+			load_focus_tree = NTH_third_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_1_done
+			NOT = {
+				has_country_flag = NTH_purge_2_done
+				has_country_flag = NTH_babka_purged_1
+			}
+		}
+	}
+	NTH_purge_Pepsiman_2 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_pepsiman_2 = yes
+			load_focus_tree = NTH_third_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_1_done
+			NOT = {
+				has_country_flag = NTH_purge_2_done
+				has_country_flag = NTH_pepsiman_purged_1
+			}
+		}
+	}
+	NTH_purge_Attila_2 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_attila_2 = yes
+			load_focus_tree = NTH_third_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_1_done
+			NOT = {
+				has_country_flag = NTH_purge_2_done
+				has_country_flag = NTH_attila_purged_1
+			}
+		}
+	} 
+	NTH_purge_Jizya_3 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_jizya_3 = yes
+			load_focus_tree = NTH_fourth_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_2_done
+			NOT = {
+				has_country_flag = NTH_purge_3_done
+				OR = {
+					has_country_flag = NTH_jizya_purged_1
+					has_country_flag = NTH_jizya_purged_2
 				}
 			}
 		}
 	}
-	NTH_load_second_stage = {
+	NTH_purge_Shepherd_3 = {
 		cost = 0
 		days_remove = 0
 		fire_only_once = yes
 		complete_effect = {
-			load_focus_tree = NTH_second_stage
+			NTH_purge_shepherd_3 = yes
+			load_focus_tree = NTH_fourth_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_2_done
+			NOT = {
+				has_country_flag = NTH_purge_3_done
+				OR = {
+					has_country_flag = NTH_shepherd_purged_1
+					has_country_flag = NTH_shepherd_purged_2
+				}
+			}
 		}
 	}
-	NTH_load_third_stage = {
+	NTH_purge_Babka_3 = {
 		cost = 0
 		days_remove = 0
 		fire_only_once = yes
 		complete_effect = {
-			load_focus_tree = NTH_third_stage
+			NTH_purge_babka_3 = yes
+			load_focus_tree = NTH_fourth_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_2_done
+			NOT = {
+				has_country_flag = NTH_purge_3_done
+				OR = {
+					has_country_flag = NTH_babka_purged_1
+					has_country_flag = NTH_babka_purged_2
+				}
+			}
+		}
+	}
+	NTH_purge_Pepsiman_3 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_pepsiman_3 = yes
+			load_focus_tree = NTH_fourth_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_2_done
+			NOT = {
+				has_country_flag = NTH_purge_3_done
+				OR = {
+					has_country_flag = NTH_pepsiman_purged_1
+					has_country_flag = NTH_pepsiman_purged_2
+				}
+			}
+		}
+	}
+	NTH_purge_Attila_3 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_attila_3 = yes
+			load_focus_tree = NTH_fourth_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_2_done
+			NOT = {
+				has_country_flag = NTH_purge_3_done
+				OR = {
+					has_country_flag = NTH_attila_purged_1
+					has_country_flag = NTH_attila_purged_2
+				}
+			}
+		}
+	}
+	NTH_purge_Jizya_4 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_jizya_4 = yes
+			load_focus_tree = NTH_last_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_3_done
+			NOT = {
+				has_country_flag = NTH_purge_4_done
+				OR = {
+					has_country_flag = NTH_jizya_purged_1
+					has_country_flag = NTH_jizya_purged_2
+					has_country_flag = NTH_jizya_purged_3
+				}
+			}
+		}
+	}
+	NTH_purge_Shepherd_4 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_shepherd_4 = yes
+			load_focus_tree = NTH_last_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_3_done
+			NOT = {
+				has_country_flag = NTH_purge_4_done
+				OR = {
+					has_country_flag = NTH_shepherd_purged_1
+					has_country_flag = NTH_shepherd_purged_2
+					has_country_flag = NTH_shepherd_purged_3
+				}
+			}
+		}
+	}
+	NTH_purge_Babka_4 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_babka_4 = yes
+			load_focus_tree = NTH_last_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_3_done
+			NOT = {
+				has_country_flag = NTH_purge_4_done
+				OR = {
+					has_country_flag = NTH_babka_purged_1
+					has_country_flag = NTH_babka_purged_2
+					has_country_flag = NTH_babka_purged_3
+				}
+			}
+		}
+	}
+	NTH_purge_Pepsiman_4 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_pepsiman_4 = yes
+			load_focus_tree = NTH_last_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_3_done
+			NOT = {
+				has_country_flag = NTH_purge_4_done
+				OR = {
+					has_country_flag = NTH_pepsiman_purged_1
+					has_country_flag = NTH_pepsiman_purged_2
+					has_country_flag = NTH_pepsiman_purged_3
+				}
+			}
+		}
+	}
+	NTH_purge_Attila_4 = {
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		complete_effect = {
+			NTH_purge_attila_4 = yes
+			load_focus_tree = NTH_last_stage
+		}
+		visible = {
+			has_country_flag = NTH_purge_3_done
+			NOT = {
+				has_country_flag = NTH_purge_4_done
+				OR = {
+					has_country_flag = NTH_attila_purged_1
+					has_country_flag = NTH_attila_purged_2
+					has_country_flag = NTH_attila_purged_3
+				}
+			}
 		}
 	}
 }

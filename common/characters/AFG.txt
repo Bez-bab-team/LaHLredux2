@@ -1,15 +1,15 @@
 characters={
-	AFG_ayyub_shahnawaz={
-		name=AFG_ayyub_shahnawaz
+	AFG_abdul_rashid_dostum={
+		name=AFG_abdul_rashid_dostum
 		portraits={
 			civilian={
-				large="gfx/leaders/Generics/leader_unknown.dds"
+				large="gfx/leaders/AFG/Portrait_AFG_Abdul_Rashid_Dostum.dds"
 			}
 		}
 		country_leader={
-			ideology=ethical_millennialism
-			traits={ appeaser editor }
-			expire="2031.1.1.14"
+			ideology=soviet_marxism
+			traits={ }
+			expire="1.1.1.1"
 			id=-1
 		}
 	}
@@ -35,7 +35,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=soviet_marxism
+			ideology=ethical_millennialism
 			traits={ quartermaster_general captain_of_industry }
 			expire="2036.1.1.14"
 			id=-1

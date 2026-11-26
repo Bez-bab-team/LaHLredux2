@@ -1,13 +1,13 @@
 characters={
-	EGY_abdelrafea_darwish={
-		name=EGY_abdelrafea_darwish
+	EGY_mohamed_morsi={
+		name=EGY_mohamed_morsi
 		portraits={
 			civilian={
-				large="gfx/leaders/EGY/Portrait_EGY_Abdel_Rafea_Darwish.dds"
+				large="gfx/leaders/EGY/Portrait_EGY_Mohamed_Morsi.dds"
 			}
 		}
 		country_leader={
-			ideology=stratocracy
+			ideology=distributism
 			expire="1.1.1.1"
 			id=-1
 		}
@@ -88,7 +88,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=distributism
+			ideology=stratocracy
 			traits={ retired_officer }
 			expire="2038.1.1.14"
 			id=-1

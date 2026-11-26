@@ -1278,11 +1278,11 @@ shared_focus = {
 	y = 11
 }
 shared_focus = {
-	id = MRC_last_pound_of_flesh
-	icon = GFX_goal_MRC_last_pound_of_flesh
+	id = MRC_bring_home_the_bacon
+	icon = GFX_goal_MRC_bring_home_the_bacon
 	cost = 4.3
 	completion_reward = {
-		log = "[GetDateText]: [Root.GetName]: Focus MRC_last_pound_of_flesh"
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_bring_home_the_bacon"
     }
 	prerequisite = {
 		focus = MRC_sons_of_europe
@@ -1301,7 +1301,7 @@ shared_focus = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_honour_of_silence"
     }
 	prerequisite = {
-		focus = MRC_last_pound_of_flesh
+		focus = MRC_bring_home_the_bacon
 	}
 	mutually_exclusive = {
 		focus = MRC_fields_of_rape
@@ -1317,7 +1317,7 @@ shared_focus = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_fields_of_rape"
     }
 	prerequisite = {
-		focus = MRC_last_pound_of_flesh
+		focus = MRC_bring_home_the_bacon
 	}
 	mutually_exclusive = {
 		focus = MRC_the_honour_of_silence
@@ -1492,6 +1492,192 @@ shared_focus = {
 	y = 14
 }
 
+shared_focus = {
+	id = MRC_good_morning_sun
+	icon = GFX_goal_MRC_good_morning_sun
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_good_morning_sun"
+    }
+	x = 15
+	y = 16
+}
+shared_focus = {
+	id = MRC_plan_fehu
+	icon = GFX_goal_MRC_plan_fehu
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_good_morning_sun
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_plan_fehu"
+    }
+	x = 14
+	y = 17
+}
+shared_focus = {
+	id = MRC_stand_in_line
+	icon = GFX_goal_MRC_stand_in_line
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_good_morning_sun
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_stand_in_line"
+    }
+	x = 16
+	y = 17
+}
+shared_focus = {
+	id = MRC_operation_hummingbird
+	icon = GFX_goal_MRC_operation_hummingbird
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_stand_in_line
+	}
+	prerequisite = {
+		focus = MRC_plan_fehu
+	}
+	mutually_exclusive = {
+		focus = MRC_my_florida_dawn
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_operation_hummingbird"
+    }
+	x = 16
+	y = 18
+}
+shared_focus = {
+	id = MRC_nature_and_organization
+	icon = GFX_goal_MRC_nature_and_organization
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_operation_hummingbird
+		focus = MRC_my_florida_dawn
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_nature_and_organization"
+    }
+	x = 16
+	y = 19
+}
+shared_focus = {
+	id = MRC_spenglers_joke
+	icon = GFX_goal_MRC_spenglers_joke
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_nature_and_organization
+	}
+	prerequisite = {
+		focus = MRC_no_more_wars_amongst_brothers
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_spenglers_joke"
+    }
+	x = 16
+	y = 20
+}
+shared_focus = {
+	id = MRC_guilty_have_no_pride
+	icon = GFX_goal_MRC_guilty_have_no_pride
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_guilty_have_no_pride"
+    }
+	x = 19
+	y = 16
+}
+shared_focus = {
+	id = MRC_last_europas_kiss
+	icon = GFX_goal_MRC_last_europas_kiss
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_guilty_have_no_pride
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_last_europas_kiss"
+    }
+	x = 20
+	y = 17
+}
+shared_focus = {
+	id = MRC_festivals_end
+	icon = GFX_goal_MRC_festivals_end
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_guilty_have_no_pride
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_festivals_end"
+    }
+	x = 18
+	y = 17
+}
+shared_focus = {
+	id = MRC_my_florida_dawn
+	icon = GFX_goal_MRC_my_florida_dawn
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_festivals_end
+	}
+	prerequisite = {
+		focus = MRC_last_europas_kiss
+	}
+	mutually_exclusive = {
+		focus = MRC_operation_hummingbird
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_my_florida_dawn"
+    }
+	x = 18
+	y = 18
+}
+shared_focus = {
+	id = MRC_no_more_wars_amongst_brothers
+	icon = GFX_goal_MRC_no_more_wars_amongst_brothers
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_operation_hummingbird
+		focus = MRC_my_florida_dawn
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_no_more_wars_amongst_brothers"
+    }
+	x = 18
+	y = 19
+}
+shared_focus = {
+	id = MRC_beauty_of_labour
+	icon = GFX_goal_MRC_beauty_of_labour
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_nature_and_organization
+	}
+	prerequisite = {
+		focus = MRC_no_more_wars_amongst_brothers
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_beauty_of_labour"
+    }
+	x = 18
+	y = 20
+}
+shared_focus = {
+	id = MRC_last_farewell
+	icon = GFX_goal_MRC_last_farewell
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_spenglers_joke
+	}
+	prerequisite = {
+		focus = MRC_beauty_of_labour
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_last_farewell"
+    }
+	x = 17
+	y = 21
+}
 ###TIBET###
 
 shared_focus = {
@@ -2178,7 +2364,7 @@ shared_focus = {
 }
 shared_focus = {
 	id = MRC_god_of_sleep_has_made_his_house
-	icon = GFX_goal_MRC_the_red_face_of_god
+	icon = GFX_goal_MRC_god_of_sleep_and_his_house
 	cost = 4.3
 	prerequisite = {
 		focus =  MRC_ballad_of_the_pale_christ
@@ -3761,7 +3947,7 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_lord_of_ages"
 	}
-	x = 15
+	x = 17
 	y = 19
 }
 shared_focus = {
@@ -3777,7 +3963,7 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_children_of_the_gael"
 	}
-	x = 13
+	x = 15
 	y = 20
 }
 
@@ -3794,7 +3980,7 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_follow_me_up_to_carlow"
 	}
-	x = 17
+	x = 19
 	y = 20
 }
 
@@ -3804,49 +3990,64 @@ shared_focus = {
 	cost = 4.3
 	prerequisite = { 
 		focus = MRC_the_children_of_the_gael 
+		focus = MRC_follow_me_up_to_carlow
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_he_must_hang"
 	}
-	x = 39
-	y = 10
+	x = 14
+	y = 21
 }
 
 shared_focus = {
 	id = MRC_littered_streets
 	icon = GFX_goal_MRC_littered_streets
 	cost = 4.3
-	prerequisite = { focus = MRC_follow_me_up_to_carlow focus = MRC_the_children_of_the_gael }
+	prerequisite = { 
+		focus = MRC_the_children_of_the_gael 
+		focus = MRC_follow_me_up_to_carlow
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_littered_streets"
 	}
-	x = 46
-	y = 10
+	x = 20
+	y = 21
 }
 
 shared_focus = {
 	id = MRC_the_truth_is_one
 	icon = GFX_goal_MRC_the_truth_is_one
 	cost = 4.3
-	prerequisite = { focus = MRC_he_must_hang }
+	prerequisite = { 
+		focus = MRC_he_must_hang 
+		focus = MRC_littered_streets
+	}
+	mutually_exclusive = { 
+		focus = MRC_take_our_sacrifice
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_truth_is_one"
 	}
-	x = 41
-	y = 11
+	x = 15
+	y = 22
 }
 
 shared_focus = {
 	id = MRC_take_our_sacrifice
 	icon = GFX_goal_MRC_take_our_sacrifice
 	cost = 4.3
-	prerequisite = { focus = MRC_he_must_hang }
-	prerequisite = { focus = MRC_littered_streets }
+	prerequisite = { 
+		focus = MRC_he_must_hang 
+		focus = MRC_littered_streets
+	}
+	mutually_exclusive = { 
+		focus = MRC_the_truth_is_one
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_take_our_sacrifice"
 	}
-	x = 45
-	y = 11
+	x = 19
+	y = 22
 }
 
 shared_focus = {
@@ -3857,54 +4058,2002 @@ shared_focus = {
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_hour_approaches"
 	}
-	x = 43
-	y = 12
+	x = 17
+	y = 23
 }
-
+###
 shared_focus = {
 	id = MRC_age_of_will
 	icon = GFX_goal_MRC_age_of_will
 	cost = 4.3
-	prerequisite = { focus = MRC_the_hour_approaches }
+	prerequisite = { 
+		focus = MRC_the_hour_approaches 
+	}
+	allow_branch = {
+		MRC = {
+			has_country_flag = MRC_volkhv_choice_1
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_age_of_will"
 	}
-	x = 41
-	y = 13
+	x = 15
+	y = 24
 }
 
 shared_focus = {
 	id = MRC_reign_i_forever
 	icon = GFX_goal_MRC_reign_i_forever
 	cost = 4.3
-	prerequisite = { focus = MRC_the_hour_approaches }
+	prerequisite = { 
+		focus = MRC_the_hour_approaches 
+	}
+	allow_branch = {
+		MRC = {
+			has_country_flag = MRC_volkhv_choice_1
+		}
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_reign_i_forever"
 	}
-	x = 45
-	y = 13
+	x = 19
+	y = 24
 }
 
 shared_focus = {
 	id = MRC_here_amid_icebergs
 	icon = GFX_goal_MRC_here_amid_icebergs
 	cost = 4.3
-	prerequisite = { focus = MRC_age_of_will }
+	prerequisite = { 
+		focus = MRC_age_of_will 
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_here_amid_icebergs"
 	}
-	x = 39
-	y = 14
+	x = 14
+	y = 25
 }
 
 shared_focus = {
 	id = MRC_the_light_thou_beholdest
 	icon = GFX_goal_MRC_the_light_thou_beholdest
 	cost = 4.3
-	prerequisite = { focus = MRC_reign_i_forever }
+	prerequisite = { 
+		focus = MRC_reign_i_forever 
+	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_light_thou_beholdest"
 	}
-	x = 46
+	x = 20
+	y = 25
+}
+###
+shared_focus = {
+	id = MRC_mythos_foundation
+	icon = GFX_goal_MRC_mythos_foundation
+	cost = 4.3
+	allow_branch = {
+		MRC = {
+			has_country_flag = MRC_volkhv_choice_2
+		}
+	}
+	prerequisite = { 
+		focus = MRC_the_hour_approaches 
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_mythos_foundation"
+	}
+	x = 15
+	y = 24
+}
+
+shared_focus = {
+	id = MRC_the_fruits_of_yggdrasil
+	icon = GFX_goal_MRC_the_fruits_of_yggdrasil
+	cost = 4.3
+	allow_branch = {
+		MRC = {
+			has_country_flag = MRC_volkhv_choice_2
+		}
+	}
+	prerequisite = { 
+		focus = MRC_the_hour_approaches 
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_fruits_of_yggdrasil"
+	}
+	x = 19
+	y = 24
+}
+
+shared_focus = {
+	id = MRC_our_song_together
+	icon = GFX_goal_MRC_our_song_together
+	cost = 4.3
+	prerequisite = { 
+		focus = MRC_mythos_foundation
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_our_song_together"
+	}
+	x = 14
+	y = 25
+}
+
+shared_focus = {
+	id = MRC_headless
+	icon = GFX_goal_MRC_headless
+	cost = 4.3
+	prerequisite = { 
+		focus = MRC_the_fruits_of_yggdrasil
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_headless"
+	}
+	x = 20
+	y = 25
+}
+###
+shared_focus = {
+	id = MRC_runa
+	icon = GFX_goal_MRC_runa
+	cost = 4.3
+	allow_branch = {
+		MRC = {
+			has_country_flag = MRC_volkhv_choice_3
+		}
+	}
+	prerequisite = { 
+		focus = MRC_the_hour_approaches 
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_runa"
+	}
+	x = 15
+	y = 24
+}
+
+shared_focus = {
+	id = MRC_gilded_by_the_sun
+	icon = GFX_goal_MRC_gilded_by_the_sun
+	cost = 4.3
+	allow_branch = {
+		MRC = {
+			has_country_flag = MRC_volkhv_choice_3
+		}
+	}
+	prerequisite = { 
+		focus = MRC_the_hour_approaches 
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_gilded_by_the_sun"
+	}
+	x = 19
+	y = 24
+}
+
+shared_focus = {
+	id = MRC_gaze_of_the_proud
+	icon = GFX_goal_MRC_gaze_of_the_proud
+	cost = 4.3
+	prerequisite = { 
+		focus = MRC_runa
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_gaze_of_the_proud"
+	}
+	x = 14
+	y = 25
+}
+
+shared_focus = {
+	id = MRC_strange_men_next_door
+	icon = GFX_goal_MRC_strange_men_next_door
+	cost = 4.3
+	prerequisite = { 
+		focus = MRC_gilded_by_the_sun
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_strange_men_next_door"
+	}
+	x = 20
+	y = 25
+}
+
+###Balance###
+shared_focus = {
+	id = MRC_duke_of_legions
+	icon = GFX_goal_MRC_duke_of_legions
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_duke_of_legions"
+	}
+	x = 36
+	y = 10
+}
+
+shared_focus = {
+	id = MRC_unity_of_warfare
+	icon = GFX_goal_MRC_unity_of_warfare
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_duke_of_legions
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_unity_of_warfare"
+	}
+	x = 35
+	y = 11
+}
+
+shared_focus = {
+	id = MRC_nerves_of_the_enemy
+	icon = GFX_goal_MRC_nerves_of_the_enemy
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_unity_of_warfare
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_nerves_of_the_enemy"
+	}
+	x = 33
+	y = 12
+}
+
+shared_focus = {
+	id = MRC_martial_magick
+	icon = GFX_goal_MRC_martial_magick
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_nerves_of_the_enemy
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_martial_magick"
+	}
+	x = 33
+	y = 13
+}
+
+shared_focus = {
+	id = MRC_tyrannicide
+	icon = GFX_goal_MRC_tyrannicide
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_unity_of_warfare
+	}
+	mutually_exclusive = {
+		focus = MRC_warding_off_evil
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_tyrannicide"
+	}
+	x = 35
+	y = 12
+}
+
+shared_focus = {
+	id = MRC_militarized_nexions
+	icon = GFX_goal_MRC_militarized_nexions
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_tyrannicide
+	}
+	mutually_exclusive = {
+		focus = MRC_de_oppresso_libe
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_militarized_nexions"
+	}
+	x = 35
+	y = 13
+}
+
+shared_focus = {
+	id = MRC_nine_principles_of_war
+	icon = GFX_goal_MRC_nine_principles_of_war
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_duke_of_legions
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_nine_principles_of_war"
+	}
+	x = 37
+	y = 11
+}
+
+shared_focus = {
+	id = MRC_warding_off_evil
+	icon = GFX_goal_MRC_warding_off_evil
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_unity_of_warfare
+	}
+	prerequisite = {
+		focus = MRC_nine_principles_of_war
+	}
+	mutually_exclusive = {
+		focus = MRC_tyrannicide
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_warding_off_evil"
+	}
+	x = 37
+	y = 12
+}
+
+shared_focus = {
+	id = MRC_de_oppresso_libe
+	icon = GFX_goal_MRC_de_oppresso_libe
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_warding_off_evil
+	}
+	mutually_exclusive = {
+		focus = MRC_militarized_nexions
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_de_oppresso_libe"
+	}
+	x = 37
+	y = 13
+}
+
+shared_focus = {
+	id = MRC_organization_of_force
+	icon = GFX_goal_MRC_organization_of_force
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_militarized_nexions
+	}
+	prerequisite = {
+		focus = MRC_de_oppresso_libe
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_organization_of_force"
+	}
+	x = 36
 	y = 14
+}
+
+shared_focus = {
+	id = MRC_night_witches
+	icon = GFX_goal_MRC_night_witches
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_nine_principles_of_war
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_night_witches"
+	}
+	x = 39
+	y = 12
+}
+
+shared_focus = {
+	id = MRC_paralyze_their_wilt
+	icon = GFX_goal_MRC_paralyze_their_wilt
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_night_witches
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_paralyze_their_wilt"
+	}
+	x = 39
+	y = 13
+}
+
+shared_focus = {
+	id = MRC_have_mercy
+	icon = GFX_goal_MRC_have_mercy
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_have_mercy"
+	}
+	x = 17
+	y = 10
+}
+
+shared_focus = {
+	id = MRC_solar_lodge
+	icon = GFX_goal_MRC_solar_lodge
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_have_mercy
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_solar_lodge"
+	}
+	x = 16
+	y = 11
+}
+
+shared_focus = {
+	id = MRC_ov_power
+	icon = GFX_goal_MRC_ov_power
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_have_mercy
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_ov_power"
+	}
+	x = 18
+	y = 11
+}
+
+shared_focus = {
+	id = MRC_message_from_the_temple
+	icon = GFX_goal_MRC_message_from_the_temple
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_solar_lodge
+	}
+	prerequisite = {
+		focus = MRC_ov_power
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_message_from_the_temple"
+	}
+	x = 17
+	y = 12
+}
+
+shared_focus = {
+	id = MRC_the_orchids
+	icon = GFX_goal_MRC_the_orchids
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_message_from_the_temple
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_orchids"
+	}
+	x = 13
+	y = 13
+}
+
+shared_focus = {
+	id = MRC_the_mothership
+	icon = GFX_goal_MRC_the_mothership
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_orchids
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_mothership"
+	}
+	x = 12
+	y = 14
+}
+
+shared_focus = {
+	id = MRC_and_the_fatherland
+	icon = GFX_goal_MRC_and_the_fatherland
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_orchids
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_and_the_fatherland"
+	}
+	x = 14
+	y = 14
+}
+
+shared_focus = {
+	id = MRC_the_price_of_existence
+	icon = GFX_goal_MRC_the_price_of_existence
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_mothership
+	}
+	prerequisite = {
+		focus = MRC_and_the_fatherland
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_price_of_existence"
+	}
+	x = 13
+	y = 15
+}
+
+shared_focus = {
+	id = MRC_magnetic_north
+	icon = GFX_goal_MRC_magnetic_north
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_price_of_existence
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_magnetic_north"
+	}
+	x = 13
+	y = 16
+}
+
+shared_focus = {
+	id = MRC_gold_birds_will_fly_out
+	icon = GFX_goal_MRC_gold_birds_will_fly_out
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_magnetic_north
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_gold_birds_will_fly_out"
+	}
+	x = 12
+	y = 17
+}
+
+shared_focus = {
+	id = MRC_love_war_riot
+	icon = GFX_goal_MRC_love_war_riot
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_magnetic_north
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_love_war_riot"
+	}
+	x = 14
+	y = 17
+}
+
+shared_focus = {
+	id = MRC_the_penis_fruit_loop
+	icon = GFX_goal_MRC_the_penis_fruit_loop
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_gold_birds_will_fly_out
+	}
+	prerequisite = {
+		focus = MRC_love_war_riot
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_penis_fruit_loop"
+	}
+	x = 13
+	y = 18
+}
+
+shared_focus = {
+	id = MRC_united_2x
+	icon = GFX_goal_MRC_united_2x
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_message_from_the_temple
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_united_2x"
+	}
+	x = 21
+	y = 13
+}
+
+shared_focus = {
+	id = MRC_temporary_autonomous_zone
+	icon = GFX_goal_MRC_temporary_autonomous_zone
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_united_2x
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_temporary_autonomous_zone"
+	}
+	x = 20
+	y = 14
+}
+
+shared_focus = {
+	id = MRC_magick_defends_itself
+	icon = GFX_goal_MRC_magick_defends_itself
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_united_2x
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_magick_defends_itself"
+	}
+	x = 22
+	y = 14
+}
+
+shared_focus = {
+	id = MRC_the_loops_of_mystical_union
+	icon = GFX_goal_MRC_the_loops_of_mystical_union
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_temporary_autonomous_zone
+	}
+	prerequisite = {
+		focus = MRC_magick_defends_itself
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_loops_of_mystical_union"
+	}
+	x = 21
+	y = 15
+}
+
+shared_focus = {
+	id = MRC_the_virus_is_khaos
+	icon = GFX_goal_MRC_the_virus_is_khaos
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_loops_of_mystical_union
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_virus_is_khaos"
+	}
+	x = 21
+	y = 16
+}
+
+shared_focus = {
+	id = MRC_room_of_dreams
+	icon = GFX_goal_MRC_room_of_dreams
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_virus_is_khaos
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_room_of_dreams"
+	}
+	x = 20
+	y = 17
+}
+
+shared_focus = {
+	id = MRC_cold_cell
+	icon = GFX_goal_MRC_cold_cell
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_virus_is_khaos
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_cold_cell"
+	}
+	x = 22
+	y = 17
+}
+
+shared_focus = {
+	id = MRC_paradise_disowned
+	icon = GFX_goal_MRC_paradise_disowned
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_room_of_dreams
+	}
+	prerequisite = {
+		focus = MRC_cold_cell
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_paradise_disowned"
+	}
+	x = 21
+	y = 18
+}
+
+shared_focus = {
+	id = MRC_godhead_turns_deadhead
+	icon = GFX_goal_MRC_godhead_turns_deadhead
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_penis_fruit_loop
+	}
+	prerequisite = {
+		focus = MRC_paradise_disowned
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_godhead_turns_deadhead"
+	}
+	x = 17
+	y = 20
+}
+
+shared_focus = {
+	id = MRC_the_lion_sleeps_no_more
+	icon = GFX_goal_MRC_the_lion_sleeps_no_more
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_godhead_turns_deadhead
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_lion_sleeps_no_more"
+	}
+	x = 12
+	y = 22
+}
+
+shared_focus = {
+	id = MRC_don_t_get_fooled_again
+	icon = GFX_goal_MRC_don_t_get_fooled_again
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_lion_sleeps_no_more
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_don_t_get_fooled_again"
+	}
+	x = 11
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_universal_love
+	icon = GFX_goal_MRC_universal_love
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_lion_sleeps_no_more
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_universal_love"
+	}
+	x = 13
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_strike_on_the_brotherhood
+	icon = GFX_goal_MRC_strike_on_the_brotherhood
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_don_t_get_fooled_again
+	}
+	prerequisite = {
+		focus = MRC_universal_love
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_strike_on_the_brotherhood"
+	}
+	x = 12
+	y = 24
+}
+
+shared_focus = {
+	id = MRC_sacred_groves
+	icon = GFX_goal_MRC_sacred_groves
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_godhead_turns_deadhead
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_sacred_groves"
+	}
+	x = 22
+	y = 22
+}
+
+shared_focus = {
+	id = MRC_wheel_of_the_year
+	icon = GFX_goal_MRC_wheel_of_the_year
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_sacred_groves
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_wheel_of_the_year"
+	}
+	x = 21
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_nine_sacred_herbs
+	icon = GFX_goal_MRC_nine_sacred_herbs
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_sacred_groves
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_nine_sacred_herbs"
+	}
+	x = 23
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_triple_goddess
+	icon = GFX_goal_MRC_triple_goddess
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_wheel_of_the_year
+	}
+	prerequisite = {
+		focus = MRC_nine_sacred_herbs
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_triple_goddess"
+	}
+	x = 22
+	y = 24
+}
+
+shared_focus = {
+	id = MRC_cordial_agreement
+	icon = GFX_goal_MRC_cordial_agreement
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_cordial_agreement"
+	}
+	x = 25
+	y = 11
+}
+
+shared_focus = {
+	id = MRC_the_old_contemptibles
+	icon = GFX_goal_MRC_the_old_contemptibles
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_cordial_agreement
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_old_contemptibles"
+	}
+	x = 24
+	y = 12
+}
+
+shared_focus = {
+	id = MRC_share_the_warmth
+	icon = GFX_goal_MRC_share_the_warmth
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_cordial_agreement
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_share_the_warmth"
+	}
+	x = 26
+	y = 12
+}
+
+shared_focus = {
+	id = MRC_call_upon_lodges
+	icon = GFX_goal_MRC_call_upon_lodges
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_call_upon_lodges"
+	}
+	x = 29
+	y = 11
+}
+
+shared_focus = {
+	id = MRC_terra_serpents
+	icon = GFX_goal_MRC_terra_serpents
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_call_upon_lodges
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_terra_serpents"
+	}
+	x = 28
+	y = 12
+}
+
+shared_focus = {
+	id = MRC_brotherly_favours
+	icon = GFX_goal_MRC_brotherly_favours
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_share_the_warmth
+	}
+	prerequisite = {
+		focus = MRC_terra_serpents
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_brotherly_favours"
+	}
+	x = 27
+	y = 13
+}
+
+shared_focus = {
+	id = MRC_eyes_wide_shut
+	icon = GFX_goal_MRC_eyes_wide_shut
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_call_upon_lodges
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_eyes_wide_shut"
+	}
+	x = 30
+	y = 12
+}
+
+shared_focus = {
+	id = MRC_just_like_arcadia
+	icon = GFX_goal_MRC_just_like_arcadia
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_godhead_turns_deadhead
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_just_like_arcadia"
+	}
+	x = 15
+	y = 21
+}
+
+shared_focus = {
+	id = MRC_the_crowley_foundation
+	icon = GFX_goal_MRC_the_crowley_foundation
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_godhead_turns_deadhead
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_crowley_foundation"
+	}
+	x = 17
+	y = 21
+}
+
+shared_focus = {
+	id = MRC_the_dreamer_is_awake
+	icon = GFX_goal_MRC_the_dreamer_is_awake
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_godhead_turns_deadhead
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_dreamer_is_awake"
+	}
+	x = 19
+	y = 21
+}
+
+shared_focus = {
+	id = MRC_golden_dawn
+	icon = GFX_goal_MRC_golden_dawn
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_just_like_arcadia
+	}
+	prerequisite = {
+		focus = MRC_the_crowley_foundation
+	}
+	prerequisite = {
+		focus = MRC_the_dreamer_is_awake
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_golden_dawn"
+	}
+	x = 17
+	y = 22
+}
+
+shared_focus = {
+	id = MRC_what_kind_of_animal_are_you
+	icon = GFX_goal_MRC_what_kind_of_animal_are_you
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_golden_dawn
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_what_kind_of_animal_are_you"
+	}
+	x = 16
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_moon_s_milk
+	icon = GFX_goal_MRC_moon_s_milk
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_golden_dawn
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_moon_s_milk"
+	}
+	x = 18
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_absent_old_queen_underfoot
+	icon = GFX_goal_MRC_absent_old_queen_underfoot
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_what_kind_of_animal_are_you
+	}
+	prerequisite = {
+		focus = MRC_moon_s_milk
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_absent_old_queen_underfoot"
+	}
+	x = 17
+	y = 24
+}
+
+shared_focus = {
+	id = MRC_godstar
+	icon = GFX_goal_MRC_godstar
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_absent_old_queen_underfoot
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_godstar"
+	}
+	x = 15
+	y = 25
+}
+
+shared_focus = {
+	id = MRC_titan_arch
+	icon = GFX_goal_MRC_titan_arch
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_absent_old_queen_underfoot
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_titan_arch"
+	}
+	x = 19
+	y = 25
+}
+
+shared_focus = {
+	id = MRC_the_great_work
+	icon = GFX_goal_MRC_the_great_work
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_great_work"
+	}
+	x = 27
+	y = 22
+}
+
+shared_focus = {
+	id = MRC_hermetic_qabalah
+	icon = GFX_goal_MRC_hermetic_qabalah
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_great_work
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_hermetic_qabalah"
+	}
+	x = 26
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_everyone_is_a_star
+	icon = GFX_goal_MRC_everyone_is_a_star
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_great_work
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_everyone_is_a_star"
+	}
+	x = 28
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_path_of_the_true_wilt
+	icon = GFX_goal_MRC_path_of_the_true_wilt
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_hermetic_qabalah
+	}
+	prerequisite = {
+		focus = MRC_everyone_is_a_star
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_path_of_the_true_wilt"
+	}
+	x = 27
+	y = 24
+}
+
+shared_focus = {
+	id = MRC_smart_governance
+	icon = GFX_goal_MRC_smart_governance
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_smart_governance"
+	}
+	x = 31
+	y = 22
+}
+
+shared_focus = {
+	id = MRC_rational_rituals
+	icon = GFX_goal_MRC_rational_rituals
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_smart_governance
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_rational_rituals"
+	}
+	x = 30
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_hot_topic
+	icon = GFX_goal_MRC_hot_topic
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_smart_governance
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_hot_topic"
+	}
+	x = 32
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_humanitarian_autonomy
+	icon = GFX_goal_MRC_humanitarian_autonomy
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_rational_rituals
+	}
+	prerequisite = {
+		focus = MRC_hot_topic
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_humanitarian_autonomy"
+	}
+	x = 31
+	y = 24
+}
+
+shared_focus = {
+	id = MRC_dark_asceticism
+	icon = GFX_goal_MRC_dark_asceticism
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_dark_asceticism"
+	}
+	x = 35
+	y = 22
+}
+
+shared_focus = {
+	id = MRC_the_secret_trial
+	icon = GFX_goal_MRC_the_secret_trial
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_dark_asceticism
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_secret_trial"
+	}
+	x = 34
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_the_star_game
+	icon = GFX_goal_MRC_the_star_game
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_dark_asceticism
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_star_game"
+	}
+	x = 36
+	y = 23
+}
+
+shared_focus = {
+	id = MRC_faustian_bargin
+	icon = GFX_goal_MRC_faustian_bargin
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_secret_trial
+	}
+	prerequisite = {
+		focus = MRC_the_star_game
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_faustian_bargin"
+	}
+	x = 35
+	y = 24
+}
+
+shared_focus = {
+	id = MRC_broccoli
+	icon = GFX_goal_MRC_broccoli
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_absent_old_queen_underfoot
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_broccoli"
+	}
+	x = 17
+	y = 25
+}
+
+shared_focus = {
+	id = MRC_thee_temple_ov_psychick_youth
+	icon = GFX_goal_MRC_thee_temple_ov_psychick_youth
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_godstar
+	}
+	prerequisite = {
+		focus = MRC_titan_arch
+	}
+	prerequisite = {
+		focus = MRC_broccoli
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_thee_temple_ov_psychick_youth"
+	}
+	x = 17
+	y = 26
+}
+
+shared_focus = {
+	id = MRC_break_the_glass_ceiling
+	icon = GFX_goal_MRC_break_the_glass_ceiling
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_break_the_glass_ceiling"
+	}
+	x = -18
+	y = 29
+}
+
+shared_focus = {
+	id = MRC_shield_from_the_dark_magick
+	icon = GFX_goal_MRC_shield_from_the_dark_magick
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_break_the_glass_ceiling
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_shield_from_the_dark_magick"
+	}
+	x = -16
+	y = 30
+}
+
+shared_focus = {
+	id = MRC_widdershins_of_north
+	icon = GFX_goal_MRC_widdershins_of_north
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_shield_from_the_dark_magick
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_widdershins_of_north"
+	}
+	x = -19
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_rewilding
+	icon = GFX_goal_MRC_rewilding
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_shield_from_the_dark_magick
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_rewilding"
+	}
+	x = -17
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_ride_over_channel_hedge
+	icon = GFX_goal_MRC_ride_over_channel_hedge
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_ride_over_channel_hedge"
+	}
+	x = -12
+	y = 29
+}
+
+shared_focus = {
+	id = MRC_the_big_coven
+	icon = GFX_goal_MRC_the_big_coven
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_ride_over_channel_hedge
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_big_coven"
+	}
+	x = -14
+	y = 30
+}
+
+shared_focus = {
+	id = MRC_under_the_spell
+	icon = GFX_goal_MRC_under_the_spell
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_shield_from_the_dark_magick
+	}
+	prerequisite = {
+		focus = MRC_the_big_coven
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_under_the_spell"
+	}
+	x = -15
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_rule_of_three
+	icon = GFX_goal_MRC_rule_of_three
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_under_the_spell
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_rule_of_three"
+	}
+	x = -15
+	y = 32
+}
+
+shared_focus = {
+	id = MRC_liberation_witchcraft
+	icon = GFX_goal_MRC_liberation_witchcraft
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_rule_of_three
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_liberation_witchcraft"
+	}
+	x = 17
+	y = 33
+}
+
+shared_focus = {
+	id = MRC_duotheism
+	icon = GFX_goal_MRC_duotheism
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_big_coven
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_duotheism"
+	}
+	x = -13
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_green_fire
+	icon = GFX_goal_MRC_green_fire
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_big_coven
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_green_fire"
+	}
+	x = -11
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_the_book_of_the_goat
+	icon = GFX_goal_MRC_the_book_of_the_goat
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_book_of_the_goat"
+	}
+	x = -2
+	y = 29
+}
+
+shared_focus = {
+	id = MRC_argenteum_astrum
+	icon = GFX_goal_MRC_argenteum_astrum
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_book_of_the_goat
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_argenteum_astrum"
+	}
+	x = 0
+	y = 30
+}
+
+shared_focus = {
+	id = MRC_since_yesterday
+	icon = GFX_goal_MRC_since_yesterday
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_argenteum_astrum
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_since_yesterday"
+	}
+	x = -3
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_the_bubble_bursts
+	icon = GFX_goal_MRC_the_bubble_bursts
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_argenteum_astrum
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_bubble_bursts"
+	}
+	x = -1
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_o_my_chosen
+	icon = GFX_goal_MRC_o_my_chosen
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_o_my_chosen"
+	}
+	x = 4
+	y = 29
+}
+
+shared_focus = {
+	id = MRC_aleph_reform
+	icon = GFX_goal_MRC_aleph_reform
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_o_my_chosen
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_aleph_reform"
+	}
+	x = 2
+	y = 30
+}
+
+shared_focus = {
+	id = MRC_aeon_of_horus
+	icon = GFX_goal_MRC_aeon_of_horus
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_argenteum_astrum
+	}
+	prerequisite = {
+		focus = MRC_aleph_reform
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_aeon_of_horus"
+	}
+	x = 1
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_night_of_pan
+	icon = GFX_goal_MRC_night_of_pan
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_aeon_of_horus
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_night_of_pan"
+	}
+	x = 1
+	y = 32
+}
+
+shared_focus = {
+	id = MRC_liber_luris_ultimus
+	icon = GFX_goal_MRC_liber_luris_ultimus
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_night_of_pan
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_liber_luris_ultimus"
+	}
+	x = 17
+	y = 33
+}
+
+shared_focus = {
+	id = MRC_homes_for_all
+	icon = GFX_goal_MRC_homes_for_all
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_aleph_reform
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_homes_for_all"
+	}
+	x = 3
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_the_set_foundation
+	icon = GFX_goal_MRC_the_set_foundation
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_aleph_reform
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_set_foundation"
+	}
+	x = 5
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_the_final_culling
+	icon = GFX_goal_MRC_the_final_culling
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_final_culling"
+	}
+	x = 14
+	y = 29
+}
+
+shared_focus = {
+	id = MRC_empower_nexions
+	icon = GFX_goal_MRC_empower_nexions
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_the_final_culling
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_empower_nexions"
+	}
+	x = 16
+	y = 30
+}
+
+shared_focus = {
+	id = MRC_gaelic_opfers
+	icon = GFX_goal_MRC_gaelic_opfers
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_empower_nexions
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_gaelic_opfers"
+	}
+	x = 13
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_noctulian_alchemists
+	icon = GFX_goal_MRC_noctulian_alchemists
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_empower_nexions
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_noctulian_alchemists"
+	}
+	x = 15
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_seven_fold_way
+	icon = GFX_goal_MRC_seven_fold_way
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_seven_fold_way"
+	}
+	x = 20
+	y = 29
+}
+
+shared_focus = {
+	id = MRC_free_the_acausal
+	icon = GFX_goal_MRC_free_the_acausal
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_seven_fold_way
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_free_the_acausal"
+	}
+	x = 18
+	y = 30
+}
+
+shared_focus = {
+	id = MRC_law_of_the_claw
+	icon = GFX_goal_MRC_law_of_the_claw
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_empower_nexions
+	}
+	prerequisite = {
+		focus = MRC_free_the_acausal
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_law_of_the_claw"
+	}
+	x = 17
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_project_vindex
+	icon = GFX_goal_MRC_project_vindex
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_law_of_the_claw
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_project_vindex"
+	}
+	x = 17
+	y = 32
+}
+
+shared_focus = {
+	id = MRC_homo_galactica
+	icon = GFX_goal_MRC_homo_galactica
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_project_vindex
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_homo_galactica"
+	}
+	x = 17
+	y = 33
+}
+
+shared_focus = {
+	id = MRC_gifts_of_davcina
+	icon = GFX_goal_MRC_gifts_of_davcina
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_free_the_acausal
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_gifts_of_davcina"
+	}
+	x = 19
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_rounwytha
+	icon = GFX_goal_MRC_rounwytha
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_free_the_acausal
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_rounwytha"
+	}
+	x = 21
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_spirit_of_the_age
+	icon = GFX_goal_MRC_spirit_of_the_age
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_spirit_of_the_age"
+	}
+	x = 30
+	y = 29
+}
+
+shared_focus = {
+	id = MRC_lifting_the_veil
+	icon = GFX_goal_MRC_lifting_the_veil
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_spirit_of_the_age
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_lifting_the_veil"
+	}
+	x = 32
+	y = 30
+}
+
+shared_focus = {
+	id = MRC_remember_who_you_are
+	icon = GFX_goal_MRC_remember_who_you_are
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_lifting_the_veil
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_remember_who_you_are"
+	}
+	x = 29
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_the_all
+	icon = GFX_goal_MRC_the_all
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_lifting_the_veil
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_all"
+	}
+	x = 31
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_sovereign_citizenship
+	icon = GFX_goal_MRC_sovereign_citizenship
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_sovereign_citizenship"
+	}
+	x = 36
+	y = 29
+}
+
+shared_focus = {
+	id = MRC_i_am_me_i_am_free
+	icon = GFX_goal_MRC_i_am_me_i_am_free
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_sovereign_citizenship
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_i_am_me_i_am_free"
+	}
+	x = 34
+	y = 30
+}
+
+shared_focus = {
+	id = MRC_infinite_consciousness
+	icon = GFX_goal_MRC_infinite_consciousness
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_lifting_the_veil
+	}
+	prerequisite = {
+		focus = MRC_i_am_me_i_am_free
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_infinite_consciousness"
+	}
+	x = 33
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_gross_national_happiness
+	icon = GFX_goal_MRC_gross_national_happiness
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_infinite_consciousness
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_gross_national_happiness"
+	}
+	x = 33
+	y = 32
+}
+
+shared_focus = {
+	id = MRC_raise_him_up
+	icon = GFX_goal_MRC_raise_him_up
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_gross_national_happiness
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_raise_him_up"
+	}
+	x = 17
+	y = 33
+}
+
+shared_focus = {
+	id = MRC_heal_the_world
+	icon = GFX_goal_MRC_heal_the_world
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_i_am_me_i_am_free
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_heal_the_world"
+	}
+	x = 35
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_expand_the_truth
+	icon = GFX_goal_MRC_expand_the_truth
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_i_am_me_i_am_free
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_expand_the_truth"
+	}
+	x = 37
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_time_is_a_flat_circle
+	icon = GFX_goal_MRC_time_is_a_flat_circle
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_time_is_a_flat_circle"
+	}
+	x = 46
+	y = 29
+}
+
+shared_focus = {
+	id = MRC_dance_the_radicalism_away
+	icon = GFX_goal_MRC_dance_the_radicalism_away
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_time_is_a_flat_circle
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_dance_the_radicalism_away"
+	}
+	x = 48
+	y = 30
+}
+
+shared_focus = {
+	id = MRC_sympathy_of_the_devil
+	icon = GFX_goal_MRC_sympathy_of_the_devil
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_dance_the_radicalism_away
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_sympathy_of_the_devil"
+	}
+	x = 45
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_formalized_demonology
+	icon = GFX_goal_MRC_formalized_demonology
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_dance_the_radicalism_away
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_formalized_demonology"
+	}
+	x = 47
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_mephistophles_diplomacy
+	icon = GFX_goal_MRC_mephistophles_diplomacy
+	cost = 4.3
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_mephistophles_diplomacy"
+	}
+	x = 52
+	y = 29
+}
+
+shared_focus = {
+	id = MRC_omnes_pro_uno
+	icon = GFX_goal_MRC_omnes_pro_uno
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_mephistophles_diplomacy
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_omnes_pro_uno"
+	}
+	x = 50
+	y = 30
+}
+
+shared_focus = {
+	id = MRC_flip_the_cross
+	icon = GFX_goal_MRC_flip_the_cross
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_dance_the_radicalism_away
+	}
+	prerequisite = {
+		focus = MRC_omnes_pro_uno
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_flip_the_cross"
+	}
+	x = 49
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_fund_of_mammon
+	icon = GFX_goal_MRC_fund_of_mammon
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_flip_the_cross
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_fund_of_mammon"
+	}
+	x = 49
+	y = 32
+}
+
+shared_focus = {
+	id = MRC_elect_lord_protector
+	icon = GFX_goal_MRC_elect_lord_protector
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_fund_of_mammon
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_elect_lord_protector"
+	}
+	x = 17
+	y = 33
+}
+
+shared_focus = {
+	id = MRC_after_school_satan
+	icon = GFX_goal_MRC_after_school_satan
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_omnes_pro_uno
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_after_school_satan"
+	}
+	x = 51
+	y = 31
+}
+
+shared_focus = {
+	id = MRC_the_sober_coven
+	icon = GFX_goal_MRC_the_sober_coven
+	cost = 4.3
+	prerequisite = {
+		focus = MRC_omnes_pro_uno
+	}
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: Focus MRC_the_sober_coven"
+	}
+	x = 53
+	y = 31
 }

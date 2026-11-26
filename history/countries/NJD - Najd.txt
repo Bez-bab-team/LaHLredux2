@@ -1,6 +1,8 @@
 capital = 961
 oob = NJD_2020
 
+recruit_character = NJD_tarek_bin_laden
+
 set_research_slots = 3
 set_stability = 0.5
 set_war_support = 0.8
@@ -18,12 +20,4 @@ set_politics = {
 
 set_popularities = {
 	neocameralism  = 100
-}
-
-create_country_leader = {
-	name = "Osama Bin Laden"
-	picture = "Portrait_NJD_Osama_Bin_Laden.dds"
-	ideology = atlantic_liberalism
-	traits = {
-	}
 }
