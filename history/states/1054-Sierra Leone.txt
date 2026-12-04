@@ -4,11 +4,13 @@ state={
 	history={
 		owner = SRL
 		add_core_of = SRL
-    }
-	provinces={
-		198 836 1493 1666 3590 5094 6374 8130 9287 9519 14812 
+
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
+	provinces={
+		3590 14812 
+	}
+	manpower=2655317
+	buildings_max_level_factor=1
+	state_category=pastoral
+	local_supplies=0
 }
