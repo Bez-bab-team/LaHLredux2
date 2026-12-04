@@ -1,19 +1,16 @@
-
 state={
 	id=1055
 	name="STATE_1055"
-
 	history={
 		owner = GBS
 		add_core_of = GBS
 
 	}
-
 	provinces={
-		1578 14644 15011 17500 
+		6621 15011 
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
+	manpower=158549
+	buildings_max_level_factor=1
 	state_category=pastoral
-	local_supplies=0.000
+	local_supplies=0
 }

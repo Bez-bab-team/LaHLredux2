@@ -1,10 +1,15 @@
 state={
 	id=1053
 	name="STATE_1053"
-	provinces={
-		260 647 1694 2470 3616 3809 3966 4026 4421 4517 4793 4915 5269 5275 5365 5553 5780 5894 6240 6326 7079 7123 9135 9451 9568 14586 14622 14652 14669 14685 14706 14712 14714 14734 14747 14750 14759 14786 
+	history={
+		owner = GUI
+		add_core_of = GUI
+
 	}
-	manpower=1
+	provinces={
+		2470 5894 9568 14734 14759 14786 
+	}
+	manpower=3222347
 	buildings_max_level_factor=1
 	state_category=pastoral
 	local_supplies=0

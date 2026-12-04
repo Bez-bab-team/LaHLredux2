@@ -1,10 +1,16 @@
 state={
 	id=1371
 	name="STATE_1371"
-	provinces={
-		1779 2179 2871 7452 14780 14808 14826 
+	history={
+		owner = GUI
+		add_core_of = GUI
+
 	}
-	manpower=0
+	provinces={
+		1779 2179 2871 14780 14808 14826 
+	}
+	manpower=1527030
 	buildings_max_level_factor=1
+	state_category=pastoral
 	local_supplies=0
 }
