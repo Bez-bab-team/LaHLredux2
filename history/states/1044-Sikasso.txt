@@ -1,19 +1,16 @@
-
 state={
 	id=1044
 	name="STATE_1044"
-
 	history={
 		owner = MAL
 		add_core_of = MAL
 
 	}
-
 	provinces={
-		267 1323 1423 1686 4138 5027 5933 14594 14616 14627 14641 14655 14678 14718 15012 
+		267 1423 1686 4138 5027 5933 14594 14616 14627 14641 14655 14678 14718 15012 
 	}
 	manpower=2625919
-	buildings_max_level_factor=1.000
+	buildings_max_level_factor=1
 	state_category=pastoral
-	local_supplies=0.000
+	local_supplies=0
 }

@@ -4,11 +4,13 @@ state={
 	history={
 		owner = BKF
 		add_core_of = BKF
-    }
-	provinces={
-		233 586 963 1001 1052 1275 1285 1577 2224 2362 2741 3154 3310 3764 3869 4237 4620 4927 5074 5165 5201 5586 5809 6494 6733 7156 7545 7910 8200 8805 8887 8940 9127 14510 14551 14557 14566 14573 14599 14606 14617 14619 14653 14665 14679 14684 14725 
+
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
+	provinces={
+		963 7156 14566 14617 14684 
+	}
+	manpower=5593112
+	buildings_max_level_factor=1
+	state_category=pastoral
+	local_supplies=0
 }
