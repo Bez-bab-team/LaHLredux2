@@ -4,8 +4,8 @@ state={
 	name="STATE_1263"
 
 	history={
-		owner = CPU
-		add_core_of = CPU
+		owner = MON
+		add_core_of = MON
 		victory_points = {
 			883 3
 		}
