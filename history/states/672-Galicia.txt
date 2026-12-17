@@ -1,19 +1,49 @@
-
-state={
-	id=672
-	name="STATE_672"
-
-	history={
+state = {
+	id = 672
+	name = "STATE_672"
+	resources = {
+		steel = 2
+		coal = 1
+		aluminium = 9
+	}
+	history = {
 		owner = SPA
 		add_core_of = SPA
-
+		victory_points = {
+			11568 5
+		}
+		victory_points = {
+			11599 3
+		}
+		victory_points = {
+			15941 3
+		}
+		victory_points = {
+			9316 2
+		}
+		victory_points = {
+			16201 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			air_base = 3
+			radar_station = 2
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			16201 = {
+				naval_base = 5
+			}
+		}
 	}
-
-	provinces={
-		851 967 1861 2007 5829 6651 8115 9316 11568 11599 11674 
+	provinces = {
+		5829 6651 9316 11568 11599 15941 16201
 	}
-	manpower=1988506
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 1290681
+	state_category = city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

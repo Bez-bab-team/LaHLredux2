@@ -3,17 +3,76 @@ state={
 	id=763
 	name="STATE_763"
 
+	resources = {
+		steel = 17
+		coal = 3
+		oil = 3
+	}
 	history={
 		owner = VIE
 		add_core_of = VIE
 
+		victory_points = {
+			1571 15
+		}
+		victory_points = {
+			2289 10
+		}
+		victory_points = {
+			5353 10
+		}
+		victory_points = {
+			5422 8
+		}
+		victory_points = {
+			14445 8
+		}
+		victory_points = {
+			5267 5
+		}
+		victory_points = {
+			5409 5
+		}
+		victory_points = {
+			10053 5
+		}
+		victory_points = {
+			14460 5
+		}
+		victory_points = {
+			14671 5
+		}
+		victory_points = {
+			14713 5
+		}
+		victory_points = {
+			952 3
+		}
+		victory_points = {
+			14649 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 10
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			1571 = {
+				naval_base = 5
+			}
+			2289 = {
+				naval_base = 3
+			}
+		}
 	}
 
 	provinces={
 		952 994 1571 2289 5267 5353 5409 5422 9424 10053 14445 14460 14578 14649 14671 14713 
 	}
-	manpower=1
+	manpower=9431076
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

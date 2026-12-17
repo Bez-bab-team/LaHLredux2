@@ -1,0 +1,33 @@
+state = {
+	id = 1499
+	name = "STATE_1499"
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = PAD
+		add_core_of = PAD
+		victory_points = {
+			234 5
+		}
+		victory_points = {
+			11385 5
+		}
+		victory_points = {
+			11420 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			radar_station = 2
+		}
+	}
+	provinces = {
+		234 5849 9837 11385 11397 11420 11432 11442
+	}
+	manpower = 2159215
+	state_category = large_city
+	buildings_max_level_factor = 1.000
+}

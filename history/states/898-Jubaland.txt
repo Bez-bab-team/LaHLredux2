@@ -4,11 +4,20 @@ state={
 	history={
 		owner = SOM
 		add_core_of = SOM
+		victory_points = {
+			5109 1
+		}
+		victory_points = {
+			6965 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 	provinces={
 		 7357 3181 6965 5109 15008
 	}
-	manpower=1
+	manpower=489037
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

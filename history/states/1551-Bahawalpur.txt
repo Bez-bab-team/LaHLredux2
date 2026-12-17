@@ -1,0 +1,48 @@
+state = {
+	id = 1551
+	name = "STATE_1551"
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = PNJ
+		add_core_of = PNJ
+		victory_points = {
+			5756 12
+		}
+		victory_points = {
+			13288 10
+		}
+		victory_points = {
+			7692 5
+		}
+		victory_points = {
+			8394 5
+		}
+		victory_points = {
+			13160 5
+		}
+		victory_points = {
+			1011 3
+		}
+		victory_points = {
+			13139 3
+		}
+		victory_points = {
+			13152 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 2
+		}
+	}
+	provinces = {
+		1011 2498 3930 4912 5756 6183 7279 7692 8003 8394 9290 9384 13112 13139 13152 13160 13249 13267 13270 13288 13300
+	}
+	manpower = 13506493
+	state_category = city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

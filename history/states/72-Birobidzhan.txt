@@ -3,16 +3,20 @@ state={
 	id=72
 	name="STATE_72"
 
+	resources = {
+		steel = 2
+	}
 	history={
 		owner = CPU
 		add_core_of = CPU
 		victory_points = {
 			9784 2
 		}
+		victory_points = {
+			17755 1
+		}
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 4
-			arms_factory = 2
 			9784 = {
 				supply_node = 1
 			}
@@ -22,7 +26,7 @@ state={
 	provinces={
 		878 1851 2432 2721 9784 10993 11057 17751 17753 17754 17755 17756 17757 17763 17764 17769 17770 17772 17777 
 	}
-	manpower=144428
+	manpower=160998
 	buildings_max_level_factor=1.000
 	state_category=city
 	local_supplies=0.000

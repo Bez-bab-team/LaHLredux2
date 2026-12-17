@@ -8,9 +8,27 @@ state={
 	history={
 		owner = YEM
 		add_core_of = YEM
+		victory_points = {
+			5287 12
+		}
+		victory_points = {
+			4180 2
+		}
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+			dockyard = 1
+			air_base = 3
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			5287 = {
+				naval_base = 5
+			}
+		}
 	}	
-	manpower=1988506
+	manpower=3172120
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 	
 }

@@ -1,19 +1,25 @@
-
-state={
-	id=630
-	name="STATE_630"
-
-	history={
+state = {
+	id = 630
+	name = "STATE_630"
+	resources = {
+		tungsten = 4
+	}
+	history = {
 		owner = MNM
 		add_core_of = MNM
-
+		victory_points = {
+			8076 1
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 1
+		}
 	}
-
-	provinces={
-		5755 8076 
+	provinces = {
+		5755 8076
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 311100
+	state_category = pastoral
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

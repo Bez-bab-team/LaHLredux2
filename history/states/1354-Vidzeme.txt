@@ -8,9 +8,24 @@ state={
 		owner = BAL
 		add_core_of = BLA
 
+		victory_points = {
+			4231 1
+		}
+		victory_points = {
+			18206 1
+		}
+		victory_points = {
+			18224 1
+		}
+		victory_points = {
+			18226 1
+		}
+		buildings = {
+			infrastructure = 3
+		}
 	}
-	state_category=pastoral
-	manpower=1
+	state_category=rural
+	manpower=100661
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

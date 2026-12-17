@@ -1,0 +1,32 @@
+state = {
+	id = 1513
+	name = "STATE_1513"
+	resources = {
+		coal = 2
+		oil = 4
+	}
+	history = {
+		owner = EMI
+		add_core_of = EMI
+		victory_points = {
+			7034 8
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 3
+			anti_air_building = 1
+			energy_infrastructure = 1
+			7034 = {
+				naval_base = 5
+			}
+		}
+	}
+	provinces = {
+		7034
+	}
+	manpower = 958018
+	state_category = metropolis
+	buildings_max_level_factor = 1.000
+}

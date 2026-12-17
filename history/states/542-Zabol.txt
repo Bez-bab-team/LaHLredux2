@@ -5,12 +5,39 @@ state={
 	provinces={
 		6291 6871 7778 8145 9448 13785 13884 
 	}
+	resources = {
+		steel = 11
+		coal = 4
+		aluminium = 14
+		chromium = 13
+	}
 	history={
 		owner = OMA
 		add_core_of = OMA
+		victory_points = {
+			7778 3
+		}
+		victory_points = {
+			8145 3
+		}
+		victory_points = {
+			13785 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 3
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			13785 = {
+				naval_base = 5
+			}
+		}
 	}	
-	manpower=1988506
+	manpower=1709606
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 	
 }

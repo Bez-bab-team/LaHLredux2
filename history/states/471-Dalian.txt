@@ -3,20 +3,49 @@ state={
 	id=471
 	name="STATE_471"
 
+	resources = {
+		steel = 6
+		coal = 5
+		oil = 2
+	}
 	history={
 		owner = DAL
 		add_core_of = DAL
-		victory_points = {
-			12050 5 
-		}
 
+		victory_points = {
+			3401 10
+		}
+		victory_points = {
+			11978 8
+		}
+		victory_points = {
+			12050 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 3
+			air_base = 7
+			radar_station = 2
+			anti_air_building = 3
+			synthetic_refinery = 1
+			fuel_silo = 2
+			commercial_nuclear_reactor = 1
+			7388 = {
+				naval_base = 6
+			}
+			12050 = {
+				naval_base = 7
+			}
+		}
 	}
 
 	provinces={
 		2201 3401 3954 5297 6849 7388 9459 11927 11928 11978 12005 12016 12050 
 	}
-	manpower=1
+	manpower=8889676
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=metropolis
 	local_supplies=0.000
 }

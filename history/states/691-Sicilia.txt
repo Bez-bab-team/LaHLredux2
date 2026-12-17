@@ -1,14 +1,38 @@
-state={
-	id=691
-	name="STATE_691"
-	provinces={
-		909 1455 6055 6358 6797 7390 7814 8690 12259 12303 12313 12314 12328 12350 
+state = {
+	id = 691
+	name = "STATE_691"
+	resources = {
+		coal = 1
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+	history = {
 		owner = SIC
 		add_core_of = SIC
+		victory_points = {
+			6055 10
+		}
+		victory_points = {
+			8690 3
+		}
+		victory_points = {
+			909 2
+		}
+		victory_points = {
+			7814 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			6055 = {
+				naval_base = 3
+			}
+		}
 	}
+	provinces = {
+		909 1455 6055 7814 8690
+	}
+	manpower = 1812949
+	state_category = large_city
+	buildings_max_level_factor = 1.000
 }

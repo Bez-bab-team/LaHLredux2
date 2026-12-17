@@ -1,16 +1,39 @@
 state={
 	id=1052
 	name="STATE_1052"
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = BKF
 		add_core_of = BKF
 
+		victory_points = {
+			14566 15
+		}
+		victory_points = {
+			963 2
+		}
+		victory_points = {
+			7156 2
+		}
+		victory_points = {
+			14617 2
+		}
+		victory_points = {
+			14684 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 3
+		}
 	}
 	provinces={
 		963 7156 14566 14617 14684 
 	}
-	manpower=5593112
+	manpower=4848265
 	buildings_max_level_factor=1
-	state_category=pastoral
+	state_category=city
 	local_supplies=0
 }

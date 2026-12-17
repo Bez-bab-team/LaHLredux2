@@ -3,17 +3,48 @@ state={
 	id=658
 	name="STATE_658"
 
+	resources = {
+		coal = 3
+	}
 	history={
 		owner = SWI
 		add_core_of = SWI
 
+		victory_points = {
+			21400 5
+		}
+		victory_points = {
+			11202 3
+		}
+		victory_points = {
+			8050 2
+		}
+		victory_points = {
+			9447 2
+		}
+		victory_points = {
+			17381 2
+		}
+		victory_points = {
+			11270 1
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 5
+			radar_station = 2
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 
 	provinces={
 		8050 9447 11202 11270 17381 21400 
 	}
-	manpower=1988506
+	manpower=1989933
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

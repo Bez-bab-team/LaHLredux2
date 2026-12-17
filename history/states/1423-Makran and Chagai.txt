@@ -1,0 +1,24 @@
+state = {
+	id = 1423
+	name = "STATE_1423"
+	history = {
+		owner = BLC
+		add_core_of = BLC
+		victory_points = {
+			13567 3
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 4
+			4576 = {
+				naval_base = 4
+			}
+		}
+	}
+	provinces = {
+		204 862 3650 4146 4576 5044 5731 6141 6547 7325 7794 8823 8957 9481 13345 13500 13567 13661
+	}
+	manpower = 1106273
+	state_category = rural
+	buildings_max_level_factor = 1.000
+}

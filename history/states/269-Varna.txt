@@ -4,11 +4,29 @@ state={
 	provinces={
 		1157 3186 3443 4274 11521 11565 11570 
 	}
-	manpower=1
+	manpower=866693
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 	history={
 		owner = BUL
 		add_core_of = BUL
+		victory_points = {
+			1157 8
+		}
+		victory_points = {
+			3443 2
+		}
+		victory_points = {
+			11565 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 2
+			radar_station = 2
+			1157 = {
+				naval_base = 6
+			}
+		}
 	}
 }

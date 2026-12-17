@@ -1,0 +1,38 @@
+state = {
+	id = 1544
+	name = "STATE_1544"
+	resources = {
+		coal = 1
+		oil = 5
+	}
+	history = {
+		owner = IND
+		add_core_of = IND
+		victory_points = {
+			3593 5
+		}
+		victory_points = {
+			6750 3
+		}
+		victory_points = {
+			13407 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 5
+			radar_station = 1
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
+	}
+	provinces = {
+		537 801 2212 3593 3933 4439 6485 6750 6949 7436 7497 8835 9727 13358 13407 13598 13745
+	}
+	manpower = 14791679
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

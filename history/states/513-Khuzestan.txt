@@ -2,14 +2,65 @@
 state={
 	id=513
 	name="STATE_513"
+	resources = {
+		steel = 3
+		coal = 5
+		oil = 60
+	}
 	history={
 		owner = PER
 		add_core_of = PER
+		victory_points = {
+			12983 12
+		}
+		victory_points = {
+			2604 8
+		}
+		victory_points = {
+			8254 8
+		}
+		victory_points = {
+			1294 5
+		}
+		victory_points = {
+			13097 5
+		}
+		victory_points = {
+			3843 3
+		}
+		victory_points = {
+			3894 3
+		}
+		victory_points = {
+			7449 3
+		}
+		victory_points = {
+			12881 3
+		}
+		victory_points = {
+			4978 2
+		}
+		victory_points = {
+			8951 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 6
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			industrial_infrastructure = 1
+			13097 = {
+				naval_base = 4
+			}
+		}
 	}
 	provinces={
 		1294 2604 3843 3894 4978 6363 6706 7449 8074 8170 8254 8891 8951 9069 9104 12814 12847 12881 12930 12942 12983 13062 13097 13110 
 	}
-	manpower=1
+	manpower=5468555
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 }

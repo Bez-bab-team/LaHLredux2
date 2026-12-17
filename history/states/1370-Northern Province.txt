@@ -5,11 +5,17 @@ state={
 		owner = SRL
 		add_core_of = SRL
 
+		victory_points = {
+			1493 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
 	}
 	provinces={
 		1493 1666 9287 
 	}
-	manpower=2502865
+	manpower=986781
 	buildings_max_level_factor=1
 	state_category=pastoral
 	local_supplies=0

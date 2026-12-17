@@ -1,0 +1,23 @@
+state = {
+	id = 1528
+	name = "STATE_1528"
+	history = {
+		owner = IND
+		add_core_of = IND
+		victory_points = {
+			13544 8
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			air_base = 1
+		}
+	}
+	provinces = {
+		3031 8369 9757 13536 13544 13575 13626
+	}
+	manpower = 20483405
+	state_category = city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

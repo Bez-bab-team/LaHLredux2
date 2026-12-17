@@ -7,14 +7,17 @@ state={
 		owner = EKB
 		add_core_of = EKB
 
+		victory_points = {
+			21282 1
+		}
 	}
 
 	provinces={
 		1930 16731 17245 21282 
 	}
-	manpower=6337
+	manpower=6698
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=wasteland
 	local_supplies=0.000
 	impassable = yes
 }

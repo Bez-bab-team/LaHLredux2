@@ -1,14 +1,32 @@
-state={
-	id=782
-	name="STATE_782"
-	history={
+state = {
+	id = 782
+	name = "STATE_782"
+	resources = {
+		coal = 1
+	}
+	history = {
 		owner = PHI
 		add_core_of = PHI
+		victory_points = {
+			6398 12
+		}
+		victory_points = {
+			9862 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 3
+			6398 = {
+				naval_base = 6
+			}
+		}
 	}
-	provinces={
-		1853 2005 2710 5514 5660 6398 7341 7421 7500 7903 8020 8530 9500 9583 9621 9708 9862 14602 14611 14672 14683 14696 14705 14731 14735 14760 14763 14769 14771 14776 14788 14795 15161 15163 15164 15168 
+	provinces = {
+		6398 9500 9708 9862 15164
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
+	manpower = 5202174
+	state_category = city
+	buildings_max_level_factor = 1.000
 }

@@ -4,14 +4,28 @@ state={
 	provinces={
 		2539 3608 5296 6562 7587 8032 9103 12825 12842 12848 12874 12896 12917 
 	}
-	manpower=1
+	manpower=8581456
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
+	resources = {
+		steel = 3
+		coal = 1
+	}
 		history={
 		owner = WEI
 		add_core_of = WEI
 		victory_points = {
+			12874 10
+		}
+		victory_points = {
 			2539 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 1
+			energy_infrastructure = 1
 		}
 	}
 }

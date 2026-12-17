@@ -4,11 +4,19 @@ state={
 	provinces={
 		745 2610 4179 
 	}
-	manpower=1988506
+	manpower=872049
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=rural
 	history={
 		owner = KOR
 		add_core_of = KOR
-	}	
+		victory_points = {
+			4179 5
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 3
+		}
+	}
+}

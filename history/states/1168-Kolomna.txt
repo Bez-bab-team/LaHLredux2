@@ -3,17 +3,42 @@ state={
 	id=1168
 	name="STATE_1168"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = MSC
 		add_core_of = MSC
 
+		victory_points = {
+			4351 3
+		}
+		victory_points = {
+			6005 3
+		}
+		victory_points = {
+			21689 2
+		}
+		victory_points = {
+			21692 2
+		}
+		victory_points = {
+			10372 1
+		}
+		victory_points = {
+			18295 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
 	}
 
 	provinces={
 		4351 6005 10372 17684 18295 21689 21692 
 	}
-	manpower=1
+	manpower=673828
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

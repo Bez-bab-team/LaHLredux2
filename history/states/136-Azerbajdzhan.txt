@@ -3,17 +3,69 @@ state={
 	id=136
 	name="STATE_136"
 
+	resources = {
+		coal = 1
+		aluminium = 3
+	}
 	history={
 		owner = AZE
 		add_core_of = AZE
 
+		victory_points = {
+			11827 8
+		}
+		victory_points = {
+			11876 3
+		}
+		victory_points = {
+			17395 3
+		}
+		victory_points = {
+			3316 2
+		}
+		victory_points = {
+			7764 2
+		}
+		victory_points = {
+			8776 2
+		}
+		victory_points = {
+			9545 2
+		}
+		victory_points = {
+			11760 2
+		}
+		victory_points = {
+			11842 2
+		}
+		victory_points = {
+			11870 2
+		}
+		victory_points = {
+			5381 1
+		}
+		victory_points = {
+			9802 1
+		}
+		victory_points = {
+			11899 1
+		}
+		victory_points = {
+			11906 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 5
+			radar_station = 2
+		}
 	}
 
 	provinces={
 		1065 3316 4211 4838 5381 7764 8776 9545 9802 11760 11827 11842 11870 11876 11899 11906 17395 
 	}
-	manpower=1988506
+	manpower=2988001
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

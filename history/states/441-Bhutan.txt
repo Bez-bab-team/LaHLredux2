@@ -1,14 +1,29 @@
-state={
-	id=441
-	name="STATE_441"
-	history={
+state = {
+	id = 441
+	name = "STATE_441"
+	resources = {
+		steel = 1
+		coal = 3
+	}
+	history = {
 		owner = BHU
 		add_core_of = BHU
+		victory_points = {
+			6683 3
+		}
+		victory_points = {
+			4558 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 2
+		}
 	}
-	provinces={
-		3998 4558 6230 6683 7339 8797 13357 13383 13416 13453 13458 
+	provinces = {
+		4558 6683
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
+	manpower = 385768
+	state_category = rural
+	buildings_max_level_factor = 1.000
 }

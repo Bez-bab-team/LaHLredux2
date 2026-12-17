@@ -3,17 +3,41 @@ state={
 	id=148
 	name="STATE_148"
 
+	resources = {
+		coal = 1
+		oil = 2
+		rubber = 4
+	}
 	history={
 		owner = RWR
 		add_core_of = RWR
 
+		victory_points = {
+			19932 5
+		}
+		victory_points = {
+			21723 3
+		}
+		victory_points = {
+			10179 2
+		}
+		victory_points = {
+			21715 2
+		}
+		victory_points = {
+			20110 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
 	}
 
 	provinces={
 		5286 10179 10182 17317 19654 19762 19780 19829 19869 19895 19920 19921 19922 19926 19932 19969 19999 20008 20018 20019 20029 20045 20049 20072 20096 20102 20105 20106 20110 20114 20120 20148 20175 20206 20220 20245 21715 21719 21720 21723 21727 21728 21729 21730 21731 
 	}
-	manpower=445300
+	manpower=559581
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

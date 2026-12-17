@@ -1,0 +1,32 @@
+state = {
+	id = 1503
+	name = "STATE_1503"
+	resources = {
+		coal = 2
+		aluminium = 2
+	}
+	history = {
+		owner = BOS
+		add_core_of = BOS
+		victory_points = {
+			6917 3
+		}
+		victory_points = {
+			11630 2
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 2
+			11586 = {
+				naval_base = 2
+			}
+		}
+	}
+	provinces = {
+		3539 6917 7887 8968 11493 11539 11544 11551 11586 11630 15119
+	}
+	manpower = 420217
+	state_category = town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

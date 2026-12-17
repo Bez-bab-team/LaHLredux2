@@ -4,13 +4,31 @@ state={
 	provinces={
 		1100 1605 2425 8312 10834 10941 15594 21551 21566 21592 21633 21840 21846 
 	}
+	resources = {
+		steel = 2
+		coal = 1
+	}
 	history={
 		owner = VER
 		add_core_of = VER
 
+		victory_points = {
+			21840 8
+		}
+		victory_points = {
+			1605 1
+		}
+		victory_points = {
+			21551 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			radar_station = 1
+		}
 	}
-	state_category=pastoral
-	manpower=1
+	state_category=town
+	manpower=370179
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

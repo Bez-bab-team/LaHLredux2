@@ -7,13 +7,29 @@ state={
 		owner = AZE
 		add_core_of = AZE
 
+		victory_points = {
+			11717 2
+		}
+		victory_points = {
+			11768 2
+		}
+		victory_points = {
+			3939 1
+		}
+		victory_points = {
+			4399 1
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+		}
 	}
 
 	provinces={
 		3939 4399 11717 11768 
 	}
-	manpower=1988506
+	manpower=620502
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

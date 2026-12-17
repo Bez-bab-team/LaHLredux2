@@ -3,17 +3,40 @@ state={
 	id=375
 	name="STATE_375"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = TMS
 		add_core_of = TMS
 
+		victory_points = {
+			11700 5
+		}
+		victory_points = {
+			5262 2
+		}
+		victory_points = {
+			11666 2
+		}
+		victory_points = {
+			11673 2
+		}
+		victory_points = {
+			8706 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 3
+		}
 	}
 
 	provinces={
 		1574 1624 3130 4602 4816 5262 5494 5592 6187 6837 8706 10141 11666 11673 11686 11695 11700 11746 11795 11851 11915 11931 17389 
 	}
-	manpower=1370400
+	manpower=1461165
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

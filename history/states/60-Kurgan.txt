@@ -7,13 +7,51 @@ state={
 		owner = RNG
 		add_core_of = RNG
 
+		victory_points = {
+			21785 8
+		}
+		victory_points = {
+			10341 3
+		}
+		victory_points = {
+			24 1
+		}
+		victory_points = {
+			2466 1
+		}
+		victory_points = {
+			6710 1
+		}
+		victory_points = {
+			8108 1
+		}
+		victory_points = {
+			8768 1
+		}
+		victory_points = {
+			9385 1
+		}
+		victory_points = {
+			10287 1
+		}
+		victory_points = {
+			10299 1
+		}
+		victory_points = {
+			21789 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		24 367 2466 3293 6710 7380 8108 8121 8768 9385 10275 10287 10299 10322 10341 10390 19688 20046 21785 21789 
 	}
-	manpower=744465
+	manpower=779394
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

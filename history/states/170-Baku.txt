@@ -3,17 +3,39 @@ state={
 	id=170
 	name="STATE_170"
 
+	resources = {
+		steel = 4
+		coal = 3
+		oil = 30
+	}
 	history={
 		owner = AZE
 		add_core_of = AZE
 
+		victory_points = {
+			11907 15
+		}
+		victory_points = {
+			11919 2
+		}
+		victory_points = {
+			11885 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 7
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 
 	provinces={
 		6941 8752 11874 11885 11907 11919 11944 
 	}
-	manpower=1988506
+	manpower=3144224
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

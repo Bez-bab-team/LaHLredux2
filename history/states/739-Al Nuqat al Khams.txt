@@ -4,13 +4,21 @@ state={
 	history={
 		owner = UAS
 		add_core_of = UAS
+		victory_points = {
+			8014 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 4
+		}
 	}
 	provinces={
 
 		8014 8688 12834 
 
 	}
-	manpower=1
+	manpower=516983
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 }

@@ -3,17 +3,107 @@ state={
 	id=57
 	name="STATE_57"
 
+	resources = {
+		steel = 7
+		coal = 3
+		oil = 1
+		chromium = 8
+	}
 	history={
 		owner = RWR
 		add_core_of = RWR
 
+		victory_points = {
+			21764 12
+		}
+		victory_points = {
+			21794 3
+		}
+		victory_points = {
+			6985 2
+		}
+		victory_points = {
+			8380 2
+		}
+		victory_points = {
+			10223 2
+		}
+		victory_points = {
+			7112 2
+		}
+		victory_points = {
+			18116 2
+		}
+		victory_points = {
+			19823 2
+		}
+		victory_points = {
+			19959 2
+		}
+		victory_points = {
+			20225 2
+		}
+		victory_points = {
+			20322 2
+		}
+		victory_points = {
+			21763 2
+		}
+		victory_points = {
+			21768 2
+		}
+		victory_points = {
+			843 1
+		}
+		victory_points = {
+			4098 1
+		}
+		victory_points = {
+			4547 1
+		}
+		victory_points = {
+			5782 1
+		}
+		victory_points = {
+			8537 1
+		}
+		victory_points = {
+			9216 1
+		}
+		victory_points = {
+			10082 1
+		}
+		victory_points = {
+			18090 1
+		}
+		victory_points = {
+			18113 1
+		}
+		victory_points = {
+			19746 1
+		}
+		victory_points = {
+			19824 1
+		}
+		victory_points = {
+			20240 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 3
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 
 	provinces={
 		388 843 2752 2958 4082 4098 4418 4547 5782 6062 6527 6985 7112 8380 8537 9216 9429 10082 10198 10203 10211 10223 10225 10274 17329 18090 18113 18116 19613 19746 19823 19824 19854 19885 19959 20075 20225 20240 20322 21359 21361 21762 21763 21764 21765 21766 21768 21786 21794 
 	}
-	manpower=2614707
+	manpower=2289701
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

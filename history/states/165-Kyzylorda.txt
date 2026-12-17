@@ -7,13 +7,59 @@ state={
 		owner = KAZ
 		add_core_of = KAZ
 
+		victory_points = {
+			21820 12
+		}
+		victory_points = {
+			21811 5
+		}
+		victory_points = {
+			1199 2
+		}
+		victory_points = {
+			1573 2
+		}
+		victory_points = {
+			1608 2
+		}
+		victory_points = {
+			1845 2
+		}
+		victory_points = {
+			2631 2
+		}
+		victory_points = {
+			5901 2
+		}
+		victory_points = {
+			11828 2
+		}
+		victory_points = {
+			21268 2
+		}
+		victory_points = {
+			21823 2
+		}
+		victory_points = {
+			10013 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			industrial_infrastructure = 1
+		}
 	}
 
 	provinces={
 		462 1199 1352 1573 1608 1610 1639 1642 1692 1845 2631 2794 2904 2991 3099 3430 4846 5506 5555 5846 5901 6117 6567 7558 8084 10013 10139 11662 11663 11690 11694 11726 11828 15430 21022 21046 21047 21058 21221 21268 21811 21820 21823 
 	}
-	manpower=3465015
+	manpower=3693317
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

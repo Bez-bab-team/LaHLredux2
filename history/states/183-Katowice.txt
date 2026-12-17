@@ -4,11 +4,45 @@ state={
 	provinces={
 		3387 6287 7672 8264 8837 9493 10772 10831 10900 
 	}
-	manpower=1
+	manpower=4633509
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
+	resources = {
+		steel = 18
+		coal = 4
+	}
 	history={
 		owner = POL
 		add_core_of = POL
+		victory_points = {
+			10831 8
+		}
+		victory_points = {
+			6287 5
+		}
+		victory_points = {
+			7672 5
+		}
+		victory_points = {
+			8837 5
+		}
+		victory_points = {
+			10772 5
+		}
+		victory_points = {
+			3387 2
+		}
+		victory_points = {
+			8264 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 3
+			radar_station = 2
+			anti_air_building = 1
+			energy_infrastructure = 1
+		}
 	}
 }

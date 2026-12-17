@@ -1,0 +1,44 @@
+state = {
+	id = 1399
+	name = "STATE_1399"
+	resources = {
+		coal = 2
+		oil = 1
+	}
+	history = {
+		owner = MON
+		add_core_of = MON
+		victory_points = {
+			10978 8
+		}
+		victory_points = {
+			3313 3
+		}
+		victory_points = {
+			3696 3
+		}
+		victory_points = {
+			4332 3
+		}
+		victory_points = {
+			9130 3
+		}
+		victory_points = {
+			11073 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 3
+			industrial_infrastructure = 1
+		}
+	}
+	provinces = {
+		876 1119 1319 1902 2060 2400 2407 2443 3313 3696 3731 3763 3792 4332 4724 5117 5276 5423 5641 6834 9130 10792 10841 10882 10908 10964 10969 10975 10978 11026 11030 11073 11086 13592 17365 18801
+	}
+	manpower = 1884614
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

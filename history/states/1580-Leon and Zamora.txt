@@ -1,0 +1,31 @@
+state = {
+	id = 1580
+	name = "STATE_1580"
+	resources = {
+		coal = 2
+	}
+	history = {
+		owner = SPA
+		add_core_of = SPA
+		victory_points = {
+			2104 3
+		}
+		victory_points = {
+			4855 2
+		}
+		victory_points = {
+			6406 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 2
+		}
+	}
+	provinces = {
+		1043 1068 2104 2471 4855 6406 11616 15274 15295 15764 16254 17044 17054 17056
+	}
+	manpower = 637471
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+}

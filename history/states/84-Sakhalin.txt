@@ -7,13 +7,48 @@ state={
 		owner = SAH
 		add_core_of = SAH
 
+		victory_points = {
+			11170 5
+		}
+		victory_points = {
+			2593 2
+		}
+		victory_points = {
+			11201 2
+		}
+		victory_points = {
+			6463 1
+		}
+		victory_points = {
+			7648 1
+		}
+		victory_points = {
+			8137 1
+		}
+		victory_points = {
+			8540 1
+		}
+		victory_points = {
+			9909 1
+		}
+		victory_points = {
+			11214 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 5
+			11201 = {
+				naval_base = 4
+			}
+		}
 	}
 
 	provinces={
 		2593 4965 5248 6463 7648 7897 8124 8137 8540 8680 9909 10927 11170 11201 11214 17750 
 	}
-	manpower=390668
+	manpower=366050
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

@@ -7,13 +7,35 @@ state={
 		owner = KHA
 		add_core_of = KHA
 
+		victory_points = {
+			17827 5
+		}
+		victory_points = {
+			786 2
+		}
+		victory_points = {
+			17814 1
+		}
+		victory_points = {
+			17818 1
+		}
+		victory_points = {
+			17823 1
+		}
+		victory_points = {
+			17831 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
 	}
 
 	provinces={
 		786 17785 17799 17804 17814 17818 17823 17827 17831 
 	}
-	manpower=1
+	manpower=1051119
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

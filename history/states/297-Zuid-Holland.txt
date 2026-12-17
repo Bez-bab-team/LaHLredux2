@@ -4,11 +4,39 @@ state={
 	provinces={
 		428 10610 10655 
 	}
-	manpower=1
+	manpower=3866672
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=metropolis
+	resources = {
+		coal = 5
+		oil = 1
+	}
 	history={
 		owner = HOL
 		add_core_of = HOL
+		victory_points = {
+			10610 12
+		}
+		victory_points = {
+			428 3
+		}
+		victory_points = {
+			10655 3
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			arms_factory = 3
+			dockyard = 2
+			air_base = 3
+			anti_air_building = 3
+			synthetic_refinery = 1
+			fuel_silo = 2
+			10610 = {
+				naval_base = 10
+				naval_headquarters = 1
+				naval_supply_hub = 1
+			}
+		}
 	}
 }

@@ -4,13 +4,46 @@ state={
 	provinces={
 		390 4726 5239 7212 9144 9308 10821 10896 10906 10907 10935 20513 20813 21015 21580 
 	}
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = NRS
 		add_core_of = NRS
 
+		victory_points = {
+			390 2
+		}
+		victory_points = {
+			9144 2
+		}
+		victory_points = {
+			10907 2
+		}
+		victory_points = {
+			20813 2
+		}
+		victory_points = {
+			21015 2
+		}
+		victory_points = {
+			5239 1
+		}
+		victory_points = {
+			7212 1
+		}
+		victory_points = {
+			20513 1
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			air_base = 4
+			fuel_silo = 1
+		}
 	}
-	state_category=pastoral
-	manpower=1
+	state_category=rural
+	manpower=748660
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

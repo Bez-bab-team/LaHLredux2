@@ -3,17 +3,58 @@ state={
 	id=381
 	name="STATE_381"
 
+	resources = {
+		coal = 4
+	}
 	history={
 		owner = KYR
 		add_core_of = KYR
 
+		victory_points = {
+			10363 12
+		}
+		victory_points = {
+			5 2
+		}
+		victory_points = {
+			1797 2
+		}
+		victory_points = {
+			8662 2
+		}
+		victory_points = {
+			11617 2
+		}
+		victory_points = {
+			11754 2
+		}
+		victory_points = {
+			3880 2
+		}
+		victory_points = {
+			21806 2
+		}
+		victory_points = {
+			1392 1
+		}
+		victory_points = {
+			2125 1
+		}
+		victory_points = {
+			7126 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 5
+		}
 	}
 
 	provinces={
 		5 26 1392 1797 2125 2933 3621 3697 3880 4649 4824 7126 8662 8877 10363 11610 11617 11641 11664 11754 17392 21806 
 	}
-	manpower=3000869
+	manpower=3180858
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

@@ -1,0 +1,33 @@
+state = {
+	id = 1560
+	name = "STATE_1560"
+	history = {
+		owner = THA
+		add_core_of = THA
+		victory_points = {
+			2480 3
+		}
+		victory_points = {
+			9101 2
+		}
+		victory_points = {
+			14327 2
+		}
+		victory_points = {
+			14371 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 1
+			radar_station = 1
+		}
+	}
+	provinces = {
+		470 2480 5368 5957 6321 9101 14327 14371
+	}
+	manpower = 3385450
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

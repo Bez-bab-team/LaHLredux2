@@ -8,9 +8,19 @@ state={
 	history={
 		owner = IRQ
 		add_core_of = IRQ
+		victory_points = {
+			12745 5
+		}
+		victory_points = {
+			946 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
 	}	
-	manpower=1988506
+	manpower=1366244
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 	
 }

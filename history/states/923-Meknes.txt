@@ -7,12 +7,33 @@ state={
 		owner = MOR
 		add_core_of = MOR
 
+		victory_points = {
+			12694 12
+		}
+		victory_points = {
+			2336 8
+		}
+		victory_points = {
+			5838 5
+		}
+		victory_points = {
+			366 3
+		}
+		victory_points = {
+			17731 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		366 1914 2336 2729 4646 4800 5838 6440 7765 12629 12658 12694 12735 12742 17729 17731 
 	}
-	manpower=1
+	manpower=3784699
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 }

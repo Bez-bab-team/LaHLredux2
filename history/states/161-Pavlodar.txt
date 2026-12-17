@@ -3,18 +3,33 @@ state={
 	id=161
 	name="STATE_161"
 
+	resources = {
+		coal = 2
+		aluminium = 4
+		chromium = 8
+	}
 	history={
 		owner = NVS
 		add_core_of = NVS
 		add_core_of = RLF
 
+		victory_points = {
+			21817 8
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 
 	provinces={
 		228 1772 1888 3238 4636 5316 6478 10481 10569 10602 19144 19229 21382 21388 21390 21391 21817 
 	}
-	manpower=475651
+	manpower=414175
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

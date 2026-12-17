@@ -3,18 +3,40 @@ state={
 	id=313
 	name="STATE_313"
 
+	resources = {
+		steel = 5
+		coal = 1
+	}
 	history={
 		owner = SCA
 		add_core_of = SCA
 		add_core_of = SWE
 
+		victory_points = {
+			18401 2
+		}
+		victory_points = {
+			4438 1
+		}
+		victory_points = {
+			5597 1
+		}
+		victory_points = {
+			18446 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 2
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		744 4438 5597 7228 9595 10102 17308 18382 18385 18396 18401 18418 18435 18445 18446 
 	}
-	manpower=1
+	manpower=315272
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

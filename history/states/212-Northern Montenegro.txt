@@ -1,19 +1,27 @@
-state={
-	id=212
-	name="STATE_212"
-	provinces={
-		 11587 4839 11594 15117 
+state = {
+	id = 212
+	name = "STATE_212"
+	resources = {
+		coal = 1
 	}
-	buildings_max_level_factor=1.000
-    state_category=town
-	manpower=203019
-
-	history={
+	history = {
 		owner = BOS
 		add_core_of = BOS
 		add_core_of = YUG
+		victory_points = {
+			11594 1
+		}
+		victory_points = {
+			15117 1
+		}
 		buildings = {
-			infrastructure = 1
+			infrastructure = 3
 		}
 	}
+	provinces = {
+		4839 11587 11594 15117
+	}
+	manpower = 199948
+	state_category = rural
+	buildings_max_level_factor = 1.000
 }

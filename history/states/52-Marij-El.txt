@@ -3,17 +3,49 @@ state={
 	id=52
 	name="STATE_52"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = RWR
 		add_core_of = RWR
 
+		victory_points = {
+			21898 8
+		}
+		victory_points = {
+			10302 3
+		}
+		victory_points = {
+			19496 2
+		}
+		victory_points = {
+			6499 1
+		}
+		victory_points = {
+			10267 1
+		}
+		victory_points = {
+			19538 1
+		}
+		victory_points = {
+			21889 1
+		}
+		victory_points = {
+			21896 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
 	}
 
 	provinces={
 		5139 6499 10267 10302 17330 19465 19466 19496 19538 21366 21373 21394 21398 21889 21896 21898 
 	}
-	manpower=1
+	manpower=708543
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

@@ -2,13 +2,20 @@ state={
 	id=393
 	name="STATE_393"
 	provinces={
-		96 188 2793 3103 5814 6729 8700 17358 17360 17364 17366 
+		96 188 2793 3103 3386 5814 6729 8700 15981 17358 17360 17364 17366 
 	}
-	manpower=1
+	manpower=62401
 	buildings_max_level_factor=1.000
     state_category=pastoral
         history={
 		owner = MON
 		add_core_of = MON
+		victory_points = {
+			3103 2
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+		}
 	}
 }

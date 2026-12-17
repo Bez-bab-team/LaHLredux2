@@ -7,12 +7,15 @@ state={
 		owner = KRS
 		add_core_of = KRS
 
+		victory_points = {
+			2646 1
+		}
 	}
 
 	provinces={
 		648 2646 3050 3338 5630 17269 17274 17275 18041 18058 19805 20615 21055 
 	}
-	manpower=25785
+	manpower=22879
 	impassable=yes
 	buildings_max_level_factor=1.000
 	state_category=pastoral

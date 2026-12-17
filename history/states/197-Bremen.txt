@@ -1,19 +1,21 @@
-state={
-	id=197
-	name="STATE_197"
-	provinces={
-		10518 
-	}
-	buildings_max_level_factor=1.000
-    state_category=large_city
-	manpower=1988506
-	history={
+state = {
+	id = 197
+	name = "STATE_197"
+	history = {
 		owner = GER
 		add_core_of = GER
+		victory_points = {
+			10518 10
+		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 5
 			industrial_complex = 2
-			arms_factory = 3
 		}
 	}
+	provinces = {
+		10518
+	}
+	manpower = 566573
+	state_category = large_city
+	buildings_max_level_factor = 1.000
 }

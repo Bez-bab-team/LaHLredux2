@@ -2,14 +2,40 @@
 state={
 	id=906
 	name="STATE_906"
+	resources = {
+		coal = 3
+	}
 	history={
 		owner = ETH
 		add_core_of = ETH
+		victory_points = {
+			6691 8
+		}
+		victory_points = {
+			14868 5
+		}
+		victory_points = {
+			14890 5
+		}
+		victory_points = {
+			14925 5
+		}
+		victory_points = {
+			3419 3
+		}
+		victory_points = {
+			8848 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 2
+			air_base = 3
+		}
 	}
 	provinces={
 		535 3136 3419 4257 4583 4632 6691 6734 7474 8848 14860 14868 14873 14890 14904 14914 14925 14934 
 	}
-	manpower=1
+	manpower=24274682
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 }

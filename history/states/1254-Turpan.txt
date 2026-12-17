@@ -4,13 +4,26 @@ state={
 	provinces={
 		110 917 1089 2002 2250 2420 2806 3657 4675 4865 5335 5571 7157 7382 7633 7991 8023 8249 8895 9032 9762 11413 11501 11585 11619 11658 11659 11763 
 	}
-	manpower=1
+	manpower=1113034
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
+	resources = {
+		coal = 3
+		oil = 3
+	}
 		history={
 		owner = XIJ
 		add_core_of = XIJ
 		victory_points = {
+			11585 8
+		}
+		victory_points = {
 			110 5
 		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
+}
 }

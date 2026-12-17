@@ -1,14 +1,23 @@
 state={
 	id=843
 	name="STATE_843"
+	resources = {
+		oil = 5
+	}
 	history={
 		owner = CHD
 		add_core_of = CHD
+		victory_points = {
+			833 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 	provinces={
 		  2102 1650 2666 833 14715 14738 
 	}
-	manpower=1
+	manpower=463481
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

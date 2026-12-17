@@ -4,14 +4,29 @@ state={
 	provinces={
 		11562 11569 
 	}
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	manpower=1988506
+	manpower=688888
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
+	resources = {
+		steel = 3
+	}
 	history={
 		owner = FRA
 		add_core_of = FRA
+		victory_points = {
+			11569 3
+		}
+		victory_points = {
+			11562 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			air_base = 1
+			11562 = {
+				naval_base = 4
+			}
+		}
 	}
 }

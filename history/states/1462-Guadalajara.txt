@@ -1,0 +1,26 @@
+state = {
+	id = 1462
+	name = "STATE_1462"
+	resources = {
+		coal = 2
+	}
+	history = {
+		owner = SPA
+		add_core_of = SPA
+		victory_points = {
+			4028 3
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			radar_station = 1
+			commercial_nuclear_reactor = 1
+		}
+	}
+	provinces = {
+		4028 11819 15431 16326 16467 16910 17181
+	}
+	manpower = 192297
+	state_category = town
+	buildings_max_level_factor = 1.000
+}

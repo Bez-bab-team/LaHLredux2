@@ -4,13 +4,23 @@ state={
 	provinces={
 		1975 6364 8131 11403 15070 15072 15073 15074 15075 15076 15079 15083 
 	}
-	manpower=70925 #+50k people since transfer to Japan
+	manpower=17023 #+50k people since transfer to Japan
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=small_island
 	history={
 		owner = JAP
 		add_core_of = JAP
 		add_core_of = SAH
+		victory_points = {
+			15079 1
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			15083 = {
+				naval_base = 1
+			}
+		}
 	}	
 }

@@ -3,17 +3,65 @@ state={
 	id=91
 	name="STATE_91"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = UST
 		add_core_of = UST
 
+		victory_points = {
+			20648 8
+		}
+		victory_points = {
+			20776 5
+		}
+		victory_points = {
+			20830 3
+		}
+		victory_points = {
+			9046 2
+		}
+		victory_points = {
+			17945 2
+		}
+		victory_points = {
+			17977 2
+		}
+		victory_points = {
+			20569 2
+		}
+		victory_points = {
+			10644 1
+		}
+		victory_points = {
+			17905 1
+		}
+		victory_points = {
+			17922 1
+		}
+		victory_points = {
+			17925 1
+		}
+		victory_points = {
+			17949 1
+		}
+		victory_points = {
+			17974 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 7
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		9046 10644 17905 17908 17913 17922 17925 17938 17945 17949 17950 17962 17966 17974 17977 18007 18070 18075 20457 20468 20569 20648 20776 20830 
 	}
-	manpower=1384565
+	manpower=1402586
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

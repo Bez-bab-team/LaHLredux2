@@ -7,12 +7,15 @@ state={
 		owner = NVS
 		add_core_of = NVS
 
+		victory_points = {
+			3108 1
+		}
 	}
 
 	provinces={
 		1115 3108 17920 21073 
 	}
-	manpower=17264
+	manpower=28729
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

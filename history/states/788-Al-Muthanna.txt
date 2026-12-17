@@ -8,8 +8,14 @@ state={
 	history={
 		owner = IRQ
 		add_core_of = IRQ
+		victory_points = {
+			13083 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}	
-	manpower=1988506
+	manpower=5182
 	buildings_max_level_factor=1.000
     state_category=pastoral
 	

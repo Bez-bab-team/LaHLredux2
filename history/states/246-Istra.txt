@@ -1,14 +1,36 @@
-state={
-	id=246
-	name="STATE_246"
-	provinces={
-		11335 11372 
+state = {
+	id = 246
+	name = "STATE_246"
+	resources = {
+		coal = 1
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+	history = {
 		owner = CRO
 		add_core_of = CRO
+		victory_points = {
+			11335 3
+		}
+		victory_points = {
+			11372 2
+		}
+		buildings = {
+			infrastructure = 4
+			arms_factory = 1
+			dockyard = 1
+			air_base = 3
+			radar_station = 1
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			11335 = {
+				naval_base = 7
+			}
+		}
 	}
+	provinces = {
+		11335 11372
+	}
+	manpower = 402281
+	state_category = large_town
+	buildings_max_level_factor = 1.000
 }

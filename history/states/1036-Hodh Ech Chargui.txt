@@ -4,11 +4,23 @@ state={
 	history={
 		owner = MAU
 		add_core_of = MAU
+		victory_points = {
+			1283 2
+		}
+		victory_points = {
+			3071 2
+		}
+		victory_points = {
+			14385 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 	provinces={
-		14 364 1283 1388 2271 2842 3071 3431 4297 4556 5412 14295 14385 
+		14 364 1283 1388 2271 2842 3071 3431 4297 4556 5412 14295 14385 17061 
 	}
-	manpower=184459
+	manpower=640093
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

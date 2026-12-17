@@ -5,12 +5,29 @@ state={
 		owner = LIB
 		add_core_of = LIB
 
+		victory_points = {
+			6311 15
+		}
+		victory_points = {
+			9832 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 3
+			6311 = {
+				naval_base = 3
+			}
+			9832 = {
+				naval_base = 2
+			}
+		}
 	}
 	provinces={
 		6311 9832 
 	}
-	manpower=2519600
+	manpower=2397328
 	buildings_max_level_factor=1
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0
 }

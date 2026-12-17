@@ -3,19 +3,37 @@ state={
 	id=424
 	name="STATE_424"
 
+	resources = {
+		steel = 6
+		coal = 1
+	}
 	history={
 		owner = GUD
 		add_core_of = GUD
+
+		victory_points = {
+			3135 15
+		}
+		victory_points = {
+			8188 12
+		}
 		victory_points = {
 			1113 5
 		}
-
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 3
+			anti_air_building = 1
+			energy_infrastructure = 1
+		}
 	}
 
 	provinces={
 		1113 1939 3135 3410 4836 5323 6361 6600 7093 7208 8188 9790 13564 13576 13787 13810 
 	}
-	manpower=1
+	manpower=7154682
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
 }

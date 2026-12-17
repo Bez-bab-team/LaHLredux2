@@ -4,11 +4,35 @@ state={
 	history={
 		owner = PER
 		add_core_of = PER
+		victory_points = {
+			3140 8
+		}
+		victory_points = {
+			1796 3
+		}
+		victory_points = {
+			3777 3
+		}
+		victory_points = {
+			9441 3
+		}
+		victory_points = {
+			12699 2
+		}
+		victory_points = {
+			12726 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+			radar_station = 1
+		}
 	}
 	provinces={
 		1796 2965 3140 3777 9441 9624 12699 12726 
 	}
-	manpower=1
+	manpower=1905710
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 }

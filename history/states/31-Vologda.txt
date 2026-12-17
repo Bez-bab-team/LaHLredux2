@@ -7,13 +7,34 @@ state={
 		owner = FRS
 		add_core_of = FRS
 
+		victory_points = {
+			6119 8
+		}
+		victory_points = {
+			19880 2
+		}
+		victory_points = {
+			19772 1
+		}
+		victory_points = {
+			19804 1
+		}
+		victory_points = {
+			19875 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 4
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		6119 17316 17320 19772 19804 19817 19851 19852 19861 19875 19880 19918 19924 19978 20071 20594 20599 20625 20723 20731 20805 20868 21784 
 	}
-	manpower=1604563
+	manpower=470278
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

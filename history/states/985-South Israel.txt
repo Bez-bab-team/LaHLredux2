@@ -1,16 +1,37 @@
-
-state={
-	id=985
-	name="STATE_985"
-	provinces={
-		1196 2326 3160 4154 4364 5554 5650 6880 12992 13047 17458 
+state = {
+	id = 985
+	name = "STATE_985"
+	resources = {
+		coal = 2
+		oil = 1
 	}
-	history={
+	history = {
 		owner = PAL
 		add_core_of = PAL
-	}	
-	manpower=1988506
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	
+		victory_points = {
+			1196 5
+		}
+		victory_points = {
+			12992 2
+		}
+		victory_points = {
+			13047 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 8
+			anti_air_building = 1
+			13047 = {
+				naval_base = 2
+			}
+		}
+	}
+	provinces = {
+		1196 2326 3160 4154 5650 12992 13047 17458
+	}
+	manpower = 756208
+	state_category = large_town
+	buildings_max_level_factor = 1.000
 }

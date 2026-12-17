@@ -1,14 +1,24 @@
-state={
-	id=609
-	name="STATE_609"
-	provinces={
-		8247 11262 
+state = {
+	id = 609
+	name = "STATE_609"
+	resources = {
+		steel = 1
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+	history = {
 		owner = PAD
 		add_core_of = PAD
+		victory_points = {
+			8247 3
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
 	}
+	provinces = {
+		8247 11262
+	}
+	manpower = 574666
+	state_category = large_town
+	buildings_max_level_factor = 1.000
 }

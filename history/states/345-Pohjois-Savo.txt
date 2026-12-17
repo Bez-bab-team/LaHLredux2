@@ -7,13 +7,28 @@ state={
 		owner = FIN
 		add_core_of = FIN
 
+		victory_points = {
+			18528 3
+		}
+		victory_points = {
+			18554 2
+		}
+		victory_points = {
+			18582 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 2
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		1114 6248 6536 17291 17293 17295 17296 17298 18518 18528 18547 18552 18554 18555 18570 18571 18582 18591 
 	}
-	manpower=1
+	manpower=228544
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

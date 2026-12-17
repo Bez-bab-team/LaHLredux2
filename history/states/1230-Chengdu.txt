@@ -3,20 +3,46 @@ state={
 	id=1230
 	name="STATE_1230"
 
+	resources = {
+		steel = 4
+		coal = 5
+	}
 	history={
 		owner = BAS
 		add_core_of = BAS
-		victory_points = {
-			1406 5 
-		}
 
+		victory_points = {
+			13054 30
+		}
+		victory_points = {
+			6209 12
+		}
+		victory_points = {
+			4527 10
+		}
+		victory_points = {
+			8497 10
+		}
+		victory_points = {
+			1406 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 6
+			arms_factory = 3
+			air_base = 7
+			radar_station = 2
+			anti_air_building = 3
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 
 	provinces={
-		516 1348 1406 1508 1644 2964 3373 4465 4527 5587 5880 6209 6298 6721 7955 8112 8116 8285 8497 9602 9949 13017 13022 13054 13067 13091 13131 13197 13245 
+		516 1348 1406 1508 1644 2964 3373 4465 4527 5587 5880 6209 6298 6721 7783 7955 8112 8116 8285 8497 9602 9949 13017 13022 13054 13067 13091 13131 13197 13245 
 	}
-	manpower=1
+	manpower=22052491
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=megalopolis
 	local_supplies=0.000
 }

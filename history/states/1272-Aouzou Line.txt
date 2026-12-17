@@ -2,9 +2,9 @@ state={
 	id=1272
 	name="STATE_1272"
 	provinces={
-		4934 5162 5483 14021 14104 14181 
+		4934 5162 5483 14021 14104 14181 16571 
 	}
-	manpower=1
+	manpower=16342
 	buildings_max_level_factor=1.000
     state_category=pastoral
 	history={
@@ -12,7 +12,10 @@ state={
 		add_core_of = UAS
 		add_core_of = CHD
 		victory_points = {
-			4934 5
-        }
+			14021 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
     }
 }

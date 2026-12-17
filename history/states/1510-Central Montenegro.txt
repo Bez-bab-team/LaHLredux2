@@ -1,0 +1,31 @@
+state = {
+	id = 1510
+	name = "STATE_1510"
+	resources = {
+		aluminium = 8
+	}
+	history = {
+		owner = ALB
+		add_core_of = ALB
+		add_core_of = YUG
+		victory_points = {
+			11634 5
+		}
+		victory_points = {
+			6792 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			6792 = {
+				naval_base = 2
+			}
+		}
+	}
+	provinces = {
+		6792 8800 11634
+	}
+	manpower = 264584
+	state_category = town
+	buildings_max_level_factor = 1.000
+}

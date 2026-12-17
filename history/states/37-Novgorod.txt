@@ -7,13 +7,37 @@ state={
 		owner = UFC
 		add_core_of = UFC
 
+		victory_points = {
+			1322 2
+		}
+		victory_points = {
+			3643 2
+		}
+		victory_points = {
+			6088 2
+		}
+		victory_points = {
+			20827 1
+		}
+		victory_points = {
+			20904 1
+		}
+		victory_points = {
+			21146 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 5
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		990 1076 1322 1646 3643 4196 6088 6558 9999 10191 10218 17241 17248 20827 20904 20944 20956 20971 21066 21067 21146 
 	}
-	manpower=596453
+	manpower=369749
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

@@ -3,17 +3,67 @@ state={
 	id=56
 	name="STATE_56"
 
+	resources = {
+		coal = 1
+		oil = 6
+	}
 	history={
 		owner = RWR
 		add_core_of = RWR
 
+		victory_points = {
+			21836 10
+		}
+		victory_points = {
+			6919 3
+		}
+		victory_points = {
+			19660 3
+		}
+		victory_points = {
+			21834 3
+		}
+		victory_points = {
+			19635 2
+		}
+		victory_points = {
+			21706 2
+		}
+		victory_points = {
+			21707 2
+		}
+		victory_points = {
+			10273 1
+		}
+		victory_points = {
+			19556 1
+		}
+		victory_points = {
+			19653 1
+		}
+		victory_points = {
+			19703 1
+		}
+		victory_points = {
+			21709 1
+		}
+		victory_points = {
+			21713 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		1244 2900 3750 4842 6919 7400 10273 19556 19560 19561 19635 19653 19660 19703 20247 21706 21707 21709 21711 21713 21834 21836 
 	}
-	manpower=1
+	manpower=1581824
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

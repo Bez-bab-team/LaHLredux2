@@ -3,17 +3,102 @@ state={
 	id=58
 	name="STATE_58"
 
+	resources = {
+		steel = 11
+		coal = 3
+	}
 	history={
 		owner = RNG
 		add_core_of = RNG
 
+		victory_points = {
+			21780 12
+		}
+		victory_points = {
+			7575 5
+		}
+		victory_points = {
+			7771 3
+		}
+		victory_points = {
+			21770 3
+		}
+		victory_points = {
+			4243 2
+		}
+		victory_points = {
+			9467 2
+		}
+		victory_points = {
+			10188 2
+		}
+		victory_points = {
+			10374 2
+		}
+		victory_points = {
+			21080 2
+		}
+		victory_points = {
+			21778 2
+		}
+		victory_points = {
+			21781 2
+		}
+		victory_points = {
+			84 1
+		}
+		victory_points = {
+			1439 1
+		}
+		victory_points = {
+			2128 1
+		}
+		victory_points = {
+			3092 1
+		}
+		victory_points = {
+			4106 1
+		}
+		victory_points = {
+			7856 1
+		}
+		victory_points = {
+			7918 1
+		}
+		victory_points = {
+			10073 1
+		}
+		victory_points = {
+			10340 1
+		}
+		victory_points = {
+			10389 1
+		}
+		victory_points = {
+			10404 1
+		}
+		victory_points = {
+			10606 1
+		}
+		victory_points = {
+			21775 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 5
+			radar_station = 1
+			anti_air_building = 1
+			industrial_infrastructure = 1
+		}
 	}
 
 	provinces={
 		84 219 554 1439 2128 2702 2880 3086 3092 3155 4106 4243 5092 6065 7416 7575 7771 7856 7918 8511 9146 9467 9817 10021 10073 10094 10188 10327 10340 10374 10389 10404 10474 10514 10606 19759 19821 19889 19956 19985 19996 20386 20400 21080 21770 21774 21775 21778 21779 21780 21781 
 	}
-	manpower=2993805	
+	manpower=2655564	
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

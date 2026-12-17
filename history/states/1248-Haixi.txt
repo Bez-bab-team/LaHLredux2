@@ -3,20 +3,34 @@ state={
 	id=1248
 	name="STATE_1248"
 
+	resources = {
+		steel = 1
+		coal = 1
+		oil = 2
+		aluminium = 4
+	}
 	history={
 		owner = IDX
 		add_core_of = IDX
-		victory_points = {
-			123 5 
-		}
 
+		victory_points = {
+			123 5
+		}
+		victory_points = {
+			5067 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
 	}
 
 	provinces={
 		123 320 1118 1289 1396 1936 1988 2279 2511 2684 2813 2830 2906 3559 3926 4195 4898 5016 5067 5152 6877 7444 8141 8350 8536 9293 12124 12212 12263 12352 17405 17411 17414 17422 17423 
 	}
-	manpower=1
+	manpower=717444
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

@@ -4,11 +4,18 @@ state={
 	history={
 		owner = MAL
 		add_core_of = MAL
+		victory_points = {
+			8811 2
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 1
+		}
 	}
 	provinces={
 		323 529 706 1155 2068 2119 2898 4259 5942 7201 8811 
 	}
-	manpower=67638
+	manpower=118781
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

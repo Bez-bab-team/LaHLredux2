@@ -7,13 +7,52 @@ state={
 		owner = MSC
 		add_core_of = MSC
 
+		victory_points = {
+			4869 10
+		}
+		victory_points = {
+			10536 3
+		}
+		victory_points = {
+			2537 2
+		}
+		victory_points = {
+			4670 2
+		}
+		victory_points = {
+			8060 2
+		}
+		victory_points = {
+			19856 2
+		}
+		victory_points = {
+			21876 2
+		}
+		victory_points = {
+			453 1
+		}
+		victory_points = {
+			2313 1
+		}
+		victory_points = {
+			10490 1
+		}
+		victory_points = {
+			20224 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		44 453 1435 2313 2537 3429 4670 4869 5153 5376 8060 10468 10490 10536 10541 10571 19391 19856 19872 19955 20224 21876 
 	}
-	manpower=1
+	manpower=1281514
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

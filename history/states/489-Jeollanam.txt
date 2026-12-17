@@ -3,20 +3,52 @@ state={
 	id=489
 	name="STATE_489"
 
+	resources = {
+		steel = 25
+		coal = 4
+	}
 	history={
 		owner = KOR
 		add_core_of = KOR
-		victory_points = {
-			4391 15 
-		}
 
+		victory_points = {
+			4391 15
+		}
+		victory_points = {
+			12597 8
+		}
+		victory_points = {
+			18923 8
+		}
+		victory_points = {
+			18924 8
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 3
+			air_base = 4
+			radar_station = 2
+			anti_air_building = 3
+			synthetic_refinery = 1
+			fuel_silo = 2
+			rocket_site = 1
+			18923 = {
+				naval_base = 8
+				naval_supply_hub = 1
+			}
+			18924 = {
+				naval_base = 6
+			}
+		}
 	}
 
 	provinces={
 		4391 12593 12597 12652 18922 18923 18924 
 	}
-	manpower=1988506
+	manpower=3122170
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=metropolis
 	local_supplies=0.000
 }

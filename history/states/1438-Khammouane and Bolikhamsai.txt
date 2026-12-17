@@ -1,0 +1,27 @@
+state = {
+	id = 1438
+	name = "STATE_1438"
+	resources = {
+		coal = 2
+	}
+	history = {
+		owner = LAO
+		add_core_of = LAO
+		victory_points = {
+			14296 3
+		}
+		victory_points = {
+			4979 2
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = {
+		4979 6056 7425 14296
+	}
+	manpower = 849477
+	state_category = rural
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

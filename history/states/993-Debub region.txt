@@ -4,11 +4,17 @@ state={
 	history={
 		owner = ETH
 		add_core_of = ETH
+		victory_points = {
+			520 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 	provinces={
 		520 6731 
 	}
-	manpower=1
+	manpower=790220
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

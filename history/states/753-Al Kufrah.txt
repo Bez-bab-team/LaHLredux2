@@ -5,11 +5,18 @@ state={
 	history={
 		owner = UAS
 		add_core_of = UAS
+		victory_points = {
+			6967 2
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 5
+		}
 	}
 	provinces={
-		160 312 502 803 915 1039 1210 1414 1538 1572 2508 2891 3682 3785 4070 5501 6487 6534 6967 7857 8717 13972 13993 14073 14158 
+		160 312 502 803 915 1039 1210 1414 1538 1572 2508 2891 3682 3785 4070 5501 6487 6534 6967 7857 8717 13972 13993 14073 14158 15306 
 	}
-	manpower=1
+	manpower=58464
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

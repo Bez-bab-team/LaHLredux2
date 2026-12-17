@@ -7,14 +7,17 @@ state={
 		owner = GUL
 		add_core_of = GUL
 
+		victory_points = {
+			8209 1
+		}
 	}
 
 	provinces={
 		8209 
 	}
-	manpower=2286
+	manpower=2112
 	impassable = yes
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=wasteland
 	local_supplies=0.000
 }

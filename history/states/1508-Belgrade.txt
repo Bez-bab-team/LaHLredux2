@@ -1,0 +1,24 @@
+state = {
+	id = 1508
+	name = "STATE_1508"
+	history = {
+		owner = YUG
+		add_core_of = YUG
+		victory_points = {
+			11405 12
+		}
+		buildings = {
+			infrastructure = 4
+			arms_factory = 1
+			air_base = 4
+			radar_station = 2
+		}
+	}
+	provinces = {
+		11405
+	}
+	manpower = 920431
+	state_category = large_city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

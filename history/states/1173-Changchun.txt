@@ -4,14 +4,39 @@ state={
 	provinces={
 		737 767 1535 1831 2421 3393 3937 4029 4983 5168 5888 6377 6960 7088 8348 8668 8899 9113 9260 9597 9664 11263 11297 11320 11338 11387 11421 11478 11491 11494 11502 11515 11526 11548 11566 
 	}
-	manpower=1
+	manpower=16386680
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=metropolis
+	resources = {
+		steel = 2
+		coal = 4
+	}
 		history={
 		owner = MAN
 		add_core_of = MAN
 		victory_points = {
+			11566 10
+		}
+		victory_points = {
+			11297 8
+		}
+		victory_points = {
+			737 5
+		}
+		victory_points = {
+			11478 5
+		}
+		victory_points = {
 			11502 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 5
+			arms_factory = 2
+			air_base = 5
+			radar_station = 2
+			anti_air_building = 2
+			energy_infrastructure = 1
 		}
 	}
 }

@@ -1,17 +1,37 @@
-state={
-	id=671
-	name="STATE_671"
-	provinces={
-		3436 7402 8153 11557 
+state = {
+	id = 671
+	name = "STATE_671"
+	resources = {
+		steel = 8
+		coal = 2
 	}
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	manpower=1988506
-	
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+	history = {
 		owner = SPA
 		add_core_of = SPA
+		victory_points = {
+			8153 5
+		}
+		victory_points = {
+			7402 3
+		}
+		victory_points = {
+			15601 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 2
+			radar_station = 1
+			8153 = {
+				naval_base = 4
+			}
+		}
 	}
+	provinces = {
+		3436 7402 8153 11557 15601
+	}
+	manpower = 1005147
+	state_category = city
+	buildings_max_level_factor = 1.000
 }

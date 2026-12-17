@@ -19,18 +19,19 @@ state={
 			10763 2
 		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 2
-			arms_factory = 3
-			industrial_infrastructure = 1
-			air_base = 2
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			dockyard = 1
+			air_base = 1
+			anti_air_building = 1
+			energy_infrastructure = 1
 			10732 = {
-				naval_base = 1
+				naval_base = 5
 			}
 			17508 = {
-				naval_base = 1
+				naval_base = 2
 			}
-
 		}
 
 	}

@@ -1,0 +1,25 @@
+state = {
+	id = 1515
+	name = "STATE_1515"
+	history = {
+		owner = EMI
+		add_core_of = EMI
+		victory_points = {
+			13756 8
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			air_base = 3
+			13756 = {
+				naval_base = 5
+			}
+		}
+	}
+	provinces = {
+		13756
+	}
+	manpower = 483483
+	state_category = large_city
+	buildings_max_level_factor = 1.000
+}

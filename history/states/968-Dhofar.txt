@@ -4,12 +4,28 @@ state={
 	provinces={
 		221 748 889 1242 1469 2235 2553 2641 4628 14174 14270 14336 
 	}
+	resources = {
+		coal = 1
+		oil = 11
+	}
 	history={
 		owner = OMA
 		add_core_of = OMA
+		victory_points = {
+			1242 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 5
+			radar_station = 1
+			1242 = {
+				naval_base = 5
+			}
+		}
 	}	
-	manpower=1988506
+	manpower=504405
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 	
 }

@@ -3,17 +3,41 @@ state={
 	id=491
 	name="STATE_491"
 
+	resources = {
+		coal = 6
+	}
 	history={
 		owner = KOR
 		add_core_of = KOR
 
+		victory_points = {
+			4471 12
+		}
+		victory_points = {
+			18925 3
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 3
+			air_base = 1
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 2
+			commercial_nuclear_reactor = 1
+			4471 = {
+				naval_base = 8
+				naval_supply_hub = 1
+			}
+		}
 	}
 
 	provinces={
 		4471 18925 
 	}
-	manpower=1988506
+	manpower=1205650
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=metropolis
 	local_supplies=0.000
 }

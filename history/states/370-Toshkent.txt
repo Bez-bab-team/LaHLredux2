@@ -3,17 +3,71 @@ state={
 	id=370
 	name="STATE_370"
 
+	resources = {
+		coal = 3
+	}
 	history={
 		owner = EKB
 		add_core_of = EKB
 
+		victory_points = {
+			20374 5
+		}
+		victory_points = {
+			2008 2
+		}
+		victory_points = {
+			6118 2
+		}
+		victory_points = {
+			7470 2
+		}
+		victory_points = {
+			10220 2
+		}
+		victory_points = {
+			10242 2
+		}
+		victory_points = {
+			10270 2
+		}
+		victory_points = {
+			18097 2
+		}
+		victory_points = {
+			20394 2
+		}
+		victory_points = {
+			21792 2
+		}
+		victory_points = {
+			3422 1
+		}
+		victory_points = {
+			10221 1
+		}
+		victory_points = {
+			21795 1
+		}
+		victory_points = {
+			21796 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			anti_air_building = 1
+			commercial_nuclear_reactor = 1
+			industrial_infrastructure = 1
+		}
 	}
 
 	provinces={
 		2008 2460 3422 6118 7183 7470 7592 9417 10201 10220 10221 10242 10248 10270 18087 18092 18097 18100 19625 19650 19687 19723 19749 19764 19765 19790 19797 19858 19863 19877 20306 20374 20378 20394 20418 21792 21795 21796 21797 
 	}
-	manpower=1036060
+	manpower=1156180
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

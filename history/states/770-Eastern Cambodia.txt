@@ -1,19 +1,25 @@
-
-state={
-	id=770
-	name="STATE_770"
-
-	history={
+state = {
+	id = 770
+	name = "STATE_770"
+	history = {
 		owner = KHM
 		add_core_of = KHM
-
+		victory_points = {
+			5557 2
+		}
+		victory_points = {
+			9632 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
 	}
-
-	provinces={
-		95 928 1821 1990 2394 2416 2620 4097 5076 5557 5962 7418 9632 9835 14533 14559 14582 14613 18933 
+	provinces = {
+		5557 9632 14613
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 2092196
+	state_category = town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

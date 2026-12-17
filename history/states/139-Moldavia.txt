@@ -3,17 +3,71 @@ state={
 	id=139
 	name="STATE_139"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = ANR
 		add_core_of = ANR
 
+		victory_points = {
+			2222 10
+		}
+		victory_points = {
+			5066 3
+		}
+		victory_points = {
+			9327 3
+		}
+		victory_points = {
+			2019 2
+		}
+		victory_points = {
+			5776 2
+		}
+		victory_points = {
+			6179 2
+		}
+		victory_points = {
+			8081 2
+		}
+		victory_points = {
+			11120 2
+		}
+		victory_points = {
+			3581 1
+		}
+		victory_points = {
+			5416 1
+		}
+		victory_points = {
+			6152 1
+		}
+		victory_points = {
+			8278 1
+		}
+		victory_points = {
+			11134 1
+		}
+		victory_points = {
+			11150 1
+		}
+		victory_points = {
+			11171 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 5
+			radar_station = 3
+		}
 	}
 
 	provinces={
 		2019 2222 3581 5066 5416 5776 6152 6179 8081 8278 9327 11109 11120 11134 11150 11171 18105 
 	}
-	manpower=1
+	manpower=2426511
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

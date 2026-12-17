@@ -3,20 +3,38 @@ state={
 	id=1288
 	name="STATE_1288"
 
+	resources = {
+		steel = 5
+	}
 	history={
 		owner = CHQ
 		add_core_of = CHQ
-		victory_points = {
-			2320 5 
-		}
 
+		victory_points = {
+			9203 8
+		}
+		victory_points = {
+			2320 5
+		}
+		victory_points = {
+			4853 5
+		}
+		victory_points = {
+			7957 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		852 2320 4853 7661 7957 9203 9872 13151 
 	}
-	manpower=1
+	manpower=4535421
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

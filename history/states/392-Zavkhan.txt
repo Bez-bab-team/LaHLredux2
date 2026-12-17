@@ -7,12 +7,18 @@ state={
 		owner = MON
 		add_core_of = MON
 
+		victory_points = {
+			7619 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 
 	provinces={
-		51 916 1212 2184 4347 5332 7619 10983 17369 17376 
+		51 916 1212 2184 4347 5332 7619 10983 15224 17369 17376 
 	}
-	manpower=1
+	manpower=45747
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

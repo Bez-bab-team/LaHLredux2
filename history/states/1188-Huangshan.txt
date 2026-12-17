@@ -10,13 +10,18 @@ state={
 			13124 5 
 		}
 
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 3
+		}
 	}
 
 	provinces={
 		7796 8105 9993 13093 13124 13165 
 	}
-	manpower=1
+	manpower=1736315
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

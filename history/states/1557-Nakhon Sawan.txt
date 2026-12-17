@@ -1,0 +1,44 @@
+state = {
+	id = 1557
+	name = "STATE_1557"
+	resources = {
+		coal = 1
+		oil = 2
+	}
+	history = {
+		owner = THA
+		add_core_of = THA
+		victory_points = {
+			14419 3
+		}
+		victory_points = {
+			4093 2
+		}
+		victory_points = {
+			5589 2
+		}
+		victory_points = {
+			5611 2
+		}
+		victory_points = {
+			14348 2
+		}
+		victory_points = {
+			14379 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 3
+			radar_station = 1
+		}
+	}
+	provinces = {
+		297 1050 1838 2087 2139 4093 5589 5611 7276 8301 8424 10015 14348 14379 14386 14399 14401 14419
+	}
+	manpower = 4241946
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

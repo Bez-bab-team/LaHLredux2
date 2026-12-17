@@ -1,0 +1,38 @@
+state = {
+	id = 1546
+	name = "STATE_1546"
+	history = {
+		owner = SIN
+		add_core_of = SIN
+		victory_points = {
+			1737 8
+		}
+		victory_points = {
+			13561 8
+		}
+		victory_points = {
+			13470 5
+		}
+		victory_points = {
+			7885 3
+		}
+		victory_points = {
+			9315 3
+		}
+		victory_points = {
+			13612 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+	provinces = {
+		1737 1771 7885 9315 9576 13465 13470 13524 13561 13612
+	}
+	manpower = 6654483
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

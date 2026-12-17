@@ -7,13 +7,36 @@ state={
 		owner = TMS
 		add_core_of = TMS
 
+		victory_points = {
+			562 5
+		}
+		victory_points = {
+			4910 2
+		}
+		victory_points = {
+			8035 2
+		}
+		victory_points = {
+			11993 2
+		}
+		victory_points = {
+			5408 1
+		}
+		victory_points = {
+			12101 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 4
+		}
 	}
 
 	provinces={
 		562 923 1417 1827 3009 3083 3769 4910 5083 5086 5328 5408 6395 6489 7739 8035 8545 8767 9148 9161 11993 12083 12101 12123 12132 12244 18803 
 	}
-	manpower=1334500
+	manpower=1360985
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

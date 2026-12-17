@@ -7,14 +7,17 @@ state={
 		owner = NOD
 		add_core_of = NOD
 
+		victory_points = {
+			10208 1
+		}
 	}
 
 	provinces={
 		7306 10156 10208 20118 21105 
 	}
-	manpower=6055
+	manpower=8011
 	impassable=yes
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=wasteland
 	local_supplies=0.000
 }

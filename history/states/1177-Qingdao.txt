@@ -3,20 +3,44 @@ state={
 	id=1177
 	name="STATE_1177"
 
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = WRC
 		add_core_of = WRC
-		victory_points = {
-			8428 5 
-		}
 
+		victory_points = {
+			12463 8
+		}
+		victory_points = {
+			8428 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			dockyard = 3
+			air_base = 6
+			radar_station = 2
+			anti_air_building = 3
+			synthetic_refinery = 1
+			fuel_silo = 2
+			6540 = {
+				naval_base = 8
+				naval_supply_hub = 1
+			}
+			8428 = {
+				naval_base = 6
+			}
+		}
 	}
 
 	provinces={
 		6170 6540 8428 12398 12463 
 	}
-	manpower=1
+	manpower=8149581
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=megalopolis
 	local_supplies=0.000
 }

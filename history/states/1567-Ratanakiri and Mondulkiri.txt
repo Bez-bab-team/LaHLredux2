@@ -1,0 +1,21 @@
+state = {
+	id = 1567
+	name = "STATE_1567"
+	history = {
+		owner = KHM
+		add_core_of = KHM
+		victory_points = {
+			14533 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = {
+		2416 7418 14533
+	}
+	manpower = 253613
+	state_category = pastoral
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

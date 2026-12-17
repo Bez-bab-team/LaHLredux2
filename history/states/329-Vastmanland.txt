@@ -8,13 +8,28 @@ state={
 		add_core_of = SCA
 		add_core_of = SWE
 
+		victory_points = {
+			4301 3
+		}
+		victory_points = {
+			9679 1
+		}
+		victory_points = {
+			18343 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 2
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		4301 9679 18343 
 	}
-	manpower=1
+	manpower=328798
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

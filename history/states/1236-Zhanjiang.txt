@@ -4,9 +4,12 @@ state={
 	provinces={
 		74 6730 14117 
 	}
-	manpower=1
+	manpower=2994753
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
+	resources = {
+		oil = 1
+	}
 		history={
 		owner = GUD
 		add_core_of = GUD
@@ -14,5 +17,9 @@ state={
 			74 5
 		}
 
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
 	}
 }

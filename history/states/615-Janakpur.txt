@@ -8,9 +8,19 @@ state={
 	history={
 		owner = OMA
 		add_core_of = OMA
+		victory_points = {
+			8113 1
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			8113 = {
+				naval_base = 2
+			}
+		}
 	}	
-	manpower=1988506
+	manpower=35175
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=rural
 	
 }

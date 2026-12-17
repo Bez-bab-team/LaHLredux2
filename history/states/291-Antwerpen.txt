@@ -4,11 +4,31 @@ state={
 	provinces={
 		10726 
 	}
-	manpower=1
+	manpower=1599282
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=metropolis
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = BEL
 		add_core_of = BEL
+		victory_points = {
+			10726 10
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 2
+			dockyard = 1
+			air_base = 4
+			anti_air_building = 3
+			synthetic_refinery = 1
+			fuel_silo = 2
+			10726 = {
+				naval_base = 10
+				naval_supply_hub = 1
+			}
+		}
 	}
 }

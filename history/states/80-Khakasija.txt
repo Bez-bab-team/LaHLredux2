@@ -3,17 +3,53 @@ state={
 	id=80
 	name="STATE_80"
 
+	resources = {
+		coal = 1
+		aluminium = 9
+	}
 	history={
 		owner = KRS
 		add_core_of = KRS
 
+		victory_points = {
+			21737 5
+		}
+		victory_points = {
+			19168 2
+		}
+		victory_points = {
+			19246 2
+		}
+		victory_points = {
+			6353 1
+		}
+		victory_points = {
+			8634 1
+		}
+		victory_points = {
+			19176 1
+		}
+		victory_points = {
+			19252 1
+		}
+		victory_points = {
+			19258 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			5327 = {
+				dam_mountain = 1
+			}
+		}
 	}
 
 	provinces={
 		1657 4346 4880 5182 5327 6353 6633 7352 8634 19058 19077 19080 19109 19115 19155 19168 19176 19187 19196 19246 19252 19258 19298 19299 19308 21737 
 	}
-	manpower=525557
+	manpower=592848
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

@@ -6,17 +6,28 @@ state={
 	history={
 		owner = TIB
 		add_core_of = TIB
-		victory_points = {
-			479 5 
-		}
 
+		victory_points = {
+			479 5
+		}
+		victory_points = {
+			3104 3
+		}
+		victory_points = {
+			13127 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 2
+		}
 	}
 
 	provinces={
 		479 480 626 685 874 1268 1408 1622 1652 1682 1760 1948 2274 2398 2415 2642 3104 3474 3530 4684 4788 6336 6592 7412 7698 8057 8143 8256 8942 9503 9915 9976 9984 12907 12948 13095 13127 13140 
 	}
-	manpower=1
+	manpower=1143607
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

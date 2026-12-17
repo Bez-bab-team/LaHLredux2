@@ -3,17 +3,48 @@ state={
 	id=44
 	name="STATE_44"
 
+	resources = {
+		coal = 3
+	}
 	history={
 		owner = MSC
 		add_core_of = MSC
 
+		victory_points = {
+			20548 8
+		}
+		victory_points = {
+			1654 2
+		}
+		victory_points = {
+			4945 2
+		}
+		victory_points = {
+			10700 2
+		}
+		victory_points = {
+			5177 1
+		}
+		victory_points = {
+			10704 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			radar_station = 1
+			anti_air_building = 1
+			commercial_nuclear_reactor = 1
+			industrial_infrastructure = 1
+		}
 	}
 
 	provinces={
 		395 1654 3975 4945 5177 10613 10661 10700 10701 10704 10721 20548 20607 21656 21661 
 	}
-	manpower=1
+	manpower=1134691
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

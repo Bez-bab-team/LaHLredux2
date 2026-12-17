@@ -1,14 +1,35 @@
 state={
 	id=911
 	name="STATE_911"
+	resources = {
+		coal = 2
+		oil = 1
+	}
 	history={
 		owner = UAS
 		add_core_of = UAS
+		victory_points = {
+			8915 8
+		}
+		victory_points = {
+			12513 5
+		}
+		victory_points = {
+			1298 2
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			air_base = 2
+			8915 = {
+				naval_base = 3
+			}
+		}
 	}
 	provinces={
 		1298 8915 12513 12573
 	}
-	manpower=1
+	manpower=2408035
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 }

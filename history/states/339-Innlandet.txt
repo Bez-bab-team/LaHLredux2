@@ -3,18 +3,45 @@ state={
 	id=339
 	name="STATE_339"
 
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = SCA
 		add_core_of = SCA
 		add_core_of = NOR
 
+		victory_points = {
+			8655 2
+		}
+		victory_points = {
+			10112 2
+		}
+		victory_points = {
+			18423 2
+		}
+		victory_points = {
+			6275 1
+		}
+		victory_points = {
+			7624 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			air_base = 4
+			radar_station = 2
+			8655 = {
+				naval_base = 5
+			}
+		}
 	}
 
 	provinces={
 		837 1336 1799 1934 6275 6824 7566 7624 8655 10112 18423 18429 18444 18455 18467 18469 18472 18473 18475 18483 18493 18495 18503 18504 18509 18512 18514 18527 
 	}
-	manpower=1
+	manpower=397380
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

@@ -1,0 +1,29 @@
+state = {
+	id = 1424
+	name = "STATE_1424"
+	resources = {
+		coal = 2
+	}
+	history = {
+		owner = BLC
+		add_core_of = BLC
+		victory_points = {
+			7613 5
+		}
+		victory_points = {
+			8851 5
+		}
+		victory_points = {
+			13533 5
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = {
+		220 576 911 1246 2107 2137 2617 3188 3389 5493 5883 6286 7613 8342 8851 13202 13266 13361 13405 13533 13554 13611
+	}
+	manpower = 1625134
+	state_category = rural
+	buildings_max_level_factor = 1.000
+}

@@ -4,13 +4,33 @@ state={
 	provinces={
 		2012 5940 7706 8101 9219 12441 12474 12484 
 	}
-	manpower=1988506
+	manpower=4596190
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = ASS
 		add_core_of = ASS
 		add_core_of = TSY
+		victory_points = {
+			12474 15
+		}
+		victory_points = {
+			5940 3
+		}
+		victory_points = {
+			9219 2
+		}
+		victory_points = {
+			12441 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 6
+		}
 	}		
 }

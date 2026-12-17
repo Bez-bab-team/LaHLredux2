@@ -3,17 +3,44 @@ state={
 	id=127
 	name="STATE_127"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = GEO
 		add_core_of = GEO
 
+		victory_points = {
+			9636 3
+		}
+		victory_points = {
+			11635 2
+		}
+		victory_points = {
+			21419 2
+		}
+		victory_points = {
+			1741 1
+		}
+		victory_points = {
+			6676 1
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			air_base = 4
+			radar_station = 1
+			11635 = {
+				naval_base = 4
+			}
+		}
 	}
 
 	provinces={
 		1741 2494 4598 6676 8165 8442 9636 11635 11728 21419 
 	}
-	manpower=1988506
+	manpower=1005173
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

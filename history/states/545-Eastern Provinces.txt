@@ -4,13 +4,27 @@ state={
 	provinces={
 		536 993 1846 1991 3464 3482 6795 7056 8343 8543 9425 13633 13705 13789 
 	}
+	resources = {
+		coal = 9
+		oil = 109
+	}
 	history={
 		owner = NJD
 		add_core_of = NJD
 
+		victory_points = {
+			6795 8
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			fuel_silo = 1
+		}
 	}
-	manpower=1
-	state_category=pastoral
+	manpower=999886
+	state_category=large_town
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

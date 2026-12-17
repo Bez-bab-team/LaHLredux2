@@ -1,14 +1,49 @@
 state={
 	id=917
 	name="STATE_917"
+	resources = {
+		steel = 14
+		coal = 2
+	}
 	history={
 		owner = ALG
 		add_core_of = ALG
+		victory_points = {
+			7009 12
+		}
+		victory_points = {
+			3210 5
+		}
+		victory_points = {
+			5700 5
+		}
+		victory_points = {
+			12645 5
+		}
+		victory_points = {
+			8570 3
+		}
+		victory_points = {
+			12498 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			air_base = 5
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			7009 = {
+				naval_base = 7
+			}
+		}
 	}
 	provinces={
 		3210 5700 6218 7009 8570 12498 12541 12645
 	}
-	manpower=1
+	manpower=6907127
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 }

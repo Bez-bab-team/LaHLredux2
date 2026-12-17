@@ -3,17 +3,27 @@ state={
 	id=117
 	name="STATE_117"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = KHA
 		add_core_of = KHA
 
+		victory_points = {
+			9716 8
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
 	}
 
 	provinces={
 		9716 17741 17767 17768 17776 17778 
 	}
-	manpower=1
+	manpower=993118
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

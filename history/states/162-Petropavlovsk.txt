@@ -3,17 +3,27 @@ state={
 	id=162
 	name="STATE_162"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = RNG
 		add_core_of = RNG
 
+		victory_points = {
+			10346 5
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 3
+		}
 	}
 
 	provinces={
 		54 103 1704 2091 2753 2918 3233 3439 3513 3611 3770 4045 4272 5172 5194 5907 7804 8160 8370 10346 10393 10427 10438 10456 10457 10476 10506 17344 17347 19771 21677 21681 21682 21757 
 	}
-	manpower=554517
+	manpower=497344
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

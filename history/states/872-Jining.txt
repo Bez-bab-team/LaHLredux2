@@ -4,16 +4,47 @@ state={
 	provinces={
 		1148 6520 7486 7626 8818 8904 9408 12442 12472 12490 12508 12527 12538 12551 12554 12559 12577 12583 12590 12609 12626 
 	}
+	resources = {
+		steel = 6
+		coal = 6
+		rubber = 18
+	}
 	history={
 		owner = WRC
 		add_core_of = WRC
-		victory_points = {
-			12538 5 
-		}
 
+		victory_points = {
+			6520 15
+		}
+		victory_points = {
+			8904 12
+		}
+		victory_points = {
+			1148 10
+		}
+		victory_points = {
+			7626 8
+		}
+		victory_points = {
+			12442 8
+		}
+		victory_points = {
+			12508 5
+		}
+		victory_points = {
+			12538 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 5
+			arms_factory = 3
+			air_base = 2
+			anti_air_building = 2
+			energy_infrastructure = 1
+		}
 	}
-	manpower=1
+	manpower=20857910
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=metropolis
 	local_supplies=0.000
 }

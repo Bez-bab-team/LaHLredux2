@@ -4,9 +4,12 @@ state={
 	provinces={
 		2382 3845 6030 6517 6821 7349 13809 13860 13878 13879 13895 13937 
 	}
-	manpower=1
+	manpower=3783750
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
+	resources = {
+		aluminium = 11
+	}
 		history={
 		owner = YUN
 		add_core_of = YUN
@@ -14,5 +17,10 @@ state={
 			13895 5
 		}
 
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 1
+		}
 	}
 }

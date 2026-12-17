@@ -5,12 +5,25 @@ state={
 		owner = GUI
 		add_core_of = GUI
 
+		victory_points = {
+			1779 5
+		}
+		victory_points = {
+			2871 3
+		}
+		victory_points = {
+			14808 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
 	}
 	provinces={
 		1779 2179 2871 14780 14808 14826 
 	}
-	manpower=1527030
+	manpower=1891018
 	buildings_max_level_factor=1
-	state_category=pastoral
+	state_category=town
 	local_supplies=0
 }

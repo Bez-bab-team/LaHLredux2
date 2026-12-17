@@ -1,14 +1,27 @@
 state={
 	id=814
 	name="STATE_814"
+	resources = {
+		oil = 3
+	}
 	history={
 		owner = EGY
 		add_core_of = EGY
+		victory_points = {
+			4677 5
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 5
+			4677 = {
+				naval_base = 1
+			}
+		}
 	}
 	provinces={
-		1877 12997 4567 5080 6736 13168 89 181 1070 2141 4304 4677 7027 6346 4510
+		89 181 1070 1877 2141 4304 4510 4567 4677 5080 6346 6736 7027 12997 13168 16920
 	}
-	manpower=1
+	manpower=680447
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=rural
 }

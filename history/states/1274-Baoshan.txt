@@ -3,6 +3,9 @@ state={
 	id=1274
 	name="STATE_1274"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = YUN
 		add_core_of = YUN
@@ -10,13 +13,18 @@ state={
 			669 5 
 		}
 
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		669 733 984 1630 2550 5971 7379 13620 13683 13742 
 	}
-	manpower=1
+	manpower=2868665
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

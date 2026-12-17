@@ -1,0 +1,32 @@
+state = {
+	id = 1574
+	name = "STATE_1574"
+	history = {
+		owner = NIG
+		add_core_of = NIG
+		victory_points = {
+			1451 10
+		}
+		victory_points = {
+			4172 8
+		}
+		victory_points = {
+			9359 5
+		}
+		victory_points = {
+			1774 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			air_base = 2
+		}
+	}
+	provinces = {
+		377 885 1375 1451 1774 2506 3193 4172 4844 6024 7919 8960 9081 9355 9359 9712 9801 14686 14761 14793 14822
+	}
+	manpower = 11076326
+	state_category = city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

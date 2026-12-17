@@ -3,17 +3,56 @@ state={
 	id=262
 	name="STATE_262"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = ROM
 		add_core_of = ROM
 
+		victory_points = {
+			11306 8
+		}
+		victory_points = {
+			2747 3
+		}
+		victory_points = {
+			4623 2
+		}
+		victory_points = {
+			5808 2
+		}
+		victory_points = {
+			7058 2
+		}
+		victory_points = {
+			7278 2
+		}
+		victory_points = {
+			10018 2
+		}
+		victory_points = {
+			11232 2
+		}
+		victory_points = {
+			11299 2
+		}
+		victory_points = {
+			4566 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+		}
 	}
 
 	provinces={
 		2747 4566 4623 5808 7058 7278 10018 11187 11232 11299 11306 18033 
 	}
-	manpower=1
+	manpower=1629016
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

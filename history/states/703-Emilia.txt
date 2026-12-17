@@ -1,14 +1,47 @@
-state={
-	id=703
-	name="STATE_703"
-	provinces={
-		234 4024 5849 8217 8331 9837 11385 11388 11399 11420 11442 11461 11485 11432 11397 
+state = {
+	id = 703
+	name = "STATE_703"
+	resources = {
+		coal = 1
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+	history = {
 		owner = PAD
 		add_core_of = PAD
+		victory_points = {
+			8331 8
+		}
+		victory_points = {
+			8217 3
+		}
+		victory_points = {
+			11388 3
+		}
+		victory_points = {
+			11485 3
+		}
+		victory_points = {
+			4024 2
+		}
+		victory_points = {
+			11461 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 6
+			radar_station = 2
+			anti_air_building = 1
+			energy_infrastructure = 1
+			8217 = {
+				naval_base = 5
+			}
+		}
 	}
+	provinces = {
+		4024 8217 8331 11388 11399 11461 11485
+	}
+	manpower = 2452712
+	state_category = large_city
+	buildings_max_level_factor = 1.000
 }

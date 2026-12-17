@@ -3,17 +3,58 @@ state={
 	id=55
 	name="STATE_55"
 
+	resources = {
+		steel = 3
+	}
 	history={
 		owner = VER
 		add_core_of = VER
 
+		victory_points = {
+			5497 5
+		}
+		victory_points = {
+			2803 2
+		}
+		victory_points = {
+			8328 2
+		}
+		victory_points = {
+			437 1
+		}
+		victory_points = {
+			3507 1
+		}
+		victory_points = {
+			4587 1
+		}
+		victory_points = {
+			6582 1
+		}
+		victory_points = {
+			9786 1
+		}
+		victory_points = {
+			10691 1
+		}
+		victory_points = {
+			10710 1
+		}
+		victory_points = {
+			19974 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 4
+		}
 	}
 
 	provinces={
 		437 1060 1882 2803 3507 4587 5253 5497 6551 6582 7007 8328 8412 9786 10059 10691 10710 16946 19974 19975 19976 20005 20074 20444 20511 21842 
 	}
-	manpower=1
+	manpower=567331
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

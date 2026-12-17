@@ -4,11 +4,17 @@ state={
 	history={
 		owner = AFG
 		add_core_of = AFG
+		victory_points = {
+			12409 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 	provinces={
 		4112 4633 7568 12346 12409 12457 
 	}
-	manpower=1
+	manpower=714577
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

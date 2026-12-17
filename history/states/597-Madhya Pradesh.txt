@@ -1,19 +1,41 @@
-
-state={
-	id=597
-	name="STATE_597"
-
-	history={
+state = {
+	id = 597
+	name = "STATE_597"
+	resources = {
+		coal = 1
+	}
+	history = {
 		owner = IND
 		add_core_of = IND
-
+		victory_points = {
+			5631 15
+		}
+		victory_points = {
+			8175 8
+		}
+		victory_points = {
+			2130 5
+		}
+		victory_points = {
+			5344 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 3
+			radar_station = 1
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			industrial_infrastructure = 1
+		}
 	}
-
-	provinces={
-		75 823 1102 1220 1599 1717 1744 1794 1925 1980 2096 2130 2341 2381 2395 2782 2868 3144 3423 3461 3471 3633 3685 3951 4022 4090 4125 4184 4188 4252 4322 4728 4738 5032 5049 5070 5284 5344 5540 5549 5564 5623 5631 5689 5927 6223 6272 6458 6640 6780 7097 7323 7516 7922 8083 8175 8181 8189 8325 8345 8359 8452 8600 8667 8820 8836 8871 8928 8932 9076 9100 9167 9504 9633 9657 9761 9783 13488 13505 13595 13623 13638 13706 13707 13737 13751 13752 13774 13797 13818 13823 13824 13828 13832 13846 13869 13872 13885 13886 13887 13892 13910 13918 13927 13930 13941 13955 13956 13959 13966 13970 13974 13981 13987 13996 13999 14000 14028 14036 14064 
+	provinces = {
+		2130 2782 3685 5344 5549 5623 5631 6458 7323 8175 8600 8871 13774 13828 13885 13910 13930 13956 13981 14036
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 13295859
+	state_category = city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

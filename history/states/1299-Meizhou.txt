@@ -3,20 +3,33 @@ state={
 	id=1299
 	name="STATE_1299"
 
+	resources = {
+		steel = 2
+		coal = 1
+	}
 	history={
 		owner = HOK
 		add_core_of = HOK
-		victory_points = {
-			2149 5 
-		}
 
+		victory_points = {
+			6848 8
+		}
+		victory_points = {
+			2149 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		2149 3664 5687 6848 8519 9181 13848 
 	}
-	manpower=1
+	manpower=6454432
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

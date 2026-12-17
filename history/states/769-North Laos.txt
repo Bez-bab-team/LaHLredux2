@@ -1,19 +1,29 @@
-
-state={
-	id=769
-	name="STATE_769"
-
-	history={
+state = {
+	id = 769
+	name = "STATE_769"
+	resources = {
+		coal = 1
+	}
+	history = {
 		owner = LAO
 		add_core_of = LAO
-
+		victory_points = {
+			1088 12
+		}
+		victory_points = {
+			6479 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 3
+		}
 	}
-
-	provinces={
-		507 1088 1203 1231 1341 1450 2123 2221 2393 3068 3166 3207 4194 4733 4805 4854 4902 4922 5221 5245 5948 6479 7466 8104 8152 9413 10005 14080 14125 14163 14172 14180 14194 14242 14255 14272 17484 
+	provinces = {
+		1088 1231 2221 3207 6479 8152 14255 17484
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 948446
+	state_category = town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

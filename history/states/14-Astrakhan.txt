@@ -3,17 +3,34 @@ state={
 	id=14
 	name="STATE_14"
 
+	resources = {
+		oil = 6
+	}
 	history={
 		owner = STR
 		add_core_of = STR
 
+		victory_points = {
+			9923 10
+		}
+		victory_points = {
+			544 1
+		}
+		victory_points = {
+			899 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
 	}
 
 	provinces={
 		301 544 899 1607 4534 8981 9923 11186 
 	}
-	manpower=723165
+	manpower=641066
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

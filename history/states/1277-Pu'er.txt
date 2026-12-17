@@ -3,20 +3,31 @@ state={
 	id=1277
 	name="STATE_1277"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = YUN
 		add_core_of = YUN
-		victory_points = {
-			349 5 
-		}
 
+		victory_points = {
+			349 5
+		}
+		victory_points = {
+			13967 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		349 1166 1262 4957 6347 6480 13852 13866 13953 13967 
 	}
-	manpower=1
+	manpower=1938369
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

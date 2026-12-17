@@ -3,17 +3,52 @@ state={
 	id=897
 	name="STATE_897"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = SOM
 		add_core_of = SOM
 
+		victory_points = {
+			7344 20
+		}
+		victory_points = {
+			15005 5
+		}
+		victory_points = {
+			6611 3
+		}
+		victory_points = {
+			4977 2
+		}
+		victory_points = {
+			6495 2
+		}
+		victory_points = {
+			6510 2
+		}
+		victory_points = {
+			7644 2
+		}
+		victory_points = {
+			14963 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 3
+			7344 = {
+				naval_base = 6
+			}
+		}
 	}
 
 	provinces={
 		2601 2848 2940 4224 4491 4977 6052 6495 6510 6611 7344 7644 8215 14953 14963 14977 14978 15005 18029 
 	}
-	manpower=1
+	manpower=8944858
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

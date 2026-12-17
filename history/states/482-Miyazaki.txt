@@ -3,17 +3,54 @@ state={
 	id=482
 	name="STATE_482"
 
+	resources = {
+		coal = 3
+	}
 	history={
 		owner = JAP
 		add_core_of = JAP
 
+		victory_points = {
+			4699 10
+		}
+		victory_points = {
+			8042 8
+		}
+		victory_points = {
+			3047 3
+		}
+		victory_points = {
+			6565 3
+		}
+		victory_points = {
+			7893 3
+		}
+		victory_points = {
+			12905 3
+		}
+		victory_points = {
+			12952 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 6
+			radar_station = 4
+			anti_air_building = 2
+			commercial_nuclear_reactor = 1
+			rocket_site = 2
+			4699 = {
+				naval_base = 5
+			}
+		}
 	}
 
 	provinces={
 		3047 4699 6565 7893 8042 12905 12952 15135 15136 
 	}
-	manpower=1988506
+	manpower=2586958
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
 	
 }

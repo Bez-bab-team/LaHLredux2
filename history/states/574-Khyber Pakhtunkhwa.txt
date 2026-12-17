@@ -1,14 +1,42 @@
-state={
-	id=574
-	name="STATE_574"
-		history={
-			owner = PAK
-			add_core_of = PAK
-	    }
-	provinces={
-		961 1193 2905 2926 3007 3362 4551 4791 6355 6397 6456 6805 7431 8010 8555 9000 9512 12467 12570 12585 12635 12646 12664 12665 12685 12692 12713 12737 12824 12852 12882 17427 
+state = {
+	id = 574
+	name = "STATE_574"
+	resources = {
+		coal = 2
+		oil = 5
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
+	history = {
+		owner = PAK
+		add_core_of = PAK
+		victory_points = {
+			1193 20
+		}
+		victory_points = {
+			12824 15
+		}
+		victory_points = {
+			9000 12
+		}
+		victory_points = {
+			8555 5
+		}
+		victory_points = {
+			12737 5
+		}
+		victory_points = {
+			12665 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 5
+		}
+	}
+	provinces = {
+		961 1193 6355 8555 9000 12665 12737 12824 12852 12882 14244
+	}
+	manpower = 14215044
+	state_category = large_city
+	buildings_max_level_factor = 1.000
 }

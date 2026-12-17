@@ -3,18 +3,77 @@ state={
 	id=330
 	name="STATE_330"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = SCA
 		add_core_of = SCA
 		add_core_of = SWE
 
+		victory_points = {
+			18229 10
+		}
+		victory_points = {
+			3965 3
+		}
+		victory_points = {
+			3209 2
+		}
+		victory_points = {
+			4120 2
+		}
+		victory_points = {
+			5445 2
+		}
+		victory_points = {
+			6556 2
+		}
+		victory_points = {
+			10204 2
+		}
+		victory_points = {
+			18241 2
+		}
+		victory_points = {
+			18234 2
+		}
+		victory_points = {
+			18245 2
+		}
+		victory_points = {
+			9931 1
+		}
+		victory_points = {
+			17252 1
+		}
+		victory_points = {
+			18217 1
+		}
+		victory_points = {
+			18223 1
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 1
+			air_base = 6
+			radar_station = 2
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			18229 = {
+				naval_base = 7
+			}
+		}
 	}
 
 	provinces={
 		3209 3965 4120 5445 6556 8171 9931 10189 10196 10204 17252 17323 18217 18223 18229 18234 18235 18236 18241 18245 
 	}
-	manpower=1
+	manpower=1822942
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

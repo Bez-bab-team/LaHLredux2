@@ -1,14 +1,27 @@
 state={
 	id=1027
 	name="STATE_1027"
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = MAU
 		add_core_of = MAU
+		victory_points = {
+			4233 3
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 2
+			4233 = {
+				naval_base = 4
+			}
+		}
 	}
 	provinces={
 		4233 
 	}
-	manpower=184459
+	manpower=183669
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=rural
 }

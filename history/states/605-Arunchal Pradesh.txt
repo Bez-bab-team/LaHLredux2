@@ -1,19 +1,21 @@
-
-state={
-	id=605
-	name="STATE_605"
-
-	history={
+state = {
+	id = 605
+	name = "STATE_605"
+	history = {
 		owner = IND
 		add_core_of = IND
-
+		victory_points = {
+			2922 2
+		}
+		buildings = {
+			infrastructure = 2
+		}
 	}
-
-	provinces={
-		563 1511 1998 2922 3480 4601 5082 6514 8309 9347 13297 13332 13374 13437 
+	provinces = {
+		563 1511 1998 2922 3480 4601 5082 6514 8309 9347 13297 13332 13374 13437
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 1737251
+	state_category = rural
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

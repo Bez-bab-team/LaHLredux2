@@ -7,13 +7,43 @@ state={
 		owner = RTS
 		add_core_of = RTS
 
+		victory_points = {
+			21272 12
+		}
+		victory_points = {
+			1403 2
+		}
+		victory_points = {
+			3080 2
+		}
+		victory_points = {
+			7815 2
+		}
+		victory_points = {
+			10774 2
+		}
+		victory_points = {
+			20785 2
+		}
+		victory_points = {
+			2920 1
+		}
+		victory_points = {
+			8978 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+		}
 	}
 
 	provinces={
 		1042 1403 2920 3080 4150 5156 6802 7815 8978 10681 10686 10774 10784 10822 10854 20785 21272 21615 21638 21655 
 	}
-	manpower=1
+	manpower=1675552
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

@@ -4,11 +4,22 @@ state={
 	history={
 		owner = SPA
 		add_core_of = SPA
+		victory_points = {
+			15133 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 2
+			15133 = {
+				naval_base = 6
+			}
+		}
 	}
 	provinces={
 		15133 
 	}
-	manpower=1
+	manpower=257721
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=small_island
 }

@@ -7,13 +7,27 @@ state={
 		owner = NRS
 		add_core_of = NRS
 
+		victory_points = {
+			10864 15
+		}
+		victory_points = {
+			10833 2
+		}
+		victory_points = {
+			10825 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 4
+		}
 	}
 
 	provinces={
 		10825 10833 10864 
 	}
-	manpower=1
+	manpower=1912258
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

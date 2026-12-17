@@ -1,0 +1,49 @@
+state = {
+	id = 1575
+	name = "STATE_1575"
+	resources = {
+		rubber = 2
+		tungsten = 4
+	}
+	history = {
+		owner = NIG
+		add_core_of = NIG
+		victory_points = {
+			14766 12
+		}
+		victory_points = {
+			6422 10
+		}
+		victory_points = {
+			1537 8
+		}
+		victory_points = {
+			14858 8
+		}
+		victory_points = {
+			4424 3
+		}
+		victory_points = {
+			7270 3
+		}
+		victory_points = {
+			14661 3
+		}
+		victory_points = {
+			72 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+		}
+	}
+	provinces = {
+		72 1021 1431 1478 1537 2052 2211 3510 4354 4424 6422 7270 7871 8007 8177 8418 8839 9126 9697 9737 9829 14661 14766 14782 14816 14858 14871 14875 14883 14885
+	}
+	manpower = 22593397
+	state_category = city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

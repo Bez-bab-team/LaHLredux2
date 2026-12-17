@@ -1,0 +1,26 @@
+state = {
+	id = 1428
+	name = "STATE_1428"
+	history = {
+		owner = BHU
+		add_core_of = BHU
+		victory_points = {
+			7339 2
+		}
+		victory_points = {
+			8797 2
+		}
+		victory_points = {
+			13383 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = {
+		7339 8797 13357 13383 13453
+	}
+	manpower = 190397
+	state_category = pastoral
+	buildings_max_level_factor = 1.000
+}

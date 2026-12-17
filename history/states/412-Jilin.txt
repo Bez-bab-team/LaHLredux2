@@ -3,20 +3,37 @@ state={
 	id=412
 	name="STATE_412"
 
+	resources = {
+		steel = 5
+		coal = 2
+	}
 	history={
 		owner = MAN
 		add_core_of = MAN
+
+		victory_points = {
+			1174 8
+		}
 		victory_points = {
 			11495 5
 		}
-
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			industrial_infrastructure = 1
+		}
 	}
 
 	provinces={
 		442 1174 2810 2855 3473 3958 4142 4186 5509 5679 6312 7384 8257 8271 8493 8955 9223 9650 11470 11495 11518 11561 11577 11688 
 	}
-	manpower=1988506
+	manpower=7380580
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

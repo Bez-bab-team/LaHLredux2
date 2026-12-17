@@ -1,6 +1,10 @@
 state={
 	id=1326
 	name="STATE_1326"
+	resources = {
+		steel = 3
+		coal = 2
+	}
 	history={
 		owner = SHA
 		add_core_of = SHA
@@ -8,12 +12,18 @@ state={
 			13226 5 
 		}
 
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+		}
 	}
 	provinces={
 		3320 3344 4857 13201 13226 13231 
 	}
-	manpower=1
-	state_category=pastoral
+	manpower=5167736
+	state_category=large_city
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

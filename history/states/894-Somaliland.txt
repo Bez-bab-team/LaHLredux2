@@ -4,11 +4,37 @@ state={
 	history={
 		owner = SOM
 		add_core_of = SOM
+		victory_points = {
+			3307 10
+		}
+		victory_points = {
+			1399 8
+		}
+		victory_points = {
+			14732 5
+		}
+		victory_points = {
+			473 3
+		}
+		victory_points = {
+			1662 2
+		}
+		victory_points = {
+			9775 2
+		}
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+			air_base = 4
+			14732 = {
+				naval_base = 3
+			}
+		}
 	}
 	provinces={
 		 8202 14692 704 427 9775 972 8845 4104 3850 1399 14674 14700 3307 14762 14732 473 9628 5326 3173 1280 1662
 	}
-	manpower=1
+	manpower=4006166
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 }

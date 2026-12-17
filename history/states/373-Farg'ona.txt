@@ -3,18 +3,52 @@ state={
 	id=373
 	name="STATE_373"
 
+	resources = {
+		coal = 1
+		oil = 1
+	}
 	history={
 		owner = UZB
 		add_core_of = UZB
 		add_core_of = SGD
 
+		victory_points = {
+			9047 10
+		}
+		victory_points = {
+			11823 10
+		}
+		victory_points = {
+			456 8
+		}
+		victory_points = {
+			9351 8
+		}
+		victory_points = {
+			11886 3
+		}
+		victory_points = {
+			4441 2
+		}
+		victory_points = {
+			18263 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 2
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 
 	provinces={
 		456 4441 9047 9351 11823 11853 11886 18256 18263 18778 
 	}
-	manpower=10174200
+	manpower=9785601
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

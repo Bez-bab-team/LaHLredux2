@@ -7,12 +7,22 @@ state={
 		owner = ALG
 		add_core_of = ALG
 
+		victory_points = {
+			7536 5
+		}
+		victory_points = {
+			661 1
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 2
+		}
 	}
 
 	provinces={
 		661 1828 1953 3072 3372 7536 12898 
 	}
-	manpower=1
+	manpower=316864
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=rural
 }

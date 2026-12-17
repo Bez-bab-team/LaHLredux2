@@ -7,13 +7,27 @@ state={
 		owner = LIT
 		add_core_of = LIT
 
+		victory_points = {
+			3987 2
+		}
+		victory_points = {
+			18178 1
+		}
+		victory_points = {
+			18185 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 3
+		}
 	}
 
 	provinces={
 		60 3987 10315 10318 18144 18147 18163 18164 18178 18185 
 	}
-	manpower=1
+	manpower=199176
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

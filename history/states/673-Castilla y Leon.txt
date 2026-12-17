@@ -1,17 +1,22 @@
-state={
-	id=673
-	name="STATE_673"
-	provinces={
-		1015 1043 1068 2104 2325 2471 4855 6009 6406 6966 7090 7392 7690 8061 8593 9770 9888 11602 11616 11715 11739 11802 11811 11845 
-	}
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	manpower=1988506
-	
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+state = {
+	id = 673
+	name = "STATE_673"
+	history = {
 		owner = SPA
 		add_core_of = SPA
+		victory_points = {
+			9888 8
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			radar_station = 1
+		}
 	}
+	provinces = {
+		7090 9888 11602 15935 16435 16647
+	}
+	manpower = 476950
+	state_category = large_town
+	buildings_max_level_factor = 1.000
 }

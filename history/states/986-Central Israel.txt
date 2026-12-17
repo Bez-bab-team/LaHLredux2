@@ -1,19 +1,34 @@
-
-state={
-	id=986
-	name="STATE_986"
-
-	history={
+state = {
+	id = 986
+	name = "STATE_986"
+	resources = {
+		coal = 1
+	}
+	history = {
 		owner = PAL
 		add_core_of = PAL
-
+		victory_points = {
+			8875 5
+		}
+		victory_points = {
+			8603 3
+		}
+		victory_points = {
+			12864 2
+		}
+		victory_points = {
+			13560 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
 	}
-
-	provinces={
-		112 1097 8603 8875 12864 13560 13609 17445 
+	provinces = {
+		112 1097 8603 8875 12864 13560 17445
 	}
-	manpower=1988506
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 2864663
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

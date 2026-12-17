@@ -1,0 +1,25 @@
+state = {
+	id = 1445
+	name = "STATE_1445"
+	history = {
+		owner = PHI
+		add_core_of = PHI
+		victory_points = {
+			2928 12
+		}
+		victory_points = {
+			14888 8
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+	provinces = {
+		2928 7523 14888
+	}
+	manpower = 2666296
+	state_category = city
+	buildings_max_level_factor = 1.000
+}

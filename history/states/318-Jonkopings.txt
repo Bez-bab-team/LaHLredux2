@@ -4,12 +4,26 @@ state={
 	provinces={
 		2088 9271 10238 10246 
 	}
-	manpower=1
+	manpower=211247
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 	history={
 		owner = SCA
 		add_core_of = SCA
 		add_core_of = SWE
+		victory_points = {
+			2088 1
+		}
+		victory_points = {
+			9271 1
+		}
+		victory_points = {
+			10246 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 3
+		}
 	}
 }

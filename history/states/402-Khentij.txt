@@ -3,16 +3,26 @@ state={
 	id=402
 	name="STATE_402"
 
+	resources = {
+		steel = 3
+		tungsten = 5
+	}
 	history={
 		owner = MON
 		add_core_of = MON
 
+		victory_points = {
+			11111 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 
 	provinces={
-		191 604 2453 3974 4516 6553 6915 11111 11157 18723 18952 
+		191 604 2453 3974 4516 6553 6915 11111 11157 13773 16814 18723 18952 
 	}
-	manpower=1
+	manpower=71189
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

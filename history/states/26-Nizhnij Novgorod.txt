@@ -7,13 +7,60 @@ state={
 		owner = RNE
 		add_core_of = RNE
 
+		victory_points = {
+			6953 3
+		}
+		victory_points = {
+			21879 3
+		}
+		victory_points = {
+			4245 2
+		}
+		victory_points = {
+			10312 2
+		}
+		victory_points = {
+			18286 2
+		}
+		victory_points = {
+			21114 2
+		}
+		victory_points = {
+			227 1
+		}
+		victory_points = {
+			2247 1
+		}
+		victory_points = {
+			2805 1
+		}
+		victory_points = {
+			3437 1
+		}
+		victory_points = {
+			6167 1
+		}
+		victory_points = {
+			21270 1
+		}
+		victory_points = {
+			21343 1
+		}
+		victory_points = {
+			21882 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 4
+		}
 	}
 
 	provinces={
 		227 2247 2805 3437 4245 6167 6953 7082 9824 10312 10364 15400 18286 21108 21114 21270 21343 21381 21393 21879 21882 
 	}
-	manpower=1
+	manpower=800700
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

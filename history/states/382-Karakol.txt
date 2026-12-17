@@ -7,12 +7,31 @@ state={
 		owner = KYR
 		add_core_of = KYR
 
+		victory_points = {
+			21818 3
+		}
+		victory_points = {
+			1122 2
+		}
+		victory_points = {
+			4881 1
+		}
+		victory_points = {
+			7147 1
+		}
+		victory_points = {
+			8474 1
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		265 890 1122 3995 4615 4881 7147 8474 11704 11706 11747 11817 17388 18805 18939 18940 19522 21818 
 	}
-	manpower=863200
+	manpower=597829
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

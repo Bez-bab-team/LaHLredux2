@@ -1,14 +1,26 @@
 state={
 	id=990
 	name="STATE_990"
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = ETH
 		add_core_of = ETH
+		victory_points = {
+			2131 2
+		}
+		buildings = {
+			infrastructure = 1
+			2131 = {
+				naval_base = 2
+			}
+		}
 	}
 	provinces={
 		2131 2699 3271 3470 6674 15151 
 	}
-	manpower=1
+	manpower=922183
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

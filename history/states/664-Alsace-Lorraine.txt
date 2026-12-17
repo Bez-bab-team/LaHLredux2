@@ -4,14 +4,38 @@ state={
 	provinces={
 		3399 6418 8719 9292 10928 10936 10972 10979 11001 11011 
 	}
-buildings_max_level_factor=1.000
-    state_category=pastoral
-	manpower=1988506
+	manpower=3429462
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
+	resources = {
+		coal = 7
+	}
 	history={
 		owner = FRA
 		add_core_of = FRA
+		victory_points = {
+			11011 8
+		}
+		victory_points = {
+			8719 3
+		}
+		victory_points = {
+			10928 3
+		}
+		victory_points = {
+			9292 2
+		}
+		victory_points = {
+			10972 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 4
+			arms_factory = 2
+			air_base = 7
+			anti_air_building = 2
+			commercial_nuclear_reactor = 1
+		}
 	}
 }

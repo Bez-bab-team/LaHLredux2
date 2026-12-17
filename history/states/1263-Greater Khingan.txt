@@ -7,19 +7,22 @@ state={
 		owner = MON
 		add_core_of = MON
 		victory_points = {
+			11054 8
+		}
+		victory_points = {
 			883 3
 		}
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 4
-			arms_factory = 2
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
 		}
 	}
 
 	provinces={
-		582 587 883 2351 4039 4578 4582 5290 5598 6042 7387 8785 10216 10875 10939 10943 11002 11044 11054 
+		582 587 883 2351 4039 4578 4582 5290 5598 6042 7284 7387 8785 10216 10875 10939 10943 11002 11044 11054 13834 14060 14229 
 	}
-	manpower=1988506
+	manpower=2247363
 	buildings_max_level_factor=1.000
 	state_category=city
 	local_supplies=0.000

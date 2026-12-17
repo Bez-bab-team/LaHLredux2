@@ -7,14 +7,17 @@ state={
 		owner = TVA
 		add_core_of = TVA
 
+		victory_points = {
+			10847 1
+		}
 	}
 
 	provinces={
 		6715 10847 19158 
 	}
-	manpower=29173
+	manpower=4695
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=wasteland
 	local_supplies=0.000
 	impassable = yes
 }

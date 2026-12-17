@@ -7,13 +7,33 @@ state={
 		owner = IVC
 		add_core_of = IVC
 
+		victory_points = {
+			14979 8
+		}
+		victory_points = {
+			2035 2
+		}
+		victory_points = {
+			7667 2
+		}
+		victory_points = {
+			14779 2
+		}
+		victory_points = {
+			14785 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		2035 7667 7933 8168 14779 14785 14796 14979 
 	}
-	manpower=1607497
+	manpower=2172311
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

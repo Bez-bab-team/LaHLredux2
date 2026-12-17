@@ -8,9 +8,29 @@ state={
 		owner = STR
 		add_core_of = STR
 
+		victory_points = {
+			4153 2
+		}
+		victory_points = {
+			6522 2
+		}
+		victory_points = {
+			2652 1
+		}
+		victory_points = {
+			21465 1
+		}
+		victory_points = {
+			21477 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 5
+		}
 	}
-	state_category=pastoral
-	manpower=223415
+	state_category=rural
+	manpower=268080
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

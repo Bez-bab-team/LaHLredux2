@@ -1,19 +1,29 @@
-
-state={
-	id=619
-	name="STATE_619"
-
-	history={
+state = {
+	id = 619
+	name = "STATE_619"
+	resources = {
+		rubber = 79
+	}
+	history = {
 		owner = ALF
 		add_core_of = ALF
-
+		victory_points = {
+			3359 3
+		}
+		victory_points = {
+			10008 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 4
+		}
 	}
-
-	provinces={
-		545 627 702 1583 1829 2290 3359 4084 4324 4758 4926 5594 6246 6727 8237 9692 10008 10014 13388 13616 13676 13681 
+	provinces = {
+		545 627 702 1583 1829 2290 3359 4084 4324 4758 4926 5594 6246 6727 8237 9692 10008 10014 13388 13616 13676 13681
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 1917179
+	state_category = rural
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

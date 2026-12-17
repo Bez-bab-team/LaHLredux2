@@ -7,8 +7,15 @@ state={
 	history={
 		owner = NOD
 		add_core_of = NOD
+		victory_points = {
+			5926 1
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 2
+		}
 	}
-	manpower=22961
+	manpower=67804
 	buildings_max_level_factor=1
 	state_category=pastoral
 	local_supplies=0

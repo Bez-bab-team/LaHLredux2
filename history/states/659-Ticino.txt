@@ -4,14 +4,27 @@ state={
 	provinces={
 		11221 11230 11265 15049
 	}
-buildings_max_level_factor=1.000
-    state_category=pastoral
-	manpower=1988506
+	manpower=1004073
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = SWI
 		add_core_of = SWI
+		victory_points = {
+			11230 2
+		}
+		victory_points = {
+			11265 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 4
+			arms_factory = 1
+			radar_station = 1
+		}
 	}
 }

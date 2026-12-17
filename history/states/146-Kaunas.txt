@@ -3,17 +3,38 @@ state={
 	id=146
 	name="STATE_146"
 
+	resources = {
+		coal = 3
+	}
 	history={
 		owner = LIT
 		add_core_of = LIT
 
+		victory_points = {
+			18128 8
+		}
+		victory_points = {
+			2527 2
+		}
+		victory_points = {
+			18088 2
+		}
+		victory_points = {
+			18059 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 3
+		}
 	}
 
 	provinces={
 		2527 2866 4283 10392 10420 18059 18088 18109 18128 18131 18137 18139 
 	}
-	manpower=1
+	manpower=739615
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

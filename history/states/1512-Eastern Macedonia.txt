@@ -1,0 +1,26 @@
+state = {
+	id = 1512
+	name = "STATE_1512"
+	history = {
+		owner = MAC
+		add_core_of = MAC
+		victory_points = {
+			8996 2
+		}
+		victory_points = {
+			9563 2
+		}
+		victory_points = {
+			11669 2
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = {
+		8996 9563 11669
+	}
+	manpower = 351092
+	state_category = town
+	buildings_max_level_factor = 1.000
+}

@@ -3,16 +3,38 @@ state={
 	id=922
 	name="STATE_922"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = MOR
 		add_core_of = MOR
 
+		victory_points = {
+			9311 12
+		}
+		victory_points = {
+			9045 8
+		}
+		victory_points = {
+			6626 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			radar_station = 1
+			9311 = {
+				naval_base = 6
+			}
+		}
 	}
 
 	provinces={
 		434 3755 6626 9045 9311 
 	}
-	manpower=1
+	manpower=3494977
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 }

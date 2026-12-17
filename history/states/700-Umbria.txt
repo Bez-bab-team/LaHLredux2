@@ -1,14 +1,32 @@
-state={
-	id=700
-	name="STATE_700"
-	provinces={
-		7410 7960 8336 11543 11600 11611 
+state = {
+	id = 700
+	name = "STATE_700"
+	resources = {
+		steel = 3
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+	history = {
 		owner = LZO
 		add_core_of = LZO
+		victory_points = {
+			11543 3
+		}
+		victory_points = {
+			11611 3
+		}
+		victory_points = {
+			11600 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 2
+			radar_station = 1
+		}
 	}
+	provinces = {
+		7410 7960 8336 11543 11600 11611
+	}
+	manpower = 837808
+	state_category = city
+	buildings_max_level_factor = 1.000
 }

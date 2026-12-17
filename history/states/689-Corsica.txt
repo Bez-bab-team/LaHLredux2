@@ -4,14 +4,27 @@ state={
 	provinces={
 		440 5996 
 	}
-buildings_max_level_factor=1.000
-    state_category=pastoral
-	manpower=1988506
+	manpower=336548
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_island
 	history={
 		owner = FRA
 		add_core_of = FRA
+		victory_points = {
+			440 2
+		}
+		victory_points = {
+			5996 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 5
+			radar_station = 2
+			5996 = {
+				naval_base = 2
+			}
+		}
 	}
 }

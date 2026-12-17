@@ -5,12 +5,45 @@ state={
 	provinces={
 		2715 8588 8782 13600 13998 14216 14237 
 	}
+	resources = {
+		steel = 9
+		coal = 10
+		oil = 54
+		aluminium = 18
+	}
 	history={
 		owner = QAT
 		add_core_of = QAT
+		victory_points = {
+			14216 8
+		}
+		victory_points = {
+			13600 2
+		}
+		victory_points = {
+			13998 2
+		}
+		victory_points = {
+			14237 2
+		}
+		victory_points = {
+			2715 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 1
+			air_base = 5
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			14237 = {
+				naval_base = 5
+			}
+		}
 	}	
-	manpower=1988506
+	manpower=2794148
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
 	
 }

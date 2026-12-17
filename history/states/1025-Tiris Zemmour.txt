@@ -2,14 +2,23 @@
 state={
 	id=1025
 	name="STATE_1025"
+	resources = {
+		steel = 20
+	}
 	history={
 		owner = MAU
 		add_core_of = MAU
+		victory_points = {
+			116 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 	provinces={
-		16 116 423 711 947 1720 2312 2750 3440 3692 4673 5455 6483 9357 13694 13843 
+		16 116 423 711 947 1720 2312 2750 3440 3692 4673 5455 6483 9357 13694 13843 16833 
 	}
-	manpower=79129
+	manpower=70334
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

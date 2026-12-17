@@ -8,8 +8,15 @@ state={
 		owner = RWR
 		add_core_of = RWR
 
+		victory_points = {
+			1614 1
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 3
+		}
 	}
-	manpower=1
+	manpower=2592
 	buildings_max_level_factor=1
 	state_category=pastoral
 	local_supplies=0

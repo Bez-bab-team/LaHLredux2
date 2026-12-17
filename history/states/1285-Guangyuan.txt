@@ -3,20 +3,34 @@ state={
 	id=1285
 	name="STATE_1285"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = BAS
 		add_core_of = BAS
-		victory_points = {
-			1798 5 
-		}
 
+		victory_points = {
+			12908 10
+		}
+		victory_points = {
+			1798 5
+		}
+		victory_points = {
+			12873 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		591 1798 3562 5155 6433 6816 8318 9929 12873 12887 12908 
 	}
-	manpower=1
+	manpower=2389822
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

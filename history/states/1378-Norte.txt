@@ -5,12 +5,26 @@ state={
 		owner = GBS
 		add_core_of = GBS
 
+		victory_points = {
+			1578 8
+		}
+		victory_points = {
+			21358 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 3
+			1578 = {
+				naval_base = 2
+			}
+		}
 	}
 	provinces={
 		1578 21358 
 	}
-	manpower=902181
+	manpower=1237628
 	buildings_max_level_factor=1
-	state_category=pastoral
+	state_category=town
 	local_supplies=0
 }

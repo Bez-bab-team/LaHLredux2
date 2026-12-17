@@ -7,13 +7,23 @@ state={
 		owner = STM
 		add_core_of = STM
 
+		victory_points = {
+			9155 2
+		}
+		victory_points = {
+			5206 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
 	}
 
 	provinces={
 		2335 5206 9155 
 	}
-	manpower=1
+	manpower=156835
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

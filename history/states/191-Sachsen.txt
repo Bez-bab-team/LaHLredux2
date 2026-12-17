@@ -1,20 +1,32 @@
-
-state={
-	id=191
-	name="STATE_191"
-	provinces={
-		1101 1216 4282 6561 7762 9815 10698 10722 10751 10777 10783 10806 
+state = {
+	id = 191
+	name = "STATE_191"
+	resources = {
+		coal = 1
 	}
-	buildings_max_level_factor=1.000
-    state_category=large_town
-	manpower=4056941
-
-	history={
+	history = {
 		owner = GER
 		add_core_of = GER
+		victory_points = {
+			10751 10
+		}
+		victory_points = {
+			1101 2
+		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 3
+			radar_station = 2
+			anti_air_building = 1
+			energy_infrastructure = 1
 		}
 	}
+	provinces = {
+		1101 4282 6561 10751 10777 10783
+	}
+	manpower = 1288108
+	state_category = large_city
+	buildings_max_level_factor = 1.000
 }

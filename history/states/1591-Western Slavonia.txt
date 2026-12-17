@@ -1,0 +1,25 @@
+state = {
+	id = 1591
+	name = "STATE_1591"
+	history = {
+		owner = CRO
+		add_core_of = CRO
+		victory_points = {
+			4427 2
+		}
+		victory_points = {
+			459 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			radar_station = 1
+		}
+	}
+	provinces = {
+		459 4427
+	}
+	manpower = 357536
+	state_category = town
+	buildings_max_level_factor = 1.000
+}

@@ -7,13 +7,31 @@ state={
 		owner = ACH
 		add_core_of = ACH
 
+		victory_points = {
+			10956 2
+		}
+		victory_points = {
+			11029 2
+		}
+		victory_points = {
+			21499 1
+		}
+		victory_points = {
+			21841 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 5
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		1078 3509 4697 5147 9395 10913 10956 10986 11006 11029 17371 21499 21841 
 	}
-	manpower=1988506
+	manpower=399801
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

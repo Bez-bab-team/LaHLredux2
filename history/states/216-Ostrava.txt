@@ -4,11 +4,30 @@ state={
 	provinces={
 		7131 10873 10902 
 	}
-	manpower=1
+	manpower=1194819
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
+	resources = {
+		steel = 18
+		coal = 1
+	}
 	history={
 		owner = CZE
 		add_core_of = CZE
+		victory_points = {
+			7131 8
+		}
+		victory_points = {
+			10873 3
+		}
+		victory_points = {
+			10902 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 3
+		}
 	}	
 }

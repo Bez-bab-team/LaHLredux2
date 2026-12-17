@@ -7,13 +7,30 @@ state={
 		owner = SOM
 		add_core_of = SOM
 
+		victory_points = {
+			1938 3
+		}
+		victory_points = {
+			3165 2
+		}
+		victory_points = {
+			9264 2
+		}
+		victory_points = {
+			14894 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 2
+		}
 	}
 
 	provinces={
 		1401 1938 2243 2795 3150 3165 4239 5444 6822 8694 8772 9235 9264 14894 14927 14939 14946 
 	}
-	manpower=1
+	manpower=2222830
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

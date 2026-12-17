@@ -3,16 +3,36 @@ state={
 	id=914
 	name="STATE_914"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = ALG
 		add_core_of = ALG
 
+		victory_points = {
+			12380 8
+		}
+		victory_points = {
+			4132 5
+		}
+		victory_points = {
+			9183 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 4
+			12380 = {
+				naval_base = 4
+			}
+		}
 	}
 
 	provinces={
 		4132 9183 12380 12477 
 	}
-	manpower=1
+	manpower=2290613
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 }

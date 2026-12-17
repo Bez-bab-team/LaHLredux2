@@ -1,19 +1,39 @@
-
-state={
-	id=624
-	name="STATE_624"
-
-	history={
+state = {
+	id = 624
+	name = "STATE_624"
+	resources = {
+		coal = 1
+		oil = 2
+	}
+	history = {
 		owner = MNM
 		add_core_of = MNM
-
+		victory_points = {
+			2207 3
+		}
+		victory_points = {
+			3174 3
+		}
+		victory_points = {
+			14050 3
+		}
+		victory_points = {
+			14162 3
+		}
+		victory_points = {
+			569 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
-
-	provinces={
-		569 1227 1378 2207 3174 3475 3707 3886 4298 4339 5394 8739 14050 14113 14151 14162 14200 14217 14267 
+	provinces = {
+		569 1227 1378 2207 3174 3475 3707 3886 4298 4339 5394 8739 14050 14113 14151 14162 14200 14217 14267
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 3646590
+	state_category = town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

@@ -3,6 +3,10 @@ state={
 	id=1266
 	name="STATE_1266"
 
+	resources = {
+		steel = 1
+		coal = 2
+	}
 	history={
 		owner = MAN
 		add_core_of = MAN
@@ -10,13 +14,24 @@ state={
 			1736 5 
 		}
 
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 2
+			air_base = 5
+			radar_station = 2
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			energy_infrastructure = 1
+		}
 	}
 
 	provinces={
 		1542 1736 2482 3091 3861 4119 4618 5472 6029 7460 8664 8954 9402 9488 9722 11255 11278 11334 11358 11396 
 	}
-	manpower=1
+	manpower=8803883
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=megalopolis
 	local_supplies=0.000
 }

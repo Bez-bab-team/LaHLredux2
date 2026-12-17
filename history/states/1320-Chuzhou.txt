@@ -2,19 +2,35 @@ state={
 	id=1320
 	name="STATE_1320"
 	
+	resources = {
+		steel = 6
+		coal = 2
+	}
 	history={
 		owner = SHA
 		add_core_of = SHA
-		victory_points = {
-			12877 5 
-		}
 
+		victory_points = {
+			6436 12
+		}
+		victory_points = {
+			5652 10
+		}
+		victory_points = {
+			12877 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 1
+			energy_infrastructure = 1
+		}
 	}
 	provinces={
 		2176 5652 5990 6436 12877 12885 
 	}
-	manpower=1
-	state_category=pastoral
+	manpower=5561253
+	state_category=metropolis
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

@@ -4,11 +4,43 @@ state={
 	provinces={
 		451 1427 1758 7763 12199 12208 12320 12364 
 	}
-	manpower=1988506
+	manpower=1751854
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
+	resources = {
+		steel = 2
+		coal = 8
+	}
 	history={
 		owner = KOR
 		add_core_of = KOR
-	}	
+		victory_points = {
+			12199 8
+		}
+		victory_points = {
+			12320 8
+		}
+		victory_points = {
+			7763 5
+		}
+		victory_points = {
+			1758 3
+		}
+		victory_points = {
+			12208 3
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 5
+			radar_station = 3
+			anti_air_building = 1
+			commercial_nuclear_reactor = 1
+			7763 = {
+				naval_base = 4
+			}
+		}
+	}
+}

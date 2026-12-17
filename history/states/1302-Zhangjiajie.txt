@@ -4,9 +4,9 @@ state={
 	provinces={
 		2384 7996 13174 13243 
 	}
-	manpower=1
+	manpower=1391249
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 	history={
 		owner = CHG
 		add_core_of = CHG
@@ -14,5 +14,10 @@ state={
 			2384 5
 		}
 
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 2
+		}
 	}
 }

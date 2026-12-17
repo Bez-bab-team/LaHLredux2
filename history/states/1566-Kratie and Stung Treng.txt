@@ -1,0 +1,34 @@
+state = {
+	id = 1566
+	name = "STATE_1566"
+	history = {
+		owner = KHM
+		add_core_of = KHM
+		victory_points = {
+			2620 2
+		}
+		victory_points = {
+			4097 2
+		}
+		victory_points = {
+			928 1
+		}
+		victory_points = {
+			5076 1
+		}
+		victory_points = {
+			18933 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		95 928 1821 1990 2394 2620 4097 5076 5962 9835 14559 14582 18933
+	}
+	manpower = 1476531
+	state_category = rural
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

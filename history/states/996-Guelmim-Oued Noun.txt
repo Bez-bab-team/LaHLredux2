@@ -4,11 +4,18 @@ state={
 	history={
 		owner = MOR
 		add_core_of = MOR
+		victory_points = {
+			7631 3
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 1
+		}
 	}
 	provinces={
 		1273 1857 7631 13265 
 	}
-	manpower=1
+	manpower=100046
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

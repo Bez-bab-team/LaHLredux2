@@ -1,0 +1,39 @@
+state = {
+	id = 1596
+	name = "STATE_1596"
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = YUG
+		add_core_of = YUG
+		victory_points = {
+			5735 8
+		}
+		victory_points = {
+			2388 3
+		}
+		victory_points = {
+			4958 2
+		}
+		victory_points = {
+			5292 2
+		}
+		victory_points = {
+			8341 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			radar_station = 2
+		}
+	}
+	provinces = {
+		1161 2388 3708 4958 5292 5735 8341 9356 11589 11595 11644
+	}
+	manpower = 1042056
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

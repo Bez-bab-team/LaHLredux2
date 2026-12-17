@@ -7,13 +7,37 @@ state={
 		owner = RWR
 		add_core_of = RWR
 
+		victory_points = {
+			20284 8
+		}
+		victory_points = {
+			10333 2
+		}
+		victory_points = {
+			20273 2
+		}
+		victory_points = {
+			2847 1
+		}
+		victory_points = {
+			10319 1
+		}
+		victory_points = {
+			21890 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		1230 2847 5189 9044 10319 10326 10333 10358 15276 20273 20284 21890 
 	}
-	manpower=1
+	manpower=1164250
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

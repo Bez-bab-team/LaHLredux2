@@ -8,9 +8,29 @@ state={
 	history={
 		owner = HOU
 		add_core_of = HOU
+		victory_points = {
+			14439 15
+		}
+		victory_points = {
+			7134 3
+		}
+		victory_points = {
+			5811 2
+		}
+		victory_points = {
+			14369 2
+		}
+		victory_points = {
+			6213 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 3
+		}
 	}	
-	manpower=1988506
+	manpower=7637588
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 	
 }

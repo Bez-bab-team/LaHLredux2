@@ -6,20 +6,41 @@ state={
 	history={
 		owner = ACH
 		add_core_of = ACH
-		victory_points = {
-			6242 7 
-		}
-		victory_points = {
-			4396 2 
-		}
 
+		victory_points = {
+			8986 3
+		}
+		victory_points = {
+			11005 2
+		}
+		victory_points = {
+			21554 2
+		}
+		victory_points = {
+			21874 2
+		}
+		victory_points = {
+			6022 1
+		}
+		victory_points = {
+			21872 1
+		}
+		victory_points = {
+			21873 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 5
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		2246 2454 4396 5887 6022 6242 8040 8430 8986 10949 11005 18026 21507 21531 21554 21561 21582 21872 21873 21874 21875 
 	}
-	manpower=1456324
+	manpower=719805
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

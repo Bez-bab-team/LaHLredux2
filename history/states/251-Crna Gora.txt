@@ -1,15 +1,28 @@
-state={
-	id=251
-	name="STATE_251"
-	provinces={
-		6792 8800 11634 11660 11678 
-	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+state = {
+	id = 251
+	name = "STATE_251"
+	history = {
 		owner = ALB
 		add_core_of = ALB
 		add_core_of = YUG
+		victory_points = {
+			11660 1
+		}
+		victory_points = {
+			11678 1
+		}
+		buildings = {
+			infrastructure = 4
+			air_base = 6
+			11660 = {
+				naval_base = 3
+			}
+		}
 	}
+	provinces = {
+		11660 11678
+	}
+	manpower = 162058
+	state_category = rural
+	buildings_max_level_factor = 1.000
 }

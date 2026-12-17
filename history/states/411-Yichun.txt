@@ -3,6 +3,9 @@ state={
 	id=411
 	name="STATE_411"
 
+	resources = {
+		steel = 4
+	}
 	history={
 		owner = FSD
 		add_core_of = FSD
@@ -10,13 +13,18 @@ state={
 			8477 5
 		}
 
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
-		2058 3069 3195 3794 4784 5338 5659 6865 8157 8477 8576 10970 11008 11180 
+		541 2058 3069 3195 3794 4784 5338 5659 6208 6865 8157 8477 8576 10970 11008 11180 
 	}
-	manpower=1
+	manpower=1694037
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

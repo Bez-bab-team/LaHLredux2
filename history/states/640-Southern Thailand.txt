@@ -1,14 +1,46 @@
-state={
-	id=640
-	name="STATE_640"
-	history={
+state = {
+	id = 640
+	name = "STATE_640"
+	resources = {
+		coal = 1
+		oil = 2
+	}
+	history = {
 		owner = THA
 		add_core_of = THA
+		victory_points = {
+			14891 5
+		}
+		victory_points = {
+			619 3
+		}
+		victory_points = {
+			1815 2
+		}
+		victory_points = {
+			14896 2
+		}
+		victory_points = {
+			14898 2
+		}
+		victory_points = {
+			14920 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 3
+			radar_station = 2
+			14891 = {
+				naval_base = 3
+			}
+		}
 	}
-	provinces={
-		619 1776 1815 1989 2126 4455 4588 7277 7526 8090 8111 8377 8476 14802 14815 14824 14825 14829 14852 14856 14865 14867 14881 14891 14896 14897 14898 14920 
+	provinces = {
+		619 1815 8090 14881 14891 14896 14897 14898 14920
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
+	manpower = 3379044
+	state_category = large_town
+	buildings_max_level_factor = 1.000
 }

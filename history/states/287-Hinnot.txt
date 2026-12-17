@@ -4,12 +4,30 @@ state={
 	provinces={
 		3259 4079 7336 
 	}
-	manpower=1
+	manpower=1274965
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
+	resources = {
+		steel = 5
+		coal = 2
+	}
 	history={
 		owner = BEL
 		add_core_of = BEL
 		add_core_of = WAL
+		victory_points = {
+			4079 5
+		}
+		victory_points = {
+			7336 3
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 4
+			anti_air_building = 1
+			energy_infrastructure = 1
+		}
 	}
 }

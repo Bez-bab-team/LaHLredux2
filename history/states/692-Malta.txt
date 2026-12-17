@@ -4,11 +4,30 @@ state={
 	provinces={
 		15122 15123 
 	}
-	manpower=1
+	manpower=515490
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_island
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = MLT
 		add_core_of = MLT
+		victory_points = {
+			15122 1
+		}
+		victory_points = {
+			15123 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			15123 = {
+				naval_base = 6
+			}
+		}
 	}
 }

@@ -1,25 +1,26 @@
-
-state={
-	id=123
-	name="STATE_123"
-
-	history={
+state = {
+	id = 123
+	name = "STATE_123"
+	history = {
 		owner = BOS
 		add_core_of = BOS
+		victory_points = {
+			6162 10
+		}
 		buildings = {
-			infrastructure = 4
+			infrastructure = 5
 			industrial_complex = 4
 			arms_factory = 4
-
+			air_base = 2
+			anti_air_building = 2
+			energy_infrastructure = 1
 		}
-
 	}
-
-	provinces={
-		3539 6162 6917 7750 7887 8573 8968 11493 11539 11544 11551 11586 11630 15119 
+	provinces = {
+		6162 7750 8573
 	}
-	manpower=1303192
-	buildings_max_level_factor=1.000
-	state_category=technoparadise
-	local_supplies=0.000
+	manpower = 562197
+	state_category = technoparadise
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

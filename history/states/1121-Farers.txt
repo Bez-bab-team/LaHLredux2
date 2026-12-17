@@ -3,17 +3,31 @@ state={
 	id=1121
 	name="STATE_1121"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = SCA
 		add_core_of = SCA
 		add_core_of = DEN
 
+		victory_points = {
+			15038 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 2
+			15038 = {
+				naval_base = 2
+			}
+		}
 	}
 
 	provinces={
 		15038 
 	}
-	manpower=17546
+	manpower=52561
 	buildings_max_level_factor=1.000
 	state_category=small_island
 }

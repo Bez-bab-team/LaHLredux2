@@ -1,19 +1,26 @@
-
-state={
-	id=620
-	name="STATE_620"
-
-	history={
+state = {
+	id = 620
+	name = "STATE_620"
+	history = {
 		owner = BMN
 		add_core_of = BMN
-
+		victory_points = {
+			4863 5
+		}
+		victory_points = {
+			13992 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
-
-	provinces={
-		1415 2951 3784 3816 4118 4262 4469 4863 5025 5529 5595 6198 6267 6282 6938 6980 7870 8618 13526 13563 13741 13762 13819 13850 13870 13923 13992 
+	provinces = {
+		4262 4863 6198 6267 6938 8618 13923 13992
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 3489966
+	state_category = town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

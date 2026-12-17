@@ -7,12 +7,18 @@ state={
 		owner = CHD
 		add_core_of = CHD
 
+		victory_points = {
+			2226 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 
 	provinces={
 		1295 2226 14526 15016 17487 
 	}
-	manpower=1
+	manpower=685876
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

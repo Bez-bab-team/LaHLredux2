@@ -4,14 +4,25 @@ state={
 	provinces={
 		3574 7143 8846 15081 
 	}
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	manpower=1988506
+	manpower=543743
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
+	resources = {
+		coal = 2
+		tungsten = 24
+	}
 	history={
 		owner = AUS
 		add_core_of = AUS
+		victory_points = {
+			3574 5
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+		}
 	}
 }

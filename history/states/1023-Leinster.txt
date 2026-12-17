@@ -25,6 +25,18 @@ state={
 			10597 2
 		}
 
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			air_base = 5
+			radar_station = 2
+			anti_air_building = 1
+			17628 = {
+				naval_base = 5
+			}
+		}
 	}
 
 	provinces={

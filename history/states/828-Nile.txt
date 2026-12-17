@@ -7,12 +7,21 @@ state={
 		owner = SUD
 		add_core_of = SUD
 
+		victory_points = {
+			4051 3
+		}
+		victory_points = {
+			14293 3
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 
 	provinces={
 		2716 2935 4051 5583 8368 9492 14293 14342 14366 
 	}
-	manpower=1
+	manpower=1576671
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=rural
 }

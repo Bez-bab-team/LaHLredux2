@@ -5,16 +5,35 @@ state={
 	provinces={
 		2357 2706 3324 6365 9242 9275 11872 11970 
 	}
-	manpower=1
+	manpower=24204797
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=megalopolis
+	resources = {
+		coal = 3
+	}
 		history={
 		owner = WRC
 		add_core_of = WRC
-		set_demilitarized_zone = yes
+		victory_points = {
+			6365 12
+		}
 		victory_points = {
 			9242 5
 		}
+		victory_points = {
+			11970 5
+		}
+		set_demilitarized_zone = yes
 
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 6
+			arms_factory = 3
+			air_base = 9
+			radar_station = 2
+			anti_air_building = 3
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 }

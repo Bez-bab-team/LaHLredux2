@@ -1,14 +1,44 @@
 state={
 	id=908
 	name="STATE_908"
+	resources = {
+		steel = 2
+		coal = 2
+	}
 	history={
 		owner = UAS
 		add_core_of = UAS
+		victory_points = {
+			12354 10
+		}
+		victory_points = {
+			3003 3
+		}
+		victory_points = {
+			5606 3
+		}
+		victory_points = {
+			12395 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			radar_station = 1
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			industrial_infrastructure = 1
+			12354 = {
+				naval_base = 4
+			}
+		}
 	}
 	provinces={
 		3003 5606 12354 12395
 	}
-	manpower=1
+	manpower=3895583
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 }

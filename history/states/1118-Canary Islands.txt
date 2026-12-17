@@ -1,14 +1,50 @@
-state={
-	id=1118
-	name="STATE_1118"
-	history={
+state = {
+	id = 1118
+	name = "STATE_1118"
+	resources = {
+		coal = 1
+	}
+	history = {
 		owner = SPA
 		add_core_of = SPA
+		victory_points = {
+			4530 8
+		}
+		victory_points = {
+			13306 5
+		}
+		victory_points = {
+			2481 2
+		}
+		victory_points = {
+			15137 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			air_base = 6
+			radar_station = 2
+			anti_air_building = 1
+			2481 = {
+				naval_base = 3
+			}
+			4530 = {
+				naval_base = 7
+			}
+			13306 = {
+				naval_base = 5
+			}
+			15137 = {
+				naval_base = 3
+			}
+		}
 	}
-	provinces={
-		2481 4530 13264 13306 15137 15139 15141 
+	provinces = {
+		2481 4530 13264 13306 15137 15139 15141
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
+	manpower = 2123354
+	state_category = large_island
+	buildings_max_level_factor = 1.000
 }

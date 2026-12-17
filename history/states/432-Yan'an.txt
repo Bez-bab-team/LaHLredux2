@@ -4,9 +4,13 @@ state={
 	provinces={
 		167 910 2048 2688 3082 4057 5001 5768 6969 7129 7768 8295 8964 9145 9348 12036 12098 12120 12144 12161 12241 12302 12337 12413 12511 
 	}
-	manpower=1
+	manpower=6069127
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
+	resources = {
+		coal = 5
+		oil = 10
+	}
 		history={
 		owner = WRC
 		add_core_of = WRC
@@ -14,5 +18,14 @@ state={
 			7129 5
 		}
 
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 2
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 }

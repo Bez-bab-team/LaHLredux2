@@ -1,0 +1,34 @@
+state = {
+	id = 1459
+	name = "STATE_1459"
+	resources = {
+		coal = 1
+		oil = 2
+	}
+	history = {
+		owner = ODU
+		add_core_of = ODU
+		victory_points = {
+			14869 10
+		}
+		victory_points = {
+			4499 8
+		}
+		victory_points = {
+			6429 8
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+	}
+	provinces = {
+		4499 6429 14869 14922
+	}
+	manpower = 8705153
+	state_category = city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

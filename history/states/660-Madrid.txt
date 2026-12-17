@@ -1,19 +1,36 @@
-
-state={
-	id=660
-	name="STATE_660"
-
-	history={
+state = {
+	id = 660
+	name = "STATE_660"
+	history = {
 		owner = SPA
 		add_core_of = SPA
-
+		victory_points = {
+			6221 20
+		}
+		victory_points = {
+			2925 2
+		}
+		victory_points = {
+			6935 2
+		}
+		victory_points = {
+			11840 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 5
+			arms_factory = 1
+			air_base = 7
+			radar_station = 2
+			anti_air_building = 2
+			energy_infrastructure = 1
+		}
 	}
-
-	provinces={
-		2925 6221 6673 6935 11840 
+	provinces = {
+		2925 6221 6673 6935 11840
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 7259803
+	state_category = metropolis
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

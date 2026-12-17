@@ -1,0 +1,35 @@
+state = {
+	id = 1520
+	name = "STATE_1520"
+	resources = {
+		coal = 3
+	}
+	history = {
+		owner = PAL
+		add_core_of = PAL
+		victory_points = {
+			4364 5
+		}
+		victory_points = {
+			6880 5
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 5
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			6880 = {
+				naval_base = 5
+			}
+		}
+	}
+	provinces = {
+		4364 6880
+	}
+	manpower = 729452
+	state_category = city
+	buildings_max_level_factor = 1.000
+}

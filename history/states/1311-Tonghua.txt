@@ -3,20 +3,32 @@ state={
 	id=1311
 	name="STATE_1311"
 
+	resources = {
+		steel = 4
+		coal = 1
+	}
 	history={
 		owner = MAN
 		add_core_of = MAN
+
 		victory_points = {
 			11683 5
 		}
-
+		victory_points = {
+			11693 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		6256 8186 9107 9374 11683 11693 
 	}
-	manpower=1
+	manpower=2340093
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

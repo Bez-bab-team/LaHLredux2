@@ -4,15 +4,40 @@ state={
 	provinces={
 		2181 2687 4121 6726 14056 14070 
 	}
-	manpower=1
+	manpower=8072697
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=metropolis
+	resources = {
+		steel = 8
+		coal = 2
+	}
 	history={
 		owner = GUD
 		add_core_of = GUD
+
+		victory_points = {
+			4121 15
+		}
+		victory_points = {
+			6726 15
+		}
+		victory_points = {
+			14056 15
+		}
 		victory_points = {
 			2181 5
 		}
-
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 5
+			anti_air_building = 3
+			synthetic_refinery = 2
+			fuel_silo = 2
+			4121 = {
+				naval_base = 5
+			}
+		}
 	}
 }

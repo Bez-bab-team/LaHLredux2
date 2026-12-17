@@ -2,14 +2,36 @@
 state={
 	id=804
 	name="STATE_804"
+	resources = {
+		steel = 10
+		coal = 4
+	}
 	history={
 		owner = EGY
 		add_core_of = EGY
+		victory_points = {
+			9093 12
+		}
+		victory_points = {
+			13125 10
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 5
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			9093 = {
+				naval_base = 7
+			}
+		}
 	}
 	provinces={
 		2169 3519 5481 9093 13125 
 	}
-	manpower=1
+	manpower=2214865
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 }

@@ -3,6 +3,9 @@ state={
 	id=1310
 	name="STATE_1310"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = MAN
 		add_core_of = MAN
@@ -10,13 +13,18 @@ state={
 			6911 5
 		}
 
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
-		1093 4266 6911 7114 7602 11609 11652 
+		1093 4266 6911 7114 7602 11609 11652 14184 
 	}
-	manpower=1
+	manpower=1667304
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

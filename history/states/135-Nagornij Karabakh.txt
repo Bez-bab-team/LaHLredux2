@@ -7,13 +7,33 @@ state={
 		owner = KAR
 		add_core_of = KAR
 
+		victory_points = {
+			1598 2
+		}
+		victory_points = {
+			6099 2
+		}
+		victory_points = {
+			9609 2
+		}
+		victory_points = {
+			11949 1
+		}
+		victory_points = {
+			19445 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		1598 6099 7326 9609 11949 11986 19445 
 	}
-	manpower=1988506
+	manpower=1002967
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

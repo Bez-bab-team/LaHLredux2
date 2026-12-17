@@ -4,11 +4,17 @@ state={
 	history={
 		owner = SNG
 		add_core_of = SNG
+		victory_points = {
+			14511 3
+		}
+		buildings = {
+			infrastructure = 2
+		}
     }
 	provinces={
 		887 3222 4514 5981 6959 14511 
 	}
-	manpower=681310
+	manpower=878677
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=rural
 }

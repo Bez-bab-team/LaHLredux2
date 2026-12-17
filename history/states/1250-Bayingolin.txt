@@ -10,12 +10,16 @@ state={
 			119 5 
 		}
 
+		buildings = {
+			infrastructure = 2
+			air_base = 2
+		}
 	}
 
 	provinces={
 		119 155 564 1020 1281 1361 1492 1549 1706 1937 2093 2565 2619 2731 2851 3552 3663 5035 5621 5924 6439 6702 7144 7320 8282 8857 9075 11791 11922 12021 12071 12228 12386 12476 14985 15017 17397 17408 17410 17412 
 	}
-	manpower=1
+	manpower=137827
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

@@ -7,13 +7,20 @@ state={
 		owner = LEB
 		add_core_of = LEB
 
+		victory_points = {
+			12815 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
 	}
 
 	provinces={
 		1773 12815 
 	}
-	manpower=1988506
+	manpower=607539
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

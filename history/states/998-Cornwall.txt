@@ -19,12 +19,16 @@ state={
 			10850 2
 		}
 		buildings = {
-			infrastructure = 1
+			infrastructure = 5
+			industrial_complex = 1
 			air_base = 1
-			industrial_infrastructure = 1
+			radar_station = 1
 			9091 = {
-				naval_base = 1
+				naval_base = 2
 			}
-        }
+			10850 = {
+				naval_base = 4
+			}
+		}
 	}			
 }

@@ -3,20 +3,41 @@ state={
 	id=39
 	name="STATE_39"
 
+	resources = {
+		coal = 3
+	}
 	history={
 		owner = NSU
 		add_core_of = NSU
-		victory_points = {
-			8811 50 
-		}
 
+		victory_points = {
+			6668 25
+		}
+		victory_points = {
+			2694 3
+		}
+		victory_points = {
+			9312 3
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 4
+			dockyard = 2
+			air_base = 5
+			radar_station = 2
+			anti_air_building = 3
+			6668 = {
+				naval_base = 6
+			}
+		}
 	}
 
 	provinces={
 		2694 6668 9312 18363 
 	}
-	manpower=5398064
+	manpower=5182310
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=metropolis
 	local_supplies=0.000
 }

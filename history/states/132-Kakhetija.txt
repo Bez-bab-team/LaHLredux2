@@ -7,13 +7,20 @@ state={
 		owner = GEO
 		add_core_of = GEO
 
+		victory_points = {
+			11671 1
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 3
+		}
 	}
 
 	provinces={
 		6077 6745 11671 11708 11736 
 	}
-	manpower=1988506
+	manpower=305854
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

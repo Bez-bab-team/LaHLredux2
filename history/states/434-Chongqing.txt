@@ -3,20 +3,57 @@ state={
 	id=434
 	name="STATE_434"
 
+	resources = {
+		steel = 2
+		coal = 4
+	}
 	history={
 		owner = CHQ
 		add_core_of = CHQ
-		victory_points = {
-			4135 5 
-		}
 
+		victory_points = {
+			9922 30
+		}
+		victory_points = {
+			6685 8
+		}
+		victory_points = {
+			13182 8
+		}
+		victory_points = {
+			4135 5
+		}
+		victory_points = {
+			9410 5
+		}
+		victory_points = {
+			9484 5
+		}
+		victory_points = {
+			13104 5
+		}
+		victory_points = {
+			13154 5
+		}
+		victory_points = {
+			13240 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 6
+			arms_factory = 4
+			air_base = 6
+			radar_station = 2
+			anti_air_building = 3
+			energy_infrastructure = 1
+		}
 	}
 
 	provinces={
 		4135 5411 6685 9410 9484 9922 13104 13115 13134 13154 13181 13182 13240 
 	}
-	manpower=1
+	manpower=18945175
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=megalopolis
 	local_supplies=0.000
 }

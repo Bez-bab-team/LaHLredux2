@@ -4,11 +4,19 @@ state={
 	provinces={
 		11719 
 	}
-	manpower=1936006	
+	manpower=1893004	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
     history={
 		owner = UZB
 		add_core_of = UZB
+		victory_points = {
+			11719 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
 	}
 }

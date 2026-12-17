@@ -3,17 +3,75 @@ state={
 	id=38
 	name="STATE_38"
 
+	resources = {
+		coal = 4
+	}
 	history={
 		owner = LEN
 		add_core_of = LEN
 
+		victory_points = {
+			1467 3
+		}
+		victory_points = {
+			12 2
+		}
+		victory_points = {
+			18283 2
+		}
+		victory_points = {
+			18309 2
+		}
+		victory_points = {
+			18316 2
+		}
+		victory_points = {
+			18321 2
+		}
+		victory_points = {
+			18347 2
+		}
+		victory_points = {
+			18375 2
+		}
+		victory_points = {
+			18967 2
+		}
+		victory_points = {
+			20641 2
+		}
+		victory_points = {
+			20818 2
+		}
+		victory_points = {
+			21724 2
+		}
+		victory_points = {
+			18344 1
+		}
+		victory_points = {
+			18402 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			dockyard = 1
+			radar_station = 2
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			commercial_nuclear_reactor = 1
+			1467 = {
+				naval_base = 5
+			}
+		}
 	}
 
 	provinces={
 		12 884 1467 10119 10140 10147 16555 18261 18268 18276 18281 18283 18309 18314 18316 18321 18335 18344 18347 18350 18375 18377 18384 18386 18402 18414 18967 18974 19156 19504 19582 20597 20641 20672 20700 20781 20818 21724 21725 
 	}
-	manpower=1875872
+	manpower=1689643
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

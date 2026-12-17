@@ -4,14 +4,20 @@ state={
 	provinces={
 		17736 
 	}
-	manpower=1
+	manpower=38050
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=enclave
 	history={
 		owner = MNC
 		add_core_of = MNC
 		victory_points = {
-			17736 5
-        }
+			17736 2
+		}
+		buildings = {
+			infrastructure = 3
+			17736 = {
+				naval_base = 1
+			}
+		}
     }
 }

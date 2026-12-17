@@ -7,15 +7,31 @@ state={
 
 	}
 	
-	manpower=1
+	manpower=4043691
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=metropolis
+	resources = {
+		steel = 3
+		coal = 1
+	}
 	    history={
 		owner = SHA
 		add_core_of = SHA
+
+		victory_points = {
+			12663 15
+		}
 		victory_points = {
 			1037 5
 		}
-
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			12663 = {
+				naval_base = 6
+			}
+		}
 	}
 }

@@ -7,12 +7,21 @@ state={
 		owner = KAL
 		add_core_of = KAL
 
+		victory_points = {
+			1519 1
+		}
+		victory_points = {
+			21435 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
 	}
 
 	provinces={
 		253 1426 1519 2742 11365 21435 21440 21442 21443 
 	}
-	manpower=102177
+	manpower=125067
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

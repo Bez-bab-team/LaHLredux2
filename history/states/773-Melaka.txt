@@ -1,14 +1,31 @@
 state={
 	id=773
 	name="STATE_773"
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = MLS
 		add_core_of = MLS
+		victory_points = {
+			14999 10
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			industrial_infrastructure = 1
+			14999 = {
+				naval_base = 4
+			}
+		}
 	}
 	provinces={
 		14999 
 	}
-	manpower=1
+	manpower=950404
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
 }

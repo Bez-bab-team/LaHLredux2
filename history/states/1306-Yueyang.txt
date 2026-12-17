@@ -3,20 +3,36 @@ state={
 	id=1306
 	name="STATE_1306"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = CMS
 		add_core_of = CMS
-		victory_points = {
-			1307 5 
-		}
 
+		victory_points = {
+			6102 8
+		}
+		victory_points = {
+			1307 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			industrial_infrastructure = 1
+		}
 	}
 
 	provinces={
 		1307 3864 4389 4428 5129 6102 8085 9558 13222 13230 17474 17475 17478 
 	}
-	manpower=1
+	manpower=6058087
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

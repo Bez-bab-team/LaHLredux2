@@ -4,11 +4,21 @@ state={
 	provinces={
 		12171 15093 15104 15121 
 	}
-	manpower=1
+	manpower=187375
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 	history={
 		owner = GRE
 		add_core_of = GRE
+		victory_points = {
+			15093 2
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 4
+			15093 = {
+				naval_base = 4
+			}
+		}
 	}
 }

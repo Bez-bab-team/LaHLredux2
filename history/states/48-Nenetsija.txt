@@ -3,16 +3,29 @@ state={
 	id=48
 	name="STATE_48"
 
+	resources = {
+		oil = 6
+	}
 	history={
 		owner = RWR
 		add_core_of = RWR
 
+		victory_points = {
+			315 1
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			315 = {
+				naval_base = 1
+			}
+		}
 	}
 
 	provinces={
 		315 3158 9944 21123 21127 21128 21129 21130 21131 21141 21164 21181 21190 21191 21192 21201 21220 21222 21223 21244 21250 21269 21273 
 	}
-	manpower=77456
+	manpower=34533
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

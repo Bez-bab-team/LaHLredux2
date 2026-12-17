@@ -5,12 +5,21 @@ state={
 		owner = BKF
 		add_core_of = BKF
 
+		victory_points = {
+			1052 3
+		}
+		victory_points = {
+			14573 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 	provinces={
 		1052 5165 14510 14573 
 	}
-	manpower=1939319
-	state_category=pastoral
+	manpower=1568041
+	state_category=rural
 	buildings_max_level_factor=1
 	local_supplies=0
 }

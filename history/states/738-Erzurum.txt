@@ -7,13 +7,40 @@ state={
 		owner = BYZ
 		add_core_of = BYZ
 
+		victory_points = {
+			9330 12
+		}
+		victory_points = {
+			8869 3
+		}
+		victory_points = {
+			11958 3
+		}
+		victory_points = {
+			11975 3
+		}
+		victory_points = {
+			12004 3
+		}
+		victory_points = {
+			6417 2
+		}
+		victory_points = {
+			12058 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 3
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		2625 3026 4223 4672 6417 7303 7583 7662 8749 8869 9025 9330 9963 10012 11836 11892 11905 11948 11957 11958 11975 12004 12058 
 	}
-	manpower=1
+	manpower=2002197
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

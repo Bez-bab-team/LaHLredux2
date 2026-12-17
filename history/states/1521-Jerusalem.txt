@@ -1,0 +1,22 @@
+state = {
+	id = 1521
+	name = "STATE_1521"
+	history = {
+		owner = PAL
+		add_core_of = PAL
+		victory_points = {
+			13609 12
+		}
+		buildings = {
+			infrastructure = 4
+			arms_factory = 1
+		}
+	}
+	provinces = {
+		13609
+	}
+	manpower = 1223563
+	state_category = metropolis
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

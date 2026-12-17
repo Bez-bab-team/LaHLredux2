@@ -3,17 +3,50 @@ state={
 	id=35
 	name="STATE_35"
 
+	resources = {
+		steel = 3
+	}
 	history={
 		owner = MSC
 		add_core_of = MSC
 
+		victory_points = {
+			20850 8
+		}
+		victory_points = {
+			8861 3
+		}
+		victory_points = {
+			1158 2
+		}
+		victory_points = {
+			4408 1
+		}
+		victory_points = {
+			6086 1
+		}
+		victory_points = {
+			10446 1
+		}
+		victory_points = {
+			21684 1
+		}
+		victory_points = {
+			21688 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 4
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		509 1158 4408 6086 7641 8861 10395 10446 10460 17591 20850 21676 21684 21687 21688 
 	}
-	manpower=1
+	manpower=1024534
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

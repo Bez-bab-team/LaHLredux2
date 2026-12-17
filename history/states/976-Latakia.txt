@@ -3,17 +3,42 @@ state={
 	id=976
 	name="STATE_976"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = ASS
 		add_core_of = ASS
 
+		victory_points = {
+			4809 10
+		}
+		victory_points = {
+			12591 8
+		}
+		victory_points = {
+			12529 2
+		}
+		victory_points = {
+			12603 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			12591 = {
+				naval_base = 6
+			}
+		}
 	}
 
 	provinces={
 		4809 12529 12591 12603 
 	}
-	manpower=1988506
+	manpower=1804427
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 	
 }

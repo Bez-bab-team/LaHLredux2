@@ -8,9 +8,18 @@ state={
 		owner = GOR
 		add_core_of = GOR
 
+		victory_points = {
+			4967 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+			radar_station = 1
+		}
 	}
-	state_category=pastoral
-	manpower=76354
+	state_category=rural
+	manpower=145571
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

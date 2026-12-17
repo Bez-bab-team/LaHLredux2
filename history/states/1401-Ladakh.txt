@@ -1,0 +1,25 @@
+state = {
+	id = 1401
+	name = "STATE_1401"
+	history = {
+		owner = IND
+		add_core_of = IND
+		victory_points = {
+			8807 2
+		}
+		victory_points = {
+			1044 1
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 1
+		}
+	}
+	provinces = {
+		317 463 574 1044 1604 6148 6696 8482 8807
+	}
+	manpower = 397825
+	state_category = pastoral
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

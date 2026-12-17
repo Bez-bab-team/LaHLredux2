@@ -1,0 +1,43 @@
+state = {
+	id = 1576
+	name = "STATE_1576"
+	resources = {
+		steel = 4
+		coal = 3
+	}
+	history = {
+		owner = NIG
+		add_core_of = NIG
+		victory_points = {
+			2352 20
+		}
+		victory_points = {
+			4554 12
+		}
+		victory_points = {
+			5291 8
+		}
+		victory_points = {
+			1753 3
+		}
+		victory_points = {
+			7934 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			14737 = {
+				dam = 1
+			}
+		}
+	}
+	provinces = {
+		1500 1651 1753 2352 3961 4554 5291 7934 8427 14737 14781 14806 14828 14830 17490
+	}
+	manpower = 10414869
+	state_category = city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

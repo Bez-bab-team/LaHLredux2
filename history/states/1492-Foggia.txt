@@ -1,0 +1,37 @@
+state = {
+	id = 1492
+	name = "STATE_1492"
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = LUM
+		add_core_of = LUM
+		victory_points = {
+			11745 3
+		}
+		victory_points = {
+			2489 2
+		}
+		victory_points = {
+			4411 2
+		}
+		victory_points = {
+			11710 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			air_base = 4
+			2489 = {
+				naval_base = 2
+			}
+		}
+	}
+	provinces = {
+		2489 4411 11710 11745
+	}
+	manpower = 620207
+	state_category = city
+	buildings_max_level_factor = 1.000
+}

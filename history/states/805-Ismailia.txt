@@ -2,14 +2,28 @@
 state={
 	id=805
 	name="STATE_805"
+	resources = {
+		steel = 1
+		coal = 5
+	}
 	history={
 		owner = EGY
 		add_core_of = EGY
+		victory_points = {
+			13117 12
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 6
+			industrial_infrastructure = 1
+		}
 	}
 	provinces={
-		13117 
+		13117 14099 
 	}
-	manpower=1
+	manpower=5874977
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
 }

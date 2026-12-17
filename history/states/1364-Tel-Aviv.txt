@@ -1,16 +1,41 @@
-state={
-	id=1364
-	name="STATE_1364"
-	provinces={
-		13473 21235 21333 21743 
+state = {
+	id = 1364
+	name = "STATE_1364"
+	resources = {
+		coal = 4
 	}
-	history={
+	history = {
 		owner = ISR
 		add_core_of = ISR
-
+		victory_points = {
+			13473 8
+		}
+		victory_points = {
+			21333 5
+		}
+		victory_points = {
+			21743 5
+		}
+		victory_points = {
+			21235 3
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 5
+			arms_factory = 4
+			air_base = 6
+			radar_station = 2
+			anti_air_building = 2
+			21333 = {
+				naval_base = 1
+			}
+		}
 	}
-	manpower=1
-	state_category=pastoral
-	buildings_max_level_factor=1.000
-	local_supplies=0.000
+	provinces = {
+		13473 21235 21333 21743
+	}
+	manpower = 4478592
+	state_category = metropolis
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

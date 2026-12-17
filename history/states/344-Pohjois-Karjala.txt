@@ -3,17 +3,32 @@ state={
 	id=344
 	name="STATE_344"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = FIN
 		add_core_of = FIN
 
+		victory_points = {
+			10067 3
+		}
+		victory_points = {
+			9012 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		9012 10067 10070 17289 17294 17297 17305 18476 18501 18523 18526 18543 18556 18562 18574 18578 
 	}
-	manpower=1
+	manpower=148428
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

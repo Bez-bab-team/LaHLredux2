@@ -6,17 +6,26 @@ state={
 	history={
 		owner = NRS
 		add_core_of = NRS
-		victory_points = {
-			8866 10 
-		}
 
+		victory_points = {
+			4236 8
+		}
+		buildings = {
+			infrastructure = 4
+			arms_factory = 1
+			dockyard = 1
+			air_base = 2
+			4236 = {
+				naval_base = 7
+			}
+		}
 	}
 
 	provinces={
 		4236 
 	}
-	manpower=681470
+	manpower=458956
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

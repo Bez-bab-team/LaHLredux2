@@ -3,6 +3,9 @@ state={
 	id=1206
 	name="STATE_1206"
 
+	resources = {
+		coal = 3
+	}
 	history={
 		owner = HOK
 		add_core_of = HOK
@@ -10,13 +13,22 @@ state={
 			1057 5 
 		}
 
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			industrial_infrastructure = 1
+			13821 = {
+				naval_base = 3
+			}
+		}
 	}
 
 	provinces={
 		1057 1398 2571 7002 9494 13715 13734 13821 
 	}
-	manpower=1
+	manpower=3787848
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

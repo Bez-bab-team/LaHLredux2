@@ -3,17 +3,40 @@ state={
 	id=652
 	name="STATE_652"
 
+	resources = {
+		coal = 5
+	}
 	history={
 		owner = FRA
 		add_core_of = FRA
 
+		victory_points = {
+			8156 3
+		}
+		victory_points = {
+			11124 3
+		}
+		victory_points = {
+			7299 2
+		}
+		victory_points = {
+			11027 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 3
+			anti_air_building = 1
+			commercial_nuclear_reactor = 1
+		}
 	}
 
 	provinces={
 		6396 7299 7799 8156 10988 10996 11027 11061 11067 11124 
 	}
-	manpower=1988506
+	manpower=1478126
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 	
 }

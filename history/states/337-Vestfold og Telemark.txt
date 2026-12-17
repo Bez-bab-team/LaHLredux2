@@ -3,18 +3,44 @@ state={
 	id=337
 	name="STATE_337"
 
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = SCA
 		add_core_of = SCA
 		add_core_of = NOR
 
+		victory_points = {
+			5697 2
+		}
+		victory_points = {
+			10166 2
+		}
+		victory_points = {
+			10175 2
+		}
+		victory_points = {
+			18329 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			10166 = {
+				naval_base = 5
+			}
+		}
 	}
 
 	provinces={
 		4317 5697 10166 10173 10175 18320 18329 
 	}
-	manpower=1
+	manpower=481629
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

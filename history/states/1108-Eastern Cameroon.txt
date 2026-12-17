@@ -7,13 +7,25 @@ state={
 		owner = CMR
 		add_core_of = CMR
 
+		victory_points = {
+			5719 3
+		}
+		victory_points = {
+			5426 2
+		}
+		victory_points = {
+			5932 2
+		}
+		buildings = {
+			infrastructure = 2
+		}
 	}
 
 	provinces={
-		1593 1922 2075 4038 5426 5719 5932 6572 7288 7905 7921 8556 
+		1593 1922 2075 4038 5426 5719 5932 6572 7288 7905 7921 8556 16235 
 	}
-	manpower=1
+	manpower=989110
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

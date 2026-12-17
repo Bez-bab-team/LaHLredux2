@@ -3,17 +3,95 @@ state={
 	id=256
 	name="STATE_256"
 
+	resources = {
+		steel = 8
+		coal = 3
+		aluminium = 11
+	}
 	history={
 		owner = SBT
 		add_core_of = SBT
 
+		victory_points = {
+			21275 15
+		}
+		victory_points = {
+			2162 5
+		}
+		victory_points = {
+			4804 5
+		}
+		victory_points = {
+			6924 3
+		}
+		victory_points = {
+			11412 3
+		}
+		victory_points = {
+			1514 2
+		}
+		victory_points = {
+			3374 2
+		}
+		victory_points = {
+			8532 2
+		}
+		victory_points = {
+			9157 2
+		}
+		victory_points = {
+			11333 2
+		}
+		victory_points = {
+			11400 2
+		}
+		victory_points = {
+			11417 2
+		}
+		victory_points = {
+			11475 2
+		}
+		victory_points = {
+			11476 2
+		}
+		victory_points = {
+			18012 2
+		}
+		victory_points = {
+			18094 2
+		}
+		victory_points = {
+			18108 2
+		}
+		victory_points = {
+			1867 1
+		}
+		victory_points = {
+			11380 1
+		}
+		victory_points = {
+			11434 1
+		}
+		victory_points = {
+			11452 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 7
+			radar_station = 2
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 
 	provinces={
 		1514 1867 2162 3374 4804 6924 8532 8992 9157 11332 11333 11367 11380 11400 11412 11417 11434 11452 11454 11475 11476 18012 18094 18108 21275 
 	}
-	manpower=1
+	manpower=6308019
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

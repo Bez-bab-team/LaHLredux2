@@ -4,11 +4,17 @@ state={
 	history={
 		owner = CAR
 		add_core_of = CAR
+		victory_points = {
+			288 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 	provinces={
 		 3923 7586 288
 	}
-	manpower=1
+	manpower=141045
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

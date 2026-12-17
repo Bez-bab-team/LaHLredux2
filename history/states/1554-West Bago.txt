@@ -1,0 +1,22 @@
+state = {
+	id = 1554
+	name = "STATE_1554"
+	history = {
+		owner = MNM
+		add_core_of = MNM
+		victory_points = {
+			14254 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
+	provinces = {
+		146 2930 6350 8110 8819 9479 9696 14220 14254
+	}
+	manpower = 2593018
+	state_category = town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

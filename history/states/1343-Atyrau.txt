@@ -5,13 +5,38 @@ state={
 	provinces={
 		677 688 753 829 831 945 1098 1125 1182 1251 1452 1567 1667 1709 1897 2015 2100 2182 2190 2217 2253 2355 2434 2580 2659 2814 2838 2947 2997 3021 3230 3256 3652 4287 4310 4369 4417 4561 4986 4992 5229 5790 5796 6040 6206 6389 6437 6617 7015 7118 7289 7850 7925 7989 8388 8422 9819 9983 9992 10047 10055 10060 10445 11035 11066 18046 21832 
 	}
+	resources = {
+		oil = 33
+	}
 	history={
 		owner = GOR
 		add_core_of = GOR
 
+		victory_points = {
+			21832 8
+		}
+		victory_points = {
+			1667 2
+		}
+		victory_points = {
+			7118 2
+		}
+		victory_points = {
+			2100 1
+		}
+		victory_points = {
+			11066 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 3
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
-	state_category=pastoral
-	manpower=711830
+	state_category=town
+	manpower=577652
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

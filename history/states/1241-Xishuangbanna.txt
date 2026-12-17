@@ -3,20 +3,33 @@ state={
 	id=1241
 	name="STATE_1241"
 
+	resources = {
+		steel = 1
+		coal = 1
+		rubber = 7
+	}
 	history={
 		owner = MTA
 		add_core_of = MTA
-		victory_points = {
-			14007 5 
-		}
 
+		victory_points = {
+			252 5
+		}
+		victory_points = {
+			14007 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 2
+		}
 	}
 
 	provinces={
 		252 1149 2120 3290 5851 6656 14007 
 	}
-	manpower=1
+	manpower=1319960
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

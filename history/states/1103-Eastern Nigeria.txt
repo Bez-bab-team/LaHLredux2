@@ -1,19 +1,43 @@
-
-state={
-	id=1103
-	name="STATE_1103"
-
-	history={
+state = {
+	id = 1103
+	name = "STATE_1103"
+	resources = {
+		coal = 2
+		oil = 1
+	}
+	history = {
 		owner = BIA
 		add_core_of = BIA
-
+		victory_points = {
+			14915 15
+		}
+		victory_points = {
+			8461 12
+		}
+		victory_points = {
+			14937 12
+		}
+		victory_points = {
+			5065 10
+		}
+		victory_points = {
+			1544 3
+		}
+		victory_points = {
+			8287 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 2
+		}
 	}
-
-	provinces={
-		1544 1865 4939 5065 5233 5854 6200 6339 6645 7862 8287 8461 8564 8859 14915 14937 14938 14958 
+	provinces = {
+		1544 5065 5233 8287 8461 14915 14937
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 25550734
+	state_category = large_city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

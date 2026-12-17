@@ -1,0 +1,49 @@
+state = {
+	id = 1496
+	name = "STATE_1496"
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = LZO
+		add_core_of = LZO
+		victory_points = {
+			4254 3
+		}
+		victory_points = {
+			11741 3
+		}
+		victory_points = {
+			1915 2
+		}
+		victory_points = {
+			11709 2
+		}
+		victory_points = {
+			11722 2
+		}
+		victory_points = {
+			11750 2
+		}
+		victory_points = {
+			11727 1
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 7
+			anti_air_building = 1
+			energy_infrastructure = 1
+			11750 = {
+				naval_base = 2
+			}
+		}
+	}
+	provinces = {
+		1915 4254 11709 11722 11727 11741 11750
+	}
+	manpower = 2685853
+	state_category = city
+	buildings_max_level_factor = 1.000
+}

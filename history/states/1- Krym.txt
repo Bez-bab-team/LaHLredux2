@@ -6,26 +6,59 @@ state={
 	history={
 		owner = NRS
 		add_core_of = NRS
-		victory_points = {
-			3629 2 
-		}
-		victory_points = {
-			11363 11 
-		}
-		victory_points = {
-			11317 5 
-		}
-		victory_points = {
-			7792 5 
-		}
 
+		victory_points = {
+			3767 8
+		}
+		victory_points = {
+			321 3
+		}
+		victory_points = {
+			8866 3
+		}
+		victory_points = {
+			8997 3
+		}
+		victory_points = {
+			2441 2
+		}
+		victory_points = {
+			7107 2
+		}
+		victory_points = {
+			11383 2
+		}
+		victory_points = {
+			19069 2
+		}
+		victory_points = {
+			19094 2
+		}
+		victory_points = {
+			2591 1
+		}
+		victory_points = {
+			2768 1
+		}
+		victory_points = {
+			8533 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 5
+			radar_station = 2
+			8997 = {
+				naval_base = 3
+			}
+		}
 	}
 
 	provinces={
 		239 321 2303 2441 2591 2768 3767 5834 7107 7420 7787 8533 8866 8997 11383 19069 19094 
 	}
-	manpower=4442000
+	manpower=1920823
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

@@ -4,11 +4,28 @@ state={
 	history={
 		owner = NGR
 		add_core_of = NGR
+		victory_points = {
+			4896 8
+		}
+		victory_points = {
+			3126 2
+		}
+		victory_points = {
+			14464 2
+		}
+		victory_points = {
+			14529 2
+		}
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+			air_base = 1
+		}
 	}
 	provinces={
-		855 996 1579 2021 2858 3126 3944 4405 4896 5140 14464 14525 14529 14535 14552 
+		855 996 1579 2021 2858 3126 3944 4405 4896 5140 14464 14525 14529 14535 14552 15588 
 	}
-	manpower=1
+	manpower=5032200
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 }

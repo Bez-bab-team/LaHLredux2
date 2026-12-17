@@ -19,10 +19,17 @@ state={
 			17614 5
 		}
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 1
-			arms_factory = 2
-        }
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 5
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			10520 = {
+				naval_base = 4
+			}
+		}
 	}
 	provinces={
 		5183 10491 10520 17609 17614 17619 17623 17626 

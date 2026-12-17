@@ -2,16 +2,36 @@ state={
 	id=679
 	name="STATE_679"
 	provinces={
-		5905 6459 
+		5905 6459 16274 
 	}
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	manpower=1988506
+	manpower=479162
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = SPA
 		add_core_of = SPA
+		victory_points = {
+			5905 2
+		}
+		victory_points = {
+			16274 2
+		}
+		victory_points = {
+			6459 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 2
+			radar_station = 1
+			6459 = {
+				naval_base = 1
+			}
+		}
 	}
 }

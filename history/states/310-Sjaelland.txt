@@ -4,12 +4,40 @@ state={
 	provinces={
 		5884 7174 7961 9220 
 	}
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = SCA
 		add_core_of = SCA
+		victory_points = {
+			5884 2
+		}
+		victory_points = {
+			7174 2
+		}
+		victory_points = {
+			7961 2
+		}
+		victory_points = {
+			9220 1
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+			radar_station = 1
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			7961 = {
+				naval_base = 4
+			}
+		}
 	}
-	manpower=1988506
+	manpower=843584
 	buildings_max_level_factor=1
-	state_category=pastoral
+	state_category=city
 	local_supplies=0
 }

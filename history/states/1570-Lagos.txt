@@ -1,0 +1,33 @@
+state = {
+	id = 1570
+	name = "STATE_1570"
+	history = {
+		owner = ODU
+		add_core_of = ODU
+		victory_points = {
+			224 30
+		}
+		victory_points = {
+			14987 10
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			anti_air_building = 2
+			energy_infrastructure = 1
+			224 = {
+				naval_base = 6
+			}
+		}
+	}
+	provinces = {
+		224 14987
+	}
+	manpower = 12956461
+	state_category = metropolis
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

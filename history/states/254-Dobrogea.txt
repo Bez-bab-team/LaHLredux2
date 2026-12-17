@@ -3,17 +3,44 @@ state={
 	id=254
 	name="STATE_254"
 
+	resources = {
+		coal = 3
+		oil = 4
+	}
 	history={
 		owner = SBT
 		add_core_of = SBT
 
+		victory_points = {
+			6343 8
+		}
+		victory_points = {
+			8774 2
+		}
+		victory_points = {
+			18099 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 3
+			radar_station = 1
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			commercial_nuclear_reactor = 1
+			6343 = {
+				naval_base = 7
+			}
+		}
 	}
 
 	provinces={
 		2376 6343 7829 8774 9510 11471 18062 18076 18099 
 	}
-	manpower=1
+	manpower=832827
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

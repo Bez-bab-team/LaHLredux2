@@ -5,11 +5,20 @@ state={
 		owner = GBS
 		add_core_of = GBS
 
+		victory_points = {
+			14265 2
+		}
+		victory_points = {
+			14644 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 	provinces={
 		14265 14644 17500 
 	}
-	manpower=425537
+	manpower=566757
 	buildings_max_level_factor=1
 	state_category=pastoral
 	local_supplies=0

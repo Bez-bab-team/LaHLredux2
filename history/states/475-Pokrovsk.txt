@@ -3,17 +3,106 @@ state={
 	id=475
 	name="STATE_475"
 
+	resources = {
+		steel = 20
+		coal = 2
+	}
 	history={
 		owner = VER
 		add_core_of = VER
 
+		victory_points = {
+			21113 8
+		}
+		victory_points = {
+			21756 8
+		}
+		victory_points = {
+			2509 2
+		}
+		victory_points = {
+			9838 2
+		}
+		victory_points = {
+			10345 2
+		}
+		victory_points = {
+			10414 2
+		}
+		victory_points = {
+			10548 2
+		}
+		victory_points = {
+			19719 2
+		}
+		victory_points = {
+			21133 2
+		}
+		victory_points = {
+			21751 2
+		}
+		victory_points = {
+			21752 2
+		}
+		victory_points = {
+			21753 2
+		}
+		victory_points = {
+			21754 2
+		}
+		victory_points = {
+			261 1
+		}
+		victory_points = {
+			2458 1
+		}
+		victory_points = {
+			5458 1
+		}
+		victory_points = {
+			5959 1
+		}
+		victory_points = {
+			6646 1
+		}
+		victory_points = {
+			7596 1
+		}
+		victory_points = {
+			10359 1
+		}
+		victory_points = {
+			10380 1
+		}
+		victory_points = {
+			10416 1
+		}
+		victory_points = {
+			19964 1
+		}
+		victory_points = {
+			20152 1
+		}
+		victory_points = {
+			21060 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 5
+			radar_station = 1
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 
 	provinces={
 		261 792 1013 1444 2251 2458 2509 4669 4851 5029 5458 5902 5959 6646 6937 7596 7891 9416 9724 9771 9838 10345 10359 10380 10402 10407 10414 10416 10432 10548 10585 19719 19720 19964 20094 20116 20117 20152 20166 20184 20215 20993 21060 21113 21121 21133 21751 21752 21753 21754 21755 21756 
 	}
-	manpower=2087469
+	manpower=2669582
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

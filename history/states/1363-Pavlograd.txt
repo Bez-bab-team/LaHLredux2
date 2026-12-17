@@ -8,9 +8,18 @@ state={
 		owner = NRS
 		add_core_of = NRS
 
+		victory_points = {
+			11014 3
+		}
+		victory_points = {
+			5036 2
+		}
+		buildings = {
+			infrastructure = 3
+		}
 	}
-	state_category=pastoral
-	manpower=1
+	state_category=rural
+	manpower=512059
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

@@ -4,15 +4,31 @@ state={
 	provinces={
 		660 965 5199 5767 6465 9182 9773 12915 12981 13004 13013 13043 13056 13088 
 	}
-	manpower=1
+	manpower=5982687
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = CHQ
 		add_core_of = CHQ
+
+		victory_points = {
+			6465 8
+		}
 		victory_points = {
 			660 5
 		}
-
+		victory_points = {
+			13004 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+			industrial_infrastructure = 1
+		}
 	}
 }

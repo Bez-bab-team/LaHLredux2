@@ -16,13 +16,12 @@ state={
 			8334 2
 		}
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 2
-			energy_infrastructure = 1
-			arms_factory = 1
+			infrastructure = 5
+			industrial_complex = 1
 			air_base = 1
+			commercial_nuclear_reactor = 1
 			17569 = {
-				naval_base = 1
+				naval_base = 5
 			}
 		}
     }

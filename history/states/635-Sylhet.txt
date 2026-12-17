@@ -1,14 +1,28 @@
 state={
 	id=635
 	name="STATE_635"
+	resources = {
+		coal = 2
+		oil = 1
+	}
 	history={
 		owner = BNG
 		add_core_of = BNG
+		victory_points = {
+			4961 5
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 3
+			radar_station = 1
+		}
 	}
 	provinces={
 		3618 4961 5797 6526 13744 13761 13777 
 	}
-	manpower=1
+	manpower=11691738
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 }

@@ -4,17 +4,30 @@ state={
 	provinces={
 		231 2712 6125 8546 9323 10027 
 	}
-	manpower=58678
+	manpower=18340
 	buildings_max_level_factor=1.000
     state_category=rural
+	resources = {
+		coal = 2
+		aluminium = 7
+	}
 	history={
 		owner = ICE
 		add_core_of = ICE
-		buildings = {
-			energy_infrastructure = 1
+		victory_points = {
+			231 1
 		}
 		victory_points = {
-			231 2
+			8546 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+			radar_station = 1
+			8546 = {
+				naval_base = 2
+			}
 		}
 	}
 }

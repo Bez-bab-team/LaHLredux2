@@ -1,14 +1,28 @@
-state={
-	id=697
-	name="STATE_697"
-	provinces={
-		11714 
+state = {
+	id = 697
+	name = "STATE_697"
+	resources = {
+		coal = 1
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+	history = {
 		owner = LUM
 		add_core_of = LUM
+		victory_points = {
+			11714 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			radar_station = 1
+			11714 = {
+				naval_base = 1
+			}
+		}
 	}
+	provinces = {
+		11714
+	}
+	manpower = 303264
+	state_category = large_town
+	buildings_max_level_factor = 1.000
 }

@@ -1,14 +1,26 @@
-state={
-	id=601
-	name="STATE_601"
-	history={
+state = {
+	id = 601
+	name = "STATE_601"
+	resources = {
+		coal = 1
+	}
+	history = {
 		owner = IND
 		add_core_of = IND
+		victory_points = {
+			13841 8
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+			radar_station = 1
+		}
 	}
-	provinces={
-		4089 4599 13835 13841 
+	provinces = {
+		4089 4599 13835 13841
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
+	manpower = 4255349
+	state_category = large_town
+	buildings_max_level_factor = 1.000
 }

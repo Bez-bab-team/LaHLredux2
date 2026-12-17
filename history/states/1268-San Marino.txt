@@ -4,14 +4,17 @@ state={
 	provinces={
 		17737 
 	}
-	manpower=1
+	manpower=34770
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=enclave
 	history={
 		owner = SAN
 		add_core_of = SAN
 		victory_points = {
-			17737 5
-        }
+			17737 1
+		}
+		buildings = {
+			infrastructure = 3
+		}
     }
 }

@@ -1,14 +1,35 @@
 state={
 	id=1095
 	name="STATE_1095"
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = BNN
 		add_core_of = BNN
+		victory_points = {
+			9095 10
+		}
+		victory_points = {
+			1987 8
+		}
+		victory_points = {
+			6714 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 2
+			9095 = {
+				naval_base = 4
+			}
+		}
     }
 	provinces={
 		1987 6714 9095 
 	}
-	manpower=1
+	manpower=7102103
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 }

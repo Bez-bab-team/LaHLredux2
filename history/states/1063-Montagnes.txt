@@ -4,11 +4,28 @@ state={
 	history={
 		owner = IVC
 		add_core_of = IVC
+		victory_points = {
+			8798 5
+		}
+		victory_points = {
+			9079 3
+		}
+		victory_points = {
+			9774 3
+		}
+		victory_points = {
+			66 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
     }
 	provinces={
 		66 5810 8798 9079 9774 17493 
 	}
-	manpower=2371920	
+	manpower=3119470	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 }

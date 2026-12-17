@@ -1,14 +1,28 @@
 state={
 	id=1068
 	name="STATE_1068"
+	resources = {
+		aluminium = 2
+	}
 	history={
 		owner = IVC
 		add_core_of = IVC
+		victory_points = {
+			4199 8
+		}
+		victory_points = {
+			4830 2
+		}
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			air_base = 2
+		}
     }
 	provinces={
 		2841 4199 4830 5273 
 	}
-	manpower=1594177
+	manpower=2008261
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 }

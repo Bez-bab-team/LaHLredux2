@@ -1,0 +1,40 @@
+state = {
+	id = 1497
+	name = "STATE_1497"
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = TUS
+		add_core_of = TUS
+		victory_points = {
+			11507 5
+		}
+		victory_points = {
+			11498 3
+		}
+		victory_points = {
+			11468 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			radar_station = 3
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			11507 = {
+				naval_base = 7
+			}
+		}
+	}
+	provinces = {
+		11468 11498 11507 11578
+	}
+	manpower = 1457472
+	state_category = city
+	buildings_max_level_factor = 1.000
+}

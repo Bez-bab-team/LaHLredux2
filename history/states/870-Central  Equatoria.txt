@@ -1,14 +1,28 @@
 state={
 	id=870
 	name="STATE_870"
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = SUD
 		add_core_of = SUD
+		victory_points = {
+			405 8
+		}
+		victory_points = {
+			5050 8
+		}
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+			air_base = 3
+		}
 	}
 	provinces={
 		 7988 3272 1041 405 3485 5050 
 	}
-	manpower=1
+	manpower=1119217
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=rural
 }

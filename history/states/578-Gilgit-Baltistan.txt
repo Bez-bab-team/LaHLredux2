@@ -1,19 +1,25 @@
-
-state={
-	id=578
-	name="STATE_578"
-
-	history={
+state = {
+	id = 578
+	name = "STATE_578"
+	history = {
 		owner = NPA
 		add_core_of = NPA
-
+		victory_points = {
+			5362 8
+		}
+		victory_points = {
+			9411 5
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 3
+		}
 	}
-
-	provinces={
-		715 2319 2634 3840 3857 3989 4100 4721 5187 5362 5819 7202 8397 9296 9411 9499 12491 12526 12543 
+	provinces = {
+		715 2319 2634 3840 3857 3989 4100 4721 5187 5362 5819 7202 8397 9296 9411 9499 12491 12526 12543
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 1082064
+	state_category = rural
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

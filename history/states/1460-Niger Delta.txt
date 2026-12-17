@@ -1,0 +1,40 @@
+state = {
+	id = 1460
+	name = "STATE_1460"
+	resources = {
+		coal = 1
+		oil = 17
+	}
+	history = {
+		owner = BIA
+		add_core_of = BIA
+		victory_points = {
+			1865 15
+		}
+		victory_points = {
+			14938 10
+		}
+		victory_points = {
+			14958 8
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 5
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			1865 = {
+				naval_base = 4
+			}
+		}
+	}
+	provinces = {
+		1865 4939 6200 14938 14958
+	}
+	manpower = 11990582
+	state_category = large_city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

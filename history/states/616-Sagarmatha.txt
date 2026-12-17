@@ -4,11 +4,20 @@ state={
 	history={
 		owner = NPL
 		add_core_of = NPL
+		victory_points = {
+			13457 3
+		}
+		victory_points = {
+			13503 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 	provinces={
 		79 13441 13457 13503 
 	}
-	manpower=1
+	manpower=1964223
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 }

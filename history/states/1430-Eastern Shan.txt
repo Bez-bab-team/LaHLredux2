@@ -1,0 +1,22 @@
+state = {
+	id = 1430
+	name = "STATE_1430"
+	history = {
+		owner = ALF
+		add_core_of = ALF
+		victory_points = {
+			9102 5
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 1
+		}
+	}
+	provinces = {
+		171 1379 4208 4363 4786 9102 9981 17761
+	}
+	manpower = 757680
+	state_category = rural
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

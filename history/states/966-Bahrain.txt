@@ -5,12 +5,36 @@ state={
 	provinces={
 		8659 15144 
 	}
+	resources = {
+		steel = 6
+		coal = 7
+		oil = 10
+		aluminium = 29
+	}
 	history={
 		owner = BAH
 		add_core_of = BAH
+		victory_points = {
+			8659 3
+		}
+		victory_points = {
+			15144 3
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 5
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			15144 = {
+				naval_base = 5
+			}
+		}
 	}	
-	manpower=1988506
+	manpower=1472204
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
 	
 }

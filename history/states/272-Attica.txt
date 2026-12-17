@@ -5,11 +5,34 @@ state={
 	provinces={
 		12179 12213 
 	}
-	manpower=1
+	manpower=3759197
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=metropolis
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = GRE
 		add_core_of = GRE
+		victory_points = {
+			12179 10
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			arms_factory = 3
+			dockyard = 1
+			air_base = 5
+			radar_station = 2
+			anti_air_building = 3
+			synthetic_refinery = 1
+			fuel_silo = 2
+			energy_infrastructure = 1
+			12179 = {
+				naval_base = 8
+				naval_headquarters = 1
+				naval_supply_hub = 1
+			}
+		}
 	}
 }

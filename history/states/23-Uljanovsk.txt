@@ -3,17 +3,68 @@ state={
 	id=23
 	name="STATE_23"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = MSC
 		add_core_of = MSC
 
+		victory_points = {
+			6987 10
+		}
+		victory_points = {
+			21844 5
+		}
+		victory_points = {
+			2611 2
+		}
+		victory_points = {
+			20302 2
+		}
+		victory_points = {
+			4468 1
+		}
+		victory_points = {
+			6111 1
+		}
+		victory_points = {
+			9321 1
+		}
+		victory_points = {
+			10412 1
+		}
+		victory_points = {
+			19991 1
+		}
+		victory_points = {
+			20111 1
+		}
+		victory_points = {
+			21236 1
+		}
+		victory_points = {
+			21252 1
+		}
+		victory_points = {
+			21877 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			2611 = {
+				dam = 1
+			}
+		}
 	}
 
 	provinces={
 		2611 3625 4468 6111 6987 7855 9321 10412 19991 20021 20111 20302 21193 21236 21252 21844 21877 
 	}
-	manpower=1
+	manpower=1259603
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

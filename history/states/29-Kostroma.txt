@@ -3,17 +3,46 @@ state={
 	id=29
 	name="STATE_29"
 
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = FRS
 		add_core_of = FRS
 
+		victory_points = {
+			21900 8
+		}
+		victory_points = {
+			10237 2
+		}
+		victory_points = {
+			19773 2
+		}
+		victory_points = {
+			1965 1
+		}
+		victory_points = {
+			19677 1
+		}
+		victory_points = {
+			19739 1
+		}
+		victory_points = {
+			20408 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		1965 8302 10217 10236 10237 19390 19675 19677 19739 19747 19773 19788 20408 20471 20541 20564 20739 21900 
 	}
-	manpower=1
+	manpower=498478
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

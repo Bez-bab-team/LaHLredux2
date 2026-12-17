@@ -3,17 +3,37 @@ state={
 	id=776
 	name="STATE_776"
 
+	resources = {
+		steel = 16
+		aluminium = 4
+		rubber = 17
+	}
 	history={
 		owner = MLS
 		add_core_of = MLS
 
+		victory_points = {
+			14968 10
+		}
+		victory_points = {
+			9947 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+			radar_station = 1
+			14968 = {
+				naval_base = 5
+			}
+		}
 	}
 
 	provinces={
 		588 2105 3460 3875 5492 6928 8445 9947 14957 14966 14968 
 	}
-	manpower=1
+	manpower=1601646
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

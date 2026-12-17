@@ -3,26 +3,79 @@ state={
 	id=73
 	name="STATE_73"
 
+	resources = {
+		coal = 1
+		tungsten = 24
+	}
 	history={
 		owner = RIS
 		add_core_of = RIS
 		victory_points = {
-			13520 2
+			13520 5
+		}
+		victory_points = {
+			1346 2
+		}
+		victory_points = {
+			1416 2
+		}
+		victory_points = {
+			1489 2
+		}
+		victory_points = {
+			2402 2
+		}
+		victory_points = {
+			2672 2
+		}
+		victory_points = {
+			3577 2
+		}
+		victory_points = {
+			7050 2
+		}
+		victory_points = {
+			9207 2
+		}
+		victory_points = {
+			2399 1
+		}
+		victory_points = {
+			2995 1
+		}
+		victory_points = {
+			3033 1
+		}
+		victory_points = {
+			4779 1
+		}
+		victory_points = {
+			11407 1
+		}
+		victory_points = {
+			11457 1
+		}
+		victory_points = {
+			11465 1
 		}
 		buildings = {
-			infrastructure = 1
-			industrial_complex = 2
-			arms_factory = 2
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 7
+			2402 = {
+				naval_base = 4
+			}
 			13520 = {
 				supply_node = 1
 			}
 		}
 	}
 	provinces={
-		55 213 269 384 784 813 1178 1346 1416 1489 1597 1672 2399 2402 2520 2524 2602 2627 2672 2896 2919 2995 3033 3309 3346 3477 3577 3680 3781 4047 4064 4548 4779 4789 4904 5028 5560 5692 5720 5815 5906 5944 6334 6512 6650 6803 7050 9207 9463 11407 11429 11457 11465 11567 13520 
+		55 213 269 384 784 1178 1346 1416 1489 1597 1672 2399 2402 2520 2524 2627 2672 2896 2919 2995 3033 3309 3346 3477 3577 3680 3781 4047 4064 4548 4779 4789 4904 5028 5560 5692 5720 5815 5906 5944 6334 6650 6803 7050 9207 9463 11407 11429 11457 11465 11567 13520 
 	}
-	manpower=764545
+	manpower=876506
 	buildings_max_level_factor=1.000
-	state_category=city
+	state_category=town
 	local_supplies=0.000
 }

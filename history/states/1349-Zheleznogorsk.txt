@@ -4,13 +4,32 @@ state={
 	provinces={
 		6013 7359 8880 10622 10637 21317 21667 
 	}
+	resources = {
+		steel = 9
+	}
 	history={
 		owner = MSC
 		add_core_of = MSC
 
+		victory_points = {
+			21317 3
+		}
+		victory_points = {
+			7359 1
+		}
+		victory_points = {
+			8880 1
+		}
+		victory_points = {
+			21667 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
 	}
-	state_category=pastoral
-	manpower=1
+	state_category=town
+	manpower=305830
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

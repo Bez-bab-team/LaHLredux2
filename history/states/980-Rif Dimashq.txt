@@ -5,13 +5,26 @@ state={
 	provinces={
 		1871 2024 2350 4046 6161 7965 8721 9893 12779 12835 
 	}
-	manpower=1988506
+	manpower=1786907
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=rural
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = ASS
 		add_core_of = ASS
 		add_core_of = SYR
+		victory_points = {
+			4046 3
+		}
+		victory_points = {
+			8721 2
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 8
+		}
 	}		
 }

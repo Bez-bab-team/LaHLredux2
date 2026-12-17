@@ -1,14 +1,28 @@
 state={
 	id=744
 	name="STATE_744"
+	resources = {
+		oil = 4
+	}
 	history={
 		owner = UAS
 		add_core_of = UAS
+		victory_points = {
+			3317 3
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 7
+			synthetic_refinery = 1
+			6901 = {
+				naval_base = 1
+			}
+		}
 	}
 	provinces={
 		2436 3225 3317 4379 5812 6901 9121 
 	}
-	manpower=1
+	manpower=166187
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=rural
 }

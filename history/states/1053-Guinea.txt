@@ -1,16 +1,38 @@
 state={
 	id=1053
 	name="STATE_1053"
+	resources = {
+		steel = 3
+		coal = 2
+		aluminium = 16
+	}
 	history={
 		owner = GUI
 		add_core_of = GUI
 
+		victory_points = {
+			5894 15
+		}
+		victory_points = {
+			14734 5
+		}
+		victory_points = {
+			9568 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 3
+			5894 = {
+				naval_base = 4
+			}
+		}
 	}
 	provinces={
 		2470 5894 9568 14734 14759 14786 
 	}
-	manpower=3222347
+	manpower=4101046
 	buildings_max_level_factor=1
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0
 }

@@ -3,17 +3,52 @@ state={
 	id=238
 	name="STATE_238"
 
+	resources = {
+		coal = 4
+	}
 	history={
 		owner = HUN
 		add_core_of = HUN
 
+		victory_points = {
+			11206 5
+		}
+		victory_points = {
+			7395 3
+		}
+		victory_points = {
+			725 2
+		}
+		victory_points = {
+			1188 2
+		}
+		victory_points = {
+			8557 2
+		}
+		victory_points = {
+			8914 2
+		}
+		victory_points = {
+			15085 2
+		}
+		victory_points = {
+			11182 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			radar_station = 3
+			commercial_nuclear_reactor = 1
+		}
 	}
 
 	provinces={
 		725 1188 2797 7395 8557 8914 11182 11206 15085 21384 
 	}
-	manpower=1
+	manpower=1390061
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

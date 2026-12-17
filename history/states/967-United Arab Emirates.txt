@@ -1,19 +1,39 @@
-
-state={
-	id=967
-	name="STATE_967"
-
-	history={
+state = {
+	id = 967
+	name = "STATE_967"
+	resources = {
+		steel = 13
+		coal = 9
+		oil = 97
+		aluminium = 22
+	}
+	history = {
 		owner = EMI
 		add_core_of = EMI
-
+		victory_points = {
+			9745 15
+		}
+		victory_points = {
+			7014 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 1
+			air_base = 8
+			radar_station = 4
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			9745 = {
+				naval_base = 6
+			}
+		}
 	}
-
-	provinces={
-		743 987 1267 2013 2158 4271 4412 4708 7014 9577 9745 15148 
+	provinces = {
+		987 1267 2013 2158 4271 4412 4708 7014 9577 9745 15148
 	}
-	manpower=1988506
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	
+	manpower = 1998675
+	state_category = large_city
+	buildings_max_level_factor = 1.000
 }

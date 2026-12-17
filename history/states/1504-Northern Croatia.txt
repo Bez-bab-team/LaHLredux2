@@ -1,0 +1,35 @@
+state = {
+	id = 1504
+	name = "STATE_1504"
+	resources = {
+		coal = 1
+		oil = 1
+	}
+	history = {
+		owner = CRO
+		add_core_of = CRO
+		victory_points = {
+			1879 2
+		}
+		victory_points = {
+			4374 2
+		}
+		victory_points = {
+			11250 2
+		}
+		victory_points = {
+			15078 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 3
+		}
+	}
+	provinces = {
+		1879 3332 4374 7552 11250 15078
+	}
+	manpower = 1206181
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+}

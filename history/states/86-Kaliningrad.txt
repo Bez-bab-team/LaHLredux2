@@ -3,17 +3,47 @@ state={
 	id=86
 	name="STATE_86"
 
+	resources = {
+		coal = 1
+		oil = 4
+	}
 	history={
 		owner = GER
 		add_core_of = GER
 
+		victory_points = {
+			18110 8
+		}
+		victory_points = {
+			18091 2
+		}
+		victory_points = {
+			18098 2
+		}
+		victory_points = {
+			18125 2
+		}
+		victory_points = {
+			18118 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			air_base = 5
+			anti_air_building = 1
+			18110 = {
+				naval_base = 5
+			}
+		}
 	}
 
 	provinces={
 		8372 10387 18091 18098 18110 18118 18125 
 	}
-	manpower=1
+	manpower=979509
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

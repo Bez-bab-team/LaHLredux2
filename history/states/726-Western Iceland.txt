@@ -3,20 +3,33 @@ state={
 	id=726
 	name="STATE_726"
 
+	resources = {
+		coal = 3
+		aluminium = 12
+	}
 	history={
 		owner = ICE
 		add_core_of = ICE
 		victory_points = {
-			10037 5
+			10037 3
+		}
+		victory_points = {
+			2233 1
+		}
+		victory_points = {
+			3327 1
+		}
+		victory_points = {
+			5224 1
 		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 2
-			air_base = 1
-			dockyard = 1
-			energy_infrastructure = 1
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			radar_station = 2
 			10037 = {
-				naval_base = 1
+				naval_base = 4
 			}
 		}
 	}
@@ -24,7 +37,7 @@ state={
 	provinces={
 		211 2233 3327 3862 5224 5539 9087 9672 10016 10037 10046 
 	}
-	manpower=343651
+	manpower=348123
 	buildings_max_level_factor=1.000
-    state_category=town
+    state_category=large_town
 }

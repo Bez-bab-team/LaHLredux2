@@ -3,17 +3,39 @@ state={
 	id=800
 	name="STATE_800"
 
+	resources = {
+		coal = 4
+		oil = 12
+	}
 	history={
 		owner = IRQ
 		add_core_of = IRQ
 
+		victory_points = {
+			6449 15
+		}
+		victory_points = {
+			3503 8
+		}
+		victory_points = {
+			12428 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 2
+			9662 = {
+				dam = 1
+			}
+		}
 	}
 
 	provinces={
 		3503 3567 6449 9662 12401 12428 12439 12485 
 	}
-	manpower=1988506
+	manpower=6317658
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 	
 }

@@ -4,15 +4,43 @@ state={
 	provinces={
 		226 1232 4074 5154 5329 7214 7687 7703 8089 8434 9109 13321 13331 13337 13348 13349 13375 13376 13404 13419 13430 13448 13486 
 	}
-	manpower=1
+	manpower=14517968
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
+	resources = {
+		steel = 8
+		coal = 3
+		tungsten = 21
+	}
         history={
 	owner = CST
 		add_core_of = CST
+
+		victory_points = {
+			7687 12
+		}
+		victory_points = {
+			13337 12
+		}
+		victory_points = {
+			13348 12
+		}
+		victory_points = {
+			13375 12
+		}
+		victory_points = {
+			4074 10
+		}
 		victory_points = {
 			226 5
 		}
-
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 2
+			air_base = 1
+			anti_air_building = 1
+			energy_infrastructure = 1
+		}
 	}
 }

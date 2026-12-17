@@ -1,0 +1,42 @@
+state = {
+	id = 1547
+	name = "STATE_1547"
+	resources = {
+		coal = 3
+		aluminium = 1
+	}
+	history = {
+		owner = PAK
+		add_core_of = PAK
+		victory_points = {
+			3362 10
+		}
+		victory_points = {
+			4551 8
+		}
+		victory_points = {
+			6456 8
+		}
+		victory_points = {
+			12664 8
+		}
+		victory_points = {
+			12685 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+			12713 = {
+				dam_mountain = 1
+			}
+		}
+	}
+	provinces = {
+		2905 2926 3007 3362 4551 4791 6397 6456 6805 7431 8010 9512 12467 12570 12585 12635 12646 12664 12685 12692 12713 17427
+	}
+	manpower = 17939786
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+}

@@ -7,13 +7,45 @@ state={
 		owner = LIT
 		add_core_of = LIT
 
+		victory_points = {
+			14997 5
+		}
+		victory_points = {
+			18177 3
+		}
+		victory_points = {
+			18143 2
+		}
+		victory_points = {
+			18169 2
+		}
+		victory_points = {
+			18182 2
+		}
+		victory_points = {
+			9478 1
+		}
+		victory_points = {
+			10291 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 2
+			radar_station = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			14997 = {
+				naval_base = 6
+			}
+		}
 	}
 
 	provinces={
 		1412 1808 3117 9478 10291 14997 18130 18134 18143 18169 18177 18182 18186 
 	}
-	manpower=1
+	manpower=662811
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

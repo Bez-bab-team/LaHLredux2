@@ -1,14 +1,41 @@
-state={
-	id=696
-	name="STATE_696"
-	provinces={
-		3056 4486 9224 11733 11773 11804 11820 11868 
+state = {
+	id = 696
+	name = "STATE_696"
+	resources = {
+		coal = 2
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+	history = {
 		owner = LUM
 		add_core_of = LUM
+		victory_points = {
+			11868 3
+		}
+		victory_points = {
+			4486 2
+		}
+		victory_points = {
+			11773 2
+		}
+		victory_points = {
+			11820 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 4
+			radar_station = 2
+			anti_air_building = 1
+			energy_infrastructure = 1
+			11868 = {
+				naval_base = 4
+			}
+		}
 	}
+	provinces = {
+		3056 4486 9224 11733 11773 11820 11868
+	}
+	manpower = 2773363
+	state_category = large_city
+	buildings_max_level_factor = 1.000
 }

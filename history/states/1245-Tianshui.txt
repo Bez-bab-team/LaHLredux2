@@ -4,13 +4,31 @@ state={
 	provinces={
 		2032 3658 5113 6028 6375 7191 7838 8275 9143 9206 9383 9599 12567 12638 12644 12668 12706 12759 12783 12793 
 	}
-	manpower=1
+	manpower=7854640
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = IDJ
 		add_core_of = IDJ
 		victory_points = {
+			12567 10
+		}
+		victory_points = {
+			12644 8
+		}
+		victory_points = {
 			2032 5
 		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 2
+			anti_air_building = 1
+			energy_infrastructure = 1
+		}
+}
 }

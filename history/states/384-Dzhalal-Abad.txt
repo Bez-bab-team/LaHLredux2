@@ -7,13 +7,22 @@ state={
 		owner = RWR
 		add_core_of = RWR
 
+		victory_points = {
+			6164 2
+		}
+		victory_points = {
+			21887 1
+		}
+		buildings = {
+			infrastructure = 3
+		}
 	}
 
 	provinces={
 		1596 6164 7519 9005 21704 21881 21887 
 	}
-	manpower=1
+	manpower=181568
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

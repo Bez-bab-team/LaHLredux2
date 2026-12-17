@@ -3,17 +3,32 @@ state={
 	id=59
 	name="STATE_59"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = EKB
 		add_core_of = EKB
 
+		victory_points = {
+			2346 15
+		}
+		victory_points = {
+			5256 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 4
+		}
 	}
 
 	provinces={
 		2346 5256 8627 
 	}
-	manpower=1592493
+	manpower=1473648
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

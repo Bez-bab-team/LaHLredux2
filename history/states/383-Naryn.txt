@@ -3,17 +3,36 @@ state={
 	id=383
 	name="STATE_383"
 
+	resources = {
+		oil = 1
+	}
 	history={
 		owner = KYR
 		add_core_of = KYR
 
+		victory_points = {
+			21819 3
+		}
+		victory_points = {
+			4378 2
+		}
+		victory_points = {
+			8005 2
+		}
+		victory_points = {
+			11755 1
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+		}
 	}
 
 	provinces={
 		4378 8005 8521 11703 11755 21819 
 	}
-	manpower=1532222
+	manpower=937798
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

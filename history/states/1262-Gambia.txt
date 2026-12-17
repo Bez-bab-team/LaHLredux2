@@ -3,20 +3,40 @@ state={
 	id=1262
 	name="STATE_1262"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = GMB
 		add_core_of = GMB
-		victory_points = {
-			3810 5 
-		}
 
+		victory_points = {
+			4868 8
+		}
+		victory_points = {
+			5556 2
+		}
+		victory_points = {
+			3810 1
+		}
+		victory_points = {
+			15022 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 3
+			5556 = {
+				naval_base = 2
+			}
+		}
 	}
 
 	provinces={
 		154 697 3810 4868 5556 6652 15000 15022 
 	}
-	manpower=2422712
+	manpower=2515733
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

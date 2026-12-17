@@ -3,17 +3,39 @@ state={
 	id=1112
 	name="STATE_1112"
 
+	resources = {
+		coal = 2
+		aluminium = 5
+	}
 	history={
 		owner = CMR
 		add_core_of = CMR
 
+		victory_points = {
+			9048 15
+		}
+		victory_points = {
+			1530 5
+		}
+		victory_points = {
+			9924 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 3
+			9048 = {
+				naval_base = 5
+			}
+		}
 	}
 
 	provinces={
 		1530 9048 9924 
 	}
-	manpower=1
+	manpower=4406935
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

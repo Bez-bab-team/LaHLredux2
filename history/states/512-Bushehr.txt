@@ -1,14 +1,39 @@
 state={
 	id=512
 	name="STATE_512"
+	resources = {
+		coal = 3
+		oil = 14
+	}
 	history={
 		owner = PER
 		add_core_of = PER
+		victory_points = {
+			2354 5
+		}
+		victory_points = {
+			3630 3
+		}
+		victory_points = {
+			2843 2
+		}
+		victory_points = {
+			7173 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 3
+			commercial_nuclear_reactor = 1
+			2354 = {
+				naval_base = 4
+			}
+		}
 	}
 	provinces={
 		2354 2843 3630 7074 7173 
 	}
-	manpower=1
+	manpower=1142494
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 }

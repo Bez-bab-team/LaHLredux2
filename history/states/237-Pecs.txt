@@ -4,11 +4,32 @@ state={
 	provinces={
 		2177 5429 7980 11222 11236 11246 11293 17378 
 	}
-	manpower=1
+	manpower=838578
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
+	resources = {
+		oil = 2
+	}
 	history={
 		owner = HUN
 		add_core_of = HUN
+		victory_points = {
+			11246 3
+		}
+		victory_points = {
+			11222 2
+		}
+		victory_points = {
+			11236 2
+		}
+		victory_points = {
+			5429 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 4
+			radar_station = 1
+		}
 	}
 }

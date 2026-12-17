@@ -1,14 +1,49 @@
 state={
 	id=537
 	name="STATE_537"
+	resources = {
+		steel = 27
+		coal = 2
+		chromium = 8
+	}
 	history={
 		owner = PER
 		add_core_of = PER
+		victory_points = {
+			13059 10
+		}
+		victory_points = {
+			2301 5
+		}
+		victory_points = {
+			180 3
+		}
+		victory_points = {
+			782 3
+		}
+		victory_points = {
+			13256 3
+		}
+		victory_points = {
+			2850 2
+		}
+		victory_points = {
+			9248 2
+		}
+		victory_points = {
+			9661 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 6
+		}
 	}
 	provinces={
 		180 264 782 1080 1517 2301 2831 2850 3655 3756 4290 4359 4662 4780 5079 5885 6153 6348 8078 8094 8750 8873 9248 9661 12979 13040 13051 13059 13164 13223 13235 13256 13277 13287 13432 
 	}
-	manpower=1
+	manpower=4355886
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 }

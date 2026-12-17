@@ -7,13 +7,30 @@ state={
 		owner = RGD
 		add_core_of = RGD
 
+		victory_points = {
+			21855 3
+		}
+		victory_points = {
+			21856 3
+		}
+		victory_points = {
+			2205 2
+		}
+		victory_points = {
+			18928 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			radar_station = 1
+		}
 	}
 
 	provinces={
 		2205 7411 11528 11529 18928 21424 21425 21855 21856 21857 
 	}
-	manpower=468599
+	manpower=627813
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

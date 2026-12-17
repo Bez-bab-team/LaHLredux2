@@ -6,10 +6,27 @@ state={
 		1506 2066 4928 12548 12618 
 	}
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
+	resources = {
+		coal = 1
+		oil = 9
+	}
 	history={
 		owner = IRQ
 		add_core_of = IRQ
+		victory_points = {
+			1506 5
+		}
+		victory_points = {
+			4928 5
+		}
+		victory_points = {
+			12618 3
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 1
+		}
 	}	
-	manpower=1988506
+	manpower=829469
 }

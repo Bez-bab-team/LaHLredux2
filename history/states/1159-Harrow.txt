@@ -19,10 +19,11 @@ state={
 			17548 4
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 5
 			industrial_complex = 2
-			industrial_infrastructure = 1
 			arms_factory = 1
+			air_base = 3
+			radar_station = 2
 		}
 		add_province_modifier = {
 			static_modifiers = { minor_anarchist_presence }

@@ -3,17 +3,45 @@ state={
 	id=112
 	name="STATE_112"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = KHA
 		add_core_of = KHA
 
+		victory_points = {
+			2076 8
+		}
+		victory_points = {
+			6661 2
+		}
+		victory_points = {
+			7691 2
+		}
+		victory_points = {
+			11041 2
+		}
+		victory_points = {
+			20379 2
+		}
+		victory_points = {
+			6801 1
+		}
+		victory_points = {
+			10959 1
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+		}
 	}
 
 	provinces={
 		1621 1636 2076 6661 6801 7691 8704 9743 10959 10982 11034 11041 20379 21573 
 	}
-	manpower=1
+	manpower=1601793
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

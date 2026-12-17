@@ -3,23 +3,47 @@ state={
 	id=13
 	name="STATE_13"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = RGD
 		add_core_of = RGD
-		victory_points = {
-			9668 4 
-		}
-		victory_points = {
-			7729 12 
-		}
 
+		victory_points = {
+			7729 10
+		}
+		victory_points = {
+			9668 3
+		}
+		victory_points = {
+			18987 3
+		}
+		victory_points = {
+			2485 2
+		}
+		victory_points = {
+			11657 2
+		}
+		victory_points = {
+			7220 1
+		}
+		victory_points = {
+			21418 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 2
+		}
 	}
 
 	provinces={
 		1531 2485 5446 7092 7220 7729 7830 8453 9040 9668 11657 11672 11685 11711 18987 21418 
 	}
-	manpower=5321657
+	manpower=3080327
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

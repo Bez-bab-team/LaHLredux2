@@ -1,0 +1,173 @@
+strategic_region={
+	id=163
+	name="LHL_STRATEGICREGION_163"
+	provinces={
+		404 478 541 568 582 587 665 760 883 1176 1222 1264 1299 1381 1480 1542 1617 1715 1736 1752
+		1814 1950 2058 2185 2351 2411 2482 2594 2775 3069 3091 3195 3211 3418 3456 3511 3719 3794 3800 3861
+		3909 4039 4119 4209 4578 4582 4605 4618 4784 4817 4827 4879 5290 5338 5364 5472 5598 5601 5659 5837
+		5886 5917 6029 6042 6074 6156 6175 6208 6211 6288 6423 6444 6594 6711 6865 6886 7054 7207 7284 7387
+		7460 7503 7541 8044 8157 8277 8307 8345 8477 8576 8664 8785 8816 8852 8954 8988 9190 9202 9262 9402
+		9415 9488 9722 9855 9866 10010 10216 10527 10580 10586 10676 10875 10939 10943 10970 11002 11008 11044 11054 11080
+		11087 11097 11107 11113 11114 11126 11142 11143 11152 11165 11179 11180 11183 11189 11190 11195 11199 11219 11224 11229
+		11234 11245 11255 11256 11269 11272 11275 11278 11282 11283 11298 11334 11342 11358 11375 11396 11428 11450 11505 13421
+		13555 13834 13904 14060 14189 14223 14229 14560 14621 17385
+	}
+	weather={
+		period={
+			between={ 0.0 30.0 }
+			temperature={ -31.0 -12.0 }
+			no_phenomenon=0.879
+			rain_light=0.001
+			rain_heavy=0.000
+			snow=0.211
+			blizzard=0.014
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.159
+		}
+		period={
+			between={ 0.1 27.1 }
+			temperature={ -28.0 -7.0 }
+			no_phenomenon=0.884
+			rain_light=0.001
+			rain_heavy=0.000
+			snow=0.176
+			blizzard=0.014
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.126
+		}
+		period={
+			between={ 0.2 30.2 }
+			temperature={ -20.0 1.0 }
+			no_phenomenon=0.843
+			rain_light=0.001
+			rain_heavy=0.000
+			snow=0.142
+			blizzard=0.018
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.078
+		}
+		period={
+			between={ 0.3 29.3 }
+			temperature={ -9.0 12.0 }
+			no_phenomenon=0.699
+			rain_light=0.167
+			rain_heavy=0.019
+			snow=0.066
+			blizzard=0.001
+			arctic_water=0.000
+			mud=0.605
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.4 30.4 }
+			temperature={ 1.0 22.0 }
+			no_phenomenon=0.585
+			rain_light=0.335
+			rain_heavy=0.058
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.313
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.5 29.5 }
+			temperature={ 9.0 27.0 }
+			no_phenomenon=0.455
+			rain_light=0.449
+			rain_heavy=0.112
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.382
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.6 30.6 }
+			temperature={ 12.0 29.0 }
+			no_phenomenon=0.383
+			rain_light=0.512
+			rain_heavy=0.163
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.436
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.7 30.7 }
+			temperature={ 10.0 28.0 }
+			no_phenomenon=0.419
+			rain_light=0.481
+			rain_heavy=0.135
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.410
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.8 29.8 }
+			temperature={ 2.0 22.0 }
+			no_phenomenon=0.614
+			rain_light=0.310
+			rain_heavy=0.049
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.264
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.9 30.9 }
+			temperature={ -9.0 12.0 }
+			no_phenomenon=0.798
+			rain_light=0.105
+			rain_heavy=0.003
+			snow=0.047
+			blizzard=0.001
+			arctic_water=0.000
+			mud=0.089
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+		period={
+			between={ 0.10 29.10 }
+			temperature={ -22.0 -2.0 }
+			no_phenomenon=0.850
+			rain_light=0.001
+			rain_heavy=0.000
+			snow=0.155
+			blizzard=0.017
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.095
+		}
+		period={
+			between={ 0.11 30.11 }
+			temperature={ -30.0 -11.0 }
+			no_phenomenon=0.862
+			rain_light=0.001
+			rain_heavy=0.000
+			snow=0.213
+			blizzard=0.016
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.159
+		}
+	}
+}

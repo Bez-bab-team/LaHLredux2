@@ -8,9 +8,19 @@ state={
 	history={
 		owner = YEM
 		add_core_of = YEM
+		victory_points = {
+			14462 5
+		}
+		victory_points = {
+			14492 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
 	}	
-	manpower=1988506
+	manpower=4161138
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 	
 }

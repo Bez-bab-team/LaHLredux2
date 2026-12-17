@@ -3,17 +3,45 @@ state={
 	id=639
 	name="STATE_639"
 
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = BNG
 		add_core_of = BNG
 
+		victory_points = {
+			13942 15
+		}
+		victory_points = {
+			13964 8
+		}
+		victory_points = {
+			13900 5
+		}
+		victory_points = {
+			6705 3
+		}
+		victory_points = {
+			13849 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 4
+			arms_factory = 1
+			air_base = 1
+			anti_air_building = 1
+			13964 = {
+				naval_base = 3
+			}
+		}
 	}
 
 	provinces={
 		2018 4447 6705 8589 9604 13849 13877 13900 13926 13942 13964 
 	}
-	manpower=1
+	manpower=17837721
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

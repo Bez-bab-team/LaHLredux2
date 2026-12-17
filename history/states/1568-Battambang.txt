@@ -1,0 +1,38 @@
+state = {
+	id = 1568
+	name = "STATE_1568"
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = KHM
+		add_core_of = KHM
+		victory_points = {
+			14530 3
+		}
+		victory_points = {
+			14564 3
+		}
+		victory_points = {
+			1743 2
+		}
+		victory_points = {
+			7321 2
+		}
+		victory_points = {
+			7127 1
+		}
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			air_base = 3
+		}
+	}
+	provinces = {
+		1071 1743 2445 4923 5143 6749 7127 7321 7820 8542 14530 14564
+	}
+	manpower = 3409530
+	state_category = town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

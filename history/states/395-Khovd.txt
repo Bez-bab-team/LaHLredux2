@@ -4,11 +4,18 @@ state={
 	provinces={
 		538 693 854 1400 1926 3355 5281 7252 11274 17372 17373 
 	}
-	manpower=1
+	manpower=70948
 	buildings_max_level_factor=1.000
     state_category=pastoral
         history={
 		owner = MON
 		add_core_of = MON
+		victory_points = {
+			5281 2
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+		}
 	}
 }

@@ -4,14 +4,29 @@ state={
 	provinces={
 		6856 
 	}
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	manpower=1988506
+	manpower=2325199
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
+	resources = {
+		coal = 1
+	}
 	history={
+		victory_points = {
+			6856 12
+		}
 		owner = SPA
 		add_core_of = SPA
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			dockyard = 1
+			air_base = 7
+			anti_air_building = 2
+			6856 = {
+				naval_base = 7
+			}
+		}
 	}
 }

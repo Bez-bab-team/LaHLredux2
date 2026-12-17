@@ -3,17 +3,45 @@ state={
 	id=21
 	name="STATE_21"
 
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = VER
 		add_core_of = VER
 
+		victory_points = {
+			5730 12
+		}
+		victory_points = {
+			21849 10
+		}
+		victory_points = {
+			21767 2
+		}
+		victory_points = {
+			5798 1
+		}
+		victory_points = {
+			10473 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 3
+			air_base = 5
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			energy_infrastructure = 1
+		}
 	}
 
 	provinces={
 		5730 5798 10473 16706 21767 21849 
 	}
-	manpower=1
+	manpower=2031364
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

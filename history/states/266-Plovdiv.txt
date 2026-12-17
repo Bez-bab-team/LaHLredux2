@@ -3,17 +3,50 @@ state={
 	id=266
 	name="STATE_266"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = BUL
 		add_core_of = BUL
 
+		victory_points = {
+			11640 8
+		}
+		victory_points = {
+			1983 2
+		}
+		victory_points = {
+			2198 2
+		}
+		victory_points = {
+			11699 2
+		}
+		victory_points = {
+			11730 2
+		}
+		victory_points = {
+			18011 2
+		}
+		victory_points = {
+			18023 2
+		}
+		victory_points = {
+			18030 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 5
+			radar_station = 2
+		}
 	}
 
 	provinces={
 		1983 2198 11640 11699 11730 18011 18023 18030 
 	}
-	manpower=1
+	manpower=1336437
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

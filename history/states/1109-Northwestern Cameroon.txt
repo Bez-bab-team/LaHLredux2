@@ -4,11 +4,22 @@ state={
 	history={
 		owner = AMB
 		add_core_of = AMB
+		victory_points = {
+			184 8
+		}
+		victory_points = {
+			14908 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 	provinces={
 		184 8696 14908 
 	}
-	manpower=1
+	manpower=1982660
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 }

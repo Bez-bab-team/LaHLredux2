@@ -2,14 +2,28 @@
 state={
 	id=546
 	name="STATE_546"
+	resources = {
+		chromium = 2
+	}
 	history={
 		owner = AFG
 		add_core_of = AFG
+		victory_points = {
+			3898 3
+		}
+		victory_points = {
+			9667 3
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 	provinces={
 		3898 9667 
 	}
-	manpower=1
+	manpower=1886302
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=rural
 }

@@ -1,0 +1,34 @@
+state = {
+	id = 1495
+	name = "STATE_1495"
+	resources = {
+		coal = 3
+	}
+	history = {
+		owner = LZO
+		add_core_of = LZO
+		victory_points = {
+			7674 2
+		}
+		victory_points = {
+			8269 2
+		}
+		victory_points = {
+			9303 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			arms_factory = 1
+			9303 = {
+				naval_base = 4
+			}
+		}
+	}
+	provinces = {
+		7674 8269 9303
+	}
+	manpower = 704648
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+}

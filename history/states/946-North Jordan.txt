@@ -5,12 +5,31 @@ state={
 	provinces={
 		5609 5690 6894 7355 12853 
 	}
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = HAR
 		add_core_of = HAR
+		victory_points = {
+			5609 12
+		}
+		victory_points = {
+			12853 10
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 6
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			industrial_infrastructure = 1
+		}
 	}	
-	manpower=1988506
+	manpower=3280405
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 	
 }

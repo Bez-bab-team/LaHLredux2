@@ -3,17 +3,52 @@ state={
 	id=47
 	name="STATE_47"
 
+	resources = {
+		steel = 5
+		coal = 2
+		aluminium = 1
+		rubber = 33
+	}
 	history={
 		owner = NRU
 		add_core_of = NRU
 
+		victory_points = {
+			18866 8
+		}
+		victory_points = {
+			2081 2
+		}
+		victory_points = {
+			9274 2
+		}
+		victory_points = {
+			18744 2
+		}
+		victory_points = {
+			3985 1
+		}
+		victory_points = {
+			18756 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 8
+			anti_air_building = 1
+			commercial_nuclear_reactor = 1
+			18866 = {
+				naval_base = 7
+			}
+		}
 	}
 
 	provinces={
 		2081 2969 3985 4505 9274 9956 17265 17266 17271 17272 17273 17276 18744 18754 18756 18761 18766 18791 18795 18814 18816 18830 18835 18843 18847 18848 18860 18864 18866 18869 18873 
 	}
-	manpower=741404
+	manpower=656667
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

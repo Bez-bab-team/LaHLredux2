@@ -1,16 +1,32 @@
 state={
 	id=1339
 	name="STATE_1339"
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = NVS
 		add_core_of = NVS
 
+		victory_points = {
+			21822 8
+		}
+		victory_points = {
+			6195 2
+		}
+		victory_points = {
+			10805 2
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 3
+		}
 	}
 	provinces={
 		593 2191 2615 6195 10805 10807 20161 21351 21380 21397 21642 21816 21822 
 	}
-	manpower=550004
+	manpower=508366
 	buildings_max_level_factor=1.000
-	state_category=large_city
+	state_category=town
 	local_supplies=0.000
 }

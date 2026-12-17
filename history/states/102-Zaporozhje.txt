@@ -3,17 +3,62 @@ state={
 	id=102
 	name="STATE_102"
 
+	resources = {
+		steel = 12
+		coal = 1
+	}
 	history={
 		owner = NRS
 		add_core_of = NRS
 
+		victory_points = {
+			2063 10
+		}
+		victory_points = {
+			11178 3
+		}
+		victory_points = {
+			21245 3
+		}
+		victory_points = {
+			7562 2
+		}
+		victory_points = {
+			11148 2
+		}
+		victory_points = {
+			1421 1
+		}
+		victory_points = {
+			4155 1
+		}
+		victory_points = {
+			11110 1
+		}
+		victory_points = {
+			21027 1
+		}
+		victory_points = {
+			21291 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+			2063 = {
+				dam = 1
+			}
+			21245 = {
+				naval_base = 2
+			}
+		}
 	}
 
 	provinces={
 		1421 2063 2859 2984 4155 7562 11110 11141 11148 11178 11209 20950 21027 21245 21291 
 	}
-	manpower=1
+	manpower=1729355
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

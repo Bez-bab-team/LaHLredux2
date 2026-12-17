@@ -1,0 +1,31 @@
+state = {
+	id = 1441
+	name = "STATE_1441"
+	resources = {
+		coal = 2
+	}
+	history = {
+		owner = KHM
+		add_core_of = KHM
+		victory_points = {
+			8804 2
+		}
+		victory_points = {
+			14711 2
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 2
+			8804 = {
+				naval_base = 4
+			}
+		}
+	}
+	provinces = {
+		8804 14711
+	}
+	manpower = 511223
+	state_category = rural
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

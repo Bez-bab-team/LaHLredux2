@@ -1,14 +1,25 @@
-state={
-	id=576
-	name="STATE_576"
-		history={
-			owner = PAK
-			add_core_of = PAK
-	    }
-	provinces={
-		3737 
+state = {
+	id = 576
+	name = "STATE_576"
+	history = {
+		owner = PAK
+		add_core_of = PAK
+		victory_points = {
+			3737 15
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 5
+			radar_station = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
+	provinces = {
+		3737
+	}
+	manpower = 4399238
+	state_category = city
+	buildings_max_level_factor = 1.000
 }

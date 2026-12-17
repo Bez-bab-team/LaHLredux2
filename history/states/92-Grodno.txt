@@ -7,13 +7,42 @@ state={
 		owner = UST
 		add_core_of = UST
 
+		victory_points = {
+			18043 8
+		}
+		victory_points = {
+			18034 3
+		}
+		victory_points = {
+			17989 2
+		}
+		victory_points = {
+			18002 2
+		}
+		victory_points = {
+			20823 2
+		}
+		victory_points = {
+			18018 1
+		}
+		victory_points = {
+			18086 1
+		}
+		victory_points = {
+			18102 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 4
+		}
 	}
 
 	provinces={
 		10535 17989 17998 18002 18018 18027 18034 18043 18051 18053 18069 18086 18102 20574 20823 
 	}
-	manpower=1039464
+	manpower=1031898
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

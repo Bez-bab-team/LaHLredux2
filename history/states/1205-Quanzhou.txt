@@ -3,20 +3,43 @@ state={
 	id=1205
 	name="STATE_1205"
 
+	resources = {
+		steel = 2
+		coal = 4
+	}
 	history={
 		owner = HOK
 		add_core_of = HOK
-		victory_points = {
-			3361 5 
-		}
 
+		victory_points = {
+			3627 15
+		}
+		victory_points = {
+			13643 15
+		}
+		victory_points = {
+			3361 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 2
+			air_base = 4
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			energy_infrastructure = 1
+			13665 = {
+				naval_base = 5
+			}
+		}
 	}
 
 	provinces={
 		3361 3627 3893 4696 9241 13643 13665 13717 
 	}
-	manpower=1
+	manpower=13789562
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=metropolis
 	local_supplies=0.000
 }

@@ -1,10 +1,28 @@
 state={
 	id=1389
 	name="STATE_1389"
+	history = {
+		owner = GHA
+		add_core_of = GHA
+		victory_points = {
+			14936 5
+		}
+		victory_points = {
+			9859 3
+		}
+		victory_points = {
+			328 2
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
 	provinces={
 		328 9859 14936 
 	}
-	manpower=0
+	manpower=2957751
 	buildings_max_level_factor=1
 	local_supplies=0
+	state_category = town
 }

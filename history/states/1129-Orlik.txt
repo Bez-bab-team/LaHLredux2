@@ -3,23 +3,41 @@ state={
 	id=1129
 	name="STATE_1129"
 
+	resources = {
+		coal = 1
+		tungsten = 7
+	}
 	history={
 		owner = IRK
 		add_core_of = IRK
 		victory_points = {
-			7720 4
+			19036 2
+		}
+		victory_points = {
+			1820 1
+		}
+		victory_points = {
+			2902 1
+		}
+		victory_points = {
+			7290 1
+		}
+		victory_points = {
+			18997 1
+		}
+		victory_points = {
+			19048 1
 		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 4
-			arms_factory = 2
+			infrastructure = 3
+			air_base = 4
 		}
 	}
 
 	provinces={
 		1112 1324 1820 2902 5653 7290 7720 8413 10590 10791 18997 19006 19011 19022 19036 19043 19048 
 	}
-	manpower=64010
+	manpower=95780
 	buildings_max_level_factor=1.000
 	state_category=city
 	local_supplies=0.000

@@ -7,16 +7,42 @@ state={
 		owner = SCA
 		add_core_of = SCA
 		add_core_of = SWE
+		victory_points = {
+			18679 3
+		}
+		victory_points = {
+			18667 2
+		}
+		victory_points = {
+			18704 1
+		}
+		victory_points = {
+			18753 1
+		}
+		victory_points = {
+			18820 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 4
+			radar_station = 2
+			rocket_site = 1
+			18679 = {
+				naval_base = 4
+			}
+		}
 	}
-	resources={
-		steel=30
+	resources = {
+		steel = 48
+		coal = 3
 	}
 
 	provinces={
 		1628 2090 3023 4422 4651 6174 7966 8801 18651 18652 18667 18671 18676 18679 18684 18686 18689 18691 18693 18698 18700 18703 18704 18705 18709 18711 18713 18715 18720 18724 18727 18731 18732 18733 18739 18741 18743 18753 18755 18757 18758 18765 18768 18769 18775 18783 18786 18787 18790 18792 18797 18798 18806 18812 18813 18815 18817 18820 18821 18822 18823 18824 18828 18831 18839 
 	}
-	manpower=1
+	manpower=288637
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

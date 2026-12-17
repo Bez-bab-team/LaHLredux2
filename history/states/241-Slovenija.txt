@@ -1,14 +1,49 @@
-state={
-	id=241
-	name="STATE_241"
-	provinces={
-		5569 6163 6574 6828 9062 11205 11227 11231 11268 15084
+state = {
+	id = 241
+	name = "STATE_241"
+	resources = {
+		steel = 4
+		coal = 4
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+	history = {
 		owner = SLV
 		add_core_of = SLV
+		victory_points = {
+			6574 8
+		}
+		victory_points = {
+			6163 2
+		}
+		victory_points = {
+			9062 2
+		}
+		victory_points = {
+			11227 2
+		}
+		victory_points = {
+			11268 2
+		}
+		victory_points = {
+			6828 1
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 5
+			radar_station = 2
+			anti_air_building = 2
+			commercial_nuclear_reactor = 1
+			11268 = {
+				naval_base = 5
+			}
+		}
 	}
+	provinces = {
+		6163 6574 6828 9062 11227 11268
+	}
+	manpower = 1520796
+	state_category = city
+	buildings_max_level_factor = 1.000
 }

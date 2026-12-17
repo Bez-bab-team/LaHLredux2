@@ -4,11 +4,27 @@ state={
 	history={
 		owner = ALG
 		add_core_of = ALG
+		victory_points = {
+			2815 8
+		}
+		victory_points = {
+			566 3
+		}
+		victory_points = {
+			1376 3
+		}
+		victory_points = {
+			8405 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
 	}
 	provinces={
 		566 1376 1701 2020 2815 3798 5091 8405 12542 12636 12654
 	}
-	manpower=1
+	manpower=2265468
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
 }

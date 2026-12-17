@@ -3,20 +3,37 @@ state={
 	id=1207
 	name="STATE_1207"
 
+	resources = {
+		steel = 4
+		coal = 1
+	}
 	history={
 		owner = XMN
 		add_core_of = XMN
-		victory_points = {
-			486 5 
-		}
 
+		victory_points = {
+			13750 20
+		}
+		victory_points = {
+			486 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			radar_station = 2
+			13750 = {
+				naval_base = 7
+			}
+		}
 	}
 
 	provinces={
 		486 13750 
 	}
-	manpower=1
+	manpower=3372033
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=metropolis
 	local_supplies=0.000
 }

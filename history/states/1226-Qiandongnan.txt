@@ -3,20 +3,31 @@ state={
 	id=1226
 	name="STATE_1226"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = CHG
 		add_core_of = CHG
-		victory_points = {
-			7345 5 
-		}
 
+		victory_points = {
+			7345 5
+		}
+		victory_points = {
+			13547 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		200 7345 7675 9442 9460 9637 9954 9968 13497 13547 
 	}
-	manpower=1
+	manpower=1970283
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

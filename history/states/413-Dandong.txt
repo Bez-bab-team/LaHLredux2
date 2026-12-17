@@ -3,20 +3,35 @@ state={
 	id=413
 	name="STATE_413"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = DAL
 		add_core_of = DAL
+
+		victory_points = {
+			11895 5
+		}
 		victory_points = {
 			11902 5
 		}
-
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+			11955 = {
+				naval_base = 3
+			}
+		}
 	}
 
 	provinces={
 		80 7150 11832 11867 11895 11902 11955 
 	}
-	manpower=1988506
+	manpower=2392205
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

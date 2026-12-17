@@ -1,14 +1,29 @@
-state={
-	id=699
-	name="STATE_699"
-	provinces={
-		1915 4254 7674 8269 9303 11684 11709 11722 11727 11741 11750 
-	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+state = {
+	id = 699
+	name = "STATE_699"
+	history = {
 		owner = LZO
 		add_core_of = LZO
+		victory_points = {
+			11684 15
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 4
+			radar_station = 2
+			anti_air_building = 1
+			energy_infrastructure = 1
+			11684 = {
+				naval_base = 1
+			}
+		}
 	}
+	provinces = {
+		11684
+	}
+	manpower = 2603768
+	state_category = megalopolis
+	buildings_max_level_factor = 1.000
 }

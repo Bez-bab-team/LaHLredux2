@@ -4,7 +4,7 @@ state={
 	provinces={
 		3358 12849 
 	}
-	manpower=1988506
+	manpower=333742
 	
 	buildings_max_level_factor=1.000
     state_category=pastoral
@@ -12,5 +12,12 @@ state={
 		owner = ASS
 		add_core_of = ASS
 		add_core_of = DRU
+		victory_points = {
+			12849 2
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 3
+		}
 	}		
 }

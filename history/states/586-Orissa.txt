@@ -1,19 +1,45 @@
-
-state={
-	id=586
-	name="STATE_586"
-
-	history={
+state = {
+	id = 586
+	name = "STATE_586"
+	resources = {
+		steel = 18
+		rubber = 16
+		chromium = 55
+	}
+	history = {
 		owner = IND
 		add_core_of = IND
-
+		victory_points = {
+			8639 12
+		}
+		victory_points = {
+			14222 8
+		}
+		victory_points = {
+			9772 5
+		}
+		victory_points = {
+			9758 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			radar_station = 2
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			4685 = {
+				naval_base = 4
+			}
+		}
 	}
-
-	provinces={
-		663 719 1441 1681 2931 3125 3203 3441 3526 4163 4181 4679 4685 5120 5872 6150 6151 6232 6233 6595 6930 7019 7264 7515 7539 7760 8354 8475 8639 8707 8736 9064 9190 9226 9758 9772 9846 14001 14006 14031 14058 14060 14067 14069 14077 14078 14079 14084 14088 14093 14095 14132 14133 14149 14156 14157 14161 14168 14176 14178 14179 14183 14184 14186 14197 14202 14203 14210 14222 14223 14232 14241 14269 17483 
+	provinces = {
+		663 719 3125 4163 4181 4679 4685 7019 7264 7515 7539 7760 8475 8639 9064 9226 9758 9772 14001 14031 14058 14079 14084 14093 14133 14149 14161 14168 14179 14186 14203 14222
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 27470269
+	state_category = city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

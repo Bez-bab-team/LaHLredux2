@@ -3,17 +3,27 @@ state={
 	id=154
 	name="STATE_154"
 
+	resources = {
+		oil = 1
+	}
 	history={
 		owner = VER
 		add_core_of = VER
 
+		victory_points = {
+			20320 8
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
 	}
 
 	provinces={
 		170 268 1301 1678 4133 6039 6188 6332 7035 7105 7579 7620 10085 18735 20320 
 	}
-	manpower=1
+	manpower=374853
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

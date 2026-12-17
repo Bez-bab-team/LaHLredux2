@@ -4,11 +4,29 @@ state={
 	provinces={
 		1883 8070 
 	}
-	manpower=1
+	manpower=572779
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
+	resources = {
+		coal = 8
+	}
 	history={
 		owner = HOL
 		add_core_of = HOL
+		victory_points = {
+			8070 5
+		}
+		victory_points = {
+			1883 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			energy_infrastructure = 1
+			8070 = {
+				naval_base = 4
+			}
+		}
 	}
 }

@@ -1,0 +1,26 @@
+state = {
+	id = 1398
+	name = "STATE_1398"
+	history = {
+		owner = MON
+		add_core_of = MON
+		victory_points = {
+			5398 5
+		}
+		victory_points = {
+			5382 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+	provinces = {
+		362 2143 3523 3815 4515 5382 5398 6870 6983 8886 11184 11294 11357
+	}
+	manpower = 1341866
+	buildings_max_level_factor = 1.000
+	state_category = rural
+	local_supplies = 0.000
+}

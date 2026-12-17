@@ -20,15 +20,20 @@ state={
 			17558 2
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 5
 			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 1
+			air_base = 2
+			anti_air_building = 1
 			energy_infrastructure = 1
-			arms_factory = 3
-			air_base = 1
 			10658 = {
-				naval_base = 2
+				naval_base = 4
 			}
-        }
+			10671 = {
+				naval_base = 5
+			}
+		}
 	}
 
 	provinces={

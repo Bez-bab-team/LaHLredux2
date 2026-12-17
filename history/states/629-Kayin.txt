@@ -1,19 +1,21 @@
-
-state={
-	id=629
-	name="STATE_629"
-
-	history={
+state = {
+	id = 629
+	name = "STATE_629"
+	history = {
 		owner = MNM
 		add_core_of = MNM
-
+		victory_points = {
+			14359 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
-
-	provinces={
-		441 2033 4473 4511 6500 7314 14321 14359 
+	provinces = {
+		441 2033 4473 4511 6500 7314 14321 14359
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 929484
+	state_category = rural
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

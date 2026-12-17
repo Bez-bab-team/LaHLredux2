@@ -5,13 +5,28 @@ state={
 	provinces={
 		861 1094 3018 3032 7255 7565 7812 8889 9337 12426 17413 
 	}
-	manpower=1988506
+	manpower=890339
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
+	resources = {
+		oil = 3
+	}
 	history={
 		owner = ASS
 		add_core_of = ASS
 		add_core_of = SKD
+		victory_points = {
+			7255 10
+		}
+		victory_points = {
+			7812 3
+		}
+		victory_points = {
+			3018 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}		
 }

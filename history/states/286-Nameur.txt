@@ -4,12 +4,20 @@ state={
 	provinces={
 		10820 
 	}
-	manpower=1
+	manpower=315010
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 	history={
 		owner = BEL
 		add_core_of = BEL
 		add_core_of = WAL
+		victory_points = {
+			10820 3
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			air_base = 4
+		}
 	}
 }

@@ -3,17 +3,82 @@ state={
 	id=22
 	name="STATE_22"
 
+	resources = {
+		steel = 4
+		coal = 1
+		oil = 4
+		chromium = 7
+	}
 	history={
 		owner = VER
 		add_core_of = VER
 
+		victory_points = {
+			21772 10
+		}
+		victory_points = {
+			20455 5
+		}
+		victory_points = {
+			10563 3
+		}
+		victory_points = {
+			20123 3
+		}
+		victory_points = {
+			68 2
+		}
+		victory_points = {
+			6932 2
+		}
+		victory_points = {
+			7022 2
+		}
+		victory_points = {
+			7268 2
+		}
+		victory_points = {
+			10692 2
+		}
+		victory_points = {
+			10705 2
+		}
+		victory_points = {
+			2499 1
+		}
+		victory_points = {
+			10533 1
+		}
+		victory_points = {
+			10667 1
+		}
+		victory_points = {
+			20061 1
+		}
+		victory_points = {
+			20142 1
+		}
+		victory_points = {
+			20158 1
+		}
+		victory_points = {
+			20250 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 
 	provinces={
 		61 68 2218 2499 3858 4952 5536 5897 6328 6932 7022 7154 7268 7548 8947 10137 10533 10563 10640 10657 10667 10692 10705 20061 20067 20123 20142 20158 20172 20209 20250 20277 20321 20366 20455 21769 21772 
 	}
-	manpower=1740544
+	manpower=1554384
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

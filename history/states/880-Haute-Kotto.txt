@@ -7,12 +7,18 @@ state={
 		owner = CAR
 		add_core_of = CAR
 
+		victory_points = {
+			5803 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 
 	provinces={
-		687 1207 2546 4810 5803 14976 
+		687 1207 2546 4810 5803 14976 16550 
 	}
-	manpower=1
+	manpower=124361
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

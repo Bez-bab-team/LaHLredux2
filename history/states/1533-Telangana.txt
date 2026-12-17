@@ -1,0 +1,57 @@
+state = {
+	id = 1533
+	name = "STATE_1533"
+	resources = {
+		coal = 5
+	}
+	history = {
+		owner = IND
+		add_core_of = IND
+		victory_points = {
+			14297 10
+		}
+		victory_points = {
+			662 8
+		}
+		victory_points = {
+			3844 8
+		}
+		victory_points = {
+			14275 8
+		}
+		victory_points = {
+			14284 8
+		}
+		victory_points = {
+			9582 5
+		}
+		victory_points = {
+			14245 5
+		}
+		victory_points = {
+			14310 5
+		}
+		victory_points = {
+			14337 5
+		}
+		victory_points = {
+			14368 5
+		}
+		victory_points = {
+			8741 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 3
+			industrial_infrastructure = 1
+		}
+	}
+	provinces = {
+		662 1482 2674 2708 2736 2882 3844 4637 5431 5451 5963 6386 7371 7441 7544 7573 7968 8086 8293 8426 8741 9049 9118 9582 14238 14245 14248 14261 14268 14275 14284 14297 14298 14300 14307 14310 14311 14313 14316 14317 14323 14333 14337 14368 14378
+	}
+	manpower = 29656356
+	state_category = city
+	buildings_max_level_factor = 1.000
+}

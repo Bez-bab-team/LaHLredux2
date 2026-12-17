@@ -1,14 +1,41 @@
-state={
-	id=701
-	name="STATE_701"
-	provinces={
-		7099 7608 8421 11504 11520 11606 
+state = {
+	id = 701
+	name = "STATE_701"
+	resources = {
+		coal = 1
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	history={
+	history = {
 		owner = LZO
 		add_core_of = LZO
+		victory_points = {
+			7099 3
+		}
+		victory_points = {
+			11520 3
+		}
+		victory_points = {
+			7608 2
+		}
+		victory_points = {
+			8421 2
+		}
+		victory_points = {
+			11606 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+			7099 = {
+				naval_base = 3
+			}
+		}
 	}
+	provinces = {
+		7099 7608 8421 11504 11520 11606
+	}
+	manpower = 1590005
+	state_category = city
+	buildings_max_level_factor = 1.000
 }

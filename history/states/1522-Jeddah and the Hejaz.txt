@@ -1,0 +1,47 @@
+state = {
+	id = 1522
+	name = "STATE_1522"
+	resources = {
+		steel = 3
+		coal = 8
+	}
+	history = {
+		owner = HAR
+		add_core_of = HAR
+		add_core_of = BHR
+		victory_points = {
+			14052 20
+		}
+		victory_points = {
+			14071 10
+		}
+		victory_points = {
+			1766 2
+		}
+		victory_points = {
+			7654 2
+		}
+		victory_points = {
+			9096 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 3
+			dockyard = 1
+			air_base = 6
+			anti_air_building = 3
+			synthetic_refinery = 1
+			fuel_silo = 1
+			14052 = {
+				naval_base = 7
+			}
+		}
+	}
+	provinces = {
+		1187 1464 1766 2040 3525 3553 4145 4525 4535 5122 5511 5721 6000 6220 6450 6557 6742 7196 7654 8013 8500 8665 8699 9096 9844 13945 13951 13994 14033 14052 14063 14068 14071 14107 14109 14122 14131 14142
+	}
+	manpower = 7747554
+	state_category = metropolis
+	buildings_max_level_factor = 1.000
+}

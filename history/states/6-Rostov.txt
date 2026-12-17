@@ -3,26 +3,53 @@ state={
 	id=6
 	name="STATE_6"
 
+	resources = {
+		steel = 4
+		coal = 2
+	}
 	history={
 		owner = ACH
 		add_core_of = ACH
-		victory_points = {
-			14961 16 
-		}
-		victory_points = {
-			8040 5 
-		}
-		victory_points = {
-			3626 5 
-		}
 
+		victory_points = {
+			14961 12
+		}
+		victory_points = {
+			21870 8
+		}
+		victory_points = {
+			1240 5
+		}
+		victory_points = {
+			1850 5
+		}
+		victory_points = {
+			18009 3
+		}
+		victory_points = {
+			9738 2
+		}
+		victory_points = {
+			3626 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 3
+			air_base = 5
+			anti_air_building = 1
+			energy_infrastructure = 1
+			14961 = {
+				naval_base = 7
+			}
+		}
 	}
 
 	provinces={
 		539 1240 1850 3626 9738 11146 11163 14961 18009 21870 
 	}
-	manpower=5593186
+	manpower=2535369
 	buildings_max_level_factor=1.000
-	state_category=large_city
+	state_category=city
 	local_supplies=0.000
 }

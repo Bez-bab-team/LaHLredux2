@@ -1,14 +1,24 @@
 state={
 	id=820
 	name="STATE_820"
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = SUD
 		add_core_of = SUD
+		victory_points = {
+			5061 2
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 1
+		}
 	}
 	provinces={
-		 4454 2570 2161 8222 14101 1072 14062 347 271 14196 7403 14096 3860 7124 14065 6372 6607 5487 1397 14159 5061 1192 4766 14257 6001 2085 3691 2798 900 1603 3661 3501
+		 271 347 900 1072 1192 1397 1603 2085 2161 2570 2798 3501 3661 3691 3860 4454 4766 5061 5487 6001 6372 6607 7124 7403 8222 14062 14065 14096 14101 14159 14196 14257 16130
 	}
-	manpower=1
+	manpower=1000403
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

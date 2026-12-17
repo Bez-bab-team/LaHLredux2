@@ -3,17 +3,93 @@ state={
 	id=65
 	name="STATE_65"
 
+	resources = {
+		oil = 4
+	}
 	history={
 		owner = NVS
 		add_core_of = NVS
 
+		victory_points = {
+			19291 3
+		}
+		victory_points = {
+			5613 2
+		}
+		victory_points = {
+			10399 2
+		}
+		victory_points = {
+			19210 2
+		}
+		victory_points = {
+			19245 2
+		}
+		victory_points = {
+			19306 2
+		}
+		victory_points = {
+			19310 2
+		}
+		victory_points = {
+			19333 2
+		}
+		victory_points = {
+			1 1
+		}
+		victory_points = {
+			3614 1
+		}
+		victory_points = {
+			3948 1
+		}
+		victory_points = {
+			4256 1
+		}
+		victory_points = {
+			7892 1
+		}
+		victory_points = {
+			8827 1
+		}
+		victory_points = {
+			10325 1
+		}
+		victory_points = {
+			10357 1
+		}
+		victory_points = {
+			19232 1
+		}
+		victory_points = {
+			19239 1
+		}
+		victory_points = {
+			19263 1
+		}
+		victory_points = {
+			19283 1
+		}
+		victory_points = {
+			19359 1
+		}
+		victory_points = {
+			19430 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			radar_station = 2
+		}
 	}
 
 	provinces={
 		1 296 1727 2014 2256 2554 3002 3427 3453 3614 3907 3948 4060 4256 4426 4585 4796 5613 6245 6649 6934 7695 7711 7892 8827 8972 10292 10306 10325 10328 10357 10371 10399 10423 17335 17338 17339 17340 17343 19210 19219 19220 19232 19239 19245 19261 19263 19274 19281 19283 19291 19306 19307 19310 19311 19322 19333 19340 19341 19354 19359 19362 19383 19392 19410 19414 19415 19430 19431 19460 19473 
 	}
-	manpower=1149274
+	manpower=1075181
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

@@ -3,17 +3,59 @@ state={
 	id=719
 	name="STATE_719"
 
+	resources = {
+		steel = 15
+		coal = 3
+	}
 	history={
 		owner = BYZ
 		add_core_of = BYZ
 
+		victory_points = {
+			12156 20
+		}
+		victory_points = {
+			6776 8
+		}
+		victory_points = {
+			1894 5
+		}
+		victory_points = {
+			9018 5
+		}
+		victory_points = {
+			6360 3
+		}
+		victory_points = {
+			12181 3
+		}
+		victory_points = {
+			5634 2
+		}
+		victory_points = {
+			12157 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 1
+			air_base = 6
+			radar_station = 2
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			12156 = {
+				naval_base = 6
+			}
+		}
 	}
 
 	provinces={
 		1894 2538 5634 6360 6776 8806 9018 12053 12156 12157 12181 
 	}
-	manpower=1
+	manpower=6432402
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

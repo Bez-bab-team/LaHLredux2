@@ -6,13 +6,23 @@ state={
 	history={
 		owner = RWR
 		add_core_of = RWR
+		victory_points = {
+			21885 15
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			radar_station = 2
+		}
 	}
 
 	provinces={
 		21885 
 	}
-	manpower=1
+	manpower=1267241
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

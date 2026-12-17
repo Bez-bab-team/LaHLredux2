@@ -1,0 +1,38 @@
+state = {
+	id = 1426
+	name = "STATE_1426"
+	resources = {
+		steel = 18
+		coal = 4
+	}
+	history = {
+		owner = SIN
+		add_core_of = SIN
+		victory_points = {
+			9320 30
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 1
+			air_base = 6
+			radar_station = 1
+			anti_air_building = 3
+			synthetic_refinery = 1
+			fuel_silo = 1
+			commercial_nuclear_reactor = 1
+			energy_infrastructure = 1
+			9320 = {
+				naval_base = 5
+			}
+		}
+	}
+	provinces = {
+		9320
+	}
+	manpower = 19719176
+	state_category = metropolis
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

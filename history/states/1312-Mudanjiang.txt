@@ -2,19 +2,31 @@ state={
 	id=1312
 	name="STATE_1312"
 	
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = MAN
 		add_core_of = MAN
 		victory_points = {
+			11375 8
+		}
+		victory_points = {
 			1264 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
 		}
 	}
 	
 	provinces={
-		760 1264 1617 2185 3719 5917 6288 7503 8307 8852 11298 11342 11375 11428 11450 11505 
+		760 1264 1617 2185 3719 5917 6288 7503 8307 8852 11298 11342 11375 11428 11450 11505 14189 14223 
 	}
-	manpower=1
+	manpower=5189134
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

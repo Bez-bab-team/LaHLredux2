@@ -8,13 +8,36 @@ state={
 		add_core_of = TAJ
 		add_core_of = SGD
 
+		victory_points = {
+			1443 8
+		}
+		victory_points = {
+			6060 8
+		}
+		victory_points = {
+			11908 5
+		}
+		victory_points = {
+			939 2
+		}
+		victory_points = {
+			10332 2
+		}
+		victory_points = {
+			6147 1
+		}
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+			air_base = 3
+		}
 	}
 
 	provinces={
 		939 1443 6060 6147 8672 10332 11908 17399 19606 19662 
 	}
-	manpower=2889400	
+	manpower=2361540	
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

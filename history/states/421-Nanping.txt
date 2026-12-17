@@ -3,20 +3,37 @@ state={
 	id=421
 	name="STATE_421"
 
+	resources = {
+		steel = 1
+	}
 	history={
 		owner = SHA
 		add_core_of = SHA
-		victory_points = {
-			13439 5 
-		}
 
+		victory_points = {
+			13468 8
+		}
+		victory_points = {
+			13439 5
+		}
+		victory_points = {
+			2248 3
+		}
+		victory_points = {
+			2746 3
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			air_base = 1
+		}
 	}
 
 	provinces={
 		1836 2248 2746 4376 6918 7525 13369 13439 13468 
 	}
-	manpower=1
+	manpower=2191182
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

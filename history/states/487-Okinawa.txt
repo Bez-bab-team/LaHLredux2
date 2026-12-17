@@ -4,12 +4,41 @@ state={
 	provinces={
 		15138 15140 15143 15145 15146 15147
 	}
-		manpower=1988506
+		manpower=1552052
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=metropolis
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = JAP
 		add_core_of = JAP
+		victory_points = {
+			15143 8
+		}
+		victory_points = {
+			15145 2
+		}
+		victory_points = {
+			15146 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 8
+			arms_factory = 1
+			air_base = 10
+			radar_station = 3
+			anti_air_building = 3
+			15143 = {
+				naval_base = 5
+			}
+			15145 = {
+				naval_base = 2
+			}
+			15146 = {
+				naval_base = 2
+			}
+		}
 	}	
 }

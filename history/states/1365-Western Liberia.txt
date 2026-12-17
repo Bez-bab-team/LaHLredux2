@@ -1,15 +1,25 @@
 state={
 	id=1365
 	name="STATE_1365"
+	resources = {
+		steel = 6
+		coal = 1
+	}
 	history={
 		owner = LIB
 		add_core_of = LIB
 
+		victory_points = {
+			4725 2
+		}
+		buildings = {
+			infrastructure = 1
+		}
 	}
 	provinces={
 		1490 4725 
 	}
-	manpower=408567
+	manpower=501852
 	buildings_max_level_factor=1
 	state_category=pastoral
 	local_supplies=0

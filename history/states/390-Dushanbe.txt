@@ -3,17 +3,75 @@ state={
 	id=390
 	name="STATE_390"
 
+	resources = {
+		coal = 5
+		aluminium = 6
+	}
 	history={
 		owner = TAJ
 		add_core_of = TAJ
 
+		victory_points = {
+			5504 10
+		}
+		victory_points = {
+			1156 5
+		}
+		victory_points = {
+			12232 3
+		}
+		victory_points = {
+			1534 2
+		}
+		victory_points = {
+			5106 2
+		}
+		victory_points = {
+			6492 2
+		}
+		victory_points = {
+			7153 2
+		}
+		victory_points = {
+			7930 2
+		}
+		victory_points = {
+			12225 2
+		}
+		victory_points = {
+			12277 2
+		}
+		victory_points = {
+			2080 1
+		}
+		victory_points = {
+			6779 1
+		}
+		victory_points = {
+			8554 1
+		}
+		victory_points = {
+			12044 1
+		}
+		victory_points = {
+			12250 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 6
+			radar_station = 3
+			6492 = {
+				dam_mountain = 1
+			}
+		}
 	}
 
 	provinces={
 		1156 1534 2080 4017 5106 5504 6492 6779 7153 7930 8281 8284 8471 8554 12020 12044 12047 12076 12085 12112 12168 12225 12232 12250 12277 12306 
 	}
-	manpower=5812900
+	manpower=7062025
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_town
 	local_supplies=0.000
 }

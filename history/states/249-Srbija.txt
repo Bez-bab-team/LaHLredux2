@@ -1,19 +1,48 @@
-
-state={
-	id=249
-	name="STATE_249"
-
-	history={
+state = {
+	id = 249
+	name = "STATE_249"
+	resources = {
+		steel = 7
+		coal = 2
+	}
+	history = {
 		owner = YUG
 		add_core_of = YUG
-
+		victory_points = {
+			8335 3
+		}
+		victory_points = {
+			8863 3
+		}
+		victory_points = {
+			11474 3
+		}
+		victory_points = {
+			807 2
+		}
+		victory_points = {
+			3938 2
+		}
+		victory_points = {
+			11411 2
+		}
+		victory_points = {
+			11430 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			radar_station = 3
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
-
-	provinces={
-		807 1161 2340 2388 3025 3708 3938 4489 4958 5292 5735 8335 8341 8863 8999 9084 9356 9803 11405 11411 11430 11438 11445 11446 11469 11474 11482 11589 11595 11644 18031 
+	provinces = {
+		807 3938 8335 8863 11411 11430 11474
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 1830646
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

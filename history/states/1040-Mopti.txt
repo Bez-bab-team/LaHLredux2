@@ -7,13 +7,30 @@ state={
 		owner = MAL
 		add_core_of = MAL
 
+		victory_points = {
+			8095 5
+		}
+		victory_points = {
+			3038 2
+		}
+		victory_points = {
+			7721 2
+		}
+		victory_points = {
+			15030 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 1
+		}
 	}
 
 	provinces={
 		1002 2367 3038 3243 3717 3838 7721 8095 8882 14456 14466 15030 
 	}
-	manpower=2037330
+	manpower=2750558
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

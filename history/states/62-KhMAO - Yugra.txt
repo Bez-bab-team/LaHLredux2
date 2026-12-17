@@ -3,17 +3,31 @@ state={
 	id=62
 	name="STATE_62"
 
+	resources = {
+		oil = 3
+		chromium = 7
+	}
 	history={
 		owner = EKB
 		add_core_of = EKB
 
+		victory_points = {
+			20853 2
+		}
+		victory_points = {
+			21035 2
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+		}
 	}
 
 	provinces={
 		20670 20683 20727 20742 20753 20769 20786 20793 20794 20795 20804 20814 20816 20846 20848 20853 20857 20863 20874 20875 20881 20887 20895 20902 20912 20913 20922 20932 20938 20958 20959 20964 20965 20975 20976 20990 21002 21035 21040 21075 21084 21085 21089 21097 21149 21170 21188 21253 21292 21311 
 	}
-	manpower=134575
+	manpower=170447
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

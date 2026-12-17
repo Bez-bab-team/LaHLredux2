@@ -21,8 +21,14 @@ state={
 			17653 5
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 5
 			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 1
+			17653 = {
+				naval_base = 5
+			}
 		}
 	}
 	manpower=1820145

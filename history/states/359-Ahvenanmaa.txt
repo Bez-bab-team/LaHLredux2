@@ -4,11 +4,21 @@ state={
 	provinces={
 		15044  
 	}
-	manpower=1
+	manpower=30997
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=small_island
 	history={
 		owner = FIN
 		add_core_of = FIN
+		victory_points = {
+			15044 1
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 1
+			15044 = {
+				naval_base = 2
+			}
+		}
 	}
 }

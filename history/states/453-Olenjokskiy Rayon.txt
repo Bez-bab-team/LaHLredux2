@@ -3,17 +3,29 @@ state={
 	id=453
 	name="STATE_453"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = EKB
 		add_core_of = EKB
 
+		victory_points = {
+			19698 3
+		}
+		victory_points = {
+			19736 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
 	}
 
 	provinces={
 		2448 3194 17328 19570 19636 19644 19651 19698 19711 19716 19728 19736 19742 19782 19785 19814 19837 19846 19847 19882 19892 19948 19963 19972 19981 
 	}
-	manpower=211807
+	manpower=155838
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=rural
 	local_supplies=0.000
 }

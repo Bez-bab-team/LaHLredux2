@@ -8,9 +8,15 @@ state={
 		owner = KAZ
 		add_core_of = KAZ
 
+		victory_points = {
+			21346 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
 	}
 	state_category=pastoral
-	manpower=12207
+	manpower=13283
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

@@ -4,11 +4,21 @@ state={
 	history={
 		owner = WSH
 		add_core_of = WSH
+		victory_points = {
+			1559 2
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 3
+			1559 = {
+				naval_base = 1
+			}
+		}
 	}
 	provinces={
 		934 1079 1559 2426 7754 7884 
 	}
-	manpower=1
+	manpower=58640
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

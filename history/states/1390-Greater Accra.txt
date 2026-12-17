@@ -1,10 +1,36 @@
 state={
 	id=1390
 	name="STATE_1390"
+	resources = {
+		steel = 4
+		coal = 1
+		aluminium = 2
+	}
+	history = {
+		owner = GHA
+		add_core_of = GHA
+		victory_points = {
+			9626 15
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 3
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			industrial_infrastructure = 1
+			9626 = {
+				naval_base = 4
+			}
+		}
+	}
 	provinces={
 		9626 9767 
 	}
-	manpower=0
+	manpower=5642513
 	buildings_max_level_factor=1
 	local_supplies=0
+	state_category = city
 }

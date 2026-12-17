@@ -1,0 +1,23 @@
+state = {
+	id = 1422
+	name = "STATE_1422"
+	resources = {
+		steel = 15
+	}
+	history = {
+		owner = IND
+		add_core_of = IND
+		victory_points = {
+			8714 3
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = {
+		1259 2234 3360 8465 8714 8883 14209 14246 14263
+	}
+	manpower = 2755857
+	state_category = town
+	buildings_max_level_factor = 1.000
+}

@@ -3,18 +3,52 @@ state={
 	id=307
 	name="STATE_307"
 
+	resources = {
+		coal = 3
+		oil = 5
+	}
 	history={
 		owner = SCA
 		add_core_of = SCA
 		add_core_of = DEN
 
+		victory_points = {
+			4667 5
+		}
+		victory_points = {
+			1239 2
+		}
+		victory_points = {
+			8660 2
+		}
+		victory_points = {
+			10323 2
+		}
+		victory_points = {
+			10353 2
+		}
+		victory_points = {
+			10369 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 6
+			radar_station = 2
+			anti_air_building = 2
+			energy_infrastructure = 1
+			10323 = {
+				naval_base = 4
+			}
+		}
 	}
 
 	provinces={
 		1239 4667 8660 10323 10353 10369 15062 15064 
 	}
-	manpower=1988506
+	manpower=1305906
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

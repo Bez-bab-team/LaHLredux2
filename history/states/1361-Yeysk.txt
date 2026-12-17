@@ -8,9 +8,51 @@ state={
 		owner = COU
 		add_core_of = COU
 
+		victory_points = {
+			3300 3
+		}
+		victory_points = {
+			21439 3
+		}
+		victory_points = {
+			2276 2
+		}
+		victory_points = {
+			3231 2
+		}
+		victory_points = {
+			11237 2
+		}
+		victory_points = {
+			11242 2
+		}
+		victory_points = {
+			21438 2
+		}
+		victory_points = {
+			21867 2
+		}
+		victory_points = {
+			21869 2
+		}
+		victory_points = {
+			5675 1
+		}
+		victory_points = {
+			9688 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 4
+			3300 = {
+				naval_base = 4
+			}
+		}
 	}
-	state_category=pastoral
-	manpower=856350
+	state_category=large_town
+	manpower=1072894
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

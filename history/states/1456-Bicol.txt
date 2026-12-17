@@ -1,0 +1,35 @@
+state = {
+	id = 1456
+	name = "STATE_1456"
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = PHI
+		add_core_of = PHI
+		victory_points = {
+			1890 5
+		}
+		victory_points = {
+			14539 5
+		}
+		victory_points = {
+			14565 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 2
+			1890 = {
+				naval_base = 1
+			}
+		}
+	}
+	provinces = {
+		1890 5938 6851 8565 9561 14516 14531 14539 14565 14604 15155 15156 15158
+	}
+	manpower = 7884505
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+}

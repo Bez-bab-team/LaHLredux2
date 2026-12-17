@@ -1,0 +1,26 @@
+state = {
+	id = 1400
+	name = "STATE_1400"
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = IND
+		add_core_of = IND
+		victory_points = {
+			5503 10
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 3
+		}
+	}
+	provinces = {
+		1986 3739 3752 5503 7210 9940 9958 12750 12761 12789 12797 12831 12860
+	}
+	manpower = 7524636
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

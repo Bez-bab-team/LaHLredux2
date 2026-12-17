@@ -1,0 +1,39 @@
+state = {
+	id = 1545
+	name = "STATE_1545"
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = SIN
+		add_core_of = SIN
+		victory_points = {
+			13351 10
+		}
+		victory_points = {
+			5056 8
+		}
+		victory_points = {
+			5330 5
+		}
+		victory_points = {
+			13396 5
+		}
+		victory_points = {
+			1947 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 6
+		}
+	}
+	provinces = {
+		1947 3571 4533 5056 5330 5664 6124 8408 9792 13280 13324 13351 13362 13396 13424
+	}
+	manpower = 13367512
+	state_category = large_town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

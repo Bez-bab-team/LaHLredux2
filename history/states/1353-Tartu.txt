@@ -8,9 +8,32 @@ state={
 		owner = EST
 		add_core_of = EST
 
+		victory_points = {
+			18243 3
+		}
+		victory_points = {
+			5672 1
+		}
+		victory_points = {
+			10230 1
+		}
+		victory_points = {
+			18244 1
+		}
+		victory_points = {
+			18246 1
+		}
+		victory_points = {
+			18248 1
+		}
+		buildings = {
+			infrastructure = 4
+			arms_factory = 1
+			radar_station = 1
+		}
 	}
-	state_category=pastoral
-	manpower=1
+	state_category=town
+	manpower=335577
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

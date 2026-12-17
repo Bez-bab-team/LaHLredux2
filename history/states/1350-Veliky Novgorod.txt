@@ -9,9 +9,23 @@ state={
 		owner = LEN
 		add_core_of = LEN
 
+		victory_points = {
+			19138 5
+		}
+		victory_points = {
+			18305 1
+		}
+		victory_points = {
+			20782 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 5
+		}
 	}
-	state_category=pastoral
-	manpower=1
+	state_category=town
+	manpower=322685
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
 }

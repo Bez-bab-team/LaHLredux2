@@ -4,11 +4,18 @@ state={
 	history={
 		owner = EGY
 		add_core_of = EGY
+		victory_points = {
+			2583 8
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 5
+		}
 	}
 	provinces={
 		 4185 3398 1476 757 5580 7702 2583 13836 6212
 	}
-	manpower=1
+	manpower=657505
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 }

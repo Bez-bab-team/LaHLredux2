@@ -1,19 +1,32 @@
-
-state={
-	id=582
-	name="STATE_582"
-
-	history={
+state = {
+	id = 582
+	name = "STATE_582"
+	resources = {
+		coal = 1
+	}
+	history = {
 		owner = IND
 		add_core_of = IND
-
+		victory_points = {
+			2908 12
+		}
+		victory_points = {
+			8658 12
+		}
+		victory_points = {
+			12913 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 5
+		}
 	}
-
-	provinces={
-		2159 2908 3732 4932 5022 6972 8469 8656 8658 8944 8994 9071 9813 12913 12991 12999 13008 13030 13035 13050 13065 13071 13084 13085 13099 13107 13113 13122 13123 
+	provinces = {
+		2159 2908 8658 9813 12913 12991 12999 13008
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 11955614
+	state_category = city
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
 }

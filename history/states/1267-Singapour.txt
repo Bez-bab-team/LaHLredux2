@@ -1,17 +1,37 @@
 state={
 	id=1267
 	name="STATE_1267"
+	resources = {
+		steel = 4
+		coal = 10
+	}
 	history={
 		owner = SGP
 		add_core_of = SGP
 		victory_points = {
-			5835 5
+			5835 25
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 2
+			dockyard = 3
+			air_base = 9
+			radar_station = 3
+			anti_air_building = 4
+			synthetic_refinery = 1
+			fuel_silo = 2
+			5835 = {
+				naval_base = 10
+				naval_headquarters = 1
+				naval_supply_hub = 1
+			}
 		}
     }
 	provinces={
 		5835 
 	}
-	manpower=1
+	manpower=5685807
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=megalopolis
 }

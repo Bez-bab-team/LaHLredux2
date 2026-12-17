@@ -7,13 +7,23 @@ state={
 		owner = RNE
 		add_core_of = RNE
 
+		victory_points = {
+			10278 3
+		}
+		victory_points = {
+			5657 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
 	}
 
 	provinces={
 		5657 10278 
 	}
-	manpower=1
+	manpower=236673
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

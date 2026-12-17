@@ -3,17 +3,31 @@ state={
 	id=975
 	name="STATE_975"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = LEB
 		add_core_of = LEB
 
+		victory_points = {
+			209 3
+		}
+		victory_points = {
+			8552 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 3
+		}
 	}
 
 	provinces={
 		209 8552 10029 
 	}
-	manpower=1988506
+	manpower=830484
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

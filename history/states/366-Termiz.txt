@@ -3,17 +3,31 @@ state={
 	id=366
 	name="STATE_366"
 
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = NVS
 		add_core_of = NVS
 
+		victory_points = {
+			20195 15
+		}
+		victory_points = {
+			20177 1
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 2
+		}
 	}
 
 	provinces={
 		5220 20164 20177 20195 
 	}
-	manpower=1637266
+	manpower=1666263
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

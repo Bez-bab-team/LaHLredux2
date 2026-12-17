@@ -4,11 +4,44 @@ state={
 	provinces={
 		3171 8731 12266 12282 12307 12321 12326 12349 
 	}
-		manpower=1988506
+		manpower=1963742
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
+	resources = {
+		coal = 7
+	}
 	history={
 		owner = JAP
 		add_core_of = JAP
-	}	
+		victory_points = {
+			8731 8
+		}
+		victory_points = {
+			12282 8
+		}
+		victory_points = {
+			12349 8
+		}
+		victory_points = {
+			3171 3
+		}
+		victory_points = {
+			12266 2
+		}
+		victory_points = {
+			12321 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 5
+			arms_factory = 2
+			air_base = 1
+			radar_station = 3
+			anti_air_building = 1
+			12349 = {
+				naval_base = 5
+			}
+		}
+	}
+}

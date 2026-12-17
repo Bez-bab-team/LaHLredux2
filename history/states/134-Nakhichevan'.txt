@@ -4,12 +4,23 @@ state={
 	provinces={
 		6012 12019 
 	}
-	manpower=1988506
+	manpower=352940
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=town
 	history={
 		owner = PER
 		add_core_of = PER
+		victory_points = {
+			12019 3
+		}
+		victory_points = {
+			6012 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 3
+		}
 	}		
 }

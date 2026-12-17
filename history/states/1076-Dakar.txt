@@ -2,14 +2,35 @@
 state={
 	id=1076
 	name="STATE_1076"
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = SNG
 		add_core_of = SNG
+		victory_points = {
+			3947 20
+		}
+		victory_points = {
+			4228 12
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 3
+			anti_air_building = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			3947 = {
+				naval_base = 5
+			}
+		}
     }
 	provinces={
 		3947 4228 
 	}
-	manpower=6603515
+	manpower=8184767
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 }

@@ -4,11 +4,29 @@ state={
 	provinces={
 		5637 10919 10951 
 	}
-	manpower=1
+	manpower=653190
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_town
+	resources = {
+		coal = 1
+	}
 	history={
 		owner = SLO
 		add_core_of = SLO
+		victory_points = {
+			10951 3
+		}
+		victory_points = {
+			5637 2
+		}
+		victory_points = {
+			10919 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			radar_station = 1
+		}
 	}
 }

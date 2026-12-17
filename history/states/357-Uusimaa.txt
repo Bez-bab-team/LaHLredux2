@@ -3,17 +3,50 @@ state={
 	id=357
 	name="STATE_357"
 
+	resources = {
+		coal = 4
+	}
 	history={
 		owner = FIN
 		add_core_of = FIN
 
+		victory_points = {
+			9211 10
+		}
+		victory_points = {
+			10133 8
+		}
+		victory_points = {
+			4740 2
+		}
+		victory_points = {
+			18380 2
+		}
+		victory_points = {
+			18392 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			arms_factory = 2
+			dockyard = 1
+			air_base = 4
+			radar_station = 3
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			commercial_nuclear_reactor = 1
+			9211 = {
+				naval_base = 7
+			}
+		}
 	}
 
 	provinces={
 		4740 9211 10121 10133 18380 18392 
 	}
-	manpower=1
+	manpower=1626960
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=large_city
 	local_supplies=0.000
 }

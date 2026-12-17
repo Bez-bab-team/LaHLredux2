@@ -1,14 +1,56 @@
 state={
 	id=711
 	name="STATE_711"
+	resources = {
+		coal = 5
+	}
 	history={
 		owner = SRI
 		add_core_of = SRI
+		victory_points = {
+			14872 10
+		}
+		victory_points = {
+			6424 5
+		}
+		victory_points = {
+			4657 3
+		}
+		victory_points = {
+			5645 3
+		}
+		victory_points = {
+			5662 3
+		}
+		victory_points = {
+			14870 3
+		}
+		victory_points = {
+			2439 2
+		}
+		victory_points = {
+			9342 2
+		}
+		victory_points = {
+			14821 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 5
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+			14872 = {
+				naval_base = 6
+			}
+		}
 	}
 	provinces={
 		2439 2648 4657 5645 5662 6424 9001 9342 9528 14821 14841 14862 14870 14872 14879 
 	}
-	manpower=1
+	manpower=19087913
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
 }

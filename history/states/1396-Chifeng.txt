@@ -1,0 +1,38 @@
+state = {
+	id = 1396
+	name = "STATE_1396"
+	resources = {
+		steel = 5
+		coal = 2
+	}
+	history = {
+		owner = MON
+		add_core_of = MON
+		victory_points = {
+			6317 12
+		}
+		victory_points = {
+			6819 10
+		}
+		victory_points = {
+			749 3
+		}
+		victory_points = {
+			11680 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+			industrial_infrastructure = 1
+		}
+	}
+	provinces = {
+		214 749 1787 2476 3979 4500 5311 6317 6473 6735 6819 11525 11555 11576 11597 11620 11621 11627 11643 11680 11713
+	}
+	manpower = 4223670
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
+}

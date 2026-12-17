@@ -3,19 +3,41 @@ state={
 	id=1126
 	name="STATE_1126"
 
+	resources = {
+		oil = 7
+	}
 	history={
 		owner = SAH
 		add_core_of = SAH
-		victory_points = {
-			10635 1 
-		}
 
+		victory_points = {
+			13952 2
+		}
+		victory_points = {
+			6229 1
+		}
+		victory_points = {
+			10635 1
+		}
+		victory_points = {
+			17745 1
+		}
+		victory_points = {
+			17748 1
+		}
+		buildings = {
+			infrastructure = 3
+			fuel_silo = 1
+			6229 = {
+				naval_base = 2
+			}
+		}
 	}
 
 	provinces={
 		4574 5805 6229 7251 7329 9147 10504 10635 13952 13989 17742 17744 17745 17747 17748 
 	}
-	manpower=66929
+	manpower=59873
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

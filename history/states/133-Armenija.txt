@@ -3,17 +3,46 @@ state={
 	id=133
 	name="STATE_133"
 
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = ARM
 		add_core_of = ARM
 
+		victory_points = {
+			19509 12
+		}
+		victory_points = {
+			259 2
+		}
+		victory_points = {
+			5640 2
+		}
+		victory_points = {
+			5950 2
+		}
+		victory_points = {
+			11882 1
+		}
+		victory_points = {
+			11914 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 3
+			radar_station = 2
+			commercial_nuclear_reactor = 1
+		}
 	}
 
 	provinces={
 		259 5640 5950 9362 11882 11914 13820 17398 19509 
 	}
-	manpower=1988506
+	manpower=2196413
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=city
 	local_supplies=0.000
 }

@@ -4,14 +4,41 @@ state={
 	provinces={
 		3934 3999 4744 4987 7963 9634 10985 10990 11023 11025 11058 11077 11099 11046 15125 3738 
 	}
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	manpower=1988506
+	manpower=3624154
 	
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=metropolis
+	resources = {
+		coal = 5
+		oil = 2
+	}
 	history={
 		owner = AUS
 		add_core_of = AUS
+		victory_points = {
+			11046 15
+		}
+		victory_points = {
+			3999 2
+		}
+		victory_points = {
+			7963 2
+		}
+		victory_points = {
+			11099 2
+		}
+		victory_points = {
+			9634 1
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 5
+			arms_factory = 2
+			air_base = 5
+			radar_station = 2
+			anti_air_building = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
 	}
 }

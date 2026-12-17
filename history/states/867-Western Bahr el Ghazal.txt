@@ -4,11 +4,18 @@ state={
 	history={
 		owner = SUD
 		add_core_of = SUD
+		victory_points = {
+			4366 3
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 1
+		}
 	}
 	provinces={
-		 4508 643 6027 4366 734 2414
+		 643 734 2414 4366 4508 6027 15525
 	}
-	manpower=1
+	manpower=299360
 	buildings_max_level_factor=1.000
     state_category=pastoral
 }

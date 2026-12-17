@@ -1,15 +1,28 @@
-
-state={
-	id=571
-	name="STATE_571"
-		history={
-			owner = BLC
-			add_core_of = BLC
-	    }
-	provinces={
-		204 220 572 576 862 911 1246 1309 1331 1494 2107 2137 2617 3188 3198 3389 3650 4146 4576 4887 5044 5157 5493 5731 5871 5883 5941 6141 6286 6547 7325 7362 7613 7794 7920 7928 8147 8245 8320 8342 8823 8851 8957 9481 9903 12994 13007 13048 13072 13106 13132 13156 13157 13172 13175 13185 13202 13210 13214 13253 13266 13323 13345 13361 13405 13500 13533 13554 13567 13611 13661 
+state = {
+	id = 571
+	name = "STATE_571"
+	resources = {
+		chromium = 6
 	}
-	manpower=1
-	buildings_max_level_factor=1.000
-    state_category=pastoral
+	history = {
+		owner = BLC
+		add_core_of = BLC
+		victory_points = {
+			5157 15
+		}
+		victory_points = {
+			1309 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 4
+		}
+	}
+	provinces = {
+		1309 1331 1494 3198 5157 5871 5941 7362 7920 8320 9903 12994 13007 13048 13072 13106 13157 13175
+	}
+	manpower = 4031144
+	state_category = large_town
+	buildings_max_level_factor = 1.000
 }

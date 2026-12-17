@@ -1,0 +1,29 @@
+state = {
+	id = 1553
+	name = "STATE_1553"
+	resources = {
+		coal = 1
+	}
+	history = {
+		owner = ALF
+		add_core_of = ALF
+		victory_points = {
+			6392 5
+		}
+		victory_points = {
+			2155 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+	provinces = {
+		709 2155 2347 3865 5031 6184 6392 6528 6679 7512 9658 13851 13978 14011 14024
+	}
+	manpower = 2946323
+	state_category = town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

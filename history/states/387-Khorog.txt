@@ -7,12 +7,15 @@ state={
 		owner = TAJ
 		add_core_of = TAJ
 
+		victory_points = {
+			9023 1
+		}
 	}
 
 	provinces={
 		1282 4413 5694 6262 9023 
 	}
-	manpower=83641
+	manpower=217101
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

@@ -1,0 +1,23 @@
+state = {
+	id = 1552
+	name = "STATE_1552"
+	history = {
+		owner = BMN
+		add_core_of = BMN
+		victory_points = {
+			4118 8
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+	provinces = {
+		1415 2951 3784 3816 4118 4469 5025 5529 5595 6282 6980 7870 13526 13563 13741 13762 13819 13850 13870
+	}
+	manpower = 2393641
+	state_category = town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

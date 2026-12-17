@@ -1,0 +1,26 @@
+state = {
+	id = 1509
+	name = "STATE_1509"
+	history = {
+		owner = ALB
+		add_core_of = ALB
+		victory_points = {
+			4929 5
+		}
+		victory_points = {
+			2542 3
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			air_base = 3
+		}
+	}
+	provinces = {
+		2542 4929
+	}
+	manpower = 803681
+	state_category = town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

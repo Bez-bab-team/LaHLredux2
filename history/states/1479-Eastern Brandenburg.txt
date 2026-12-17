@@ -1,0 +1,47 @@
+state = {
+	id = 1479
+	name = "STATE_1479"
+	resources = {
+		steel = 4
+		coal = 5
+	}
+	history = {
+		owner = GER
+		add_core_of = GER
+		victory_points = {
+			10668 3
+		}
+		victory_points = {
+			2759 2
+		}
+		victory_points = {
+			8602 2
+		}
+		victory_points = {
+			9749 2
+		}
+		victory_points = {
+			10489 2
+		}
+		victory_points = {
+			10612 2
+		}
+		victory_points = {
+			10625 2
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 2
+			arms_factory = 1
+			radar_station = 2
+			synthetic_refinery = 1
+			fuel_silo = 1
+		}
+	}
+	provinces = {
+		799 1310 2759 8106 8602 8642 9749 10489 10538 10612 10625 10668
+	}
+	manpower = 1366093
+	state_category = city
+	buildings_max_level_factor = 1.000
+}

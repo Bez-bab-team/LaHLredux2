@@ -7,13 +7,35 @@ state={
 		owner = BAL
 		add_core_of = BAL
 
+		victory_points = {
+			18172 3
+		}
+		victory_points = {
+			3776 2
+		}
+		victory_points = {
+			18180 1
+		}
+		victory_points = {
+			18191 1
+		}
+		victory_points = {
+			18199 1
+		}
+		victory_points = {
+			18209 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
 	}
 
 	provinces={
 		2452 3776 4769 5003 18170 18172 18179 18180 18188 18191 18192 18193 18199 18209 
 	}
-	manpower=1
+	manpower=257678
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=town
 	local_supplies=0.000
 }

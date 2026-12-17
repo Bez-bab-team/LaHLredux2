@@ -3,17 +3,55 @@ state={
 	id=645
 	name="STATE_645"
 
+	resources = {
+		coal = 3
+		rubber = 4
+	}
 	history={
 		owner = FRA
 		add_core_of = FRA
 
+		victory_points = {
+			2442 3
+		}
+		victory_points = {
+			7555 3
+		}
+		victory_points = {
+			7841 2
+		}
+		victory_points = {
+			11161 2
+		}
+		victory_points = {
+			11239 2
+		}
+		victory_points = {
+			11307 2
+		}
+		victory_points = {
+			11327 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			radar_station = 2
+			anti_air_building = 1
+			commercial_nuclear_reactor = 1
+			7555 = {
+				naval_base = 5
+			}
+		}
 	}
 
 	provinces={
 		724 1151 2442 3713 7555 7841 8562 11160 11161 11239 11284 11303 11307 11327 
 	}
-	manpower=1988506
+	manpower=1920862
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=city
 	
 }

@@ -3,20 +3,47 @@ state={
 	id=1218
 	name="STATE_1218"
 
+	resources = {
+		steel = 2
+		coal = 2
+	}
 	history={
 		owner = HUB
 		add_core_of = HUB
-		victory_points = {
-			465 5 
-		}
 
+		victory_points = {
+			9141 15
+		}
+		victory_points = {
+			8813 12
+		}
+		victory_points = {
+			12945 10
+		}
+		victory_points = {
+			12899 8
+		}
+		victory_points = {
+			465 5
+		}
+		victory_points = {
+			12878 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 2
+			anti_air_building = 1
+			energy_infrastructure = 1
+		}
 	}
 
 	provinces={
 		465 708 1649 2513 2772 3064 3343 4720 5418 5771 5891 7334 8813 9141 9648 12809 12854 12878 12899 12904 12909 12932 12933 12935 12945 
 	}
-	manpower=1
+	manpower=10193352
 	buildings_max_level_factor=1.000
-	state_category=pastoral
+	state_category=metropolis
 	local_supplies=0.000
 }

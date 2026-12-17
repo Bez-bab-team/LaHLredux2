@@ -1,16 +1,38 @@
-
-state={
-	id=568
-	name="STATE_568"
-	provinces={
-		7034 7883 9551 13685 13756 14010 14207 
+state = {
+	id = 568
+	name = "STATE_568"
+	resources = {
+		coal = 8
+		oil = 2
+		aluminium = 17
 	}
-	history={
+	history = {
 		owner = EMI
 		add_core_of = EMI
-	}	
-	manpower=1988506
-	buildings_max_level_factor=1.000
-    state_category=pastoral
-	
+		victory_points = {
+			13685 20
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 5
+			arms_factory = 3
+			dockyard = 1
+			air_base = 5
+			radar_station = 2
+			anti_air_building = 3
+			synthetic_refinery = 1
+			fuel_silo = 1
+			13685 = {
+				naval_base = 8
+				naval_headquarters = 1
+				naval_supply_hub = 1
+			}
+		}
+	}
+	provinces = {
+		13685
+	}
+	manpower = 4464396
+	state_category = megalopolis
+	buildings_max_level_factor = 1.000
 }

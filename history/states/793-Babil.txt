@@ -5,12 +5,28 @@ state={
 	provinces={
 		817 6146 
 	}
+	resources = {
+		coal = 2
+		oil = 2
+	}
 	history={
 		owner = IRQ
 		add_core_of = IRQ
+		victory_points = {
+			6146 25
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+			synthetic_refinery = 1
+			fuel_silo = 1
+			industrial_infrastructure = 1
+		}
 	}	
-	manpower=1988506
+	manpower=5054748
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=metropolis
 	
 }

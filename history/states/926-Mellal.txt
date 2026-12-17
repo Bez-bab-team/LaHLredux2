@@ -1,14 +1,57 @@
 state={
 	id=926
 	name="STATE_926"
+	resources = {
+		steel = 7
+		coal = 1
+	}
 	history={
 		owner = MOR
 		add_core_of = MOR
+		victory_points = {
+			8683 20
+		}
+		victory_points = {
+			12748 15
+		}
+		victory_points = {
+			12729 10
+		}
+		victory_points = {
+			2291 5
+		}
+		victory_points = {
+			2901 5
+		}
+		victory_points = {
+			7106 5
+		}
+		victory_points = {
+			7241 5
+		}
+		victory_points = {
+			7761 3
+		}
+		victory_points = {
+			7858 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 5
+			radar_station = 2
+			anti_air_building = 1
+			energy_infrastructure = 1
+			8683 = {
+				naval_base = 6
+			}
+		}
 	}
 	provinces={
 		2291 2901 7106 7241 7761 7858 8683 12729 12748 12778
 	}
-	manpower=1
+	manpower=11339001
 	buildings_max_level_factor=1.000
-    state_category=pastoral
+    state_category=large_city
 }
