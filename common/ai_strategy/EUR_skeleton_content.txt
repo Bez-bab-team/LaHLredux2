@@ -1,0 +1,151 @@
+####REAL###
+EST_baltic_war = {
+	allowed = {
+		tag = EST
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = BAL
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = BAL
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = LIT
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = LIT
+        value = 100
+    }
+	ai_strategy = {
+		type = alliance
+		id = "BAL"
+		value = 200
+	}
+	ai_strategy = {
+		type = alliance
+		id = "LIT"
+		value = 200
+	}
+}
+BAL_baltic_war = {
+	allowed = {
+		tag = BAL
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = EST
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = EST
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = LIT
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = LIT
+        value = 100
+    }
+	ai_strategy = {
+		type = alliance
+		id = "EST"
+		value = 200
+	}
+	ai_strategy = {
+		type = alliance
+		id = "LIT"
+		value = 200
+	}
+}
+LIT_baltic_war = {
+	allowed = {
+		tag = LIT
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = EST
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = EST
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = BAL
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = BAL
+        value = 100
+    }
+	ai_strategy = {
+		type = alliance
+		id = "EST"
+		value = 200
+	}
+	ai_strategy = {
+		type = alliance
+		id = "BAL"
+		value = 200
+	}
+}
+GER_baltic_war = {
+	allowed = {
+		tag = GER
+	}
+	enable = { 
+		EST = {
+			has_country_flag = EST_german_victory
+		}
+	}
+	abort = { always = no }
+	ai_strategy = {
+		type = support
+		id = EST
+		value = 200
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = EST
+		value = 200
+	}
+}

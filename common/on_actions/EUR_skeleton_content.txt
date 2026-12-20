@@ -1,0 +1,192 @@
+on_actions = {
+	on_capitulation = {
+		effect = {
+			if = {		
+				limit = {
+					ROOT = {
+						original_tag = BAL
+					}
+					FROM = {
+						OR = {
+							original_tag = LIT
+							original_tag = EST
+						}
+					}
+					EST = {
+						has_country_flag = EST_european_victory
+					}
+				}
+				LIT = {
+					white_peace = {
+						tag = BAL
+					}
+				}
+				EST = {
+					white_peace = {
+						tag = BAL
+					}
+				}
+				BAL = {
+					set_politics = {
+						ruling_party = neocameralism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = neocameralism
+						popularity = 1.0
+					}
+					promote_character = {
+						character = BAL_european_candidate
+						ideology = neo_reaction
+					}
+				}
+				LIT = {
+					add_to_faction = BAL
+				}
+				news_event = {
+					id = lhl_news.57
+					days = 1
+				}
+				remove_dynamic_modifier = { modifier = EUR_war_exhaustion_baltic }
+			}
+			if = {		
+				limit = {
+					ROOT = {
+						original_tag = BAL
+						original_tag = EST
+					}
+					FROM = {
+						original_tag = LIT
+					}
+					NOT = {
+						EST = {
+							has_country_flag = EST_european_victory
+						}
+					}
+				}
+				LIT = {
+					white_peace = {
+						tag = BAL
+					}
+				}
+				LIT = {
+					white_peace = {
+						tag = EST
+					}
+				}
+				EST = {
+					white_peace = {
+						tag = BAL
+						message = my_peace_tt
+					}
+				}
+				BAL = {
+					set_politics = {
+						ruling_party = neocameralism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = neocameralism
+						popularity = 1.0
+					}
+					promote_character = {
+						character = BAL_european_candidate
+						ideology = neo_reaction
+					}
+				}
+				EST = {
+					set_politics = {
+						ruling_party = neocameralism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = neocameralism
+						popularity = 1.0
+					}
+					promote_character = {
+						character = EST_european_candidate
+						ideology = neo_reaction
+					}
+				}
+				LIT = {
+					add_to_faction = BAL
+					add_to_faction = EST
+				}
+				news_event = {
+					id = lhl_news.57
+					days = 1
+				}
+				remove_dynamic_modifier = { modifier = EUR_war_exhaustion_baltic }
+			}
+			if = {		
+				limit = {
+					ROOT = {
+						original_tag = BAL
+					}
+					FROM = {
+						original_tag = EST
+					}
+					LIT = {
+						has_capitulated = yes
+					}
+					EST = {
+						has_country_flag = EST_european_victory
+					}
+				}
+				LIT = {
+					white_peace = {
+						tag = BAL
+					}
+				}
+				LIT = {
+					white_peace = {
+						tag = EST
+					}
+				}
+				EST = {
+					white_peace = {
+						tag = BAL
+						message = my_peace_tt
+					}
+				}
+				BAL = {
+					set_politics = {
+						ruling_party = neocameralism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = neocameralism
+						popularity = 1.0
+					}
+					promote_character = {
+						character = BAL_european_candidate
+						ideology = neo_reaction
+					}
+				}
+				EST = {
+					set_politics = {
+						ruling_party = neocameralism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = neocameralism
+						popularity = 1.0
+					}
+					promote_character = {
+						character = EST_european_candidate
+						ideology = neo_reaction
+					}
+				}
+				LIT = {
+					add_to_faction = BAL
+					add_to_faction = EST
+				}
+				news_event = {
+					id = lhl_news.57
+					days = 1
+				}
+				remove_dynamic_modifier = { modifier = EUR_war_exhaustion_baltic }
+			}
+		}
+	}
+}

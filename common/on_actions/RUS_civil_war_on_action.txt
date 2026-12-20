@@ -1,0 +1,163 @@
+on_actions = {
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = {
+						original_tag = RTS
+					}
+					RNE = {
+						has_capitulated = yes
+					}
+					FROM = {
+						OR = {
+							original_tag = FRS
+							original_tag = STM
+							original_tag = MSC
+						}
+					}
+					NOT = {
+						has_global_flag = RUS_central_war_partition
+					}
+				}
+				if = {
+					limit = {
+						OR = {
+							FRS = {
+								any_war_participation > 0.15
+							}
+							STM = {
+								any_war_participation > 0.15
+							}
+						}
+					}
+					FRS = {
+						set_state_owner = 144
+						set_state_owner = 27
+						set_state_owner = 26
+						set_state_owner = 11
+					}
+					MSC = {
+						set_state_owner = 16
+					}
+					STM = {
+						set_state_owner = 33
+						set_state_owner = 386
+					}
+					set_global_flag = RUS_central_war_partition
+				}
+				if = {
+					limit = {
+						FRS = {
+							any_war_participation < 0.15
+						}
+						STM = {
+							any_war_participation < 0.15
+						}
+					}
+					MSC = {
+						annex_country = {
+							target = FRS
+							transfer_troops = yes
+						}
+						annex_country = {
+							target = STM
+							transfer_troops = yes
+						}
+					}
+					set_global_flag = RUS_central_war_partition
+				}	
+			}
+			if = {
+				limit = {
+					ROOT = {
+						original_tag = RNE
+					}
+					RTS = {
+						has_capitulated = yes
+					}
+					FROM = {
+						OR = {
+							original_tag = FRS
+							original_tag = STM
+							original_tag = MSC
+						}
+					}
+					NOT = {
+						has_global_flag = RUS_central_war_partition
+					}
+				}
+				if = {
+					limit = {
+						OR = {
+							FRS = {
+								any_war_participation > 0.15
+							}
+							STM = {
+								any_war_participation > 0.15
+							}
+						}
+					}
+					FRS = {
+						set_state_owner = 144
+						set_state_owner = 27
+						set_state_owner = 26
+						set_state_owner = 11
+					}
+					MSC = {
+						set_state_owner = 16
+					}
+					STM = {
+						set_state_owner = 33
+						set_state_owner = 386
+					}
+					set_global_flag = RUS_central_war_partition
+				}
+				if = {
+					limit = {
+						FRS = {
+							any_war_participation < 0.15
+						}
+						STM = {
+							any_war_participation < 0.15
+						}
+					}
+					MSC = {
+						annex_country = {
+							target = FRS
+							transfer_troops = yes
+						}
+						annex_country = {
+							target = STM
+							transfer_troops = yes
+						}
+					}
+					set_global_flag = RUS_central_war_partition
+				}	
+			}			
+		}
+	}
+	on_annex = {
+		effect = {
+			if = {
+				limit = {
+					FROM = {
+						original_tag = MSC
+					}
+					ROOT = {
+						OR = {
+							original_tag = RTS
+							original_tag = STM
+							original_tag = FRS
+							original_tag = RNE
+						}
+					}
+				}
+				news_event = {
+					id = lhl_news.59
+					days = 1
+				}
+			}
+		}
+	}
+}

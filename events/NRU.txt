@@ -1,0 +1,273 @@
+add_namespace = NRU_event
+
+country_event = { #Choose leader
+	id = NRU_event.1
+	title = NRU_event.1.t
+	desc = NRU_event.1.d
+    is_triggered_only = yes
+	picture = GFX_NRU_shaky_ground_event
+
+    fire_only_once = yes
+	option = {
+		name = NRU_event.1.a
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = regressionism
+			elections_allowed = no
+		}
+		promote_character = {
+			character = NRU_aleksej_shiropajev
+			ideology = neo_feudalism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.b
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = regressionism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = regressionism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = MSC_aleksandr_dugin
+			ideology = distributism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.c
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = millenarism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = millenarism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_bus_kresen
+			ideology = religious_millennialism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.e
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = left_authoritarianism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = left_authoritarianism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_georgij_filimonov
+			ideology = paternalism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.f
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = national_bolshevism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = national_bolshevism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_mikhail_zadornov
+			ideology = nazbol_gang
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.g
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = neocameralism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = neocameralism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_miroslav_valkovich
+			ideology = atlantic_liberalism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.h
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = millenarism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = millenarism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_nikolaj_levashov
+			ideology = ethical_millennialism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.i
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = socialism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = socialism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_ognebor_taraskin
+			ideology = labor_socialism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.j
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = commendationism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = commendationism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_ognejar_begtin
+			ideology = ultrahegelianism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.k
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = ur_fascism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = ur_fascism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_pater_dij
+			ideology = charismatic_dictatorship
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.l
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = ur_fascism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = ur_fascism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_rodostav_i
+			ideology = charismatic_dictatorship
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.m
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = hegemonism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = hegemonism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_vadim_kazakov
+			ideology = autocracy
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.n
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = right_populism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = right_populism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_veleslav_cherkasov
+			ideology = national_populism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = NRU_event.1.o
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = hegemonism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = hegemonism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = NRU_voislav_torden
+			ideology = stratocracy
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+}

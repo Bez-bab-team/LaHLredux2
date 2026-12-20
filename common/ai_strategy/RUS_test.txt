@@ -362,3 +362,499 @@ IRK_civil_war_stage_1 = {
         value = 100
     }
 }
+
+
+####REAL###
+##NORTH##
+NSU_civil_war_stage_1 = {
+	allowed = {
+		tag = NSU
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = LEN
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = LEN
+        value = 100
+    }
+}
+NSU_civil_war_stage_2 = {
+	allowed = {
+		tag = NSU
+	}
+	enable = { 
+		LEN = {
+			exists = no
+		}
+	}
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = NRU
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = NRU
+        value = 100
+    }
+}
+LEN_civil_war_stage_1 = {
+	allowed = {
+		tag = LEN
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = NSU
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = NSU
+        value = 100
+    }
+}
+LEN_civil_war_stage_2 = {
+	allowed = {
+		tag = LEN
+	}
+	enable = { 
+		NSU = {
+			exists = no
+		}
+	}
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = NRU
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = NRU
+        value = 100
+    }
+}
+NRU_civil_war_stage_1 = {
+	allowed = {
+		tag = NRU
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = NSU
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = NSU
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = LEN
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = LEN
+        value = 100
+    }
+}
+##CENTRE##
+MSC_civil_war_stage_1 = {
+	allowed = {
+		tag = MSC
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = RNE
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = RNE
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = RTS
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = RTS
+        value = 100
+    }
+	ai_strategy = {
+		type = alliance
+		id = "STM"
+		value = 200
+	}
+	ai_strategy = {
+		type = alliance
+		id = "FRS"
+		value = 200
+	}
+}
+MSC_civil_war_stage_2 = {
+	allowed = {
+		tag = MSC
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = FRS
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = FRS
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = STM
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = STM
+        value = 100
+    }
+}
+FRS_civil_war_stage_1 = {
+	allowed = {
+		tag = FRS
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = RNE
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = RNE
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = RTS
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = RTS
+        value = 100
+    }
+	ai_strategy = {
+		type = alliance
+		id = "STM"
+		value = 200
+	}
+	ai_strategy = {
+		type = alliance
+		id = "MSC"
+		value = 200
+	}
+}
+FRS_civil_war_stage_2 = {
+	allowed = {
+		tag = FRS
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = MSC
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = MSC
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = STM
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = STM
+        value = 100
+    }
+}
+STM_civil_war_stage_1 = {
+	allowed = {
+		tag = STM
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = RNE
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = RNE
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = RTS
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = RTS
+        value = 100
+    }
+	ai_strategy = {
+		type = alliance
+		id = "FRS"
+		value = 200
+	}
+	ai_strategy = {
+		type = alliance
+		id = "MSC"
+		value = 200
+	}
+}
+STM_civil_war_stage_2 = {
+	allowed = {
+		tag = STM
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = MSC
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = MSC
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = FRS
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = FRS
+        value = 100
+    }
+}
+RNE_civil_war_stage_1 = {
+	allowed = {
+		tag = RNE
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = FRS
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = FRS
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = MSC
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = MSC
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = STM
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = STM
+        value = 100
+    }
+	ai_strategy = {
+		type = alliance
+		id = "RTS"
+		value = 200
+	}
+}
+RNE_civil_war_stage_2 = {
+	allowed = {
+		tag = RNE
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = RTS
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = RTS
+        value = 100
+    }
+}
+RTS_civil_war_stage_1 = {
+	allowed = {
+		tag = RTS
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = FRS
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = FRS
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = MSC
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = MSC
+        value = 100
+    }
+	ai_strategy = {
+		type = front_control
+		tag = STM
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = STM
+        value = 100
+    }
+	ai_strategy = {
+		type = alliance
+		id = "RNE"
+		value = 200
+	}
+}
+RTS_civil_war_stage_2 = {
+	allowed = {
+		tag = RTS
+	}
+	enable = { always = yes }
+	abort = { always = no }
+	ai_strategy = {
+		type = front_control
+		tag = RNE
+
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+    ai_strategy = {
+        type = prepare_for_war
+        id = RNE
+        value = 100
+    }
+}

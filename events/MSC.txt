@@ -261,3 +261,100 @@ country_event = { #WESSEX REQUESTS WEAPONS#
 		}
     }
 }
+
+###SKELETON###
+country_event = { #Choose leader
+	id = MSC_event.10
+	title = MSC_event.10.t
+	desc = MSC_event.10.d
+    is_triggered_only = yes
+	picture = GFX_NRU_shaky_ground_event
+
+    fire_only_once = yes
+	option = {
+		name = MSC_event.10.a
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = regressionism
+			elections_allowed = no
+		}
+		promote_character = {
+			character = MSC_aleksandr_dugin
+			ideology = neo_feudalism
+		}
+		ai_chance = {
+			base = 100
+		}
+		MSC = {
+			create_faction = amphictyony_of_freedom
+			add_to_faction = FRS
+			add_to_faction = STM
+		}
+		RTS = {
+			create_faction = russian_national_front
+			add_to_faction = RNE
+		}
+		news_event = {
+			id = lhl_news.52
+			days = 1
+		}
+    }
+	option = {
+		name = MSC_event.10.b
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = national_bolshevism
+			elections_allowed = no
+		}
+		promote_character = {
+			character = MSC_aleksej_navalnyj
+			ideology = nazbol_gang
+		}
+		ai_chance = {
+			base = 100
+		}
+		create_faction = amphictyony_of_freedom
+		MSC = {
+			create_faction = amphictyony_of_freedom
+			add_to_faction = FRS
+			add_to_faction = STM
+		}
+		RTS = {
+			create_faction = russian_national_front
+			add_to_faction = RNE
+		}
+		news_event = {
+			id = lhl_news.53
+			days = 1
+		}
+    }
+	option = {
+		name = MSC_event.10.c
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = commendationism
+			elections_allowed = no
+		}
+		promote_character = {
+			character = MSC_heydar_cahid_oglu_camal
+			ideology = ultrahegelianism
+		}
+		ai_chance = {
+			base = 100
+		}
+		create_faction = amphictyony_of_freedom
+		MSC = {
+			create_faction = amphictyony_of_freedom
+			add_to_faction = FRS
+			add_to_faction = STM
+		}
+		RTS = {
+			create_faction = russian_national_front
+			add_to_faction = RNE
+		}
+		news_event = {
+			id = lhl_news.54
+			days = 1
+		}
+    }
+}

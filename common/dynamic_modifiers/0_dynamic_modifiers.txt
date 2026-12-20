@@ -860,4 +860,23 @@ ESS_modifier_local_CEO_1145 = {
 ESS_modifier_local_CEO_1012 = {
 	icon = GFX_based
 }
-
+###Russian Civil War###
+RUS_losing_debuff = {
+	army_attack_factor = -0.9
+	army_org_factor = -0.9
+	army_speed_factor = -0.9
+	army_defence_factor = -0.9
+}
+RUS_war_exhaustion_north = {
+	icon = SUS_king_final_spirit
+	surrender_limit = RUS_surrender_limit_timer
+}
+RUS_war_exhaustion_centre = {
+	icon = SUS_king_final_spirit
+	surrender_limit = RUS_surrender_limit_timer_centre
+}
+###European Skeleton###
+EUR_war_exhaustion_baltic = {
+	icon = SUS_king_final_spirit
+	surrender_limit = EUR_surrender_limit_timer_baltic
+}

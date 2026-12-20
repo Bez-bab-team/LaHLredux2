@@ -14,6 +14,20 @@ characters={
 			id=-1
 		}
 	}
+	BAL_european_candidate={
+		name="European Candidate"
+		portraits={
+			civilian={
+				large="gfx/leaders/BAL/Portrait_LHL_placeholder.dds"
+			}
+		}
+		country_leader={
+			ideology=neo_reaction
+			traits={ }
+			expire="1.1.1.1"
+			id=-1
+		}
+	}
 	BAL_jim_roberts={
 		name="Jim Roberts"
 		portraits={

@@ -1,1 +1,64 @@
-﻿#adapt_this
+﻿division_template = {
+	name = "Russian Infantry"
+	division_names_group = RUS_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		#recon = { x = 0 y = 0 } 		
+	}
+}
+
+division_template = {
+	name = "Russian Motorized"
+	division_names_group = RUS_INF_01
+
+	regiments = {
+		IFV = { x = 0 y = 0 }
+		IFV = { x = 0 y = 1 }
+		IFV = { x = 0 y = 2 }
+		IFV = { x = 1 y = 0 }
+	}
+	support = {
+		#recon = { x = 0 y = 0 } 		
+	}
+}
+
+units = {
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		location = 7769
+		division_template = "Russian Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 2
+		}
+		location = 21807
+		division_template = "Russian Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 9047
+		division_template = "Russian Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

@@ -1,0 +1,12 @@
+EUR_baltic_states = {
+	icon = GFX_
+	picture = GFX_
+	visible_when_empty = yes
+	allowed = { 
+		OR = {
+			original_tag = EST
+			original_tag = LIT
+			original_tag = BAL
+		}
+	}
+}

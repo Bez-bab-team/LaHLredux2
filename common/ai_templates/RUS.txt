@@ -1,0 +1,461 @@
+armor_generic = {
+
+	role = armor
+	
+	upgrade_prio = {
+		factor = 2.17
+
+		modifier = {
+			factor = 7
+			OR = {
+				has_tech = outdated_main_battle_tank
+				has_tech = NSB_outdated_main_battle_tank
+			}
+		}
+		
+		modifier = {
+			factor = 2
+			OR = {
+				has_tech = futuristic_main_battle_tank
+				has_tech = NSB_futuristic_main_battle_tank
+			}
+		}
+	}
+
+	infantry_fighting_vehicle_default = {
+		upgrade_prio = {
+			factor = 2
+
+			modifier = {
+				factor = 1
+			}
+		}
+		
+		can_upgrade_in_field = {
+			has_equipment = { infantry_fighting_vehicle_chassis < 500 } 
+		}
+		
+		
+		target_template = {
+			
+			support = {
+				engineer = 1
+				mot_recon = 1
+				artillery = 1
+				anti_tank = 1
+			}
+			
+			regiments = {
+				IFV = 5
+				APC = 4
+			}
+		}
+		
+		replace_at_match = 1.5  # value higher than 1.0 means it will only upgrade/replace when upgrade_prio takes over
+		#replace_with = medium_armor_early
+		target_min_match = 0.5
+	}
+
+
+	heavy_armor_default = {
+		upgrade_prio = {
+			factor = 2
+
+			modifier = {
+				factor = 1
+			}
+		}
+
+		target_template = {
+			
+			support = {
+				engineer = 1
+				recon = 1
+				logistics_company = 1
+				maintenance_company = 1
+			}
+			
+			regiments = {
+				modern_heavy_tank = 6
+				infantry = 3
+			}
+		}
+		
+		replace_at_match = 0.4
+		#replace_with = modern_armor_default
+		target_min_match = 0.5
+	}
+
+	main_battle_tank_default = {
+	
+		upgrade_prio = {
+			factor = 2
+
+			modifier = {
+				factor = 4
+				OR = {
+					has_tech = outdated_main_battle_tank
+					has_tech = NSB_outdated_main_battle_tank
+				}
+			}
+		}
+
+		target_template = {
+			
+			support = {
+				engineer = 1
+				mot_recon = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+			
+			regiments = {
+				MBT = 6
+				APC = 4
+			}
+		}
+		
+		replace_at_match = 0.8
+		replace_with = medium_armor_2_default
+		target_min_match = 0.5
+	}
+
+	main_battle_tank_2_default = { #2 armored 2 default
+	
+		upgrade_prio = {
+			factor = 2
+
+			modifier = {
+				factor = 4
+				OR = {
+					has_tech = basic_armored_car
+					has_tech = NSB_basic_armored_car
+				}
+			}
+		}		
+		
+
+		target_template = {
+			
+			support = {
+				engineer = 1
+				armored_car_recon = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+			
+			regiments = {
+				MBT = 6
+				APC = 4
+			}
+		}
+		
+		replace_at_match = 0.8
+		replace_with = modern_armor_default
+		target_min_match = 0.5
+	}
+}
+
+garrison_generic = {
+	
+	role = garrison
+	
+	upgrade_prio = {
+		base = 0.5
+
+		modifier = {
+			factor = 20
+			NOT = { ai_has_role_template = garrison }
+		}
+	}
+
+	garrison_generic = {
+		reinforce_prio = 0
+		custom_icon = 7
+	
+		upgrade_prio = {
+			base = 2
+
+			modifier = {
+				factor = 1
+			}
+		}
+		
+		target_template = {
+			
+			support = { 
+				engineer = 1
+			}
+			
+			regiments = {
+				infantry = 4
+			}
+		}
+	}
+}
+
+suppression_generic = {
+	
+	role = suppression
+	upgrade_prio = {
+		base = 0.5
+
+		modifier = {
+			factor = 20
+			has_war = yes
+		}
+	}
+
+	suppression_generic = {
+	
+		reinforce_prio = 0
+		custom_icon = 13
+	
+		upgrade_prio = {
+			base = 2
+		}
+		
+		target_template = {
+			
+			support = { 
+				military_police = 1
+			}
+
+			regiments = {
+				cavalry = 4
+			}
+		}
+	}
+}
+
+infantry_generic = {
+
+	role = infantry
+	
+	upgrade_prio = {
+		base = 5
+	}
+	
+	infantry_early = {
+	
+		upgrade_prio = {
+			base = 1
+
+			modifier = {
+				factor = 2
+			}
+		}
+		
+		target_template = {
+			
+			support = {
+				engineer = 1
+				recon = 1
+				logistics_company = 1
+				anti_air = 1
+				artillery = 1
+			}
+			
+			regiments = {
+				infantry = 9
+				artillery_brigade = 1
+			}
+		}
+
+		replace_at_match = 1.5  # value higher than 1.0 means it will only upgrade/replace when upgrade_prio takes over
+		replace_with = infantry_improved
+		target_min_match = 0.9
+	}
+
+	infantry_mid = {
+
+		upgrade_prio = {
+			base = 1
+
+			modifier = {
+				factor = 3
+				date > 2022.1.1
+			}
+		}
+		
+		target_template = {
+			
+			support = {
+				engineer = 1
+				recon = 1
+				logistics_company = 1
+				anti_air = 1
+				anti_tank = 1
+			}
+			
+			regiments = {
+				infantry = 9
+				artillery_brigade = 2
+			}
+		}
+	}
+}
+
+
+mountaineers_generic = {
+
+	role = mountaineers
+	
+	upgrade_prio = {
+		base = 2
+
+		modifier = {
+			factor = 0
+			NOT = {
+				has_tech = tech_mountaineers
+			}
+		}
+	}
+
+	mountaineers_default = {
+	
+		upgrade_prio = {
+			base = 1
+
+			modifier = {
+				factor = 1
+			}
+		}
+
+		target_template = {
+			
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+				logistics_company = 1
+			}
+			
+			regiments = {
+				mountaineers = 8
+				artillery_brigade = 2
+			}
+		}
+	}
+}
+
+marines_generic = {
+
+
+	role = marines
+	
+	upgrade_prio = {
+		base = 2
+
+		modifier = {
+			factor = 0
+			NOT = {
+				has_tech = marines
+			}
+		}
+	}
+
+	marine_default = {
+	
+		upgrade_prio = {
+			base = 1
+
+			modifier = {
+				factor = 1
+			}
+		}
+
+		target_template = {
+			
+			support = {
+				recon = 1
+				logistics_company = 1
+			}
+			
+			regiments = {
+				marine = 9
+			}
+		}
+	}
+}
+
+
+paratrooper_generic = {
+
+	role = paratroopers
+	
+	upgrade_prio = {
+		base = 2
+
+		modifier = {
+			factor = 0
+			NOT = {
+				has_tech = paratroopers
+			}
+		}
+	}
+	
+	paratrooper_default = {
+	
+		upgrade_prio = {
+			base = 1
+
+			modifier = {
+				factor = 1
+			}
+		}
+
+		target_template = {
+			
+			support = {
+				engineer = 1
+				artillery = 1
+				anti_tank = 1
+			}
+			
+			regiments = {
+				paratrooper = 9
+			}
+		}
+	}
+}
+
+
+
+# REGIMENTS:
+#infantry
+#light_armor
+#super_heavy_armor
+#modern_armor
+#heavy_armor
+#medium_armor
+#light_armor
+#anti_tank
+#cavalry
+#motorized
+#mechanized
+#marine
+#mountaineers
+#paratrooper
+#rocket_artillery
+#light_tank_destroyer
+#medium_tank_destroyer_brigade
+#heavy_tank_destroyer_brigade
+#super_heavy_tank_destroyer_brigade
+#modern_tank_destroyer_brigade
+#anti_air
+#artillery
+
+# SUPPORT:
+#engineer
+#recon
+#signal_company
+#maintenance_company
+#anti_tank_brigade
+#anti_air_brigade
+#artillery_brigade
+#field_hospital
+#logistics_company
+#military_police
+#light_sp_anti_air_brigade
+#light_sp_artillery_brigade

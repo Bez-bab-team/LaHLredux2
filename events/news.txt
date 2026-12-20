@@ -1109,3 +1109,137 @@ news_event = {
 		}
 	}
 }
+
+###SKELETON CONTENT###
+news_event = { #Estonia Presidential elections - Jevgenij Osinovskij wins
+	id = lhl_news.49
+	title = lhl_news.49.t
+	immediate = {log = "[GetDateText]: [Root.GetName]: lhl_news.49"}
+	desc = lhl_news.49.d
+	picture = GFX_
+	major = yes 
+	is_triggered_only = yes 
+	option = {
+		name = lhl_news.49.a
+	}
+}
+news_event = { #Estonia Presidential elections - Pro-Russian win
+	id = lhl_news.50
+	title = lhl_news.50.t
+	immediate = {log = "[GetDateText]: [Root.GetName]: lhl_news.50"}
+	desc = lhl_news.50.d
+	picture = GFX_
+	major = yes 
+	is_triggered_only = yes 
+	option = {
+		name = lhl_news.50.a
+	}
+}
+news_event = { #Estonia Presidential elections - Pro-Lithuanian win
+	id = lhl_news.51
+	title = lhl_news.51.t
+	immediate = {log = "[GetDateText]: [Root.GetName]: lhl_news.51"}
+	desc = lhl_news.51.d
+	picture = GFX_
+	major = yes 
+	is_triggered_only = yes 
+	option = {
+		name = lhl_news.51.a
+	}
+}
+news_event = { #Dugin wins Moscow power-struggle
+	id = lhl_news.52
+	title = lhl_news.52.t
+	immediate = {log = "[GetDateText]: [Root.GetName]: lhl_news.52"}
+	desc = lhl_news.52.d
+	picture = GFX_
+	major = yes 
+	is_triggered_only = yes 
+	option = {
+		name = lhl_news.52.a
+	}
+}
+news_event = { #Navalny wins Moscow power-struggle
+	id = lhl_news.53
+	title = lhl_news.53.t
+	immediate = {log = "[GetDateText]: [Root.GetName]: lhl_news.53"}
+	desc = lhl_news.53.d
+	picture = GFX_
+	major = yes 
+	is_triggered_only = yes 
+	option = {
+		name = lhl_news.53.a
+	}
+}
+news_event = { #Dzhemal wins Moscow power-struggle
+	id = lhl_news.54
+	title = lhl_news.54.t
+	immediate = {log = "[GetDateText]: [Root.GetName]: lhl_news.54"}
+	desc = lhl_news.54.d
+	picture = GFX_
+	major = yes 
+	is_triggered_only = yes 
+	option = {
+		name = lhl_news.54.a
+	}
+}
+news_event = { #Baltic Soviet Union
+	id = lhl_news.55
+	title = lhl_news.55.t
+	immediate = {log = "[GetDateText]: [Root.GetName]: lhl_news.55"}
+	desc = lhl_news.55.d
+	picture = GFX_
+	major = yes 
+	is_triggered_only = yes 
+	option = {
+		name = lhl_news.55.a
+	}
+}
+news_event = { #Baltic European Union
+	id = lhl_news.56
+	title = lhl_news.56.t
+	immediate = {log = "[GetDateText]: [Root.GetName]: lhl_news.56"}
+	desc = lhl_news.56.d
+	picture = GFX_
+	major = yes 
+	is_triggered_only = yes 
+	option = {
+		name = lhl_news.56.a
+	}
+}
+news_event = { #United Baltic Republic
+	id = lhl_news.57
+	title = lhl_news.57.t
+	immediate = {log = "[GetDateText]: [Root.GetName]: lhl_news.57"}
+	desc = lhl_news.57.d
+	picture = GFX_
+	major = yes 
+	is_triggered_only = yes 
+	option = {
+		name = lhl_news.57.a
+	}
+}
+news_event = { #Baltic War
+	id = lhl_news.58
+	title = lhl_news.58.t
+	immediate = {log = "[GetDateText]: [Root.GetName]: lhl_news.58"}
+	desc = lhl_news.58.d
+	picture = GFX_
+	major = yes 
+	is_triggered_only = yes 
+	option = {
+		name = lhl_news.58.a
+	}
+}
+news_event = { #Collapse of Eurasia
+	id = lhl_news.59
+	title = lhl_news.59.t
+	immediate = {log = "[GetDateText]: [Root.GetName]: lhl_news.59"}
+	desc = lhl_news.59.d
+	picture = GFX_
+	major = yes 
+	is_triggered_only = yes 
+	option = {
+		name = lhl_news.59.a
+	}
+}

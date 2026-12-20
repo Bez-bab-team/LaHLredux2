@@ -14,7 +14,7 @@ characters={
 	#		id=-1
 	#	}
 	#}
-	NRU_dobroslav={
+	NRU_dobroslav ={
 		name=NRU_dobroslav
 		portraits={
 			civilian={
@@ -29,113 +29,213 @@ characters={
 			id=-1
 		}
 	}
-	NRU_alex_jones={
-		name="Alex Jones"
+	NRU_aleksej_shiropajev ={
+		name=NRU_aleksej_shiropajev
 		portraits={
 			civilian={
-				large="gfx/leaders/Generics/leader_unknown.dds"
+				large="gfx/leaders/NRU/Portrait_NRU_Aleksej_Shiropajev.dds"
 			}
 		}
 		country_leader={
-			ideology=ultrahegelianism
-			traits={ captain_of_industry }
-			expire="2030.1.1.14"
+			desc="POLITICS_SHIROPAJEV_DESC"
+			ideology=neo_feudalism
+			traits={ }
+			expire="1.1.1.1"
 			id=-1
 		}
 	}
-	NRU_marcus_jones={
-		name="Marcus Jones"
+	NRU_bogumil_goljak_ii ={
+		name=NRU_bogumil_goljak_ii
 		portraits={
 			civilian={
-				large="gfx/leaders/Generics/leader_unknown.dds"
+				large="gfx/leaders/NRU/Portrait_NRU_Bogumil_'Goljak'_ii.dds"
 			}
 		}
 		country_leader={
+			desc="POLITICS_GOLJAK_DESC"
+			ideology=distributism
+			traits={ }
+			expire="1.1.1.1"
+			id=-1
+		}
+	}
+	NRU_bus_kresen ={
+		name=NRU_bus_kresen
+		portraits={
+			civilian={
+				large="gfx/leaders/NRU/Portrait_NRU_Bus_Kresen'.dds"
+			}
+		}
+		country_leader={
+			desc="POLITICS_KRESEN_DESC"
+			ideology=religious_millennialism
+			traits={ }
+			expire="1.1.1.1"
+			id=-1
+		}
+	}
+	NRU_georgij_filimonov ={
+		name=NRU_georgij_filimonov
+		portraits={
+			civilian={
+				large="gfx/leaders/NRU/Portrait_NRU_Georgij_Filimonov.dds"
+			}
+		}
+		country_leader={
+			desc="POLITICS_FILIMONOV_DESC"
 			ideology=paternalism
-			expire="2027.1.1.14"
+			traits={ }
+			expire="1.1.1.1"
 			id=-1
 		}
 	}
-	NRU_jonas_williams={
-		name="Jonas Williams"
+	NRU_mikhail_zadornov ={
+		name=NRU_mikhail_zadornov
 		portraits={
 			civilian={
-				large="gfx/leaders/Generics/leader_unknown.dds"
+				large="gfx/leaders/NRU/Portrait_NRU_Mikhail_Zadornov.dds"
 			}
 		}
 		country_leader={
+			desc="POLITICS_ZADORNOV_DESC"
+			ideology=nazbol_gang
+			traits={ }
+			expire="1.1.1.1"
+			id=-1
+		}
+	}
+	NRU_miroslav_valkovich ={
+		name=NRU_miroslav_valkovich
+		portraits={
+			civilian={
+				large="gfx/leaders/NRU/Portrait_NRU_Miroslav_Valkovich.dds"
+			}
+		}
+		country_leader={
+			desc="POLITICS_VALKOVICH_DESC"
+			ideology=atlantic_liberalism
+			traits={ }
+			expire="1.1.1.1"
+			id=-1
+		}
+	}
+	NRU_nikolaj_levashov ={
+		name=NRU_nikolaj_levashov
+		portraits={
+			civilian={
+				large="gfx/leaders/NRU/Portrait_NRU_Nikolaj_Levashov.dds"
+			}
+		}
+		country_leader={
+			desc="POLITICS_LEVASHOV_DESC"
+			ideology=ethical_millennialism
+			traits={ }
+			expire="1.1.1.1"
+			id=-1
+		}
+	}
+	NRU_ognebor_taraskin ={
+		name=NRU_ognebor_taraskin
+		portraits={
+			civilian={
+				large="gfx/leaders/NRU/Portrait_NRU_Ognebor_Taraskin.dds"
+			}
+		}
+		country_leader={
+			desc="POLITICS_TARASKIN_DESC"
 			ideology=labor_socialism
-			traits={ captain_of_industry national_integralist }
-			expire="2025.1.1.14"
+			traits={ }
+			expire="1.1.1.1"
 			id=-1
 		}
 	}
-	NRU_marcus_evans={
-		name="Marcus Evans"
+	NRU_ognejar_begtin ={
+		name=NRU_ognejar_begtin
 		portraits={
 			civilian={
-				large="gfx/leaders/Generics/leader_unknown.dds"
+				large="gfx/leaders/NRU/Portrait_NRU_Ognejar_Begtin.dds"
 			}
 		}
 		country_leader={
-			ideology=accelerationism
-			traits={ editor national_integralist }
-			expire="2038.1.1.14"
+			desc="POLITICS_BEGTIN_DESC"
+			ideology=ultrahegelianism
+			traits={ }
+			expire="1.1.1.1"
 			id=-1
 		}
 	}
-	NRU_jonas_walker={
-		name="Jonas Walker"
+	NRU_pater_dij ={
+		name=NRU_pater_dij
 		portraits={
 			civilian={
-				large="gfx/leaders/Generics/leader_unknown.dds"
+				large="gfx/leaders/NRU/Portrait_NRU_Pater_Dij.dds"
 			}
 		}
 		country_leader={
-			ideology=national_conservatism
-			traits={ captain_of_industry }
-			expire="2036.1.1.14"
+			desc="POLITICS_DIJ_DESC"
+			ideology=charismatic_dictatorship
+			traits={ }
+			expire="1.1.1.1"
 			id=-1
 		}
 	}
-	NRU_alex_roberts={
-		name="Alex Roberts"
+	NRU_rodostav_i ={
+		name=NRU_rodostav_i
 		portraits={
 			civilian={
-				large="gfx/leaders/Generics/leader_unknown.dds"
+				large="gfx/leaders/NRU/Portrait_NRU_Rodostav_i.dds"
 			}
 		}
 		country_leader={
-			ideology=social_conservatism
-			traits={ compassionate_gentleman national_integralist }
-			expire="2033.1.1.14"
+			desc="POLITICS_RODOSTAV_DESC"
+			ideology=charismatic_dictatorship
+			traits={ }
+			expire="1.1.1.1"
 			id=-1
 		}
 	}
-	NRU_john_taylor={
-		name="John Taylor"
+	NRU_vadim_kazakov ={
+		name=NRU_vadim_kazakov
 		portraits={
 			civilian={
-				large="gfx/leaders/Generics/leader_unknown.dds"
+				large="gfx/leaders/NRU/Portrait_NRU_Vadim_Kazakov.dds"
 			}
 		}
 		country_leader={
+			desc="POLITICS_KAZAKOV_DESC"
+			ideology=autocracy
+			traits={ }
+			expire="1.1.1.1"
+			id=-1
+		}
+	}
+	NRU_veleslav_cherkasov ={
+		name=NRU_veleslav_cherkasov
+		portraits={
+			civilian={
+				large="gfx/leaders/NRU/Portrait_NRU_Veleslav_Cherkasov.dds"
+			}
+		}
+		country_leader={
+			desc="POLITICS_CHERKASOV_DESC"
+			ideology=national_populism
+			traits={ }
+			expire="1.1.1.1"
+			id=-1
+		}
+	}
+	NRU_voislav_torden ={
+		name=NRU_voislav_torden
+		portraits={
+			civilian={
+				large="gfx/leaders/NRU/Portrait_NRU_Voislav_Torden.dds"
+			}
+		}
+		country_leader={
+			desc="POLITICS_TORDEN_DESC"
 			ideology=stratocracy
-			traits={ war_industrialist national_integralist }
-			expire="2030.1.1.14"
-			id=-1
-		}
-	}
-	NRU_peter_roberts={
-		name="Peter Roberts"
-		portraits={
-			civilian={
-				large="gfx/leaders/Generics/leader_unknown.dds"
-			}
-		}
-		country_leader={
-			ideology=theodemocracy
-			expire="2028.1.1.14"
+			traits={ }
+			expire="1.1.1.1"
 			id=-1
 		}
 	}
