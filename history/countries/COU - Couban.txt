@@ -107,9 +107,10 @@ add_ai_strategy = {
     value = 200
 }
 
-create_faction = sanitary_cordon
+create_faction_from_template = {
+	template = faction_template_generic
+	name = sanitary_cordon
+}
 add_to_faction = ACH
 add_to_faction = KAL
 add_to_faction = STR
-
-

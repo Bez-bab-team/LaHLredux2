@@ -30,16 +30,24 @@ EUR_baltic_states = {
 		ai_will_do = {
 			factor = 100
 		}
-		remove_effect = {
+		complete_effect = {
 			BAL = {
-				annex_country = {
-					target = EST
-					transfer_troops = yes
+				if = {
+					limit = {
+						country_exists = EST
+					}
+					annex_country = {
+						target = EST
+						transfer_troops = yes
+					}
 				}
 				set_cosmetic_tag = BAL_SOVIET_UNION
 				set_country_flag = RUS_russian_unifier
+				set_country_flag = RUS_heartland_participant
+				set_country_flag = RUS_west_participant
 				every_owned_state = {
 					set_state_flag = RUS_russian_unification_territory
+					set_state_flag = RUS_west_of_urals
 				}
 				country_event = { #Baltic War
 					days = 10

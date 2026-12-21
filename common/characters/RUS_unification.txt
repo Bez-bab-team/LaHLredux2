@@ -1,0 +1,212 @@
+characters = {
+	RWR_gennadij_zjuganov = {
+		name = "Gennadij Zjuganov"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RWR/Portrait_RWR__Gennadij_Zyuganov.dds"
+			}
+		}
+		country_leader = {
+			ideology = soviet_marxism
+			expire = "2060.1.1.1"
+		}
+	}
+	RWR_sergej_kara_murza = {
+		name = "Sergej Kara-Murza"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BAL/Portrait_LHL_placeholder.dds"
+			}
+		}
+		country_leader = {
+			ideology = labor_socialism
+			expire = "2060.1.1.1"
+		}
+	}
+	RWR_sergej_kurginjan = {
+		name = "Sergej Kurginjan"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RST/Portrait_RST_Sergej_Kurginjan.dds"
+			}
+		}
+		country_leader = {
+			ideology = ultrahegelianism
+			expire = "2060.1.1.1"
+		}
+	}
+	CPU_naslednik_petrova = {
+		name = "Naslednik Petrova"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BAL/Portrait_LHL_placeholder.dds"
+			}
+		}
+		country_leader = {
+			ideology = leftwing_chauvinism
+			expire = "2060.1.1.1"
+		}
+	}
+	RNE_leonid_nikshich = {
+		name = "Leonid Simonovich-Nikshich"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RNE/Portrait_Leonid_Simonovich-Nikshich.dds"
+			}
+		}
+		country_leader = {
+			ideology = charismatic_dictatorship
+			expire = "2060.1.1.1"
+		}
+	}
+	ACH_george_karageorgevich = {
+		name = "George Karageorgevich"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ACH/george_i_karageorgevich.dds"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1.1"
+		}
+	}
+	COU_maria_romanova = {
+		name = "Maria Romanova"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/COU/Portrait_COU_Maria_I.dds"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1.1"
+		}
+	}
+	RNG_ilja_davydov = {
+		name = "Ilja Davydov"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RNG/Portrait_RNG_Ilja_Davydov.dds"
+			}
+		}
+		country_leader = {
+			ideology = national_populism
+			expire = "2060.1.1.1"
+		}
+	}
+	RNG_jegor_prosvirnin = {
+		name = "Jegor Prosvirnin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RNG/Portrait_RNG_Jegor_Prosvirnin.dds"
+			}
+		}
+		country_leader = {
+			ideology = national_conservatism
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_ramzan_kadyrov = {
+		name = "Ramzan Kadyrov"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CHE/Portrait_CHE_Ramzan_Kadyrov.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_drunk = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_banquet = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_diplomat = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_kuchma = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_udmurt = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_speech = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
+}

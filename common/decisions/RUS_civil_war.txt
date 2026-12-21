@@ -1,5 +1,5 @@
 RUS_civil_war_skeleton = {
-	RUS_free_samples = { #Resources
+	RUS_free_samples = {
 		icon = generic_prepare_civil_war
 		days_remove = 30
 		ai_will_do = {
@@ -75,7 +75,7 @@ RUS_civil_war_skeleton = {
 			}
 		}
 	}
-	RUS_cores = { #Coring
+	RUS_cores = {
 		icon = generic_prepare_civil_war
 		available = {
 			ROOT = {
@@ -101,8 +101,7 @@ RUS_civil_war_skeleton = {
 			}
 		}
 	}
-	###SPECIFIC CLIQUES###
-	RUS_NRU_leader = { #NRU Choosing Leader
+	RUS_NRU_leader = {
 		icon = generic_prepare_civil_war
 		visible = {
 			OR = {
@@ -124,9 +123,8 @@ RUS_civil_war_skeleton = {
 		ai_will_do = {
 			factor = 100
 		}
-		remove_effect = {
+		complete_effect = {
 			country_event = {
-				days = 0
 				id = RUS_event.3
 			}
 		}
