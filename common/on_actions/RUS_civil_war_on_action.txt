@@ -1,4 +1,283 @@
 on_actions = {
+	on_startup = {
+		effect = { ###FLAGS AND CORE TERRITORIES###
+			UST = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			NRU = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			NSU = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			LEN = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			MSC = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			FRS = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			STM = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			RTS = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			RWR = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			RNE = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			UFC = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			COU = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			ACH = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			STR = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			KAL = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			RGD = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			RNG = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			CMD = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			KAZ = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			EKB = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			IMT = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			GAZ = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			NVS = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			KRS = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			TVA = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			RLF = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			VER = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			GOR = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			IRK = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			NOD = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			RZD = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			CPU = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			RIS = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			GUL = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			SAH = {
+				set_country_flag = RUS_russian_unifier
+				every_owned_state = {
+					set_state_flag = RUS_russian_unification_territory
+				}
+			}
+			####EVENTS####
+			LEN = {
+				country_event = { #North Russian War Stage 1
+					days = 180
+					id = RUS_event.1
+				}
+			}
+			NRU = {
+				country_event = { #North Russian War Stage 2
+					days = 390
+					id = RUS_event.2
+				}	
+			}
+			MSC = {
+				country_event = { #MSC Leader Choice
+					days = 170
+					id = RUS_event.5
+				}
+				country_event = { #Central Russian War Stage 1
+					days = 200
+					id = RUS_event.4
+				}
+			}
+			UST = {
+				country_event = { #Lukashenko invasion
+					days = 900
+					id = RUS_event.8
+				}	
+			}
+			RGD = {
+				country_event = { #Cordon vs Putin
+					days = 210
+					id = RUS_event.9
+				}	
+			}
+		}
+	}
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					has_dynamic_modifier = {
+						modifier = RUS_exhaustion_modifier
+					}
+					has_war = yes
+				}
+				add_to_variable = {
+					var = RUS_we_penalty
+					value = RUS_we_daily_loss
+				}
+			}
+			if = {
+				limit = {
+					has_dynamic_modifier = {
+						modifier = RUS_exhaustion_modifier
+					}
+					has_war = no
+				}
+				remove_dynamic_modifier = {
+					modifier = RUS_exhaustion_modifier
+				}
+				clear_variable = RUS_we_penalty
+				clear_variable = RUS_we_daily_loss
+				clear_variable = RUS_exhaustion_war_days
+			}
+		}
+	}
 	on_capitulation = {
 		effect = {
 			if = {
@@ -20,6 +299,13 @@ on_actions = {
 						has_global_flag = RUS_central_war_partition
 					}
 				}
+				MSC = {
+					dismantle_faction = yes
+					country_event = { #Central War Second Stage
+						days = 20
+						id = RUS_event.6
+					}
+				}
 				if = {
 					limit = {
 						OR = {
@@ -28,6 +314,32 @@ on_actions = {
 							}
 							STM = {
 								any_war_participation > 0.15
+							}
+						}
+					}
+					FRS = {
+						set_state_owner = 144
+						set_state_owner = 27
+						set_state_owner = 26
+						set_state_owner = 11
+					}
+					MSC = {
+						set_state_owner = 16
+					}
+					STM = {
+						set_state_owner = 33
+						set_state_owner = 386
+					}
+					set_global_flag = RUS_central_war_partition
+				}
+				if = {
+					limit = {
+						OR = {
+							FRS = {
+								any_war_participation = 0.15
+							}
+							STM = {
+								any_war_participation = 0.15
 							}
 						}
 					}
@@ -85,6 +397,13 @@ on_actions = {
 					}
 					NOT = {
 						has_global_flag = RUS_central_war_partition
+					}
+					MSC = {
+						dismantle_faction = yes
+						country_event = { #Central War Second Stage
+							days = 20
+							id = RUS_event.5
+						}
 					}
 				}
 				if = {
@@ -156,6 +475,35 @@ on_actions = {
 				news_event = {
 					id = lhl_news.59
 					days = 1
+				}
+				RTS = {
+					dismantle_faction = yes
+					country_event = { #Central War Second Stage
+						days = 20
+						id = RUS_event.6
+					}
+				}
+			}
+			if = {
+				limit = {
+					FROM = {
+						original_tag = RGD
+					}
+					ROOT = {
+						OR = {
+							original_tag = ACH
+							original_tag = COU
+							original_tag = STR
+							original_tag = KAL
+						}
+					}
+				}
+				COU = {
+					dismantle_faction = yes
+					country_event = { #Cordon War
+						days = 20
+						id = RUS_event.10
+					}
 				}
 			}
 		}

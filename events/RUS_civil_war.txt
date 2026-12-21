@@ -1,0 +1,854 @@
+add_namespace = RUS_event
+
+
+country_event = { #North Russian War Stage 1
+	id = RUS_event.1
+	title = RUS_event.1.t
+	desc = RUS_event.1.d 
+	
+    fire_only_once = yes	
+	is_triggered_only = yes
+    option = {
+		name = RUS_event.1.a
+		LEN = {
+			declare_war_on = {
+				target = NSU
+				type = annex_everything
+			}
+			add_civil_war_target = NSU
+		}
+		every_country = {
+			limit = {
+				OR = {
+					tag = LEN
+					tag = NSU
+				}
+			}
+			set_variable = {
+				RUS_exhaustion_war_days = 90
+			}
+			set_variable = {
+				RUS_we_penalty = 0
+			}
+			set_variable = {
+				RUS_we_daily_loss = -1
+			}
+			divide_variable = {
+				var = RUS_we_daily_loss
+				value = RUS_exhaustion_war_days
+			}
+			add_dynamic_modifier = {
+				modifier = RUS_exhaustion_modifier
+			}			
+		}
+    }   	
+}
+country_event = { #North Russian War Stage 2
+	id = RUS_event.2
+	title = RUS_event.2.t
+	desc = RUS_event.2.d 
+	
+    fire_only_once = yes
+	immediate = {
+		every_country = {
+			limit = {
+				OR = {
+					tag = LEN
+					tag = NSU
+					tag = NRU
+				}
+			}
+		}
+	}
+	is_triggered_only = yes
+    option = {
+		name = RUS_event.2.a
+		NRU = {
+			declare_war_on = {
+				target = NSU
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = LEN
+				type = annex_everything
+			}
+			add_civil_war_target = NSU
+			add_civil_war_target = LEN
+		}
+		every_country = {
+			limit = {
+				OR = {
+					tag = LEN
+					tag = NSU
+					tag = NRU
+				}
+			}
+			set_variable = {
+				RUS_exhaustion_war_days = 120
+			}
+			set_variable = {
+				RUS_we_penalty = 0
+			}
+			set_variable = {
+				RUS_we_daily_loss = -1
+			}
+			divide_variable = {
+				var = RUS_we_daily_loss
+				value = RUS_exhaustion_war_days
+			}
+			add_dynamic_modifier = {
+				modifier = RUS_exhaustion_modifier
+			}			
+		}
+    }   	
+}
+
+country_event = { #Choose leader
+	id = RUS_event.3
+	title = RUS_event.3.t
+	desc = RUS_event.3.d
+    is_triggered_only = yes
+	picture = GFX_RUS_shaky_ground_event
+
+    fire_only_once = yes
+	option = {
+		name = RUS_event.3.a
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = regressionism
+			elections_allowed = no
+		}
+		promote_character = {
+			character = RUS_aleksej_shiropajev
+			ideology = neo_feudalism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.b
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = regressionism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = regressionism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = MSC_aleksandr_dugin
+			ideology = distributism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.c
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = millenarism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = millenarism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_bus_kresen
+			ideology = religious_millennialism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.e
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = left_authoritarianism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = left_authoritarianism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_georgij_filimonov
+			ideology = paternalism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.f
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = national_bolshevism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = national_bolshevism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_mikhail_zadornov
+			ideology = nazbol_gang
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.g
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = neocameralism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = neocameralism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_miroslav_valkovich
+			ideology = atlantic_liberalism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.h
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = millenarism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = millenarism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_nikolaj_levashov
+			ideology = ethical_millennialism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.i
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = socialism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = socialism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_ognebor_taraskin
+			ideology = labor_socialism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.j
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = commendationism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = commendationism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_ognejar_begtin
+			ideology = ultrahegelianism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.k
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = ur_fascism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = ur_fascism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_pater_dij
+			ideology = charismatic_dictatorship
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.l
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = ur_fascism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = ur_fascism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_rodostav_i
+			ideology = charismatic_dictatorship
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.m
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = hegemonism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = hegemonism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_vadim_kazakov
+			ideology = autocracy
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.n
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = right_populism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = right_populism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_veleslav_cherkasov
+			ideology = national_populism
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+	option = {
+		name = RUS_event.3.o
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = hegemonism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = hegemonism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = RUS_voislav_torden
+			ideology = stratocracy
+		}
+		ai_chance = {
+			base = 100
+		}
+    }
+}
+
+country_event = { #Central War Stage 1
+	id = RUS_event.4
+	title = RUS_event.4.t
+	desc = RUS_event.4.d 
+	
+    fire_only_once = yes
+	is_triggered_only = yes
+    option = {
+		name = RUS_event.4.a
+		MSC = {
+			declare_war_on = {
+				target = RTS
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = RNE
+				type = annex_everything
+			}
+			add_civil_war_target = RTS
+			add_civil_war_target = RNE
+		}
+		FRS = {
+			declare_war_on = {
+				target = RTS
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = RNE
+				type = annex_everything
+			}
+			add_civil_war_target = RTS
+			add_civil_war_target = RNE
+		}
+		STM = {
+			declare_war_on = {
+				target = RTS
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = RNE
+				type = annex_everything
+			}
+			add_civil_war_target = RTS
+			add_civil_war_target = RNE
+		}
+		every_country = {
+			limit = {
+				OR = {
+					tag = MSC
+					tag = STM
+					tag = FRS
+					tag = RNE
+					tag = RTS
+				}
+			}
+			set_variable = {
+				RUS_exhaustion_war_days = 320
+			}
+			set_variable = {
+				RUS_we_penalty = 0
+			}
+			set_variable = {
+				RUS_we_daily_loss = -1
+			}
+			divide_variable = {
+				var = RUS_we_daily_loss
+				value = RUS_exhaustion_war_days
+			}
+			add_dynamic_modifier = {
+				modifier = RUS_exhaustion_modifier
+			}			
+		}
+    }   	
+}
+country_event = { #Choose leader
+	id = RUS_event.5
+	title = RUS_event.5.t
+	desc = RUS_event.5.d
+    is_triggered_only = yes
+	picture = GFX_NRU_shaky_ground_event
+
+    fire_only_once = yes
+	option = {
+		name = RUS_event.5.a
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = regressionism
+			elections_allowed = no
+		}
+		promote_character = {
+			character = MSC_aleksandr_dugin
+			ideology = neo_feudalism
+		}
+		ai_chance = {
+			base = 100
+		}
+		MSC = {
+			create_faction = amphictyony_of_freedom
+			add_to_faction = FRS
+			add_to_faction = STM
+		}
+		RTS = {
+			create_faction = russian_national_front
+			add_to_faction = RNE
+		}
+		news_event = {
+			id = lhl_news.52
+			days = 1
+		}
+    }
+	option = {
+		name = RUS_event.5.b
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = national_bolshevism
+			elections_allowed = no
+		}
+		promote_character = {
+			character = MSC_aleksej_navalnyj
+			ideology = nazbol_gang
+		}
+		ai_chance = {
+			base = 100
+		}
+		create_faction = amphictyony_of_freedom
+		MSC = {
+			create_faction = amphictyony_of_freedom
+			add_to_faction = FRS
+			add_to_faction = STM
+		}
+		RTS = {
+			create_faction = russian_national_front
+			add_to_faction = RNE
+		}
+		news_event = {
+			id = lhl_news.53
+			days = 1
+		}
+    }
+	option = {
+		name = RUS_event.5.c
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = commendationism
+			elections_allowed = no
+		}
+		promote_character = {
+			character = MSC_heydar_cahid_oglu_camal
+			ideology = ultrahegelianism
+		}
+		ai_chance = {
+			base = 100
+		}
+		create_faction = amphictyony_of_freedom
+		MSC = {
+			create_faction = amphictyony_of_freedom
+			add_to_faction = FRS
+			add_to_faction = STM
+		}
+		RTS = {
+			create_faction = russian_national_front
+			add_to_faction = RNE
+		}
+		news_event = {
+			id = lhl_news.54
+			days = 1
+		}
+    }
+}
+country_event = { #Central War Stage 2
+	id = RUS_event.6
+	title = RUS_event.6.t
+	desc = RUS_event.6.d 
+	
+    fire_only_once = yes
+	is_triggered_only = yes
+    option = {
+		name = RUS_event.6.a
+		MSC = {
+			declare_war_on = {
+				target = FRS
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = STM
+				type = annex_everything
+			}
+			add_civil_war_target = FRS
+			add_civil_war_target = STM
+		}
+		RTS = {
+			declare_war_on = {
+				target = RNE
+				type = annex_everything
+			}
+			add_civil_war_target = RNE
+		}
+		every_country = {
+			limit = {
+				OR = {
+					tag = MSC
+					tag = STM
+					tag = FRS
+					tag = RNE
+					tag = RTS
+				}
+			}
+			set_variable = {
+				RUS_exhaustion_war_days = 360
+			}
+			set_variable = {
+				RUS_we_penalty = 0
+			}
+			set_variable = {
+				RUS_we_daily_loss = -1
+			}
+			divide_variable = {
+				var = RUS_we_daily_loss
+				value = RUS_exhaustion_war_days
+			}
+			add_dynamic_modifier = {
+				modifier = RUS_exhaustion_modifier
+			}			
+		}
+    }   	
+}
+
+country_event = { #Alksnis Choice
+	id = RUS_event.7
+	title = RUS_event.7.t
+	desc = RUS_event.7.d 
+	
+    fire_only_once = yes
+	is_triggered_only = yes
+    option = {
+		name = RUS_event.7.a
+		BAL = {
+			declare_war_on = {
+				target = UST
+				type = annex_everything
+			}
+			add_civil_war_target = UST
+		}
+		every_country = {
+			limit = {
+				OR = {
+					tag = UST
+					tag = BAL
+				}
+			}
+			set_variable = {
+				RUS_exhaustion_war_days = 100
+			}
+			set_variable = {
+				RUS_we_penalty = 0
+			}
+			set_variable = {
+				RUS_we_daily_loss = -1
+			}
+			divide_variable = {
+				var = RUS_we_daily_loss
+				value = RUS_exhaustion_war_days
+			}
+			add_dynamic_modifier = {
+				modifier = RUS_exhaustion_modifier
+			}			
+		}
+    }   
+    option = {
+		name = RUS_event.7.b
+		UST = {
+			annex_country = {
+				target = BAL
+				transfer_troops = yes
+			}
+		}
+    }  	
+}
+country_event = { #Lukashenko invasion
+	id = RUS_event.8
+	title = RUS_event.8.t
+	desc = RUS_event.8.d 
+	
+    fire_only_once = yes
+	is_triggered_only = yes
+    option = {
+		name = RUS_event.8.a
+		UST = {
+			declare_war_on = {
+				target = FRS
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = STM
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = MSC
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = RTS
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = RNE
+				type = annex_everything
+			}
+			add_civil_war_target = FRS
+			add_civil_war_target = STM
+			add_civil_war_target = MSC
+			add_civil_war_target = RTS
+			add_civil_war_target = RNE
+		}
+		every_country = {
+			limit = {
+				OR = {
+					tag = UST
+					tag = FRS
+					tag = STM
+					tag = MSC
+					tag = RTS
+					tag = RNE
+				}
+			}
+			set_variable = {
+				RUS_exhaustion_war_days = 365
+			}
+			set_variable = {
+				RUS_we_penalty = 0
+			}
+			set_variable = {
+				RUS_we_daily_loss = -1
+			}
+			divide_variable = {
+				var = RUS_we_daily_loss
+				value = RUS_exhaustion_war_days
+			}
+			add_dynamic_modifier = {
+				modifier = RUS_exhaustion_modifier
+			}			
+		}
+    }    	
+}
+country_event = { #Putin vs Cordon
+	id = RUS_event.9
+	title = RUS_event.9.t
+	desc = RUS_event.9.d 
+	
+    fire_only_once = yes
+	is_triggered_only = yes
+    option = {
+		name = RUS_event.9.a
+		RGD = {
+			declare_war_on = {
+				target = KAL
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = ACH
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = STR
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = COU
+				type = annex_everything
+			}
+			add_civil_war_target = ACH
+			add_civil_war_target = KAL
+			add_civil_war_target = COU
+			add_civil_war_target = STR
+		}
+		every_country = {
+			limit = {
+				OR = {
+					tag = RGD
+					tag = ACH
+					tag = COU
+					tag = STR
+					tag = KAL
+				}
+			}
+			set_variable = {
+				RUS_exhaustion_war_days = 300
+			}
+			set_variable = {
+				RUS_we_penalty = 0
+			}
+			set_variable = {
+				RUS_we_daily_loss = -1
+			}
+			divide_variable = {
+				var = RUS_we_daily_loss
+				value = RUS_exhaustion_war_days
+			}
+			add_dynamic_modifier = {
+				modifier = RUS_exhaustion_modifier
+			}			
+		}
+    }    	
+}
+country_event = { #Cordon vs Cordon
+	id = RUS_event.10
+	title = RUS_event.10.t
+	desc = RUS_event.10.d 
+	
+    fire_only_once = yes
+	is_triggered_only = yes
+    option = {
+		name = RUS_event.10.a
+		COU = {
+			declare_war_on = {
+				target = KAL
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = ACH
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = STR
+				type = annex_everything
+			}
+			add_civil_war_target = ACH
+			add_civil_war_target = KAL
+			add_civil_war_target = STR
+		}
+		ACH = {
+			declare_war_on = {
+				target = KAL
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = STR
+				type = annex_everything
+			}
+			add_civil_war_target = KAL
+			add_civil_war_target = STR
+		}
+		STR = {
+			declare_war_on = {
+				target = KAL
+				type = annex_everything
+			}
+			add_civil_war_target = KAL
+		}
+		every_country = {
+			limit = {
+				OR = {
+					tag = ACH
+					tag = COU
+					tag = STR
+					tag = KAL
+				}
+			}
+			set_variable = {
+				RUS_exhaustion_war_days = 100
+			}
+			set_variable = {
+				RUS_we_penalty = 0
+			}
+			set_variable = {
+				RUS_we_daily_loss = -1
+			}
+			divide_variable = {
+				var = RUS_we_daily_loss
+				value = RUS_exhaustion_war_days
+			}
+			add_dynamic_modifier = {
+				modifier = RUS_exhaustion_modifier
+			}			
+		}
+    }    	
+}

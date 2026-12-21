@@ -1,85 +1,10 @@
-RUS_civil_war_north = {
+RUS_civil_war_skeleton = {
 	icon = GFX_
 	picture = GFX_
 	visible_when_empty = yes
-	allowed = { 
-		OR = {
-			original_tag = NRU 
-			original_tag = NSU
-			original_tag = LEN
-		}
-	}
-}
-RUS_civil_war_centre = {
-	icon = GFX_
-	picture = GFX_
-	visible_when_empty = yes
-	allowed = { 
-		OR = {
-			original_tag = MSC
-			original_tag = FRS
-			original_tag = RNE
-			original_tag = STM
-			original_tag = RTS
-		}
-	}
-}
-RUS_civil_war_lukashenko = {
-	icon = GFX_
-	picture = GFX_
-	visible_when_empty = yes
-	allowed = { 
-		original_tag = UST
-	}
-}
-RUS_civil_war_baltic_states = {
-	icon = GFX_
-	picture = GFX_
-	visible_when_empty = yes
-	allowed = { 
-		original_tag = BAL
-	}
-}
-RUS_civil_war_south = {
-	icon = GFX_
-	picture = GFX_
-	visible_when_empty = yes
-	allowed = { 
-		OR = {
-			original_tag = ACH
-			original_tag = STR
-			original_tag = KAL
-			original_tag = COU
-			original_tag = RGD
-		}
-	}
-}
-RUS_civil_war_superregional_WEST = {
-	icon = GFX_
-	picture = GFX_
-	visible_when_empty = yes
-	allowed = { 
-		OR = {
-			original_tag = NRU 
-			original_tag = NSU
-			original_tag = LEN
-			original_tag = MSC
-			original_tag = FRS
-			original_tag = RNE
-			original_tag = STM
-			original_tag = RTS
-			original_tag = UST
-			original_tag = BAL
-			original_tag = ACH
-			original_tag = STR
-			original_tag = KAL
-			original_tag = COU
-			original_tag = RGD
-		}
-	}
-	visible = {
+	visible = { 
 		ROOT = {
-			has_country_flag = RUS_west_russia_united
+			has_country_flag = RUS_russian_unifier
 		}
 	}
 }

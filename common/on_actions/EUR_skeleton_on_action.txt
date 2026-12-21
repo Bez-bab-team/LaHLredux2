@@ -1,4 +1,21 @@
 on_actions = {
+	on_startup = {
+		effect = {
+			####EVENTS####
+			EST = {
+				country_event = { #Estonia Election
+					days = 160
+					id = EUR_event.1
+				}
+			}
+			BAL = {
+				country_event = { #Baltic War
+					days = 200
+					id = EUR_event.2
+				}
+			}
+		}
+	}
 	on_capitulation = {
 		effect = {
 			if = {		
@@ -47,7 +64,6 @@ on_actions = {
 					id = lhl_news.57
 					days = 1
 				}
-				remove_dynamic_modifier = { modifier = EUR_war_exhaustion_baltic }
 			}
 			if = {		
 				limit = {
@@ -116,7 +132,6 @@ on_actions = {
 					id = lhl_news.57
 					days = 1
 				}
-				remove_dynamic_modifier = { modifier = EUR_war_exhaustion_baltic }
 			}
 			if = {		
 				limit = {
@@ -185,7 +200,6 @@ on_actions = {
 					id = lhl_news.57
 					days = 1
 				}
-				remove_dynamic_modifier = { modifier = EUR_war_exhaustion_baltic }
 			}
 		}
 	}

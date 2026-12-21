@@ -1,216 +1,87 @@
-RUS_civil_war_north = { 
-	RUS_civil_war_north_1 = { #Puchkov vs Surajkin
+RUS_civil_war_skeleton = {
+	RUS_free_samples = { #Resources
 		icon = generic_prepare_civil_war
-		visible = {
-			OR = {
-				original_tag = LEN
-				original_tag = NSU
-			}
-		}
-		days_remove = 180
-		ai_will_do = {
-			factor = 100
-		}
-		fire_only_once = yes
-		remove_effect = {
-			LEN = {
-				declare_war_on = {
-					target = NSU
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_north
-				}
-				activate_mission = RUS_communist_war
-			}
-			NSU = {
-				declare_war_on = {
-					target = LEN
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_north
-				}
-				activate_mission = RUS_communist_war
-			}
-		}
-	}
-	RUS_communist_war = {
-		days_mission_timeout = 30
-		activation = {
-			always = no                
-		}
-		available = {
-			OR = {
-				NSU = {
-					exists = yes
-					has_war = no
-				}
-				LEN = {
-					exists = yes
-					has_war = no
-				}
-			}
-		}
-		icon = GFX_
-		is_good = no
-		complete_effect = {
-			ROOT = {
-				remove_dynamic_modifier = { modifier = RUS_war_exhaustion_north }
-			}
-			set_variable = {
-				var = RUS_surrender_limit_timer
-				value = 0
-			}
-		}
-		timeout_effect = {
-			add_to_variable = {
-				var = RUS_surrender_limit_timer
-				value = -0.3
-			}
-			activate_mission = RUS_communist_war
-		}
-	}
-	RUS_civil_war_north_2 = { #Aryans vs Communists
-		icon = generic_prepare_civil_war
-		visible = {
-			original_tag = NRU
-		}
-		available = {
-			OR = {
-				NOT = {
-					country_exists = NSU
-				}
-				NOT = {
-					country_exists = LEN
-				}
-			}
-		}
-		days_remove = 120
-		ai_will_do = {
-			factor = 100
-		}
-		fire_only_once = yes
-		remove_effect = {
-			NRU = {
-				declare_war_on = {
-					target = NSU
-					type = annex_everything
-				}
-				declare_war_on = {
-					target = LEN
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_north
-				}
-				activate_mission = RUS_aryan_war
-			}
-			LEN = {
-				declare_war_on = {
-					target = NRU
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_north
-				}
-				activate_mission = RUS_aryan_war
-			}
-			NSU = {
-				declare_war_on = {
-					target = NRU
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_north
-				}
-				activate_mission = RUS_aryan_war
-			}
-		}
-	}
-	RUS_aryan_war = {
-		days_mission_timeout = 30
-		activation = {
-			always = no                
-		}
-		available = {
-			OR = {
-				NSU = {
-					exists = yes
-					has_war = no
-				}
-				LEN = {
-					exists = yes
-					has_war = no
-				}
-				NRU = {
-					exists = yes
-					has_war = no
-				}
-			}
-		}
-		icon = GFX_
-		is_good = no
-		complete_effect = {
-			ROOT = {
-				remove_dynamic_modifier = { modifier = RUS_war_exhaustion_north }
-			}
-			set_variable = {
-				var = RUS_surrender_limit_timer
-				value = 0
-			}
-		}
-		timeout_effect = {
-			add_to_variable = {
-				var = RUS_surrender_limit_timer
-				value = -0.25
-			}
-			activate_mission = RUS_aryan_war
-		}
-	}
-	####NON-WAR STUFF####
-	RUS_free_samples_north = { #Resources
-		icon = generic_prepare_civil_war
-		visible = {
-			OR = {
-				original_tag = LEN
-				original_tag = NSU
-				original_tag = NRU
-			}
-		}
-		days_remove = 45
+		days_remove = 30
 		ai_will_do = {
 			factor = 100
 		}
 		remove_effect = {
-			ROOT = {
-				add_manpower = 10000
-				add_equipment_to_stockpile = {
-					type = infantry_equipment
-					amount = 500
-					producer = ROOT
+			if = {
+				limit = {
+					ROOT = {
+						has_country_flag = RUS_regional_unifier
+					}
 				}
-				add_equipment_to_stockpile = {
-					type = infantry_fighting_vehicle_equipment_1
-					amount = 150
-					producer = ROOT
+				ROOT = {
+					add_manpower = 5000
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 250
+						producer = ROOT
+					}
+					add_equipment_to_stockpile = {
+						type = infantry_fighting_vehicle_equipment_1
+						amount = 70
+						producer = ROOT
+					}
+				}
+			}
+			if = {
+				limit = {
+					ROOT = {
+						has_country_flag = RUS_superregional_unifier
+					}
+				}
+				ROOT = {
+					add_manpower = 1000
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 100
+						producer = ROOT
+					}
+					add_equipment_to_stockpile = {
+						type = infantry_fighting_vehicle_equipment_1
+						amount = 20
+						producer = ROOT
+					}
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						OR = {
+							ROOT = {
+								has_country_flag = RUS_regional_unifier
+							}
+							ROOT = {
+								has_country_flag = RUS_superregional_unifier
+							}
+						}
+					}
+				}
+				ROOT = {
+					add_manpower = 10000
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 500
+						producer = ROOT
+					}
+					add_equipment_to_stockpile = {
+						type = infantry_fighting_vehicle_equipment_1
+						amount = 150
+						producer = ROOT
+					}
 				}
 			}
 		}
 	}
-	RUS_cores_north = { #Coring
+	RUS_cores = { #Coring
 		icon = generic_prepare_civil_war
-		visible = {
-			OR = {
-				original_tag = LEN
-				original_tag = NSU
-				original_tag = NRU
-			}
-		}
 		available = {
 			ROOT = {
 				has_war = no
 				any_owned_state = {
+					has_state_flag = RUS_russian_unification_territory
 					NOT = {
 						is_core_of = ROOT
 					}
@@ -223,11 +94,15 @@ RUS_civil_war_north = {
 		}
 		remove_effect = {
 			every_owned_state = {
+				limit = {
+					has_state_flag = RUS_russian_unification_territory
+				}
 				add_core_of = ROOT
 			}
 		}
 	}
-	RUS_NRU_leader = { #Choosing Leader
+	###SPECIFIC CLIQUES###
+	RUS_NRU_leader = { #NRU Choosing Leader
 		icon = generic_prepare_civil_war
 		visible = {
 			OR = {
@@ -252,408 +127,7 @@ RUS_civil_war_north = {
 		remove_effect = {
 			country_event = {
 				days = 0
-				id = NRU_event.1
-			}
-		}
-	}
-}
-RUS_civil_war_centre = {
-	RUS_civil_war_centre_1 = { #Central War
-		icon = generic_prepare_civil_war
-		visible = {
-			OR = {
-				original_tag = MSC
-				original_tag = FRS
-				original_tag = RNE
-				original_tag = STM
-				original_tag = RTS
-			}
-		}
-		days_remove = 200
-		ai_will_do = {
-			factor = 100
-		}
-		fire_only_once = yes
-		remove_effect = {
-			MSC = {
-				declare_war_on = {
-					target = RTS
-					type = annex_everything
-				}
-				declare_war_on = {
-					target = RNE
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_centre
-				}
-				activate_mission = RUS_central_war
-			}
-			FRS = {
-				declare_war_on = {
-					target = RTS
-					type = annex_everything
-				}
-				declare_war_on = {
-					target = RNE
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_centre
-				}
-				activate_mission = RUS_central_war
-			}
-			STM = {
-				declare_war_on = {
-					target = RTS
-					type = annex_everything
-				}
-				declare_war_on = {
-					target = RNE
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_centre
-				}
-				activate_mission = RUS_central_war
-			}
-			RTS = {
-				declare_war_on = {
-					target = FRS
-					type = annex_everything
-				}
-				declare_war_on = {
-					target = MSC
-					type = annex_everything
-				}
-				declare_war_on = {
-					target = STM
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_centre
-				}
-				activate_mission = RUS_central_war
-			}
-			RNE = {
-				declare_war_on = {
-					target = FRS
-					type = annex_everything
-				}
-				declare_war_on = {
-					target = MSC
-					type = annex_everything
-				}
-				declare_war_on = {
-					target = STM
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_centre
-				}
-				activate_mission = RUS_central_war
-			}
-		}
-	}
-	RUS_central_war = {
-		days_mission_timeout = 32
-		activation = {
-			always = no                
-		}
-		available = {
-			OR = {
-				OR = {
-					MSC = {
-						exists = yes
-						has_war = no
-					}
-					FRS = {
-						exists = yes
-						has_war = no
-					}
-					STM = {
-						exists = yes
-						has_war = no
-					}
-				}
-				OR = {
-					RNE = {
-						exists = yes
-						has_war = no
-					}
-					RTS = {
-						exists = yes
-						has_war = no
-					}
-				}
-			}
-		}
-		icon = GFX_
-		is_good = no
-		complete_effect = {
-			ROOT = {
-				remove_dynamic_modifier = { modifier = RUS_war_exhaustion_centre }
-			}
-			set_variable = {
-				var = RUS_surrender_limit_timer_centre
-				value = 0
-			}
-			#MSC = {
-			#	dismantle_faction = yes
-			#}
-			#RTS = {
-			#	dismantle_faction = yes
-			#}
-			set_global_flag = RUS_central_war_stage_2
-		}
-		timeout_effect = {
-			add_to_variable = {
-				var = RUS_surrender_limit_timer_centre
-				value = -0.1
-			}
-			activate_mission = RUS_central_war
-		}
-	}
-	RUS_civil_war_centre_2_dimsantle = { #Dismantle Factions
-		icon = generic_prepare_civil_war
-		available = {
-			has_global_flag = RUS_central_war_stage_2
-		}
-		visible = {
-			OR = {
-				original_tag = MSC
-				original_tag = FRS
-				original_tag = RNE
-				original_tag = STM
-				original_tag = RTS
-			}
-		}
-		days_remove = 5
-		ai_will_do = {
-			factor = 100
-		}
-		fire_only_once = yes
-		remove_effect = {
-			MSC = {
-				dismantle_faction = yes
-			}
-			RTS = {
-				dismantle_faction = yes
-			}
-		}
-	}
-	RUS_civil_war_centre_2 = { #Central War 2
-		icon = generic_prepare_civil_war
-		available = {
-			has_global_flag = RUS_central_war_stage_2
-		}
-		visible = {
-			OR = {
-				original_tag = MSC
-				original_tag = FRS
-				original_tag = RNE
-				original_tag = STM
-				original_tag = RTS
-			}
-		}
-		days_remove = 15
-		ai_will_do = {
-			factor = 100
-		}
-		fire_only_once = yes
-		remove_effect = {
-			MSC = {
-				declare_war_on = {
-					target = FRS
-					type = annex_everything
-				}
-				declare_war_on = {
-					target = STM
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_centre
-				}
-				activate_mission = RUS_central_war_2
-			}
-			FRS = {
-				declare_war_on = {
-					target = MSC
-					type = annex_everything
-				}
-				declare_war_on = {
-					target = STM
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_centre
-				}
-				activate_mission = RUS_central_war_2
-			}
-			STM = {
-				declare_war_on = {
-					target = MSC
-					type = annex_everything
-				}
-				declare_war_on = {
-					target = FRS
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_centre
-				}
-				activate_mission = RUS_central_war_2
-			}
-			RTS = {
-				declare_war_on = {
-					target = RNE
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_centre
-				}
-				activate_mission = RUS_central_war_2
-			}
-			RNE = {
-				declare_war_on = {
-					target = RTS
-					type = annex_everything
-				}
-				add_dynamic_modifier = {
-					modifier = RUS_war_exhaustion_centre
-				}
-				activate_mission = RUS_central_war_2
-			}
-		}
-	}
-	RUS_central_war_2 = {
-		days_mission_timeout = 36
-		activation = {
-			always = no                
-		}
-		available = {
-			OR = {
-				MSC = {
-					exists = yes
-					has_war = no
-				}
-				FRS = {
-					exists = yes
-					has_war = no
-				}
-				STM = {
-					exists = yes
-					has_war = no
-				}
-				RNE = {
-					exists = yes
-					has_war = no
-				}
-				RTS = {
-					exists = yes
-					has_war = no
-				}
-			}
-		}
-		icon = GFX_
-		is_good = no
-		complete_effect = {
-			ROOT = {
-				remove_dynamic_modifier = { modifier = RUS_war_exhaustion_centre }
-			}
-			set_variable = {
-				var = RUS_surrender_limit_timer_centre
-				value = 0
-			}
-			clr_global_flag = RUS_central_war_stage_2
-		}
-		timeout_effect = {
-			add_to_variable = {
-				var = RUS_surrender_limit_timer_centre
-				value = -0.1
-			}
-			activate_mission = RUS_central_war_2
-		}
-	}
-	####NON-WAR STUFF####
-	RUS_free_samples_centre = { #Resources
-		icon = generic_prepare_civil_war
-		visible = {
-			OR = {
-				original_tag = MSC
-				original_tag = FRS
-				original_tag = RNE
-				original_tag = STM
-				original_tag = RTS
-			}
-		}
-		days_remove = 45
-		ai_will_do = {
-			factor = 100
-		}
-		remove_effect = {
-			ROOT = {
-				add_manpower = 10000
-				add_equipment_to_stockpile = {
-					type = infantry_equipment
-					amount = 500
-					producer = ROOT
-				}
-				add_equipment_to_stockpile = {
-					type = infantry_fighting_vehicle_equipment_1
-					amount = 150
-					producer = ROOT
-				}
-			}
-		}
-	}
-	RUS_cores_centre = { #Coring
-		icon = generic_prepare_civil_war
-		visible = {
-			OR = {
-				original_tag = MSC
-				original_tag = FRS
-				original_tag = RNE
-				original_tag = STM
-				original_tag = RTS
-			}
-		}
-		available = {
-			ROOT = {
-				has_war = no
-				any_owned_state = {
-					NOT = {
-						is_core_of = ROOT
-					}
-				}
-			}
-		}
-		days_remove = 30
-		ai_will_do = {
-			factor = 100
-		}
-		remove_effect = {
-			every_owned_state = {
-				add_core_of = ROOT
-			}
-		}
-	}
-	RUS_MSC_leader = { #Choosing Leader
-		icon = generic_prepare_civil_war
-		days_remove = 180
-		visible = {
-			OR = {
-				original_tag = MSC
-			}
-		}
-		fire_only_once = yes
-		ai_will_do = {
-			factor = 100
-		}
-		remove_effect = {
-			country_event = {
-				days = 0
-				id = MSC_event.10
+				id = RUS_event.3
 			}
 		}
 	}
