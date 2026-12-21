@@ -1,0 +1,74 @@
+division_template = {
+	name = "ANR Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "ANR Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "ANR Motorized 01"
+		location = 2222
+		division_template = "ANR Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ANR Infantry 02"
+		location = 1291
+		division_template = "ANR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ANR Infantry 03"
+		location = 11103
+		division_template = "ANR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ANR Infantry 04"
+		location = 9327
+		division_template = "ANR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

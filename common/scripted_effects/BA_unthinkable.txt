@@ -1,0 +1,217 @@
+BA_unthinkable = {
+	set_global_flag = BA_unthinkable
+	set_global_flag = {
+		flag = BA_unthinkable_fresh
+		days = 300
+	}
+	if = {
+		limit = {
+			country_exists = BYZ
+			NOT = {
+				has_war_with = BYZ
+			}
+		}
+		declare_war_on = {
+			target = BYZ
+			type = annex_everything
+		}
+	}
+	every_country = {
+		limit = {
+			is_subject_of = HUN
+		}
+		if = {
+			limit = {
+				country_exists = HUN
+				country_exists = BYZ
+				HUN = {
+					has_war_with = BYZ
+				}
+				NOT = {
+					has_war_with = BYZ
+				}
+			}
+			add_to_war = {
+				targeted_alliance = HUN
+				enemy = BYZ
+				hostility_reason = asked_to_join
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			is_subject_of = BYZ
+		}
+		if = {
+			limit = {
+				country_exists = BYZ
+				country_exists = HUN
+				BYZ = {
+					has_war_with = HUN
+				}
+				NOT = {
+					has_war_with = HUN
+				}
+			}
+			add_to_war = {
+				targeted_alliance = BYZ
+				enemy = HUN
+				hostility_reason = asked_to_join
+			}
+		}
+	}
+}
+
+BA_operation_HUN = {
+	clr_global_flag = BA_unthinkable
+	set_global_flag = BA_operation_HUN
+	every_country = {
+		limit = {
+			OR = {
+				OR = {
+					tag = HUN
+					tag = BYZ
+				}
+				is_subject_of = HUN
+				is_subject_of = BYZ
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				OR = {
+					OR = {
+						tag = HUN
+						tag = BYZ
+					}
+					is_subject_of = HUN
+					is_subject_of = BYZ
+				}
+			}
+			white_peace = PREV
+		}
+	}
+	HUN = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_attrition
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_attrition
+			}
+		}
+	}
+	BYZ = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_attrition
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_attrition
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			is_subject_of = BYZ
+		}
+		CE_leave_bloc = yes
+		CE_finish_bloc = yes
+		HUN = {
+			puppet = PREV
+		}
+	}
+	BTH = {
+		add_state_core = 712
+		transfer_state = 712
+		add_state_core = 713
+		transfer_state = 713
+		add_state_core = 714
+		transfer_state = 714
+		add_state_core = 715
+		transfer_state = 715
+	}
+	ANK = {
+		add_state_core = 719
+		transfer_state = 719
+		add_state_core = 720
+		transfer_state = 720
+		add_state_core = 685
+		transfer_state = 685
+	}
+	HUN = {
+		BA_anatolian_states = yes
+	}
+}
+
+BA_operation_BYZ = {
+	clr_global_flag = BA_unthinkable
+	set_global_flag = BA_operation_BYZ
+	every_country = {
+		limit = {
+			OR = {
+				OR = {
+					tag = HUN
+					tag = BYZ
+				}
+				is_subject_of = HUN
+				is_subject_of = BYZ
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				OR = {
+					OR = {
+						tag = HUN
+						tag = BYZ
+					}
+					is_subject_of = HUN
+					is_subject_of = BYZ
+				}
+			}
+			white_peace = PREV
+		}
+	}
+	HUN = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_attrition
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_attrition
+			}
+		}
+	}
+	BYZ = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_attrition
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_attrition
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			is_subject_of = HUN
+		}
+		CE_leave_bloc = yes
+		CE_finish_bloc = yes
+		BYZ = {
+			puppet = PREV
+		}
+	}
+	BYZ = {
+		BA_make_client = {
+			CLIENT = HUN
+		}
+	}
+}

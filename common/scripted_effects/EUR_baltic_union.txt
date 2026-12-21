@@ -1,0 +1,171 @@
+EUR_form_baltic_union = {
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = EUR_baltic_union_formed
+			}
+		}
+		set_global_flag = EUR_baltic_union_formed
+		if = {
+			limit = {
+				NOT = {
+					country_exists = BAL
+				}
+			}
+			release = BAL
+		}
+		if = {
+			limit = {
+				NOT = {
+					country_exists = EST
+				}
+			}
+			release = EST
+		}
+		BAL = {
+			set_politics = {
+				ruling_party = neocameralism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = neocameralism
+				popularity = 1.0
+			}
+			promote_character = {
+				character = BAL_european_candidate
+				ideology = neo_reaction
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					EST = {
+						has_country_flag = EST_european_victory
+					}
+				}
+			}
+			EST = {
+				set_politics = {
+					ruling_party = neocameralism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = neocameralism
+					popularity = 1.0
+				}
+				promote_character = {
+					character = EST_european_candidate
+					ideology = neo_reaction
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_in_faction = no
+			}
+			create_faction_from_template = {
+				template = faction_template_generic
+				name = european_union
+			}
+		}
+		if = {
+			limit = {
+				tag = EST
+				country_exists = LIT
+				LIT = {
+					is_in_faction = no
+				}
+			}
+			add_to_faction = LIT
+		}
+		if = {
+			limit = {
+				BAL = {
+					is_in_faction = no
+				}
+			}
+			add_to_faction = BAL
+		}
+		if = {
+			limit = {
+				EST = {
+					is_in_faction = no
+				}
+			}
+			add_to_faction = EST
+		}
+		news_event = {
+			id = lhl_news.57
+			days = 1
+		}
+	}
+}
+
+EUR_restore_lithuania = {
+	142 = {
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = BAL
+						tag = EST
+					}
+				}
+			}
+			transfer_state_to = LIT
+		}
+	}
+	143 = {
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = BAL
+						tag = EST
+					}
+				}
+			}
+			transfer_state_to = LIT
+		}
+	}
+	145 = {
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = BAL
+						tag = EST
+					}
+				}
+			}
+			transfer_state_to = LIT
+		}
+	}
+	146 = {
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = BAL
+						tag = EST
+					}
+				}
+			}
+			transfer_state_to = LIT
+		}
+	}
+	149 = {
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = BAL
+						tag = EST
+					}
+				}
+			}
+			transfer_state_to = LIT
+		}
+	}
+	EUR_form_baltic_union = yes
+}

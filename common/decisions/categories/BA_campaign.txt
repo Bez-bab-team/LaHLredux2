@@ -1,0 +1,10 @@
+BA_expedition = {
+	icon = generic_prepare_civil_war
+	visible = {
+		OR = {
+			tag = GRE
+			tag = ALB
+		}
+		has_global_flag = BA_italian_campaign
+	}
+}

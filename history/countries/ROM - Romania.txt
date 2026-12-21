@@ -1,11 +1,7 @@
-﻿capital = 128
-
+capital = 128
 oob = "ROM_2020"
-
 set_research_slots = 3
-
 set_stability = 0.7
-
 set_war_support = 0.5
 
 set_technology = {
@@ -77,12 +73,13 @@ set_politics = {
 	ruling_party = right_populism
 	elections_allowed = no
 }
+
 set_popularities = {
 	right_populism = 100
 }
 
 create_country_leader = {
-	name = "Eelaz I"
+	name = "Elisabeta I"
 	picture = "Portrait_ROM_Eelaz_I.dds"
 	ideology = social_conservatism
 	traits = {

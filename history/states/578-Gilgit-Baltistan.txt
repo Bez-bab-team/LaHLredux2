@@ -2,7 +2,8 @@ state = {
 	id = 578
 	name = "STATE_578"
 	history = {
-		owner = NPA
+		owner = PAK
+		add_core_of = PAK
 		add_core_of = NPA
 		victory_points = {
 			5362 8

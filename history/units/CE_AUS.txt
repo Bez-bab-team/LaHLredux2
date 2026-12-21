@@ -1,0 +1,95 @@
+division_template = {
+	name = "AUS Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "AUS Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "AUS Motorized 01"
+		location = 11046
+		division_template = "AUS Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "AUS Infantry 02"
+		location = 11153
+		division_template = "AUS Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "AUS Infantry 03"
+		location = 3574
+		division_template = "AUS Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "AUS Infantry 04"
+		location = 11045
+		division_template = "AUS Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "AUS Motorized 05"
+		location = 7979
+		division_template = "AUS Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "AUS Infantry 06"
+		location = 11181
+		division_template = "AUS Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "AUS Infantry 07"
+		location = 9189
+		division_template = "AUS Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

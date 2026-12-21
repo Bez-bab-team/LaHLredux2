@@ -1,0 +1,58 @@
+RUS_support_CMD = {
+	allowed = {
+		tag = RNG
+	}
+	enable = {
+		has_country_flag = RUS_aid_CMD
+		CMD = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			has_country_flag = RUS_aid_CMD
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = CMD
+		value = 500
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = CMD
+		value = 500
+	}
+}
+
+RUS_support_KAZ = {
+	allowed = {
+		OR = {
+			tag = UZB
+			tag = KYR
+			tag = TAJ
+			tag = TMS
+		}
+	}
+	enable = {
+		has_country_flag = RUS_aid_KAZ
+		KAZ = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			has_country_flag = RUS_aid_KAZ
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = KAZ
+		value = 500
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = KAZ
+		value = 500
+	}
+}

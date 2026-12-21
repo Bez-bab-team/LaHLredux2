@@ -1,0 +1,121 @@
+SA_eurasia = {
+	country_exists = MSC
+	MSC = {
+		is_subject = no
+		has_capitulated = no
+	}
+	MSC = {
+		has_cosmetic_tag = LHL_RUS_MSC
+		OR = {
+			has_country_leader = {
+				character = MSC_aleksandr_dugin
+				ruling_only = yes
+			}
+			has_country_leader = {
+				character = MSC_aleksej_navalnyj
+				ruling_only = yes
+			}
+			has_country_leader = {
+				character = MSC_heydar_cahid_oglu_camal
+				ruling_only = yes
+			}
+		}
+	}
+}
+
+SA_germany_absent = {
+	NOT = {
+		country_exists = GER
+	}
+	NOT = {
+		any_country = {
+			CE_represents_germany = yes
+		}
+	}
+}
+
+SA_eligible_japan = {
+	OR = {
+		AND = {
+			has_country_flag = PC_kimura
+			SA_eurasia = no
+		}
+		has_country_flag = PC_toyoda
+		AND = {
+			has_country_flag = PC_yamamoto
+			SA_germany_absent = yes
+		}
+	}
+}
+
+SA_eligible = {
+	is_subject = no
+	has_capitulated = no
+	OR = {
+		AND = {
+			tag = IND
+			has_global_flag = SA_superpower
+			NOT = {
+				has_global_flag = SA_communist
+			}
+		}
+		AND = {
+			tag = PHI
+			has_country_flag = PC_victor
+		}
+		AND = {
+			tag = THA
+			always = yes
+		}
+		AND = {
+			tag = MLS
+			always = yes
+		}
+		AND = {
+			tag = BNG
+			always = yes
+		}
+		AND = {
+			tag = SRI
+			always = yes
+		}
+		AND = {
+			tag = PGM
+			has_country_flag = SE_unifier
+		}
+		AND = {
+			tag = KHM
+			has_country_flag = SE_republic
+		}
+		AND = {
+			tag = LAO
+			has_country_flag = SE_local
+		}
+		AND = {
+			tag = VIE
+			has_war_with = BMN
+		}
+		AND = {
+			tag = KOR
+			has_country_flag = PC_liberated
+			NOT = {
+				has_country_flag = PC_communist
+			}
+		}
+		AND = {
+			tag = JAP
+			SA_eligible_japan = yes
+		}
+	}
+}
+
+SA_member = {
+	has_country_flag = SA_alliance
+	is_in_faction = yes
+}
+
+SA_leader = {
+	SA_member = yes
+	is_faction_leader = yes
+	SA_eligible = yes
+}

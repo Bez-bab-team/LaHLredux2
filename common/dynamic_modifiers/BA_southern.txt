@@ -1,0 +1,27 @@
+BA_campaign_fatigue = {
+	surrender_limit = -0.22
+	army_org_factor = -0.12
+}
+
+BA_attrition = {
+	surrender_limit = -0.30
+	army_defence_factor = -0.25
+}
+
+BA_recovery = {
+	industrial_capacity_factory = 0.10
+	production_speed_buildings_factor = 0.12
+}
+
+BA_reconstruction = {
+	industrial_capacity_factory = -0.20
+	production_speed_buildings_factor = -0.15
+}
+
+BA_protests = {
+	stability_factor = -0.06
+}
+
+BA_island_war = {
+	army_attack_factor = 0.15
+}

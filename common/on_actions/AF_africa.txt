@@ -1,0 +1,1457 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			SOM = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			ETH = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			DJI = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			MOR = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			WSH = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			ALG = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			CHD = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			NGR = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			BKF = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			MAL = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			MAU = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			BNN = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			GHA = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			IVC = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			GUI = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			GBS = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			LIB = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			SRL = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			SNG = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			GMB = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			CMR = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			NIG = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			BIA = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			ODU = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			AMB = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			CAR = {
+				country_event = {
+					id = LHL_AF.1
+					days = 4
+				}
+			}
+			BNN = {
+				every_owned_state = {
+					set_state_flag = AF_land_BNN
+				}
+			}
+			TOG = {
+				every_owned_state = {
+					set_state_flag = AF_land_TOG
+				}
+			}
+			GHA = {
+				every_owned_state = {
+					set_state_flag = AF_land_GHA
+				}
+			}
+			IVC = {
+				every_owned_state = {
+					set_state_flag = AF_land_IVC
+				}
+			}
+			LIB = {
+				every_owned_state = {
+					set_state_flag = AF_land_LIB
+				}
+			}
+			SRL = {
+				every_owned_state = {
+					set_state_flag = AF_land_SRL
+				}
+			}
+			GUI = {
+				every_owned_state = {
+					set_state_flag = AF_land_GUI
+				}
+			}
+			GBS = {
+				every_owned_state = {
+					set_state_flag = AF_land_GBS
+				}
+			}
+			SNG = {
+				every_owned_state = {
+					set_state_flag = AF_land_SNG
+				}
+			}
+			GMB = {
+				every_owned_state = {
+					set_state_flag = AF_land_GMB
+				}
+			}
+			MAL = {
+				every_owned_state = {
+					set_state_flag = AF_land_MAL
+				}
+			}
+			MAU = {
+				every_owned_state = {
+					set_state_flag = AF_land_MAU
+				}
+			}
+			BKF = {
+				every_owned_state = {
+					set_state_flag = AF_land_BKF
+				}
+			}
+			NGR = {
+				every_owned_state = {
+					set_state_flag = AF_land_NGR
+				}
+			}
+			CHD = {
+				every_owned_state = {
+					set_state_flag = AF_land_CHD
+				}
+			}
+			NIG = {
+				every_owned_state = {
+					set_state_flag = AF_land_NIG
+				}
+			}
+			ODU = {
+				every_owned_state = {
+					set_state_flag = AF_land_ODU
+				}
+			}
+			BIA = {
+				every_owned_state = {
+					set_state_flag = AF_land_BIA
+				}
+			}
+			CMR = {
+				every_owned_state = {
+					set_state_flag = AF_land_CMR
+				}
+			}
+			AMB = {
+				every_owned_state = {
+					set_state_flag = AF_land_AMB
+				}
+			}
+			CAR = {
+				every_owned_state = {
+					set_state_flag = AF_land_CAR
+				}
+			}
+			MOR = {
+				every_owned_state = {
+					set_state_flag = AF_land_MOR
+				}
+			}
+			WSH = {
+				every_owned_state = {
+					set_state_flag = AF_land_WSH
+				}
+			}
+			ALG = {
+				every_owned_state = {
+					set_state_flag = AF_land_ALG
+				}
+			}
+			UAS = {
+				every_owned_state = {
+					set_state_flag = AF_land_UAS
+				}
+			}
+			ETH = {
+				every_owned_state = {
+					set_state_flag = AF_land_ETH
+				}
+			}
+			DJI = {
+				every_owned_state = {
+					set_state_flag = AF_land_DJI
+				}
+			}
+			SOM = {
+				every_owned_state = {
+					set_state_flag = AF_land_SOM
+				}
+			}
+			BNN = {
+				every_owned_state = {
+					set_state_flag = AF_west
+				}
+			}
+			TOG = {
+				every_owned_state = {
+					set_state_flag = AF_west
+				}
+			}
+			GHA = {
+				every_owned_state = {
+					set_state_flag = AF_west
+				}
+			}
+			IVC = {
+				every_owned_state = {
+					set_state_flag = AF_west
+				}
+			}
+			LIB = {
+				every_owned_state = {
+					set_state_flag = AF_west
+				}
+			}
+			SRL = {
+				every_owned_state = {
+					set_state_flag = AF_west
+				}
+			}
+			GUI = {
+				every_owned_state = {
+					set_state_flag = AF_west
+				}
+			}
+			GBS = {
+				every_owned_state = {
+					set_state_flag = AF_west
+				}
+			}
+			SNG = {
+				every_owned_state = {
+					set_state_flag = AF_west
+				}
+			}
+			GMB = {
+				every_owned_state = {
+					set_state_flag = AF_west
+				}
+			}
+			NIG = {
+				every_owned_state = {
+					set_state_flag = AF_central
+				}
+			}
+			ODU = {
+				every_owned_state = {
+					set_state_flag = AF_central
+				}
+			}
+			BIA = {
+				every_owned_state = {
+					set_state_flag = AF_central
+				}
+			}
+			CMR = {
+				every_owned_state = {
+					set_state_flag = AF_central
+				}
+			}
+			AMB = {
+				every_owned_state = {
+					set_state_flag = AF_central
+				}
+			}
+			CAR = {
+				every_owned_state = {
+					set_state_flag = AF_central
+				}
+			}
+			MAL = {
+				every_owned_state = {
+					set_state_flag = AF_sahel
+				}
+			}
+			MAU = {
+				every_owned_state = {
+					set_state_flag = AF_sahel
+				}
+			}
+			BKF = {
+				every_owned_state = {
+					set_state_flag = AF_sahel
+				}
+			}
+			NGR = {
+				every_owned_state = {
+					set_state_flag = AF_sahel
+				}
+			}
+			CHD = {
+				every_owned_state = {
+					set_state_flag = AF_sahel
+				}
+			}
+			741 = {
+				set_state_flag = AF_tribe_HFT
+			}
+			740 = {
+				set_state_flag = AF_tribe_HFT
+			}
+			745 = {
+				set_state_flag = AF_tribe_HFT
+			}
+			746 = {
+				set_state_flag = AF_tribe_HFT
+			}
+			757 = {
+				set_state_flag = AF_tribe_HFT
+			}
+			744 = {
+				set_state_flag = AF_tribe_UAS
+			}
+			752 = {
+				set_state_flag = AF_tribe_UAS
+			}
+			759 = {
+				set_state_flag = AF_tribe_SAD
+			}
+			758 = {
+				set_state_flag = AF_tribe_SAD
+			}
+			756 = {
+				set_state_flag = AF_tribe_SAD
+			}
+			755 = {
+				set_state_flag = AF_tribe_SAD
+			}
+			750 = {
+				set_state_flag = AF_tribe_MGH
+			}
+			747 = {
+				set_state_flag = AF_tribe_MGH
+			}
+			742 = {
+				set_state_flag = AF_tribe_FRJ
+			}
+			739 = {
+				set_state_flag = AF_tribe_NWA
+			}
+			743 = {
+				set_state_flag = AF_tribe_WRF
+			}
+			753 = {
+				set_state_flag = AF_tribe_ZWY
+			}
+			754 = {
+				set_state_flag = AF_tribe_ZWY
+			}
+			751 = {
+				set_state_flag = AF_tribe_TBU
+			}
+			1272 = {
+				set_state_flag = AF_tribe_TBU
+			}
+			748 = {
+				set_state_flag = AF_tribe_TRQ
+			}
+			749 = {
+				set_state_flag = AF_tribe_TRQ
+			}
+			908 = {
+				set_state_flag = AF_tribe_TUN
+			}
+			909 = {
+				set_state_flag = AF_tribe_TUN
+			}
+			910 = {
+				set_state_flag = AF_tribe_TUN
+			}
+			911 = {
+				set_state_flag = AF_tribe_TUN
+			}
+			912 = {
+				set_state_flag = AF_tribe_TUN
+			}
+			913 = {
+				set_state_flag = AF_tribe_TUN
+			}
+			930 = {
+				set_state_flag = AF_tribe_TUN
+			}
+			931 = {
+				set_state_flag = AF_tribe_TUN
+			}
+			932 = {
+				set_state_flag = AF_tribe_TUN
+			}
+			1053 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1054 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1055 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1056 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1057 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1058 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1059 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1060 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1061 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1062 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1063 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1064 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1065 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1066 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1067 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1068 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1069 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1070 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1071 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1072 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1073 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1074 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1075 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1076 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1079 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1080 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1083 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1084 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1085 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1086 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1087 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1088 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1089 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1091 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1092 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1093 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1094 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1095 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1096 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1097 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1098 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1099 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1100 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1262 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1365 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1366 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1367 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1368 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1369 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1370 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1371 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1372 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1373 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1374 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1375 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1376 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1377 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1378 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1389 = {
+				set_state_flag = AF_federation_WAF
+			}
+			1390 = {
+				set_state_flag = AF_federation_WAF
+			}
+			837 = {
+				set_state_flag = AF_federation_SHF
+			}
+			838 = {
+				set_state_flag = AF_federation_SHF
+			}
+			839 = {
+				set_state_flag = AF_federation_SHF
+			}
+			840 = {
+				set_state_flag = AF_federation_SHF
+			}
+			841 = {
+				set_state_flag = AF_federation_SHF
+			}
+			842 = {
+				set_state_flag = AF_federation_SHF
+			}
+			843 = {
+				set_state_flag = AF_federation_SHF
+			}
+			844 = {
+				set_state_flag = AF_federation_SHF
+			}
+			845 = {
+				set_state_flag = AF_federation_SHF
+			}
+			846 = {
+				set_state_flag = AF_federation_SHF
+			}
+			847 = {
+				set_state_flag = AF_federation_SHF
+			}
+			848 = {
+				set_state_flag = AF_federation_SHF
+			}
+			849 = {
+				set_state_flag = AF_federation_SHF
+			}
+			850 = {
+				set_state_flag = AF_federation_SHF
+			}
+			851 = {
+				set_state_flag = AF_federation_SHF
+			}
+			852 = {
+				set_state_flag = AF_federation_SHF
+			}
+			853 = {
+				set_state_flag = AF_federation_SHF
+			}
+			854 = {
+				set_state_flag = AF_federation_SHF
+			}
+			855 = {
+				set_state_flag = AF_federation_SHF
+			}
+			856 = {
+				set_state_flag = AF_federation_SHF
+			}
+			857 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1025 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1026 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1027 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1028 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1029 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1030 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1031 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1033 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1034 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1035 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1036 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1037 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1038 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1039 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1040 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1041 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1042 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1043 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1044 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1045 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1046 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1047 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1048 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1049 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1050 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1051 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1052 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1379 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1380 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1381 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1382 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1383 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1384 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1385 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1386 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1387 = {
+				set_state_flag = AF_federation_SHF
+			}
+			1388 = {
+				set_state_flag = AF_federation_SHF
+			}
+			878 = {
+				set_state_flag = AF_federation_CAF
+			}
+			879 = {
+				set_state_flag = AF_federation_CAF
+			}
+			880 = {
+				set_state_flag = AF_federation_CAF
+			}
+			881 = {
+				set_state_flag = AF_federation_CAF
+			}
+			882 = {
+				set_state_flag = AF_federation_CAF
+			}
+			883 = {
+				set_state_flag = AF_federation_CAF
+			}
+			884 = {
+				set_state_flag = AF_federation_CAF
+			}
+			885 = {
+				set_state_flag = AF_federation_CAF
+			}
+			886 = {
+				set_state_flag = AF_federation_CAF
+			}
+			887 = {
+				set_state_flag = AF_federation_CAF
+			}
+			888 = {
+				set_state_flag = AF_federation_CAF
+			}
+			889 = {
+				set_state_flag = AF_federation_CAF
+			}
+			890 = {
+				set_state_flag = AF_federation_CAF
+			}
+			891 = {
+				set_state_flag = AF_federation_CAF
+			}
+			892 = {
+				set_state_flag = AF_federation_CAF
+			}
+			893 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1101 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1102 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1103 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1104 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1105 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1106 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1107 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1108 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1109 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1110 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1111 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1112 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1113 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1114 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1459 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1460 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1461 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1570 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1571 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1572 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1573 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1574 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1575 = {
+				set_state_flag = AF_federation_CAF
+			}
+			1576 = {
+				set_state_flag = AF_federation_CAF
+			}
+			739 = {
+				set_state_flag = AF_federation_MGF
+			}
+			740 = {
+				set_state_flag = AF_federation_MGF
+			}
+			741 = {
+				set_state_flag = AF_federation_MGF
+			}
+			742 = {
+				set_state_flag = AF_federation_MGF
+			}
+			743 = {
+				set_state_flag = AF_federation_MGF
+			}
+			744 = {
+				set_state_flag = AF_federation_MGF
+			}
+			745 = {
+				set_state_flag = AF_federation_MGF
+			}
+			746 = {
+				set_state_flag = AF_federation_MGF
+			}
+			747 = {
+				set_state_flag = AF_federation_MGF
+			}
+			748 = {
+				set_state_flag = AF_federation_MGF
+			}
+			749 = {
+				set_state_flag = AF_federation_MGF
+			}
+			750 = {
+				set_state_flag = AF_federation_MGF
+			}
+			751 = {
+				set_state_flag = AF_federation_MGF
+			}
+			752 = {
+				set_state_flag = AF_federation_MGF
+			}
+			753 = {
+				set_state_flag = AF_federation_MGF
+			}
+			754 = {
+				set_state_flag = AF_federation_MGF
+			}
+			755 = {
+				set_state_flag = AF_federation_MGF
+			}
+			756 = {
+				set_state_flag = AF_federation_MGF
+			}
+			757 = {
+				set_state_flag = AF_federation_MGF
+			}
+			758 = {
+				set_state_flag = AF_federation_MGF
+			}
+			759 = {
+				set_state_flag = AF_federation_MGF
+			}
+			908 = {
+				set_state_flag = AF_federation_MGF
+			}
+			909 = {
+				set_state_flag = AF_federation_MGF
+			}
+			910 = {
+				set_state_flag = AF_federation_MGF
+			}
+			911 = {
+				set_state_flag = AF_federation_MGF
+			}
+			912 = {
+				set_state_flag = AF_federation_MGF
+			}
+			913 = {
+				set_state_flag = AF_federation_MGF
+			}
+			914 = {
+				set_state_flag = AF_federation_MGF
+			}
+			915 = {
+				set_state_flag = AF_federation_MGF
+			}
+			916 = {
+				set_state_flag = AF_federation_MGF
+			}
+			917 = {
+				set_state_flag = AF_federation_MGF
+			}
+			918 = {
+				set_state_flag = AF_federation_MGF
+			}
+			919 = {
+				set_state_flag = AF_federation_MGF
+			}
+			920 = {
+				set_state_flag = AF_federation_MGF
+			}
+			921 = {
+				set_state_flag = AF_federation_MGF
+			}
+			922 = {
+				set_state_flag = AF_federation_MGF
+			}
+			923 = {
+				set_state_flag = AF_federation_MGF
+			}
+			924 = {
+				set_state_flag = AF_federation_MGF
+			}
+			925 = {
+				set_state_flag = AF_federation_MGF
+			}
+			926 = {
+				set_state_flag = AF_federation_MGF
+			}
+			927 = {
+				set_state_flag = AF_federation_MGF
+			}
+			928 = {
+				set_state_flag = AF_federation_MGF
+			}
+			929 = {
+				set_state_flag = AF_federation_MGF
+			}
+			930 = {
+				set_state_flag = AF_federation_MGF
+			}
+			931 = {
+				set_state_flag = AF_federation_MGF
+			}
+			932 = {
+				set_state_flag = AF_federation_MGF
+			}
+			933 = {
+				set_state_flag = AF_federation_MGF
+			}
+			934 = {
+				set_state_flag = AF_federation_MGF
+			}
+			935 = {
+				set_state_flag = AF_federation_MGF
+			}
+			936 = {
+				set_state_flag = AF_federation_MGF
+			}
+			937 = {
+				set_state_flag = AF_federation_MGF
+			}
+			938 = {
+				set_state_flag = AF_federation_MGF
+			}
+			939 = {
+				set_state_flag = AF_federation_MGF
+			}
+			940 = {
+				set_state_flag = AF_federation_MGF
+			}
+			941 = {
+				set_state_flag = AF_federation_MGF
+			}
+			942 = {
+				set_state_flag = AF_federation_MGF
+			}
+			943 = {
+				set_state_flag = AF_federation_MGF
+			}
+			944 = {
+				set_state_flag = AF_federation_MGF
+			}
+			945 = {
+				set_state_flag = AF_federation_MGF
+			}
+			994 = {
+				set_state_flag = AF_federation_MGF
+			}
+			995 = {
+				set_state_flag = AF_federation_MGF
+			}
+			996 = {
+				set_state_flag = AF_federation_MGF
+			}
+			997 = {
+				set_state_flag = AF_federation_MGF
+			}
+			1272 = {
+				set_state_flag = AF_federation_MGF
+			}
+			803 = {
+				set_state_flag = AF_federation_NIL
+			}
+			804 = {
+				set_state_flag = AF_federation_NIL
+			}
+			805 = {
+				set_state_flag = AF_federation_NIL
+			}
+			806 = {
+				set_state_flag = AF_federation_NIL
+			}
+			807 = {
+				set_state_flag = AF_federation_NIL
+			}
+			809 = {
+				set_state_flag = AF_federation_NIL
+			}
+			810 = {
+				set_state_flag = AF_federation_NIL
+			}
+			811 = {
+				set_state_flag = AF_federation_NIL
+			}
+			812 = {
+				set_state_flag = AF_federation_NIL
+			}
+			813 = {
+				set_state_flag = AF_federation_NIL
+			}
+			814 = {
+				set_state_flag = AF_federation_NIL
+			}
+			815 = {
+				set_state_flag = AF_federation_NIL
+			}
+			816 = {
+				set_state_flag = AF_federation_NIL
+			}
+			817 = {
+				set_state_flag = AF_federation_NIL
+			}
+			818 = {
+				set_state_flag = AF_federation_NIL
+			}
+			819 = {
+				set_state_flag = AF_federation_NIL
+			}
+			820 = {
+				set_state_flag = AF_federation_NIL
+			}
+			821 = {
+				set_state_flag = AF_federation_NIL
+			}
+			822 = {
+				set_state_flag = AF_federation_NIL
+			}
+			823 = {
+				set_state_flag = AF_federation_NIL
+			}
+			824 = {
+				set_state_flag = AF_federation_NIL
+			}
+			825 = {
+				set_state_flag = AF_federation_NIL
+			}
+			826 = {
+				set_state_flag = AF_federation_NIL
+			}
+			827 = {
+				set_state_flag = AF_federation_NIL
+			}
+			828 = {
+				set_state_flag = AF_federation_NIL
+			}
+			829 = {
+				set_state_flag = AF_federation_NIL
+			}
+			830 = {
+				set_state_flag = AF_federation_NIL
+			}
+			831 = {
+				set_state_flag = AF_federation_NIL
+			}
+			832 = {
+				set_state_flag = AF_federation_NIL
+			}
+			833 = {
+				set_state_flag = AF_federation_NIL
+			}
+			834 = {
+				set_state_flag = AF_federation_NIL
+			}
+			835 = {
+				set_state_flag = AF_federation_NIL
+			}
+			836 = {
+				set_state_flag = AF_federation_NIL
+			}
+			862 = {
+				set_state_flag = AF_federation_EAF
+			}
+			863 = {
+				set_state_flag = AF_federation_EAF
+			}
+			864 = {
+				set_state_flag = AF_federation_EAF
+			}
+			865 = {
+				set_state_flag = AF_federation_EAF
+			}
+			866 = {
+				set_state_flag = AF_federation_EAF
+			}
+			867 = {
+				set_state_flag = AF_federation_EAF
+			}
+			868 = {
+				set_state_flag = AF_federation_EAF
+			}
+			869 = {
+				set_state_flag = AF_federation_EAF
+			}
+			870 = {
+				set_state_flag = AF_federation_EAF
+			}
+			871 = {
+				set_state_flag = AF_federation_EAF
+			}
+			894 = {
+				set_state_flag = AF_federation_EAF
+			}
+			895 = {
+				set_state_flag = AF_federation_EAF
+			}
+			896 = {
+				set_state_flag = AF_federation_EAF
+			}
+			897 = {
+				set_state_flag = AF_federation_EAF
+			}
+			898 = {
+				set_state_flag = AF_federation_EAF
+			}
+			900 = {
+				set_state_flag = AF_federation_EAF
+			}
+			901 = {
+				set_state_flag = AF_federation_EAF
+			}
+			902 = {
+				set_state_flag = AF_federation_EAF
+			}
+			903 = {
+				set_state_flag = AF_federation_EAF
+			}
+			904 = {
+				set_state_flag = AF_federation_EAF
+			}
+			905 = {
+				set_state_flag = AF_federation_EAF
+			}
+			906 = {
+				set_state_flag = AF_federation_EAF
+			}
+			907 = {
+				set_state_flag = AF_federation_EAF
+			}
+			987 = {
+				set_state_flag = AF_federation_EAF
+			}
+			988 = {
+				set_state_flag = AF_federation_EAF
+			}
+			989 = {
+				set_state_flag = AF_federation_EAF
+			}
+			990 = {
+				set_state_flag = AF_federation_EAF
+			}
+			991 = {
+				set_state_flag = AF_federation_EAF
+			}
+			992 = {
+				set_state_flag = AF_federation_EAF
+			}
+			993 = {
+				set_state_flag = AF_federation_EAF
+			}
+			NIG = {
+				add_dynamic_modifier = {
+					modifier = AF_observers
+				}
+			}
+			BIA = {
+				add_dynamic_modifier = {
+					modifier = AF_observers
+				}
+			}
+			ODU = {
+				add_dynamic_modifier = {
+					modifier = AF_observers
+				}
+			}
+			CMR = {
+				add_dynamic_modifier = {
+					modifier = AF_observers
+				}
+			}
+			AMB = {
+				add_dynamic_modifier = {
+					modifier = AF_observers
+				}
+			}
+			MOR = {
+				country_event = {
+					id = LHL_AF.2
+					days = 30
+				}
+			}
+			BNN = {
+				country_event = {
+					id = LHL_AF.3
+					days = 215
+				}
+			}
+			UAS = {
+				country_event = {
+					id = LHL_AF.4
+					days = 455
+				}
+			}
+		}
+	}
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = AF_combatant
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+				}
+				if = {
+					limit = {
+						has_capitulated = yes
+					}
+					AF_record_loss = yes
+				}
+				else = {
+					AF_exhaustion = yes
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						tag = ATH
+						AND = {
+							NOT = {
+								country_exists = ATH
+							}
+							tag = IND
+						}
+					}
+				}
+				AF_calendar = yes
+			}
+		}
+	}
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = AF_combatant
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					FROM = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = PREV.AF_front
+						}
+						NOT = {
+							check_variable = {
+								AF_side = PREV.AF_side
+							}
+						}
+					}
+				}
+				AF_record_loss = yes
+			}
+		}
+	}
+}

@@ -1,0 +1,1105 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			CZE = {
+				country_event = {
+					id = LHL_CE.3
+					days = 2
+				}
+			}
+			HUN = {
+				country_event = {
+					id = LHL_CE.3
+					days = 2
+				}
+			}
+			SLO = {
+				country_event = {
+					id = LHL_CE.3
+					days = 2
+				}
+			}
+			AUS = {
+				country_event = {
+					id = LHL_CE.3
+					days = 2
+				}
+			}
+			POL = {
+				country_event = {
+					id = LHL_CE.3
+					days = 2
+				}
+			}
+			201 = {
+				set_state_flag = CE_south
+			}
+			202 = {
+				set_state_flag = CE_south
+			}
+			203 = {
+				set_state_flag = CE_south
+			}
+			681 = {
+				set_state_flag = CE_south
+			}
+			682 = {
+				set_state_flag = CE_south
+			}
+			1485 = {
+				set_state_flag = CE_south
+			}
+			1486 = {
+				set_state_flag = CE_south
+			}
+			1586 = {
+				set_state_flag = CE_south
+			}
+			1587 = {
+				set_state_flag = CE_south
+			}
+			1588 = {
+				set_state_flag = CE_south
+			}
+			1589 = {
+				set_state_flag = CE_south
+			}
+			188 = {
+				set_state_flag = CE_berlin
+			}
+			189 = {
+				set_state_flag = CE_berlin
+			}
+			190 = {
+				set_state_flag = CE_berlin
+			}
+			191 = {
+				set_state_flag = CE_berlin
+			}
+			192 = {
+				set_state_flag = CE_berlin
+			}
+			193 = {
+				set_state_flag = CE_berlin
+			}
+			683 = {
+				set_state_flag = CE_berlin
+			}
+			1478 = {
+				set_state_flag = CE_berlin
+			}
+			1479 = {
+				set_state_flag = CE_berlin
+			}
+			1583 = {
+				set_state_flag = CE_berlin
+			}
+			1584 = {
+				set_state_flag = CE_berlin
+			}
+			86 = {
+				set_state_flag = CE_berlin
+			}
+			194 = {
+				set_state_flag = CE_hanover
+			}
+			195 = {
+				set_state_flag = CE_hanover
+			}
+			196 = {
+				set_state_flag = CE_hanover
+			}
+			197 = {
+				set_state_flag = CE_hanover
+			}
+			198 = {
+				set_state_flag = CE_hanover
+			}
+			199 = {
+				set_state_flag = CE_hanover
+			}
+			200 = {
+				set_state_flag = CE_hanover
+			}
+			684 = {
+				set_state_flag = CE_hanover
+			}
+			1480 = {
+				set_state_flag = CE_hanover
+			}
+			1481 = {
+				set_state_flag = CE_hanover
+			}
+			1482 = {
+				set_state_flag = CE_hanover
+			}
+			1483 = {
+				set_state_flag = CE_hanover
+			}
+			1484 = {
+				set_state_flag = CE_hanover
+			}
+			1585 = {
+				set_state_flag = CE_hanover
+			}
+			178 = {
+				set_state_flag = CE_krakow
+			}
+			179 = {
+				set_state_flag = CE_krakow
+			}
+			180 = {
+				set_state_flag = CE_krakow
+			}
+			181 = {
+				set_state_flag = CE_krakow
+			}
+			172 = {
+				set_state_flag = CE_greater_claims
+			}
+			173 = {
+				set_state_flag = CE_greater_claims
+			}
+			174 = {
+				set_state_flag = CE_greater_claims
+			}
+			175 = {
+				set_state_flag = CE_greater_claims
+			}
+			176 = {
+				set_state_flag = CE_greater_claims
+			}
+			177 = {
+				set_state_flag = CE_greater_claims
+			}
+			182 = {
+				set_state_flag = CE_greater_claims
+			}
+			183 = {
+				set_state_flag = CE_greater_claims
+			}
+			184 = {
+				set_state_flag = CE_greater_claims
+			}
+			185 = {
+				set_state_flag = CE_greater_claims
+			}
+			186 = {
+				set_state_flag = CE_greater_claims
+			}
+			187 = {
+				set_state_flag = CE_greater_claims
+			}
+			92 = {
+				set_state_flag = CE_belarus
+			}
+			90 = {
+				set_state_flag = CE_belarus
+			}
+			88 = {
+				set_state_flag = CE_belarus
+			}
+			140 = {
+				set_state_flag = CE_belarus
+			}
+			91 = {
+				set_state_flag = CE_belarus
+			}
+			87 = {
+				set_state_flag = CE_belarus
+			}
+			89 = {
+				set_state_flag = CE_belarus
+			}
+			152 = {
+				set_state_flag = CE_baltic
+			}
+			1353 = {
+				set_state_flag = CE_baltic
+			}
+			153 = {
+				set_state_flag = CE_baltic
+			}
+			1354 = {
+				set_state_flag = CE_baltic
+			}
+			1122 = {
+				set_state_flag = CE_baltic
+			}
+			141 = {
+				set_state_flag = CE_baltic
+			}
+			1123 = {
+				set_state_flag = CE_baltic
+			}
+			138 = {
+				set_state_flag = CE_baltic
+			}
+			143 = {
+				set_state_flag = CE_baltic
+			}
+			142 = {
+				set_state_flag = CE_baltic
+			}
+			149 = {
+				set_state_flag = CE_baltic
+			}
+			145 = {
+				set_state_flag = CE_baltic
+			}
+			146 = {
+				set_state_flag = CE_baltic
+			}
+			222 = {
+				set_state_flag = CE_czech
+			}
+			218 = {
+				set_state_flag = CE_czech
+			}
+			224 = {
+				set_state_flag = CE_czech
+			}
+			216 = {
+				set_state_flag = CE_czech
+			}
+			220 = {
+				set_state_flag = CE_czech
+			}
+			214 = {
+				set_state_flag = CE_czech
+			}
+			221 = {
+				set_state_flag = CE_czech
+			}
+			225 = {
+				set_state_flag = CE_czech
+			}
+			217 = {
+				set_state_flag = CE_czech
+			}
+			215 = {
+				set_state_flag = CE_czech
+			}
+			219 = {
+				set_state_flag = CE_czech
+			}
+			223 = {
+				set_state_flag = CE_czech
+			}
+			226 = {
+				set_state_flag = CE_czech
+			}
+			40 = {
+				set_state_flag = CE_russian_border
+			}
+			41 = {
+				set_state_flag = CE_russian_border
+			}
+			42 = {
+				set_state_flag = CE_russian_border
+			}
+			483 = {
+				set_state_flag = CE_russian_border
+			}
+			SLO = {
+				country_event = {
+					id = LHL_CE.1
+					days = 245
+				}
+			}
+			POL = {
+				country_event = {
+					id = LHL_CE.10
+					days = 305
+				}
+				country_event = {
+					id = LHL_CE.11
+					days = 365
+				}
+			}
+			AUS = {
+				country_event = {
+					id = LHL_CE.20
+					days = 510
+				}
+			}
+		}
+	}
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					tag = SLO
+					has_global_flag = CE_slovak_war
+				}
+				if = {
+					limit = {
+						has_capitulated = yes
+						country_exists = HUN
+						HUN = {
+							has_capitulated = no
+						}
+						NOT = {
+							HUN = {
+								has_country_flag = CE_repelled
+							}
+						}
+					}
+					CE_occupation = yes
+				}
+				else_if = {
+					limit = {
+						OR = {
+							NOT = {
+								has_country_flag = CE_bratislava
+							}
+							AND = {
+								NOT = {
+									has_war_with = CZE
+								}
+								NOT = {
+									has_war_with = HUN
+								}
+							}
+						}
+					}
+					CE_slovak_defence = yes
+				}
+			}
+			if = {
+				limit = {
+					tag = POL
+					has_global_flag = CE_polish_war
+				}
+				CE_polish_tick = yes
+			}
+			if = {
+				limit = {
+					OR = {
+						tag = POL
+						tag = URL
+					}
+					has_country_flag = CE_kononowicz
+					has_country_flag = LHL_polish_protected
+					NOT = {
+						has_country_flag = CE_backed_union
+					}
+					overlord = {
+						has_war = yes
+					}
+				}
+				set_country_flag = CE_backed_union
+				add_dynamic_modifier = {
+					modifier = CE_advisers
+					days = 365
+				}
+				overlord = {
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 350
+						producer = PREV
+					}
+				}
+			}
+			if = {
+				limit = {
+					tag = GER
+					has_global_flag = CE_german_war
+					has_global_flag = CE_fronts_open
+				}
+				CE_german_tick = yes
+			}
+			if = {
+				limit = {
+					tag = AUS
+					has_global_flag = CE_northern_pending
+					date > 2023.12.31
+					NOT = {
+						has_country_flag = CE_pause
+					}
+				}
+				CE_start_remnants = yes
+			}
+			if = {
+				limit = {
+					tag = AUS
+					has_global_flag = CE_northern_intervention
+					NOT = {
+						has_war_with = DDR
+					}
+					NOT = {
+						has_war_with = RHF
+					}
+				}
+				CE_northern_settlement = yes
+			}
+			if = {
+				limit = {
+					tag = POL
+					has_global_flag = CE_eastern_war
+					has_country_flag = CE_belarus_campaign
+				}
+				if = {
+					limit = {
+						NOT = {
+							any_country = {
+								CE_polish_union_enemy = yes
+								exists = yes
+							}
+						}
+					}
+					CE_stop_eastern_war = yes
+				}
+				else_if = {
+					limit = {
+						NOT = {
+							has_country_flag = CE_east_supply
+						}
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = CE_attrition
+							}
+						}
+					}
+					add_dynamic_modifier = {
+						modifier = CE_attrition
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_baltic_push
+					has_country_flag = CE_baltic_attacker
+				}
+				CE_baltic_tick = yes
+			}
+			if = {
+				limit = {
+					tag = NLF
+					has_global_flag = CE_korwin_war
+				}
+				if = {
+					limit = {
+						NOT = {
+							any_enemy_country = {
+								has_country_flag = CE_korwin_target
+							}
+						}
+					}
+					CE_korwin_retreat = yes
+				}
+				else_if = {
+					limit = {
+						NOT = {
+							has_country_flag = CE_korwin_supply
+						}
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = CE_attrition
+							}
+						}
+					}
+					add_dynamic_modifier = {
+						modifier = CE_attrition
+					}
+					every_other_country = {
+						limit = {
+							has_country_flag = CE_korwin_target
+						}
+						add_dynamic_modifier = {
+							modifier = CE_attrition
+						}
+					}
+				}
+			}
+		}
+	}
+	on_monthly = {
+		effect = {
+			if = {
+				limit = {
+					tag = GER
+					date > 2022.12.31
+					is_subject = no
+					owns_state = 1486
+					country_exists = AUS
+					has_global_flag = CE_austrian_vote
+					NOT = {
+						has_global_flag = CE_german_opened
+					}
+					NOT = {
+						has_global_flag = CE_slovak_war
+					}
+				}
+				CE_open_germany = yes
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_german_opened
+					CE_eligible_pole = yes
+					NOT = {
+						has_country_flag = CE_kaliningrad_checked
+					}
+				}
+				set_country_flag = CE_kaliningrad_checked
+				if = {
+					limit = {
+						GER = {
+							owns_state = 86
+						}
+					}
+					add_state_core = 86
+					transfer_state = 86
+				}
+			}
+			if = {
+				limit = {
+					CE_eligible_pole = yes
+					has_country_flag = CE_kaliningrad_checked
+					NOT = {
+						has_country_flag = CE_baltic_considered
+					}
+					NOT = {
+						has_global_flag = EUR_baltic_war_active
+					}
+					has_war = no
+					is_in_faction = no
+					OR = {
+						NOT = {
+							country_exists = BAL
+						}
+						BAL = {
+							has_country_flag = LHL_alksnis_union
+						}
+						has_global_flag = EUR_baltic_union_formed
+						AND = {
+							NOT = {
+								country_exists = UST
+							}
+							BAL = {
+								has_country_flag = LHL_baltic_isolated
+							}
+						}
+					}
+				}
+				CE_baltic_choice = yes
+			}
+			if = {
+				limit = {
+					tag = POL
+					has_global_flag = CE_poland_done
+					is_in_faction = no
+					is_subject = no
+					has_war = no
+					has_country_flag = CE_tarczynski
+				}
+				CE_polish_diplomacy = yes
+			}
+			if = {
+				limit = {
+					tag = GER
+					has_global_flag = CE_poland_done
+					CE_represents_germany = yes
+					has_country_flag = CE_green
+					NOT = {
+						has_country_flag = CE_allies_returned
+					}
+				}
+				set_country_flag = CE_allies_returned
+				CE_restore_allies = yes
+			}
+			if = {
+				limit = {
+					tag = GER
+					CE_rottgen_partner = yes
+					has_global_flag = CE_poland_done
+					date > 2023.12.31
+					NOT = {
+						has_country_flag = CE_invited
+					}
+					NOT = {
+						has_global_flag = CE_baltic_push
+					}
+				}
+				set_country_flag = CE_invited
+				CE_rottgen_invites = yes
+			}
+			if = {
+				limit = {
+					tag = GER
+					CE_represents_germany = yes
+					OR = {
+						has_country_flag = CE_baerbock
+						has_country_flag = CE_rottgen
+					}
+					DEN = {
+						has_country_flag = SCA_northern_winner
+						has_country_flag = SCA_schmidt
+					}
+					NOT = {
+						has_country_flag = CE_danish_offer
+					}
+				}
+				set_country_flag = CE_danish_offer
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = DEN
+						DEN = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = DEN
+						}
+					}
+					add_to_faction = DEN
+				}
+			}
+			if = {
+				limit = {
+					tag = GER
+					CE_represents_germany = yes
+					has_country_flag = CE_green
+					NOT = {
+						has_global_flag = CE_baltic_push
+					}
+					has_global_flag = CE_poland_done
+					OR = {
+						AND = {
+							EST = {
+								has_country_flag = CE_former_client
+							}
+							NOT = {
+								any_country = {
+									CE_eligible_pole = yes
+									NOT = {
+										has_country_flag = CE_baltic_considered
+									}
+								}
+							}
+						}
+						POL = {
+							has_country_flag = CE_await_berlin
+						}
+						NLF = {
+							has_country_flag = CE_await_berlin
+						}
+						EST = {
+							has_country_flag = CE_await_berlin
+						}
+					}
+				}
+				CE_berlin_restores_clients = yes
+			}
+			if = {
+				limit = {
+					CE_represents_germany = yes
+					NOT = {
+						has_country_flag = CE_green
+					}
+					NOT = {
+						has_global_flag = CE_baltic_push
+					}
+					OR = {
+						EST = {
+							has_country_flag = CE_await_berlin
+						}
+						POL = {
+							has_country_flag = CE_await_berlin
+						}
+						NLF = {
+							has_country_flag = CE_await_berlin
+						}
+					}
+				}
+				CE_successor_clients = yes
+			}
+			if = {
+				limit = {
+					tag = NLF
+					CE_eligible_pole = yes
+					has_country_flag = CE_korwin
+					has_country_flag = CE_baltic_considered
+					has_global_flag = CE_central_ready
+					date > 2023.12.31
+					has_war = no
+					NOT = {
+						has_country_flag = CE_considered_neighbours
+					}
+				}
+				CE_korwin_campaign = yes
+			}
+		}
+	}
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = CE_slovak_war
+				}
+				if = {
+					limit = {
+						tag = SLO
+						FROM = {
+							OR = {
+								tag = CZE
+								tag = HUN
+							}
+						}
+					}
+					if = {
+						limit = {
+							country_exists = HUN
+							HUN = {
+								has_capitulated = no
+							}
+							NOT = {
+								HUN = {
+									has_country_flag = CE_repelled
+								}
+							}
+						}
+						CE_occupation = yes
+					}
+					else = {
+						CE_slovak_defence = yes
+					}
+				}
+				if = {
+					limit = {
+						OR = {
+							tag = HUN
+							tag = CZE
+						}
+						FROM = {
+							tag = SLO
+						}
+					}
+					if = {
+						limit = {
+							has_war_with = SLO
+						}
+						white_peace = SLO
+					}
+					set_country_flag = CE_repelled
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_polish_war
+				}
+				if = {
+					limit = {
+						tag = POL
+						FROM = {
+							OR = {
+								tag = NLF
+								tag = PLP
+								tag = PDE
+								tag = URL
+							}
+						}
+					}
+					CE_polish_surrender = yes
+				}
+				else_if = {
+					limit = {
+						OR = {
+							tag = NLF
+							tag = PLP
+							tag = PDE
+							tag = URL
+						}
+						FROM = {
+							tag = POL
+						}
+					}
+					set_country_flag = CE_lost
+					if = {
+						limit = {
+							tag = NLF
+						}
+						clr_global_flag = CE_intervention
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_german_war
+					has_global_flag = CE_fronts_open
+				}
+				if = {
+					limit = {
+						tag = CZE
+						FROM = {
+							OR = {
+								tag = GER
+								tag = AUS
+								tag = BAV
+								tag = GNR
+							}
+						}
+					}
+					CE_czech_surrender = yes
+				}
+				if = {
+					limit = {
+						tag = GER
+						FROM = {
+							OR = {
+								tag = CZE
+								tag = AUS
+								tag = BAV
+								tag = GNR
+							}
+						}
+					}
+					CE_berlin_lost = yes
+				}
+				if = {
+					limit = {
+						tag = AUS
+						FROM = {
+							OR = {
+								tag = GER
+								tag = CZE
+							}
+						}
+					}
+					CE_vienna_lost = yes
+				}
+				if = {
+					limit = {
+						tag = BAV
+						FROM = {
+							OR = {
+								tag = GER
+								tag = CZE
+							}
+						}
+					}
+					if = {
+						limit = {
+							has_global_flag = CE_kurz_path
+							NOT = {
+								has_global_flag = CE_verdict
+							}
+							GER = {
+								controls_province = 3044
+							}
+						}
+						CE_green_verdict = yes
+					}
+					if = {
+						limit = {
+							has_global_flag = CE_haider_path
+						}
+						if = {
+							limit = {
+								has_war_with = GER
+							}
+							white_peace = GER
+						}
+						if = {
+							limit = {
+								has_war_with = CZE
+							}
+							white_peace = CZE
+						}
+					}
+					else = {
+						if = {
+							limit = {
+								has_war_with = CZE
+							}
+							white_peace = CZE
+						}
+					}
+				}
+				if = {
+					limit = {
+						tag = GNR
+						FROM = {
+							OR = {
+								tag = GER
+								tag = CZE
+							}
+						}
+					}
+					if = {
+						limit = {
+							has_war_with = GER
+						}
+						white_peace = GER
+					}
+					if = {
+						limit = {
+							has_war_with = CZE
+						}
+						white_peace = CZE
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_northern_war
+					NOT = {
+						has_global_flag = CE_northern_intervention
+					}
+					tag = RHF
+					FROM = {
+						tag = DDR
+					}
+				}
+				DDR = {
+					if = {
+						limit = {
+							country_exists = RHF
+						}
+						annex_country = {
+							target = RHF
+							transfer_troops = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_northern_war
+					NOT = {
+						has_global_flag = CE_northern_intervention
+					}
+					tag = DDR
+					FROM = {
+						tag = RHF
+					}
+				}
+				RHF = {
+					if = {
+						limit = {
+							country_exists = DDR
+						}
+						annex_country = {
+							target = DDR
+							transfer_troops = yes
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_northern_intervention
+				}
+				if = {
+					limit = {
+						tag = AUS
+						FROM = {
+							OR = {
+								tag = DDR
+								tag = RHF
+							}
+						}
+					}
+					CE_northern_settlement = yes
+				}
+				if = {
+					limit = {
+						OR = {
+							tag = RHF
+							tag = DDR
+						}
+						FROM = {
+							tag = AUS
+						}
+					}
+					set_country_flag = CE_northern_lost
+					if = {
+						limit = {
+							has_war_with = AUS
+						}
+						white_peace = AUS
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_eastern_war
+				}
+				if = {
+					limit = {
+						CE_polish_union_enemy = yes
+						FROM = {
+							CE_union_attacker = yes
+						}
+					}
+					POL = {
+						CE_belarus_victory = yes
+					}
+				}
+				else_if = {
+					limit = {
+						CE_union_attacker = yes
+						FROM = {
+							CE_polish_union_enemy = yes
+						}
+					}
+					CE_belarus_defeat = yes
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_baltic_push
+				}
+				if = {
+					limit = {
+						has_country_flag = CE_baltic_attacker
+						FROM = {
+							has_country_flag = CE_baltic_defender
+						}
+					}
+					CE_baltic_loss = yes
+				}
+				else_if = {
+					limit = {
+						has_country_flag = CE_baltic_defender
+						FROM = {
+							has_country_flag = CE_baltic_attacker
+						}
+					}
+					set_country_flag = CE_baltic_lost
+					if = {
+						limit = {
+							has_war_with = FROM
+						}
+						white_peace = FROM
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_korwin_war
+				}
+				if = {
+					limit = {
+						has_country_flag = CE_korwin_target
+						FROM = {
+							tag = NLF
+						}
+					}
+					CE_korwin_client = yes
+				}
+				else_if = {
+					limit = {
+						tag = NLF
+						FROM = {
+							has_country_flag = CE_korwin_target
+						}
+					}
+					CE_korwin_retreat = yes
+				}
+			}
+		}
+	}
+}

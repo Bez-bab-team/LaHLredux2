@@ -1,0 +1,102 @@
+division_template = {
+	name = "MNM Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "MNM Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "MNM Motorized 01"
+		location = 9491
+		division_template = "MNM Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MNM Infantry 02"
+		location = 7031
+		division_template = "MNM Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MNM Infantry 03"
+		location = 39
+		division_template = "MNM Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MNM Infantry 04"
+		location = 3174
+		division_template = "MNM Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MNM Motorized 05"
+		location = 14254
+		division_template = "MNM Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MNM Infantry 06"
+		location = 13958
+		division_template = "MNM Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MNM Infantry 07"
+		location = 7062
+		division_template = "MNM Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MNM Infantry 08"
+		location = 2467
+		division_template = "MNM Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

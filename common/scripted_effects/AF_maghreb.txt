@@ -1,0 +1,1392 @@
+AF_start_sahara = {
+	set_global_flag = AF_sahara_open
+	if = {
+		limit = {
+			country_exists = UAS
+		}
+		UAS = {
+			WSH = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 350
+					producer = PREV
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ALG
+		}
+		ALG = {
+			WSH = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 350
+					producer = PREV
+				}
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			tag = MOR
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 3
+			SIDE = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = WSH
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 3
+			SIDE = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 3
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+AF_end_sahara = {
+	clr_global_flag = AF_sahara_open
+	set_global_flag = AF_sahara_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 3
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 3
+				}
+			}
+			white_peace = PREV
+		}
+		AF_stand_down = yes
+	}
+}
+
+AF_resolve_sahara = {
+	if = {
+		limit = {
+			has_global_flag = AF_sahara_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 3
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 3
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 3
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			AF_end_sahara = yes
+			set_global_flag = AF_sahara_side_1
+			MOR = {
+				AF_integrate = {
+					OTHER = WSH
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_global_flag = AF_sahara_scored
+					}
+					NOT = {
+						has_global_flag = AF_stabilized
+					}
+				}
+				set_global_flag = AF_sahara_scored
+				UAS = {
+					add_to_variable = {
+						AF_balance = -1
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 3
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 3
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			AF_end_sahara = yes
+			set_global_flag = AF_sahara_side_2
+			if = {
+				limit = {
+					NOT = {
+						has_global_flag = AF_sahara_scored
+					}
+					NOT = {
+						has_global_flag = AF_stabilized
+					}
+				}
+				set_global_flag = AF_sahara_scored
+				UAS = {
+					add_to_variable = {
+						AF_balance = 1
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 3
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			AF_end_sahara = yes
+			set_global_flag = AF_sahara_draw
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_sahara_open
+		}
+		if = {
+			limit = {
+				has_global_flag = {
+					flag = AF_sahara_open
+					days > 181
+				}
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 3
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+			}
+			AF_end_sahara = yes
+			set_global_flag = AF_sahara_held
+			if = {
+				limit = {
+					NOT = {
+						has_global_flag = AF_sahara_scored
+					}
+					NOT = {
+						has_global_flag = AF_stabilized
+					}
+				}
+				set_global_flag = AF_sahara_scored
+				UAS = {
+					add_to_variable = {
+						AF_balance = 1
+					}
+				}
+			}
+		}
+	}
+}
+
+AF_start_rematch = {
+	set_global_flag = AF_rematch_open
+	if = {
+		limit = {
+			country_exists = UAS
+		}
+		UAS = {
+			WSH = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 350
+					producer = PREV
+				}
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			tag = MOR
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 4
+			SIDE = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = WSH
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 4
+			SIDE = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 4
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+AF_end_rematch = {
+	clr_global_flag = AF_rematch_open
+	set_global_flag = AF_rematch_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 4
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 4
+				}
+			}
+			white_peace = PREV
+		}
+		AF_stand_down = yes
+	}
+}
+
+AF_resolve_rematch = {
+	if = {
+		limit = {
+			has_global_flag = AF_rematch_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 4
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 4
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 4
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			AF_end_rematch = yes
+			set_global_flag = AF_rematch_side_1
+			MOR = {
+				AF_integrate = {
+					OTHER = WSH
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_global_flag = AF_moroccan_scored
+					}
+					NOT = {
+						has_global_flag = AF_stabilized
+					}
+				}
+				set_global_flag = AF_moroccan_scored
+				UAS = {
+					add_to_variable = {
+						AF_balance = -1
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 4
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 4
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			AF_end_rematch = yes
+			set_global_flag = AF_rematch_side_2
+			if = {
+				limit = {
+					NOT = {
+						has_global_flag = AF_moroccan_scored
+					}
+					NOT = {
+						has_global_flag = AF_stabilized
+					}
+				}
+				set_global_flag = AF_moroccan_scored
+				UAS = {
+					add_to_variable = {
+						AF_balance = 1
+					}
+				}
+			}
+			WSH = {
+				set_cosmetic_tag = AF_sahara
+				AF_maghreb_partner = yes
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 4
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			AF_end_rematch = yes
+			set_global_flag = AF_rematch_draw
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_rematch_open
+		}
+		if = {
+			limit = {
+				has_global_flag = {
+					flag = AF_rematch_open
+					days > 189
+				}
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 4
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+			}
+			AF_end_rematch = yes
+			set_global_flag = AF_rematch_held
+			if = {
+				limit = {
+					NOT = {
+						has_global_flag = AF_moroccan_scored
+					}
+					NOT = {
+						has_global_flag = AF_stabilized
+					}
+				}
+				set_global_flag = AF_moroccan_scored
+				UAS = {
+					add_to_variable = {
+						AF_balance = 1
+					}
+				}
+			}
+			WSH = {
+				set_cosmetic_tag = AF_sahara
+				AF_maghreb_partner = yes
+			}
+		}
+	}
+}
+
+AF_start_algeria = {
+	set_global_flag = AF_algeria_open
+	every_country = {
+		limit = {
+			tag = MOR
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 5
+			SIDE = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = ALG
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 5
+			SIDE = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 5
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+AF_end_algeria = {
+	clr_global_flag = AF_algeria_open
+	set_global_flag = AF_algeria_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 5
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 5
+				}
+			}
+			white_peace = PREV
+		}
+		AF_stand_down = yes
+	}
+}
+
+AF_resolve_algeria = {
+	if = {
+		limit = {
+			has_global_flag = AF_algeria_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 5
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 5
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 5
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			AF_end_algeria = yes
+			set_global_flag = AF_algeria_side_1
+			MOR = {
+				AF_protectorate = {
+					SUBJECT = ALG
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_global_flag = AF_moroccan_scored
+					}
+					NOT = {
+						has_global_flag = AF_stabilized
+					}
+				}
+				set_global_flag = AF_moroccan_scored
+				UAS = {
+					add_to_variable = {
+						AF_balance = -1
+					}
+				}
+			}
+			set_global_flag = AF_rabat
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 5
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 5
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			AF_end_algeria = yes
+			set_global_flag = AF_algeria_side_2
+			ALG = {
+				AF_protectorate = {
+					SUBJECT = MOR
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_global_flag = AF_moroccan_scored
+					}
+					NOT = {
+						has_global_flag = AF_stabilized
+					}
+				}
+				set_global_flag = AF_moroccan_scored
+				UAS = {
+					add_to_variable = {
+						AF_balance = 1
+					}
+				}
+			}
+			set_global_flag = AF_algiers
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 5
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			AF_end_algeria = yes
+			set_global_flag = AF_algeria_draw
+		}
+	}
+}
+
+AF_algerian_lead = {
+	set_global_flag = AF_algerian_sphere
+	UAS = {
+		if = {
+			limit = {
+				is_subject = no
+				is_in_faction = no
+			}
+			create_faction_from_template = {
+				template = faction_template_generic
+				name = AF_maghreb
+			}
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = ALG
+				ALG = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = ALG
+				}
+			}
+			add_to_faction = ALG
+		}
+	}
+	ALG = {
+		if = {
+			limit = {
+				is_in_faction_with = UAS
+			}
+			set_faction_leader = yes
+		}
+	}
+}
+
+AF_axis = {
+	set_global_flag = AF_maghreb_ready
+	if = {
+		limit = {
+			has_global_flag = AF_rabat
+		}
+		if = {
+			limit = {
+				has_global_flag = AF_tribal_path
+			}
+			set_global_flag = AF_maghreb_defensive
+		}
+		else = {
+			AF_start_maghreb = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_global_flag = AF_tribal_path
+		}
+		if = {
+			limit = {
+				has_global_flag = AF_tripoli_winner
+			}
+			if = {
+				limit = {
+					country_exists = UAS
+					UAS = {
+						is_subject = no
+						has_capitulated = no
+					}
+					country_exists = ALG
+					ALG = {
+						is_subject = no
+						has_capitulated = no
+					}
+					NOT = {
+						ALG = {
+							is_in_faction_with = UAS
+						}
+					}
+				}
+				UAS = {
+					if = {
+						limit = {
+							is_subject = no
+							is_in_faction = no
+						}
+						create_faction_from_template = {
+							template = faction_template_generic
+							name = AF_partnership
+						}
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = ALG
+							ALG = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = ALG
+							}
+						}
+						add_to_faction = ALG
+					}
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_global_flag = AF_weak
+		}
+		AF_algerian_lead = yes
+	}
+	else_if = {
+		limit = {
+			has_global_flag = AF_saif
+		}
+		if = {
+			limit = {
+				country_exists = UAS
+				UAS = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = ALG
+				ALG = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					ALG = {
+						is_in_faction_with = UAS
+					}
+				}
+			}
+			UAS = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = AF_partnership
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = ALG
+						ALG = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = ALG
+						}
+					}
+					add_to_faction = ALG
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_global_flag = AF_aisha
+		}
+		UAS = {
+			AF_integrate = {
+				OTHER = MOR
+			}
+			AF_integrate = {
+				OTHER = ALG
+			}
+		}
+		UAS = {
+			set_cosmetic_tag = AF_maghreb
+		}
+	}
+	else_if = {
+		limit = {
+			has_global_flag = AF_mutassim
+		}
+		AF_start_submission = yes
+	}
+}
+
+AF_start_submission = {
+	set_global_flag = AF_submission_open
+	if = {
+		limit = {
+			country_exists = ALG
+		}
+		ALG = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+	}
+	every_country = {
+		limit = {
+			tag = UAS
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 6
+			SIDE = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = ALG
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 6
+			SIDE = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 6
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+AF_end_submission = {
+	clr_global_flag = AF_submission_open
+	set_global_flag = AF_submission_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 6
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 6
+				}
+			}
+			white_peace = PREV
+		}
+		AF_stand_down = yes
+	}
+}
+
+AF_resolve_submission = {
+	if = {
+		limit = {
+			has_global_flag = AF_submission_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 6
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 6
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 6
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			AF_end_submission = yes
+			set_global_flag = AF_submission_side_1
+			UAS = {
+				AF_protectorate = {
+					SUBJECT = ALG
+				}
+			}
+			UAS = {
+				AF_protectorate = {
+					SUBJECT = MOR
+				}
+			}
+			UAS = {
+				set_cosmetic_tag = AF_maghreb
+			}
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 6
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 6
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			AF_end_submission = yes
+			set_global_flag = AF_submission_side_2
+			AF_algerian_lead = yes
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 6
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			AF_end_submission = yes
+			set_global_flag = AF_submission_draw
+		}
+	}
+}
+
+AF_start_maghreb = {
+	set_global_flag = AF_maghreb_open
+	every_country = {
+		limit = {
+			tag = MOR
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 7
+			SIDE = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = UAS
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 7
+			SIDE = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 7
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+AF_end_maghreb = {
+	clr_global_flag = AF_maghreb_open
+	set_global_flag = AF_maghreb_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 7
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 7
+				}
+			}
+			white_peace = PREV
+		}
+		AF_stand_down = yes
+	}
+}
+
+AF_resolve_maghreb = {
+	if = {
+		limit = {
+			has_global_flag = AF_maghreb_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 7
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 7
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 7
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			AF_end_maghreb = yes
+			set_global_flag = AF_maghreb_side_1
+			MOR = {
+				AF_protectorate = {
+					SUBJECT = UAS
+				}
+			}
+			MOR = {
+				set_cosmetic_tag = AF_morroccan
+			}
+			set_global_flag = AF_shell
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 7
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 7
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			AF_end_maghreb = yes
+			set_global_flag = AF_maghreb_side_2
+			UAS = {
+				AF_protectorate = {
+					SUBJECT = MOR
+				}
+			}
+			UAS = {
+				AF_protectorate = {
+					SUBJECT = ALG
+				}
+			}
+			UAS = {
+				set_cosmetic_tag = AF_maghreb
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 7
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			AF_end_maghreb = yes
+			set_global_flag = AF_maghreb_draw
+		}
+	}
+}

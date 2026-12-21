@@ -1,0 +1,12 @@
+PC_landings = {
+	naval_invasion_capacity = 14
+	naval_invasion_planning_bonus_speed = 0.6
+}
+
+PC_pressure = {
+	surrender_limit = -0.15
+}
+
+PC_attrition = {
+	surrender_limit = -0.25
+}

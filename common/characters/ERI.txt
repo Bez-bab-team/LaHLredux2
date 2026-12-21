@@ -1,0 +1,14 @@
+characters = {
+	ERI_provisional_government = {
+		name = "Provisional Government"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BAL/Portrait_LHL_placeholder.dds"
+			}
+		}
+		country_leader = {
+			ideology = paternalism
+			expire = "2060.1.1.1"
+		}
+	}
+}

@@ -1,0 +1,205 @@
+add_namespace = LHL_SE
+
+country_event = {
+	id = LHL_SE.1
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = {
+				tag = LAO
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 768
+					owns_state = 769
+					owns_state = 1438
+					owns_state = 1439
+					owns_state = 1562
+					owns_state = 1563
+				}
+				load_oob = "SE_LAO"
+			}
+		}
+		if = {
+			limit = {
+				tag = KHM
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 770
+					owns_state = 771
+					owns_state = 1440
+					owns_state = 1441
+					owns_state = 1566
+					owns_state = 1568
+					owns_state = 1569
+				}
+				load_oob = "SE_KHM"
+			}
+		}
+		if = {
+			limit = {
+				tag = THA
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 640
+					owns_state = 641
+					owns_state = 643
+					owns_state = 644
+					owns_state = 1432
+					owns_state = 1434
+					owns_state = 1435
+					owns_state = 1558
+				}
+				load_oob = "SE_THA"
+			}
+		}
+		if = {
+			limit = {
+				tag = VIE
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 760
+					owns_state = 761
+					owns_state = 762
+					owns_state = 763
+					owns_state = 764
+					owns_state = 765
+					owns_state = 766
+					owns_state = 767
+				}
+				load_oob = "SE_VIE"
+			}
+		}
+		if = {
+			limit = {
+				tag = MLS
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 772
+					owns_state = 773
+					owns_state = 775
+					owns_state = 776
+					owns_state = 778
+					owns_state = 779
+				}
+				load_oob = "SE_MLS"
+			}
+		}
+		if = {
+			limit = {
+				tag = SGP
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 1267
+				}
+				load_oob = "SE_SGP"
+			}
+		}
+		if = {
+			limit = {
+				tag = BNG
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 633
+					owns_state = 634
+					owns_state = 635
+					owns_state = 636
+					owns_state = 637
+					owns_state = 638
+					owns_state = 639
+				}
+				load_oob = "SE_BNG"
+			}
+		}
+		if = {
+			limit = {
+				tag = MTA
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 1117
+					owns_state = 1241
+				}
+				load_oob = "SE_MTA"
+			}
+		}
+		if = {
+			limit = {
+				tag = ALF
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 619
+					owns_state = 621
+					owns_state = 1430
+					owns_state = 1553
+				}
+				load_oob = "SE_ALF"
+			}
+		}
+		if = {
+			limit = {
+				tag = MNM
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 623
+					owns_state = 624
+					owns_state = 625
+					owns_state = 626
+					owns_state = 627
+					owns_state = 1554
+				}
+				load_oob = "SE_MNM"
+			}
+		}
+		if = {
+			limit = {
+				tag = BMN
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 620
+					owns_state = 622
+					owns_state = 1431
+					owns_state = 1552
+				}
+				load_oob = "SE_BMN"
+			}
+		}
+		if = {
+			limit = {
+				tag = PGM
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 628
+					owns_state = 629
+					owns_state = 630
+					owns_state = 631
+					owns_state = 632
+				}
+				load_oob = "SE_PGM"
+			}
+		}
+	}
+}

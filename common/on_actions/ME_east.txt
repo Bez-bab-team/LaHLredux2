@@ -1,0 +1,191 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			IRQ = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			PER = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			YEM = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			HOU = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			ASS = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			PAL = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			ISR = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			NJD = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			EMI = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			HAR = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			QAT = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			OMA = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			LEB = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			BAH = {
+				country_event = {
+					id = LHL_ME.1
+					days = 4
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				set_variable = {
+					ME_points = 0
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				set_variable = {
+					ME_points = 0
+				}
+			}
+			IRQ = {
+				set_variable = {
+					ME_count = 0
+				}
+			}
+			EMI = {
+				set_politics = {
+					ruling_party = national_bolshevism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = national_bolshevism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Revolutionary Committee"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = nazbol_gang
+					traits = {
+					}
+				}
+			}
+			EMI = {
+				set_cosmetic_tag = ME_revolution
+			}
+		}
+	}
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						tag = ATH
+						AND = {
+							NOT = {
+								country_exists = ATH
+							}
+							tag = ESS
+						}
+					}
+				}
+				ME_calendar = yes
+			}
+		}
+	}
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = ME_showdown_open
+					OR = {
+						tag = ISR
+						tag = EMI
+					}
+					NOT = {
+						has_country_flag = ME_credited
+					}
+					FROM = {
+						OR = {
+							tag = IRQ
+							tag = PER
+						}
+					}
+				}
+				set_country_flag = ME_credited
+				FROM = {
+					add_to_variable = {
+						ME_points = 1
+					}
+				}
+			}
+		}
+	}
+}

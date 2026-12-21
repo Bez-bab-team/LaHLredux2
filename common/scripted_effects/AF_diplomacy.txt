@@ -1,0 +1,86 @@
+AF_protectorate = {
+	if = {
+		limit = {
+			country_exists = $SUBJECT$
+			NOT = {
+				tag = $SUBJECT$
+			}
+			NOT = {
+				has_war_with = $SUBJECT$
+			}
+			$SUBJECT$ = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		$SUBJECT$ = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = $SUBJECT$
+	}
+}
+
+AF_integrate = {
+	if = {
+		limit = {
+			country_exists = $OTHER$
+			NOT = {
+				tag = $OTHER$
+			}
+		}
+		annex_country = {
+			target = $OTHER$
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_detach = {
+	CE_leave_bloc = yes
+	CE_finish_bloc = yes
+}
+
+AF_maghreb_partner = {
+	if = {
+		limit = {
+			country_exists = UAS
+			UAS = {
+				is_subject = no
+				has_capitulated = no
+			}
+			NOT = {
+				has_global_flag = AF_fractured
+			}
+			UAS = {
+				is_faction_leader = yes
+			}
+			is_subject = no
+			has_capitulated = no
+			is_in_faction = no
+		}
+		UAS = {
+			add_to_faction = PREV
+		}
+	}
+	else_if = {
+		limit = {
+			country_exists = ALG
+			ALG = {
+				is_subject = no
+				has_capitulated = no
+			}
+			has_global_flag = AF_algerian_sphere
+			ALG = {
+				is_faction_leader = yes
+			}
+			is_subject = no
+			has_capitulated = no
+			is_in_faction = no
+		}
+		ALG = {
+			add_to_faction = PREV
+		}
+	}
+}

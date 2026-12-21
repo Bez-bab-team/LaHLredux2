@@ -1,0 +1,13 @@
+RUS_wartime_recruitment = {
+	training_time_army_factor = -0.25
+	industrial_capacity_factory = 0.20
+	conscription_factor = 0.15
+}
+
+GUL_disintegration = {
+	army_attack_factor = -0.90
+	army_defence_factor = -0.90
+	army_org_factor = -0.80
+	industrial_capacity_factory = -0.90
+	training_time_army_factor = 2
+}

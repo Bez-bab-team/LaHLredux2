@@ -18,188 +18,72 @@ on_actions = {
 	}
 	on_capitulation = {
 		effect = {
-			if = {		
+			if = {
 				limit = {
-					ROOT = {
-						original_tag = BAL
-					}
+					has_global_flag = EUR_baltic_war_active
+					tag = BAL
 					FROM = {
-						OR = {
-							original_tag = LIT
-							original_tag = EST
-						}
-					}
-					EST = {
-						has_country_flag = EST_european_victory
-					}
-				}
-				LIT = {
-					white_peace = {
-						tag = BAL
-					}
-				}
-				EST = {
-					white_peace = {
-						tag = BAL
-					}
-				}
-				BAL = {
-					set_politics = {
-						ruling_party = neocameralism
-						elections_allowed = no
-					}
-					add_popularity = {
-						ideology = neocameralism
-						popularity = 1.0
-					}
-					promote_character = {
-						character = BAL_european_candidate
-						ideology = neo_reaction
-					}
-				}
-				LIT = {
-					add_to_faction = BAL
-				}
-				news_event = {
-					id = lhl_news.57
-					days = 1
-				}
-			}
-			if = {		
-				limit = {
-					ROOT = {
-						original_tag = BAL
-						original_tag = EST
-					}
-					FROM = {
-						original_tag = LIT
+						tag = EST
 					}
 					NOT = {
-						EST = {
-							has_country_flag = EST_european_victory
-						}
-					}
-				}
-				LIT = {
-					white_peace = {
-						tag = BAL
-					}
-				}
-				LIT = {
-					white_peace = {
-						tag = EST
-					}
-				}
-				EST = {
-					white_peace = {
-						tag = BAL
-						message = my_peace_tt
-					}
-				}
-				BAL = {
-					set_politics = {
-						ruling_party = neocameralism
-						elections_allowed = no
-					}
-					add_popularity = {
-						ideology = neocameralism
-						popularity = 1.0
-					}
-					promote_character = {
-						character = BAL_european_candidate
-						ideology = neo_reaction
-					}
-				}
-				EST = {
-					set_politics = {
-						ruling_party = neocameralism
-						elections_allowed = no
-					}
-					add_popularity = {
-						ideology = neocameralism
-						popularity = 1.0
-					}
-					promote_character = {
-						character = EST_european_candidate
-						ideology = neo_reaction
-					}
-				}
-				LIT = {
-					add_to_faction = BAL
-					add_to_faction = EST
-				}
-				news_event = {
-					id = lhl_news.57
-					days = 1
-				}
-			}
-			if = {		
-				limit = {
-					ROOT = {
-						original_tag = BAL
-					}
-					FROM = {
-						original_tag = EST
-					}
-					LIT = {
-						has_capitulated = yes
+						has_global_flag = EUR_baltic_union_formed
 					}
 					EST = {
 						has_country_flag = EST_european_victory
 					}
 				}
+				clr_global_flag = EUR_baltic_war_active
 				LIT = {
-					white_peace = {
-						tag = BAL
-					}
-				}
-				LIT = {
-					white_peace = {
-						tag = EST
+					if = {
+						limit = {
+							has_war_with = BAL
+						}
+						white_peace = BAL
 					}
 				}
 				EST = {
-					white_peace = {
+					if = {
+						limit = {
+							has_war_with = BAL
+						}
+						white_peace = BAL
+					}
+				}
+				if = {
+					limit = {
+						country_exists = LIT
+					}
+					LIT = {
+						EUR_form_baltic_union = yes
+					}
+				}
+				else = {
+					EST = {
+						EUR_restore_lithuania = yes
+					}
+				}
+			}
+		}
+	}
+	on_annex = {
+		effect = {
+			if = {
+				limit = {
+					tag = EST
+					FROM = {
 						tag = BAL
-						message = my_peace_tt
+					}
+					has_country_flag = EST_european_victory
+					has_global_flag = EUR_baltic_war_active
+					NOT = {
+						has_global_flag = EUR_baltic_union_formed
+					}
+					NOT = {
+						country_exists = LIT
 					}
 				}
-				BAL = {
-					set_politics = {
-						ruling_party = neocameralism
-						elections_allowed = no
-					}
-					add_popularity = {
-						ideology = neocameralism
-						popularity = 1.0
-					}
-					promote_character = {
-						character = BAL_european_candidate
-						ideology = neo_reaction
-					}
-				}
-				EST = {
-					set_politics = {
-						ruling_party = neocameralism
-						elections_allowed = no
-					}
-					add_popularity = {
-						ideology = neocameralism
-						popularity = 1.0
-					}
-					promote_character = {
-						character = EST_european_candidate
-						ideology = neo_reaction
-					}
-				}
-				LIT = {
-					add_to_faction = BAL
-					add_to_faction = EST
-				}
-				news_event = {
-					id = lhl_news.57
-					days = 1
-				}
+				clr_global_flag = EUR_baltic_war_active
+				EUR_restore_lithuania = yes
 			}
 		}
 	}

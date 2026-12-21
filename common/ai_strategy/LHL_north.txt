@@ -1,0 +1,320 @@
+SCA_berlin_support = {
+	allowed = {
+		tag = GER
+	}
+	enable = {
+		has_country_flag = SCA_aid_denmark
+		DEN = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			has_country_flag = SCA_aid_denmark
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = DEN
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = DEN
+		value = 450
+	}
+}
+
+SCA_kalevala_support = {
+	allowed = {
+		OR = {
+			tag = SCA
+			tag = SWE
+		}
+	}
+	enable = {
+		has_country_flag = SCA_aid_finland
+		FIN = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			has_country_flag = SCA_aid_finland
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = FIN
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = FIN
+		value = 450
+	}
+}
+
+SCA_front_SCA_NOR = {
+	allowed = {
+		tag = SCA
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = NOR
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = NOR
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SCA_front_SCA_DEN = {
+	allowed = {
+		tag = SCA
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = DEN
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = DEN
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SCA_front_SCA_SWE = {
+	allowed = {
+		tag = SCA
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = SWE
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = SWE
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SCA_front_NOR_SCA = {
+	allowed = {
+		tag = NOR
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = SCA
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = SCA
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SCA_front_NOR_DEN = {
+	allowed = {
+		tag = NOR
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = DEN
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = DEN
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SCA_front_NOR_SWE = {
+	allowed = {
+		tag = NOR
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = SWE
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = SWE
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SCA_front_DEN_SCA = {
+	allowed = {
+		tag = DEN
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = SCA
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = SCA
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SCA_front_DEN_NOR = {
+	allowed = {
+		tag = DEN
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = NOR
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = NOR
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SCA_front_DEN_SWE = {
+	allowed = {
+		tag = DEN
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = SWE
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = SWE
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SCA_front_SWE_SCA = {
+	allowed = {
+		tag = SWE
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = SCA
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = SCA
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SCA_front_SWE_NOR = {
+	allowed = {
+		tag = SWE
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = NOR
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = NOR
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SCA_front_SWE_DEN = {
+	allowed = {
+		tag = SWE
+	}
+	enable = {
+		has_global_flag = SCA_civil_war
+		has_war_with = DEN
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SCA_civil_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = DEN
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}

@@ -1,0 +1,586 @@
+AF_swiss = {
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = AF_saif
+			}
+			country_exists = SWI
+			SWI = {
+				is_subject = no
+				has_capitulated = no
+			}
+			SWI = {
+				has_war = no
+			}
+		}
+		if = {
+			limit = {
+				657 = {
+					is_owned_by = SWI
+				}
+				189 = {
+					owner = {
+						OR = {
+							OR = {
+								is_in_faction_with = UAS
+								is_subject_of = UAS
+							}
+							tag = UAS
+						}
+					}
+				}
+			}
+			189 = {
+				owner = {
+					transfer_state = 657
+				}
+			}
+		}
+		if = {
+			limit = {
+				658 = {
+					is_owned_by = SWI
+				}
+				653 = {
+					owner = {
+						OR = {
+							OR = {
+								is_in_faction_with = UAS
+								is_subject_of = UAS
+							}
+							tag = UAS
+						}
+					}
+				}
+			}
+			653 = {
+				owner = {
+					transfer_state = 658
+				}
+			}
+		}
+		if = {
+			limit = {
+				659 = {
+					is_owned_by = SWI
+				}
+				706 = {
+					owner = {
+						OR = {
+							OR = {
+								is_in_faction_with = UAS
+								is_subject_of = UAS
+							}
+							tag = UAS
+						}
+					}
+				}
+			}
+			706 = {
+				owner = {
+					transfer_state = 659
+				}
+			}
+		}
+		if = {
+			limit = {
+				808 = {
+					is_owned_by = SWI
+				}
+				189 = {
+					owner = {
+						OR = {
+							OR = {
+								is_in_faction_with = UAS
+								is_subject_of = UAS
+							}
+							tag = UAS
+						}
+					}
+				}
+			}
+			189 = {
+				owner = {
+					transfer_state = 808
+				}
+			}
+		}
+	}
+}
+
+AF_europe_win = {
+	set_global_flag = AF_european_winner
+	every_country = {
+		limit = {
+			has_country_flag = AF_northern_target
+		}
+		if = {
+			limit = {
+				owns_state = 189
+			}
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+			if = {
+				limit = {
+					has_global_flag = AF_saif
+				}
+				set_cosmetic_tag = AF_de_republic
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Republican Assembly"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+				UAS = {
+					if = {
+						limit = {
+							is_subject = no
+							is_in_faction = no
+						}
+						create_faction_from_template = {
+							template = faction_template_generic
+							name = AF_republics
+						}
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = PREV
+							PREV = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = PREV
+							}
+						}
+						add_to_faction = PREV
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					has_global_flag = AF_aisha
+				}
+				set_cosmetic_tag = AF_de_zone
+				set_politics = {
+					ruling_party = hegemonism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = hegemonism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Regional Council"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = stratocracy
+					traits = {
+					}
+				}
+				UAS = {
+					AF_protectorate = {
+						SUBJECT = PREV
+					}
+				}
+			}
+			else = {
+				set_cosmetic_tag = AF_de_commissariat
+				set_politics = {
+					ruling_party = hegemonism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = hegemonism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Military Administration"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = stratocracy
+					traits = {
+					}
+				}
+				UAS = {
+					AF_protectorate = {
+						SUBJECT = PREV
+					}
+				}
+			}
+		}
+		else = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+			if = {
+				limit = {
+					has_global_flag = AF_saif
+				}
+				set_cosmetic_tag = AF_fr_republic
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Republican Assembly"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+				UAS = {
+					if = {
+						limit = {
+							is_subject = no
+							is_in_faction = no
+						}
+						create_faction_from_template = {
+							template = faction_template_generic
+							name = AF_republics
+						}
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = PREV
+							PREV = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = PREV
+							}
+						}
+						add_to_faction = PREV
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					has_global_flag = AF_aisha
+				}
+				set_cosmetic_tag = AF_fr_zone
+				set_politics = {
+					ruling_party = hegemonism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = hegemonism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Regional Council"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = stratocracy
+					traits = {
+					}
+				}
+				UAS = {
+					AF_protectorate = {
+						SUBJECT = PREV
+					}
+				}
+			}
+			else = {
+				set_cosmetic_tag = AF_fr_commissariat
+				set_politics = {
+					ruling_party = hegemonism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = hegemonism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Military Administration"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = stratocracy
+					traits = {
+					}
+				}
+				UAS = {
+					AF_protectorate = {
+						SUBJECT = PREV
+					}
+				}
+			}
+		}
+		clr_country_flag = AF_northern_target
+	}
+	AF_swiss = yes
+}
+
+AF_europe_loss = {
+	set_global_flag = AF_european_retreat
+	every_country = {
+		limit = {
+			has_country_flag = AF_northern_target
+		}
+		clr_country_flag = AF_northern_target
+	}
+}
+
+AF_start_europe = {
+	set_global_flag = AF_europe_open
+	set_global_flag = AF_european_campaign
+	every_country = {
+		limit = {
+			is_subject = no
+			has_capitulated = no
+			NOT = {
+				owns_state = 1160
+			}
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			NOT = {
+				tag = UAS
+			}
+			NOT = {
+				is_in_faction_with = UAS
+			}
+			NOT = {
+				OR = {
+					tag = ATH
+					tag = ESS
+					tag = UKS
+				}
+			}
+			OR = {
+				owns_state = 653
+				owns_state = 189
+			}
+		}
+		set_country_flag = AF_northern_target
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = UAS
+				AND = {
+					OR = {
+						tag = BOS
+						tag = AND
+					}
+					OR = {
+						is_in_faction_with = UAS
+						is_subject_of = UAS
+					}
+				}
+			}
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 20
+			SIDE = 1
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_northern_target
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 20
+			SIDE = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 20
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+AF_end_europe = {
+	clr_global_flag = AF_europe_open
+	set_global_flag = AF_europe_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 20
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 20
+				}
+			}
+			white_peace = PREV
+		}
+		AF_stand_down = yes
+	}
+}
+
+AF_resolve_europe = {
+	if = {
+		limit = {
+			has_global_flag = AF_europe_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 20
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 20
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 20
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			AF_end_europe = yes
+			set_global_flag = AF_europe_side_1
+			AF_europe_win = yes
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 20
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 20
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			AF_end_europe = yes
+			set_global_flag = AF_europe_side_2
+			AF_europe_loss = yes
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 20
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			AF_end_europe = yes
+			set_global_flag = AF_europe_draw
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_europe_open
+		}
+		if = {
+			limit = {
+				NOT = {
+					UAS = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 20
+						}
+						check_variable = {
+							AF_side = 1
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			AF_end_europe = yes
+			AF_europe_loss = yes
+		}
+	}
+}

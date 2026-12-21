@@ -81,20 +81,3 @@ set_popularities = {
 ##CHARACTERS##
 #leaders#
 recruit_character = UST_aleksandr_lukashenko
-
-# DIPLOMACY
-if = {
-	limit = {
-		OR = {
-			has_dlc = "Together for Victory"
-			has_dlc = "Man the Guns"
-		}
-	}
-	set_autonomy = {
-		target = POL
-		autonomous_state = autonomy_integrated_puppet
-	}
-	else = {
-		puppet = POL
-	}
-}

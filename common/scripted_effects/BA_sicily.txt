@@ -1,0 +1,919 @@
+BA_messina = {
+	set_global_flag = BA_sicilian_war
+	set_global_flag = {
+		flag = BA_sicilian_limit
+		days = 365
+	}
+	set_global_flag = {
+		flag = BA_sicilian_fresh
+		days = 210
+	}
+	if = {
+		limit = {
+			country_exists = LUM
+		}
+		LUM = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SIC
+		}
+		SIC = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+	}
+	LUM = {
+		if = {
+			limit = {
+				country_exists = SIC
+				NOT = {
+					has_war_with = SIC
+				}
+			}
+			declare_war_on = {
+				target = SIC
+				type = annex_everything
+			}
+		}
+		add_dynamic_modifier = {
+			modifier = BA_island_war
+			days = 365
+		}
+	}
+	if = {
+		limit = {
+			country_exists = UAS
+			UAS = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		UAS = {
+			SIC = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 350
+					producer = PREV
+				}
+			}
+		}
+	}
+}
+
+BA_italian_sicily = {
+	clr_global_flag = BA_sicilian_war
+	set_global_flag = BA_sicily_done
+	LUM = {
+		if = {
+			limit = {
+				has_war_with = SIC
+			}
+			white_peace = SIC
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_island_war
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_island_war
+			}
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_campaign_fatigue
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_campaign_fatigue
+			}
+		}
+	}
+	SIC = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_campaign_fatigue
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_campaign_fatigue
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = BA_sicily_scored
+			}
+		}
+		set_global_flag = BA_sicily_scored
+		if = {
+			limit = {
+				country_exists = UAS
+			}
+			UAS = {
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = AF_succession_finished
+						}
+					}
+					add_to_variable = {
+						BA_sicily_score = -1
+					}
+				}
+				add_dynamic_modifier = {
+					modifier = BA_protests
+					days = 180
+				}
+			}
+		}
+	}
+	set_global_flag = BA_league_sicily
+	set_global_flag = BA_south_done
+	LUM = {
+		add_state_core = 693
+		transfer_state = 693
+		add_state_core = 694
+		transfer_state = 694
+		add_state_core = 695
+		transfer_state = 695
+		add_state_core = 696
+		transfer_state = 696
+		add_state_core = 697
+		transfer_state = 697
+		add_state_core = 698
+		transfer_state = 698
+		add_state_core = 1491
+		transfer_state = 1491
+		add_state_core = 1492
+		transfer_state = 1492
+		add_state_core = 1493
+		transfer_state = 1493
+		add_state_core = 1494
+		transfer_state = 1494
+		add_state_core = 691
+		transfer_state = 691
+		add_state_core = 1489
+		transfer_state = 1489
+		add_state_core = 1490
+		transfer_state = 1490
+	}
+	LUM = {
+		if = {
+			limit = {
+				owns_state = 696
+			}
+			set_capital = {
+				state = 696
+			}
+		}
+	}
+	LZO = {
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = LUM
+				LUM = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = LUM
+				}
+			}
+			add_to_faction = LUM
+		}
+	}
+}
+
+BA_libyan_sicily = {
+	clr_global_flag = BA_sicilian_war
+	set_global_flag = BA_sicily_done
+	LUM = {
+		if = {
+			limit = {
+				has_war_with = SIC
+			}
+			white_peace = SIC
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_island_war
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_island_war
+			}
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_campaign_fatigue
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_campaign_fatigue
+			}
+		}
+	}
+	SIC = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_campaign_fatigue
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_campaign_fatigue
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = BA_sicily_scored
+			}
+		}
+		set_global_flag = BA_sicily_scored
+		if = {
+			limit = {
+				country_exists = UAS
+			}
+			UAS = {
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = AF_succession_finished
+						}
+					}
+					add_to_variable = {
+						BA_sicily_score = 1
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = AF_succession_finished
+					}
+					add_dynamic_modifier = {
+						modifier = BA_recovery
+						days = 120
+					}
+				}
+			}
+		}
+	}
+	set_global_flag = BA_libyan_sicily
+	SIC = {
+		add_state_core = 691
+		transfer_state = 691
+		add_state_core = 1489
+		transfer_state = 1489
+		add_state_core = 1490
+		transfer_state = 1490
+	}
+	LUM = {
+		add_state_core = 693
+		transfer_state = 693
+		add_state_core = 694
+		transfer_state = 694
+		add_state_core = 695
+		transfer_state = 695
+		add_state_core = 696
+		transfer_state = 696
+		add_state_core = 697
+		transfer_state = 697
+		add_state_core = 698
+		transfer_state = 698
+		add_state_core = 1491
+		transfer_state = 1491
+		add_state_core = 1492
+		transfer_state = 1492
+		add_state_core = 1493
+		transfer_state = 1493
+		add_state_core = 1494
+		transfer_state = 1494
+	}
+	SIC = {
+		if = {
+			limit = {
+				owns_state = 691
+			}
+			set_capital = {
+				state = 691
+			}
+		}
+	}
+	LUM = {
+		if = {
+			limit = {
+				owns_state = 696
+			}
+			set_capital = {
+				state = 696
+			}
+		}
+	}
+	if = {
+		limit = {
+			BA_libya = yes
+		}
+		UAS = {
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = SIC
+					SIC = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = SIC
+					}
+				}
+				add_to_faction = SIC
+			}
+		}
+		UAS = {
+			BA_make_client = {
+				CLIENT = LUM
+			}
+		}
+	}
+	else = {
+		set_global_flag = BA_south_done
+		LZO = {
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = LUM
+					LUM = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = LUM
+					}
+				}
+				add_to_faction = LUM
+			}
+		}
+	}
+}
+
+BA_liberate_south = {
+	set_global_flag = BA_liberation
+	set_global_flag = {
+		flag = BA_liberation_fresh
+		days = 240
+	}
+	set_global_flag = {
+		flag = BA_liberation_limit
+		days = 425
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = LZO
+				tag = LUM
+				tag = PAD
+				tag = TYR
+				tag = TUS
+				tag = VNZ
+			}
+			NOT = {
+				AND = {
+					tag = VNZ
+					OR = {
+						has_global_flag = BA_venetian_ally
+						AND = {
+							has_global_flag = BA_venice
+							has_global_flag = BA_balkan_war
+						}
+					}
+				}
+			}
+			is_subject = no
+		}
+		set_country_flag = BA_league
+		if = {
+			limit = {
+				is_major = no
+			}
+			set_country_flag = BA_promoted
+			set_major = yes
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = LUM
+				tag = SIC
+				tag = UAS
+			}
+			BA_libyan_holder = yes
+		}
+		set_country_flag = BA_tripoli
+	}
+	LZO = {
+		if = {
+			limit = {
+				country_exists = LUM
+				NOT = {
+					has_war_with = LUM
+				}
+			}
+			declare_war_on = {
+				target = LUM
+				type = annex_everything
+			}
+		}
+		if = {
+			limit = {
+				country_exists = UAS
+				NOT = {
+					has_war_with = UAS
+				}
+			}
+			declare_war_on = {
+				target = UAS
+				type = annex_everything
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_league
+			NOT = {
+				tag = LZO
+			}
+		}
+		if = {
+			limit = {
+				country_exists = LZO
+				country_exists = LUM
+				LZO = {
+					has_war_with = LUM
+				}
+				NOT = {
+					has_war_with = LUM
+				}
+			}
+			add_to_war = {
+				targeted_alliance = LZO
+				enemy = LUM
+				hostility_reason = asked_to_join
+			}
+		}
+		if = {
+			limit = {
+				country_exists = LZO
+				country_exists = UAS
+				LZO = {
+					has_war_with = UAS
+				}
+				NOT = {
+					has_war_with = UAS
+				}
+			}
+			add_to_war = {
+				targeted_alliance = LZO
+				enemy = UAS
+				hostility_reason = asked_to_join
+			}
+		}
+	}
+	if = {
+		limit = {
+			SIC = {
+				has_country_flag = BA_tripoli
+			}
+		}
+		SIC = {
+			if = {
+				limit = {
+					country_exists = UAS
+					country_exists = LZO
+					UAS = {
+						has_war_with = LZO
+					}
+					NOT = {
+						has_war_with = LZO
+					}
+				}
+				add_to_war = {
+					targeted_alliance = UAS
+					enemy = LZO
+					hostility_reason = asked_to_join
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SPA
+			SPA = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		SPA = {
+			if = {
+				limit = {
+					has_country_flag = WE_felipe
+				}
+				LZO = {
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 350
+						producer = PREV
+					}
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = CAT
+			CAT = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		CAT = {
+			if = {
+				limit = {
+					WE_league_leader = yes
+				}
+				LZO = {
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 350
+						producer = PREV
+					}
+				}
+				if = {
+					limit = {
+						country_exists = LZO
+						country_exists = UAS
+						LZO = {
+							has_war_with = UAS
+						}
+						NOT = {
+							has_war_with = UAS
+						}
+					}
+					add_to_war = {
+						targeted_alliance = LZO
+						enemy = UAS
+						hostility_reason = asked_to_join
+					}
+				}
+				if = {
+					limit = {
+						country_exists = LZO
+						country_exists = LUM
+						LZO = {
+							has_war_with = LUM
+						}
+						NOT = {
+							has_war_with = LUM
+						}
+					}
+					add_to_war = {
+						targeted_alliance = LZO
+						enemy = LUM
+						hostility_reason = asked_to_join
+					}
+				}
+				set_country_flag = BA_observer
+			}
+		}
+	}
+	every_possible_country = {
+		limit = {
+			tag = AND
+		}
+		if = {
+			limit = {
+				has_country_flag = WE_gordillo
+			}
+			LUM = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 350
+					producer = PREV
+				}
+			}
+			set_country_flag = BA_tripoli
+			if = {
+				limit = {
+					country_exists = UAS
+					country_exists = LZO
+					UAS = {
+						has_war_with = LZO
+					}
+					NOT = {
+						has_war_with = LZO
+					}
+				}
+				add_to_war = {
+					targeted_alliance = UAS
+					enemy = LZO
+					hostility_reason = asked_to_join
+				}
+			}
+		}
+	}
+}
+
+BA_end_liberation = {
+	clr_global_flag = BA_liberation
+	set_global_flag = BA_south_done
+	every_country = {
+		limit = {
+			OR = {
+				has_country_flag = BA_league
+				has_country_flag = BA_observer
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = BA_tripoli
+			}
+			white_peace = PREV
+		}
+		clr_country_flag = BA_observer
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_league
+		}
+		if = {
+			limit = {
+				has_country_flag = BA_promoted
+			}
+			clr_country_flag = BA_promoted
+			set_major = no
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_campaign_fatigue
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_campaign_fatigue
+			}
+		}
+		clr_country_flag = BA_league
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_tripoli
+		}
+		clr_country_flag = BA_tripoli
+	}
+}
+
+BA_south_free = {
+	BA_end_liberation = yes
+	set_global_flag = BA_liberated
+	if = {
+		limit = {
+			country_exists = LUM
+		}
+		LUM = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+	}
+	LUM = {
+		add_state_core = 693
+		transfer_state = 693
+		add_state_core = 694
+		transfer_state = 694
+		add_state_core = 695
+		transfer_state = 695
+		add_state_core = 696
+		transfer_state = 696
+		add_state_core = 697
+		transfer_state = 697
+		add_state_core = 698
+		transfer_state = 698
+		add_state_core = 1491
+		transfer_state = 1491
+		add_state_core = 1492
+		transfer_state = 1492
+		add_state_core = 1493
+		transfer_state = 1493
+		add_state_core = 1494
+		transfer_state = 1494
+	}
+	LUM = {
+		if = {
+			limit = {
+				owns_state = 696
+			}
+			set_capital = {
+				state = 696
+			}
+		}
+	}
+	LZO = {
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = LUM
+				LUM = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = LUM
+				}
+			}
+			add_to_faction = LUM
+		}
+	}
+	if = {
+		limit = {
+			country_exists = UAS
+		}
+		UAS = {
+			add_dynamic_modifier = {
+				modifier = BA_protests
+				days = 150
+			}
+		}
+	}
+}
+
+BA_italian_colony = {
+	set_global_flag = BA_consolidated
+	every_state = {
+		limit = {
+			has_state_flag = BA_mainland
+			owner = {
+				OR = {
+					tag = LUM
+					tag = TUS
+					tag = PAD
+					tag = TYR
+				}
+			}
+			NOT = {
+				is_owned_by = LZO
+			}
+		}
+		add_core_of = LZO
+		transfer_state_to = LZO
+	}
+	if = {
+		limit = {
+			VNZ = {
+				NOT = {
+					AND = {
+						tag = VNZ
+						OR = {
+							has_global_flag = BA_venetian_ally
+							AND = {
+								has_global_flag = BA_venice
+								has_global_flag = BA_balkan_war
+							}
+						}
+					}
+				}
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_home_VNZ
+				owner = {
+					OR = {
+						tag = VNZ
+					}
+				}
+				NOT = {
+					is_owned_by = LZO
+				}
+			}
+			add_core_of = LZO
+			transfer_state_to = LZO
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_home_SIC
+			owner = {
+				OR = {
+					tag = SIC
+				}
+			}
+			NOT = {
+				is_owned_by = LZO
+			}
+		}
+		add_core_of = LZO
+		transfer_state_to = LZO
+	}
+	if = {
+		limit = {
+			country_exists = LZO
+		}
+		LZO = {
+			set_cosmetic_tag = BA_italia
+			if = {
+				limit = {
+					owns_state = 699
+				}
+				set_capital = {
+					state = 699
+				}
+			}
+		}
+	}
+	UAS = {
+		BA_make_client = {
+			CLIENT = LZO
+		}
+	}
+}
+
+BA_league_falls = {
+	BA_end_liberation = yes
+	set_global_flag = BA_league_defeated
+	UAS = {
+		BA_make_client = {
+			CLIENT = LZO
+		}
+	}
+	UAS = {
+		BA_make_client = {
+			CLIENT = LUM
+		}
+	}
+	UAS = {
+		BA_make_client = {
+			CLIENT = TUS
+		}
+	}
+	UAS = {
+		BA_make_client = {
+			CLIENT = PAD
+		}
+	}
+	UAS = {
+		BA_make_client = {
+			CLIENT = TYR
+		}
+	}
+	UAS = {
+		BA_make_client = {
+			CLIENT = SIC
+		}
+	}
+	if = {
+		limit = {
+			VNZ = {
+				NOT = {
+					AND = {
+						tag = VNZ
+						OR = {
+							has_global_flag = BA_venetian_ally
+							AND = {
+								has_global_flag = BA_venice
+								has_global_flag = BA_balkan_war
+							}
+						}
+					}
+				}
+			}
+		}
+		UAS = {
+			BA_make_client = {
+				CLIENT = VNZ
+			}
+		}
+	}
+	random_list = {
+		30 = {
+			BA_italian_colony = yes
+		}
+		70 = {
+			set_global_flag = BA_italian_clients
+		}
+	}
+}

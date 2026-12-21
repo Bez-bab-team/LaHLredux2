@@ -1,0 +1,74 @@
+division_template = {
+	name = "BIA Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "BIA Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "BIA Motorized 01"
+		location = 14915
+		division_template = "BIA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BIA Infantry 02"
+		location = 1865
+		division_template = "BIA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BIA Infantry 03"
+		location = 6645
+		division_template = "BIA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BIA Infantry 04"
+		location = 8461
+		division_template = "BIA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

@@ -1,0 +1,179 @@
+BA_betray = {
+	set_global_flag = BA_betrayal
+	set_global_flag = {
+		flag = BA_betrayal_fresh
+		days = 270
+	}
+	if = {
+		limit = {
+			country_exists = ALB
+		}
+		ALB = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+	}
+	ALB = {
+		if = {
+			limit = {
+				country_exists = GRE
+				NOT = {
+					has_war_with = GRE
+				}
+			}
+			declare_war_on = {
+				target = GRE
+				type = annex_everything
+			}
+		}
+	}
+}
+
+BA_betrayal_roll = {
+	set_global_flag = BA_betrayal_rolled
+	random_list = {
+		30 = {
+			BA_betray = yes
+		}
+		70 = {
+			set_global_flag = BA_holy_final
+		}
+	}
+}
+
+BA_hellas = {
+	clr_global_flag = BA_betrayal
+	set_global_flag = BA_holy_final
+	set_global_flag = BA_hellas
+	GRE = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_attrition
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_attrition
+			}
+		}
+		every_country = {
+			limit = {
+				OR = {
+					is_subject_of = GRE
+					is_subject_of = ALB
+					AND = {
+						tag = VNZ
+						has_global_flag = BA_venetian_ally
+					}
+					OR = {
+						tag = BUL
+						tag = MAC
+						tag = ROM
+						tag = SBT
+						tag = ANR
+					}
+				}
+				NOT = {
+					OR = {
+						tag = ATH
+						tag = GRE
+						tag = ALB
+						tag = PAD
+					}
+				}
+			}
+			PREV = {
+				annex_country = {
+					target = PREV
+					transfer_troops = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				country_exists = ALB
+			}
+			annex_country = {
+				target = ALB
+				transfer_troops = yes
+			}
+		}
+		set_cosmetic_tag = BA_hellas
+		if = {
+			limit = {
+				owns_state = 272
+			}
+			set_capital = {
+				state = 272
+			}
+		}
+	}
+}
+
+BA_great_epirus = {
+	clr_global_flag = BA_betrayal
+	set_global_flag = BA_holy_final
+	set_global_flag = BA_great_epirus
+	ALB = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_attrition
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_attrition
+			}
+		}
+		every_country = {
+			limit = {
+				OR = {
+					is_subject_of = GRE
+					is_subject_of = ALB
+					AND = {
+						tag = VNZ
+						has_global_flag = BA_venetian_ally
+					}
+					OR = {
+						tag = BUL
+						tag = MAC
+						tag = ROM
+						tag = SBT
+						tag = ANR
+					}
+				}
+				NOT = {
+					OR = {
+						tag = ATH
+						tag = GRE
+						tag = ALB
+					}
+				}
+			}
+			PREV = {
+				annex_country = {
+					target = PREV
+					transfer_troops = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				country_exists = GRE
+			}
+			annex_country = {
+				target = GRE
+				transfer_troops = yes
+			}
+		}
+		set_cosmetic_tag = BA_great_epirus
+		if = {
+			limit = {
+				owns_state = 253
+			}
+			set_capital = {
+				state = 253
+			}
+		}
+	}
+}

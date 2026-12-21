@@ -1,0 +1,1518 @@
+AF_account_sicily = {
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = AF_sicily_scored
+			}
+			NOT = {
+				has_global_flag = AF_stabilized
+			}
+			has_global_flag = BA_sicily_scored
+		}
+		set_global_flag = AF_sicily_scored
+		UAS = {
+			add_to_variable = {
+				AF_balance = BA_sicily_score
+			}
+		}
+	}
+}
+
+AF_strong = {
+	set_global_flag = AF_strong
+	random_list = {
+		30 = {
+			set_global_flag = AF_aisha
+			UAS = {
+				set_politics = {
+					ruling_party = national_bolshevism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = national_bolshevism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Aisha Gaddafi"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = national_conservatism
+					traits = {
+					}
+				}
+			}
+		}
+		35 = {
+			set_global_flag = AF_saif
+			UAS = {
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Saif al-Islam Gaddafi"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = NGR
+					NGR = {
+						has_government = national_bolshevism
+					}
+				}
+				NGR = {
+					set_politics = {
+						ruling_party = hegemonism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = hegemonism
+						popularity = 1.0
+					}
+					create_country_leader = {
+						name = "Niamey Council"
+						picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+						ideology = stratocracy
+						traits = {
+						}
+					}
+				}
+			}
+		}
+		35 = {
+			set_global_flag = AF_mutassim
+			UAS = {
+				set_politics = {
+					ruling_party = national_bolshevism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = national_bolshevism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Mutassim Gaddafi"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = nazbol_gang
+					traits = {
+					}
+				}
+			}
+		}
+	}
+}
+
+AF_weak = {
+	set_global_flag = AF_weak
+	UAS = {
+		set_politics = {
+			ruling_party = hegemonism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = hegemonism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Khalifa Haftar"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = stratocracy
+			traits = {
+			}
+		}
+		set_cosmetic_tag = AF_libya
+	}
+}
+
+AF_fracture = {
+	set_global_flag = AF_fractured
+	set_global_flag = AF_tribal_path
+	UAS = {
+		CE_leave_bloc = yes
+		CE_finish_bloc = yes
+		set_politics = {
+			ruling_party = national_bolshevism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = national_bolshevism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Mutassim Gaddafi"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = nazbol_gang
+			traits = {
+			}
+		}
+		set_cosmetic_tag = AF_loyalists
+		if = {
+			limit = {
+				owns_state = 744
+			}
+			set_capital = {
+				state = 744
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = AF_tribe_HFT
+			owner = {
+				OR = {
+					tag = UAS
+				}
+			}
+			NOT = {
+				is_owned_by = HFT
+			}
+		}
+		add_core_of = HFT
+		transfer_state_to = HFT
+	}
+	if = {
+		limit = {
+			country_exists = HFT
+		}
+		HFT = {
+			if = {
+				limit = {
+					owns_state = 741
+				}
+				set_capital = {
+					state = 741
+				}
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 740
+					owns_state = 741
+					owns_state = 745
+					owns_state = 746
+					owns_state = 757
+				}
+				load_oob = "AF_HFT"
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = AF_tribe_SAD
+			owner = {
+				OR = {
+					tag = UAS
+				}
+			}
+			NOT = {
+				is_owned_by = SAD
+			}
+		}
+		add_core_of = SAD
+		transfer_state_to = SAD
+	}
+	if = {
+		limit = {
+			country_exists = SAD
+		}
+		SAD = {
+			if = {
+				limit = {
+					owns_state = 759
+				}
+				set_capital = {
+					state = 759
+				}
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 756
+					owns_state = 758
+					owns_state = 759
+				}
+				load_oob = "AF_SAD"
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = AF_tribe_MGH
+			owner = {
+				OR = {
+					tag = UAS
+				}
+			}
+			NOT = {
+				is_owned_by = MGH
+			}
+		}
+		add_core_of = MGH
+		transfer_state_to = MGH
+	}
+	if = {
+		limit = {
+			country_exists = MGH
+		}
+		MGH = {
+			if = {
+				limit = {
+					owns_state = 750
+				}
+				set_capital = {
+					state = 750
+				}
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 747
+					owns_state = 750
+				}
+				load_oob = "AF_MGH"
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = AF_tribe_FRJ
+			owner = {
+				OR = {
+					tag = UAS
+				}
+			}
+			NOT = {
+				is_owned_by = FRJ
+			}
+		}
+		add_core_of = FRJ
+		transfer_state_to = FRJ
+	}
+	if = {
+		limit = {
+			country_exists = FRJ
+		}
+		FRJ = {
+			if = {
+				limit = {
+					owns_state = 742
+				}
+				set_capital = {
+					state = 742
+				}
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 742
+				}
+				load_oob = "AF_FRJ"
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = AF_tribe_NWA
+			owner = {
+				OR = {
+					tag = UAS
+				}
+			}
+			NOT = {
+				is_owned_by = NWA
+			}
+		}
+		add_core_of = NWA
+		transfer_state_to = NWA
+	}
+	if = {
+		limit = {
+			country_exists = NWA
+		}
+		NWA = {
+			if = {
+				limit = {
+					owns_state = 739
+				}
+				set_capital = {
+					state = 739
+				}
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 739
+				}
+				load_oob = "AF_NWA"
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = AF_tribe_WRF
+			owner = {
+				OR = {
+					tag = UAS
+				}
+			}
+			NOT = {
+				is_owned_by = WRF
+			}
+		}
+		add_core_of = WRF
+		transfer_state_to = WRF
+	}
+	if = {
+		limit = {
+			country_exists = WRF
+		}
+		WRF = {
+			if = {
+				limit = {
+					owns_state = 743
+				}
+				set_capital = {
+					state = 743
+				}
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 743
+				}
+				load_oob = "AF_WRF"
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = AF_tribe_ZWY
+			owner = {
+				OR = {
+					tag = UAS
+				}
+			}
+			NOT = {
+				is_owned_by = ZWY
+			}
+		}
+		add_core_of = ZWY
+		transfer_state_to = ZWY
+	}
+	if = {
+		limit = {
+			country_exists = ZWY
+		}
+		ZWY = {
+			if = {
+				limit = {
+					owns_state = 753
+				}
+				set_capital = {
+					state = 753
+				}
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 753
+					owns_state = 754
+				}
+				load_oob = "AF_ZWY"
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = AF_tribe_TBU
+			owner = {
+				OR = {
+					tag = UAS
+				}
+			}
+			NOT = {
+				is_owned_by = TBU
+			}
+		}
+		add_core_of = TBU
+		transfer_state_to = TBU
+	}
+	if = {
+		limit = {
+			country_exists = TBU
+		}
+		TBU = {
+			if = {
+				limit = {
+					owns_state = 751
+				}
+				set_capital = {
+					state = 751
+				}
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 751
+				}
+				load_oob = "AF_TBU"
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = AF_tribe_TRQ
+			owner = {
+				OR = {
+					tag = UAS
+				}
+			}
+			NOT = {
+				is_owned_by = TRQ
+			}
+		}
+		add_core_of = TRQ
+		transfer_state_to = TRQ
+	}
+	if = {
+		limit = {
+			country_exists = TRQ
+		}
+		TRQ = {
+			if = {
+				limit = {
+					owns_state = 748
+				}
+				set_capital = {
+					state = 748
+				}
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 748
+					owns_state = 749
+				}
+				load_oob = "AF_TRQ"
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = AF_tribe_TUN
+			owner = {
+				OR = {
+					tag = UAS
+				}
+			}
+			NOT = {
+				is_owned_by = TUN
+			}
+		}
+		add_core_of = TUN
+		transfer_state_to = TUN
+	}
+	if = {
+		limit = {
+			country_exists = TUN
+		}
+		TUN = {
+			if = {
+				limit = {
+					owns_state = 908
+				}
+				set_capital = {
+					state = 908
+				}
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 908
+					owns_state = 910
+					owns_state = 911
+					owns_state = 913
+				}
+				load_oob = "AF_TUN"
+			}
+		}
+	}
+	HFT = {
+		set_politics = {
+			ruling_party = hegemonism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = hegemonism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Khalifa Haftar"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = stratocracy
+			traits = {
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			is_subject_of = UAS
+			OR = {
+				tag = CHD
+				tag = MAL
+				tag = MAU
+				tag = NGR
+				tag = BKF
+				tag = WSH
+			}
+		}
+		CE_leave_bloc = yes
+		CE_finish_bloc = yes
+	}
+	if = {
+		limit = {
+			country_exists = HFT
+			HFT = {
+				is_subject = no
+				has_capitulated = no
+			}
+			country_exists = UAS
+			UAS = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		AF_start_claimants = yes
+	}
+}
+
+AF_stabilize = {
+	AF_account_sicily = yes
+	set_global_flag = AF_stabilized
+	UAS = {
+		set_country_flag = AF_succession_finished
+		if = {
+			limit = {
+				has_global_flag = AF_extended
+			}
+			add_to_variable = {
+				AF_balance = -1
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_global_flag = AF_sahara_scored
+				}
+			}
+			add_dynamic_modifier = {
+				modifier = AF_unresolved_sahara
+				days = 180
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_global_flag = AF_sicily_scored
+				}
+			}
+			add_dynamic_modifier = {
+				modifier = AF_unresolved_sicily
+				days = 180
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_global_flag = AF_coast_scored
+				}
+			}
+			add_dynamic_modifier = {
+				modifier = AF_unresolved_coast
+				days = 180
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_global_flag = AF_sahel_scored
+				}
+			}
+			add_dynamic_modifier = {
+				modifier = AF_unresolved_sahel
+				days = 180
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_global_flag = AF_moroccan_scored
+				}
+			}
+			add_dynamic_modifier = {
+				modifier = AF_unresolved_moroccan
+				days = 180
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					AF_balance < -2
+				}
+			}
+			AF_fracture = yes
+		}
+		else_if = {
+			limit = {
+				check_variable = {
+					AF_balance > 0
+				}
+			}
+			AF_strong = yes
+		}
+		else = {
+			AF_weak = yes
+		}
+	}
+}
+
+AF_death = {
+	set_global_flag = AF_succession
+	random_list = {
+		90 = {
+			set_global_flag = AF_standard
+		}
+		10 = {
+			set_global_flag = AF_extended
+		}
+	}
+	UAS = {
+		set_politics = {
+			ruling_party = hegemonism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = hegemonism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Transitional Command Council"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = stratocracy
+			traits = {
+			}
+		}
+		set_cosmetic_tag = AF_interim
+	}
+	NIG = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = AF_observers
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = AF_observers
+			}
+		}
+	}
+	BIA = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = AF_observers
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = AF_observers
+			}
+		}
+	}
+	ODU = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = AF_observers
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = AF_observers
+			}
+		}
+	}
+	CMR = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = AF_observers
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = AF_observers
+			}
+		}
+	}
+	AMB = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = AF_observers
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = AF_observers
+			}
+		}
+	}
+	AF_start_coast = yes
+	AF_start_sahel = yes
+	AF_start_niger = yes
+	AF_start_cameroon = yes
+	if = {
+		limit = {
+			country_exists = WSH
+		}
+		AF_start_rematch = yes
+	}
+	else = {
+		AF_start_algeria = yes
+	}
+}
+
+AF_tripoli_alliance = {
+	clr_global_flag = AF_fractured
+	set_global_flag = AF_tripoli_winner
+	UAS = {
+		if = {
+			limit = {
+				owns_state = 741
+			}
+			set_capital = {
+				state = 741
+			}
+		}
+		if = {
+			limit = {
+				is_subject = no
+				is_in_faction = no
+			}
+			create_faction_from_template = {
+				template = faction_template_generic
+				name = AF_maghreb
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = UAS
+			UAS = {
+				is_subject = no
+				has_capitulated = no
+			}
+			country_exists = ALG
+			ALG = {
+				is_subject = no
+				has_capitulated = no
+			}
+			NOT = {
+				ALG = {
+					is_in_faction_with = UAS
+				}
+			}
+		}
+		UAS = {
+			if = {
+				limit = {
+					is_subject = no
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = faction_template_generic
+					name = AF_partnership
+				}
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = ALG
+					ALG = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = ALG
+					}
+				}
+				add_to_faction = ALG
+			}
+		}
+	}
+}
+
+AF_start_claimants = {
+	set_global_flag = AF_claimants_open
+	every_country = {
+		limit = {
+			tag = HFT
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 1
+			SIDE = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = UAS
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 1
+			SIDE = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 1
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+AF_end_claimants = {
+	clr_global_flag = AF_claimants_open
+	set_global_flag = AF_claimants_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 1
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 1
+				}
+			}
+			white_peace = PREV
+		}
+		AF_stand_down = yes
+	}
+}
+
+AF_resolve_claimants = {
+	if = {
+		limit = {
+			has_global_flag = AF_claimants_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 1
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 1
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 1
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			AF_end_claimants = yes
+			set_global_flag = AF_claimants_side_1
+			UAS = {
+				AF_integrate = {
+					OTHER = HFT
+				}
+				set_politics = {
+					ruling_party = hegemonism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = hegemonism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Khalifa Haftar"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = stratocracy
+					traits = {
+					}
+				}
+				set_cosmetic_tag = AF_libya
+			}
+			set_global_flag = AF_haftar_restored
+			AF_tripoli_alliance = yes
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 1
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 1
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			AF_end_claimants = yes
+			set_global_flag = AF_claimants_side_2
+			UAS = {
+				AF_integrate = {
+					OTHER = HFT
+				}
+				set_politics = {
+					ruling_party = national_bolshevism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = national_bolshevism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Mutassim Gaddafi"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = nazbol_gang
+					traits = {
+					}
+				}
+				set_cosmetic_tag = AF_loyalists
+			}
+			set_global_flag = AF_sirte_restored
+			AF_tripoli_alliance = yes
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 1
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			AF_end_claimants = yes
+			set_global_flag = AF_claimants_draw
+		}
+	}
+}
+
+AF_start_tribes = {
+	set_global_flag = AF_tribes_open
+	every_country = {
+		limit = {
+			tag = UAS
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 2
+			SIDE = 1
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = SAD
+				tag = MGH
+				tag = FRJ
+				tag = NWA
+				tag = WRF
+				tag = ZWY
+				tag = TBU
+				tag = TRQ
+			}
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 2
+			SIDE = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 2
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+AF_end_tribes = {
+	clr_global_flag = AF_tribes_open
+	set_global_flag = AF_tribes_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 2
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 2
+				}
+			}
+			white_peace = PREV
+		}
+		AF_stand_down = yes
+	}
+}
+
+AF_resolve_tribes = {
+	if = {
+		limit = {
+			has_global_flag = AF_tribes_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 2
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 2
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 2
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			AF_end_tribes = yes
+			set_global_flag = AF_tribes_side_1
+			UAS = {
+				AF_integrate = {
+					OTHER = SAD
+				}
+				AF_integrate = {
+					OTHER = MGH
+				}
+				AF_integrate = {
+					OTHER = FRJ
+				}
+				AF_integrate = {
+					OTHER = NWA
+				}
+				AF_integrate = {
+					OTHER = WRF
+				}
+				AF_integrate = {
+					OTHER = ZWY
+				}
+				AF_integrate = {
+					OTHER = TBU
+				}
+				AF_integrate = {
+					OTHER = TRQ
+				}
+			}
+			UAS = {
+				every_owned_state = {
+					add_core_of = PREV
+				}
+				if = {
+					limit = {
+						owns_state = 741
+					}
+					set_capital = {
+						state = 741
+					}
+				}
+			}
+			set_global_flag = AF_reunited
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 2
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 2
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			AF_end_tribes = yes
+			set_global_flag = AF_tribes_side_2
+			set_global_flag = AF_tribal_resistance
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 2
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			AF_end_tribes = yes
+			set_global_flag = AF_tribes_draw
+		}
+	}
+}
+
+AF_algerian_restoration = {
+	set_global_flag = AF_shell
+	UAS = {
+		add_state_core = 741
+		transfer_state = 741
+	}
+	UAS = {
+		AF_integrate = {
+			OTHER = SAD
+		}
+		AF_integrate = {
+			OTHER = MGH
+		}
+		AF_integrate = {
+			OTHER = FRJ
+		}
+		AF_integrate = {
+			OTHER = NWA
+		}
+		AF_integrate = {
+			OTHER = WRF
+		}
+		AF_integrate = {
+			OTHER = ZWY
+		}
+		AF_integrate = {
+			OTHER = TBU
+		}
+		AF_integrate = {
+			OTHER = TRQ
+		}
+	}
+	ALG = {
+		AF_protectorate = {
+			SUBJECT = UAS
+		}
+	}
+	UAS = {
+		set_cosmetic_tag = AF_libya
+		if = {
+			limit = {
+				owns_state = 741
+			}
+			set_capital = {
+				state = 741
+			}
+		}
+	}
+	set_global_flag = AF_algerian_sphere
+}
+
+AF_orphaned_libya = {
+	set_global_flag = AF_orphan_checked
+	if = {
+		limit = {
+			country_exists = ALG
+			ALG = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		random_list = {
+			50 = {
+				AF_algerian_restoration = yes
+			}
+			50 = {
+				ALG = {
+					if = {
+						limit = {
+							is_subject = no
+							is_in_faction = no
+						}
+						create_faction_from_template = {
+							template = faction_template_generic
+							name = AF_maghreb
+						}
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = SAD
+							SAD = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = SAD
+							}
+						}
+						add_to_faction = SAD
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = MGH
+							MGH = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = MGH
+							}
+						}
+						add_to_faction = MGH
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = FRJ
+							FRJ = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = FRJ
+							}
+						}
+						add_to_faction = FRJ
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = NWA
+							NWA = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = NWA
+							}
+						}
+						add_to_faction = NWA
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = WRF
+							WRF = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = WRF
+							}
+						}
+						add_to_faction = WRF
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = ZWY
+							ZWY = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = ZWY
+							}
+						}
+						add_to_faction = ZWY
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = TBU
+							TBU = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = TBU
+							}
+						}
+						add_to_faction = TBU
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = TRQ
+							TRQ = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = TRQ
+							}
+						}
+						add_to_faction = TRQ
+					}
+				}
+				set_global_flag = AF_algerian_sphere
+			}
+		}
+	}
+}

@@ -1,0 +1,792 @@
+PC_start_civil = {
+	set_global_flag = PC_civil_open
+	JRT = {
+		add_state_core = 455
+		transfer_state = 455
+		add_state_core = 456
+		transfer_state = 456
+		add_state_core = 465
+		transfer_state = 465
+		add_state_core = 468
+		transfer_state = 468
+		add_state_core = 469
+		transfer_state = 469
+		add_state_core = 470
+		transfer_state = 470
+		add_state_core = 474
+		transfer_state = 474
+		add_state_core = 476
+		transfer_state = 476
+		add_state_core = 479
+		transfer_state = 479
+		add_state_core = 480
+		transfer_state = 480
+		add_state_core = 482
+		transfer_state = 482
+		add_state_core = 484
+		transfer_state = 484
+		add_state_core = 486
+		transfer_state = 486
+	}
+	JRT = {
+		if = {
+			limit = {
+				owns_state = 469
+			}
+			set_capital = {
+				state = 469
+			}
+		}
+		PC_ready_JRT = yes
+	}
+	OKI = {
+		add_state_core = 487
+		transfer_state = 487
+	}
+	OKI = {
+		if = {
+			limit = {
+				owns_state = 487
+			}
+			set_capital = {
+				state = 487
+			}
+		}
+		PC_ready_OKI = yes
+	}
+	JAP = {
+		set_country_flag = PC_committee
+		set_politics = {
+			ruling_party = left_authoritarianism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = left_authoritarianism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Revolutionary Committee"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = soviet_marxism
+			traits = {
+			}
+		}
+		set_cosmetic_tag = PC_committee
+	}
+	JAP = {
+		PC_ready_JAP = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = PC_eligible
+			NOT = {
+				has_global_flag = PC_checked_exile
+			}
+			has_global_flag = PC_civil_open
+			442 = {
+				is_owned_by = JAP
+			}
+		}
+		PC_arrival = yes
+	}
+	every_country = {
+		limit = {
+			tag = JAP
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 90
+			SIDE = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = JRT
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 90
+			SIDE = 2
+		}
+	}
+	every_country = {
+		limit = {
+			tag = PKL
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 90
+			SIDE = 3
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 90
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+PC_end_civil = {
+	clr_global_flag = PC_civil_open
+	set_global_flag = PC_civil_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 90
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 90
+				}
+			}
+			white_peace = PREV
+		}
+		AF_stand_down = yes
+	}
+}
+
+PC_resolve_civil = {
+	if = {
+		limit = {
+			has_global_flag = PC_civil_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 90
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 90
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 90
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			PC_end_civil = yes
+			set_global_flag = PC_civil_side_1
+			JAP = {
+				AF_integrate = {
+					OTHER = JRT
+				}
+				AF_integrate = {
+					OTHER = PKL
+				}
+			}
+			JAP = {
+				every_owned_state = {
+					add_core_of = PREV
+				}
+				if = {
+					limit = {
+						owns_state = 464
+					}
+					set_capital = {
+						state = 464
+					}
+				}
+			}
+			JAP = {
+				clr_country_flag = PC_committee
+			}
+			JAP = {
+				set_country_flag = PC_jcp
+				set_politics = {
+					ruling_party = left_authoritarianism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = left_authoritarianism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Japanese Communist Party"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = soviet_marxism
+					traits = {
+					}
+				}
+				set_cosmetic_tag = PC_communist
+			}
+			set_global_flag = PC_left
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 90
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 90
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			PC_end_civil = yes
+			set_global_flag = PC_civil_side_2
+			JAP = {
+				AF_integrate = {
+					OTHER = JRT
+				}
+				AF_integrate = {
+					OTHER = PKL
+				}
+			}
+			JAP = {
+				every_owned_state = {
+					add_core_of = PREV
+				}
+				if = {
+					limit = {
+						owns_state = 464
+					}
+					set_capital = {
+						state = 464
+					}
+				}
+			}
+			JAP = {
+				clr_country_flag = PC_committee
+			}
+			random_list = {
+				1 = {
+					JAP = {
+						set_country_flag = PC_kimura
+						set_politics = {
+							ruling_party = right_populism
+							elections_allowed = no
+						}
+						add_popularity = {
+							ideology = right_populism
+							popularity = 1.0
+						}
+						create_country_leader = {
+							name = "Mitsuhiro Kimura"
+							picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+							ideology = social_conservatism
+							traits = {
+							}
+						}
+						set_cosmetic_tag = PC_japan
+					}
+				}
+				1 = {
+					JAP = {
+						set_country_flag = PC_toyoda
+						set_politics = {
+							ruling_party = right_populism
+							elections_allowed = no
+						}
+						add_popularity = {
+							ideology = right_populism
+							popularity = 1.0
+						}
+						create_country_leader = {
+							name = "Akio Toyoda"
+							picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+							ideology = social_conservatism
+							traits = {
+							}
+						}
+						set_cosmetic_tag = PC_japan
+					}
+				}
+				1 = {
+					JAP = {
+						set_country_flag = PC_yamamoto
+						set_politics = {
+							ruling_party = socialism
+							elections_allowed = no
+						}
+						add_popularity = {
+							ideology = socialism
+							popularity = 1.0
+						}
+						create_country_leader = {
+							name = "Taro Yamamoto"
+							picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+							ideology = left_greens
+							traits = {
+							}
+						}
+						set_cosmetic_tag = PC_japan
+					}
+				}
+			}
+			set_global_flag = PC_right
+			set_global_flag = PC_aligned
+			JAP = {
+				AF_integrate = {
+					OTHER = OKI
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 90
+					}
+					check_variable = {
+						AF_side = 3
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 90
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 3
+							}
+						}
+					}
+				}
+			}
+			PC_end_civil = yes
+			set_global_flag = PC_civil_side_3
+			JAP = {
+				AF_integrate = {
+					OTHER = JRT
+				}
+				AF_integrate = {
+					OTHER = PKL
+				}
+			}
+			JAP = {
+				every_owned_state = {
+					add_core_of = PREV
+				}
+				if = {
+					limit = {
+						owns_state = 464
+					}
+					set_capital = {
+						state = 464
+					}
+				}
+			}
+			JAP = {
+				clr_country_flag = PC_committee
+			}
+			JAP = {
+				set_country_flag = PC_exile
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Natalia Poklonskaya"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+				set_cosmetic_tag = PC_japan
+			}
+			set_global_flag = PC_aligned
+			JAP = {
+				AF_integrate = {
+					OTHER = OKI
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 90
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			PC_end_civil = yes
+			set_global_flag = PC_civil_draw
+		}
+	}
+}
+
+PC_arrival = {
+	set_global_flag = PC_checked_exile
+	random_list = {
+		30 = {
+			PKL = {
+				add_state_core = 442
+				transfer_state = 442
+			}
+			PKL = {
+				if = {
+					limit = {
+						owns_state = 442
+					}
+					set_capital = {
+						state = 442
+					}
+				}
+				PC_ready_PKL = yes
+			}
+			every_country = {
+				limit = {
+					tag = PKL
+					NOT = {
+						has_country_flag = AF_combatant
+					}
+					is_subject = no
+				}
+				AF_deploy = {
+					FRONT = 90
+					SIDE = 3
+				}
+			}
+			every_country = {
+				limit = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 90
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				AF_call_opponents = yes
+			}
+		}
+		70 = {
+			set_global_flag = PC_no_exile
+		}
+	}
+}
+
+PC_start_bush = {
+	set_global_flag = PC_bush_open
+	every_country = {
+		limit = {
+			tag = JAP
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 91
+			SIDE = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = OKI
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 91
+			SIDE = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 91
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+PC_end_bush = {
+	clr_global_flag = PC_bush_open
+	set_global_flag = PC_bush_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 91
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 91
+				}
+			}
+			white_peace = PREV
+		}
+		AF_stand_down = yes
+	}
+}
+
+PC_resolve_bush = {
+	if = {
+		limit = {
+			has_global_flag = PC_bush_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 91
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 91
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 91
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			PC_end_bush = yes
+			set_global_flag = PC_bush_side_1
+			JAP = {
+				AF_integrate = {
+					OTHER = OKI
+				}
+			}
+			set_global_flag = PC_aligned
+			set_global_flag = PC_bush_dead
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 91
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 91
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			PC_end_bush = yes
+			set_global_flag = PC_bush_side_2
+			JAP = {
+				AF_integrate = {
+					OTHER = OKI
+				}
+			}
+			JAP = {
+				clr_country_flag = PC_anti
+			}
+			JAP = {
+				set_country_flag = PC_bush
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Jeb Bush"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+				set_cosmetic_tag = PC_japan
+			}
+			set_global_flag = PC_aligned
+			set_global_flag = PC_bush_won
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 91
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			PC_end_bush = yes
+			set_global_flag = PC_bush_draw
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = PC_bush_open
+		}
+		if = {
+			limit = {
+				date > 2024.1.31
+			}
+			PC_end_bush = yes
+			JAP = {
+				AF_integrate = {
+					OTHER = OKI
+				}
+			}
+			set_global_flag = PC_aligned
+			set_global_flag = PC_bush_dead
+		}
+	}
+}

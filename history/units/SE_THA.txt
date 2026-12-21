@@ -1,0 +1,102 @@
+division_template = {
+	name = "THA Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "THA Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "THA Motorized 01"
+		location = 14522
+		division_template = "THA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "THA Infantry 02"
+		location = 14891
+		division_template = "THA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "THA Infantry 03"
+		location = 14271
+		division_template = "THA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "THA Infantry 04"
+		location = 8975
+		division_template = "THA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "THA Motorized 05"
+		location = 7307
+		division_template = "THA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "THA Infantry 06"
+		location = 8476
+		division_template = "THA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "THA Infantry 07"
+		location = 8034
+		division_template = "THA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "THA Infantry 08"
+		location = 14593
+		division_template = "THA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

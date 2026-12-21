@@ -1,0 +1,655 @@
+BA_western_expedition = {
+	set_global_flag = BA_western_expedition
+	set_global_flag = {
+		flag = BA_western_limit
+		days = 480
+	}
+	set_global_flag = {
+		flag = BA_western_calm
+		days = 300
+	}
+	set_country_flag = BA_invader
+	every_state = {
+		limit = {
+			has_state_flag = BA_italy
+			NOT = {
+				AND = {
+					has_state_flag = BA_home_VNZ
+					has_global_flag = BA_venetian_ally
+				}
+			}
+			NOT = {
+				has_state_flag = BA_home_SAN
+			}
+		}
+		set_state_flag = BA_western_target
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_western_target
+		}
+		owner = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = BA_invader
+					}
+				}
+				set_country_flag = BA_defence
+				if = {
+					limit = {
+						is_subject = yes
+					}
+					overlord = {
+						set_country_flag = BA_defence
+					}
+				}
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_defence
+			OR = {
+				tag = LZO
+				tag = LUM
+				tag = PAD
+				tag = TYR
+				tag = TUS
+				tag = VNZ
+				tag = SIC
+				tag = SAN
+			}
+		}
+		if = {
+			limit = {
+				is_major = no
+			}
+			set_country_flag = BA_promoted
+			set_major = yes
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_defence
+			is_subject = no
+			NOT = {
+				has_country_flag = BA_invader
+			}
+		}
+		every_country = {
+			limit = {
+				has_country_flag = BA_invader
+				NOT = {
+					has_war_with = PREV
+				}
+			}
+			declare_war_on = {
+				target = PREV
+				type = annex_everything
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_defence
+			is_subject = yes
+		}
+		if = {
+			limit = {
+				overlord = {
+					has_country_flag = BA_defence
+				}
+			}
+			if = {
+				limit = {
+					SPA = {
+						has_country_flag = BA_invader
+					}
+				}
+				if = {
+					limit = {
+						country_exists = UAS
+						country_exists = SPA
+						UAS = {
+							has_war_with = SPA
+						}
+						NOT = {
+							has_war_with = SPA
+						}
+					}
+					add_to_war = {
+						targeted_alliance = UAS
+						enemy = SPA
+						hostility_reason = asked_to_join
+					}
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						country_exists = UAS
+						country_exists = POR
+						UAS = {
+							has_war_with = POR
+						}
+						NOT = {
+							has_war_with = POR
+						}
+					}
+					add_to_war = {
+						targeted_alliance = UAS
+						enemy = POR
+						hostility_reason = asked_to_join
+					}
+				}
+			}
+		}
+	}
+}
+
+BA_end_expedition = {
+	clr_global_flag = BA_western_expedition
+	set_global_flag = BA_western_done
+	every_country = {
+		limit = {
+			has_country_flag = BA_invader
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = BA_defence
+			}
+			white_peace = PREV
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_defence
+		}
+		if = {
+			limit = {
+				has_country_flag = BA_promoted
+			}
+			clr_country_flag = BA_promoted
+			set_major = no
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_campaign_fatigue
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_campaign_fatigue
+			}
+		}
+		clr_country_flag = BA_defence
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_invader
+		}
+		if = {
+			limit = {
+				has_country_flag = BA_promoted
+			}
+			clr_country_flag = BA_promoted
+			set_major = no
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_campaign_fatigue
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_campaign_fatigue
+			}
+		}
+		clr_country_flag = BA_invader
+	}
+}
+
+BA_portugal_wins = {
+	POR = {
+		WE_italian_success = yes
+	}
+	BA_end_expedition = yes
+	set_global_flag = BA_conquest_POR
+	every_state = {
+		limit = {
+			has_state_flag = BA_western_target
+			NOT = {
+				is_owned_by = POR
+			}
+		}
+		add_core_of = POR
+		transfer_state_to = POR
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_home_SAN
+			NOT = {
+				is_owned_by = POR
+			}
+		}
+		add_core_of = POR
+		transfer_state_to = POR
+	}
+}
+
+BA_carlist_wins = {
+	SPA = {
+		WE_italian_success = yes
+	}
+	BA_end_expedition = yes
+	set_global_flag = BA_conquest_SPA
+	every_state = {
+		limit = {
+			has_state_flag = BA_home_LUM
+			NOT = {
+				is_owned_by = SPA
+			}
+		}
+		add_core_of = SPA
+		transfer_state_to = SPA
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_home_SIC
+			NOT = {
+				is_owned_by = SPA
+			}
+		}
+		add_core_of = SPA
+		transfer_state_to = SPA
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_sardinia
+			NOT = {
+				is_owned_by = SPA
+			}
+		}
+		add_core_of = SPA
+		transfer_state_to = SPA
+	}
+	if = {
+		limit = {
+			always = yes
+		}
+		PAD = {
+			add_state_core = 124
+			transfer_state = 124
+			add_state_core = 126
+			transfer_state = 126
+			add_state_core = 609
+			transfer_state = 609
+			add_state_core = 703
+			transfer_state = 703
+			add_state_core = 704
+			transfer_state = 704
+			add_state_core = 705
+			transfer_state = 705
+			add_state_core = 706
+			transfer_state = 706
+			add_state_core = 1487
+			transfer_state = 1487
+			add_state_core = 1499
+			transfer_state = 1499
+			add_state_core = 1500
+			transfer_state = 1500
+			add_state_core = 1501
+			transfer_state = 1501
+		}
+		PAD = {
+			if = {
+				limit = {
+					owns_state = 703
+				}
+				set_capital = {
+					state = 703
+				}
+			}
+		}
+		SPA = {
+			BA_make_client = {
+				CLIENT = PAD
+			}
+		}
+		if = {
+			limit = {
+				PAD = {
+					is_subject_of = SPA
+				}
+			}
+			PAD = {
+				set_cosmetic_tag = BA_lombardy
+			}
+		}
+	}
+	if = {
+		limit = {
+			always = yes
+		}
+		TUS = {
+			add_state_core = 702
+			transfer_state = 702
+			add_state_core = 1497
+			transfer_state = 1497
+			add_state_core = 1498
+			transfer_state = 1498
+		}
+		TUS = {
+			if = {
+				limit = {
+					owns_state = 702
+				}
+				set_capital = {
+					state = 702
+				}
+			}
+		}
+		SPA = {
+			BA_make_client = {
+				CLIENT = TUS
+			}
+		}
+		if = {
+			limit = {
+				TUS = {
+					is_subject_of = SPA
+				}
+			}
+			TUS = {
+				set_cosmetic_tag = BA_tuscany
+			}
+		}
+	}
+	if = {
+		limit = {
+			always = yes
+		}
+		TYR = {
+			add_state_core = 709
+			transfer_state = 709
+		}
+		TYR = {
+			if = {
+				limit = {
+					owns_state = 709
+				}
+				set_capital = {
+					state = 709
+				}
+			}
+		}
+		SPA = {
+			BA_make_client = {
+				CLIENT = TYR
+			}
+		}
+		if = {
+			limit = {
+				TYR = {
+					is_subject_of = SPA
+				}
+			}
+			TYR = {
+				set_cosmetic_tag = BA_tyrol
+			}
+		}
+	}
+	if = {
+		limit = {
+			always = yes
+		}
+		LZO = {
+			add_state_core = 699
+			transfer_state = 699
+			add_state_core = 700
+			transfer_state = 700
+			add_state_core = 701
+			transfer_state = 701
+			add_state_core = 1495
+			transfer_state = 1495
+			add_state_core = 1496
+			transfer_state = 1496
+		}
+		LZO = {
+			if = {
+				limit = {
+					owns_state = 699
+				}
+				set_capital = {
+					state = 699
+				}
+			}
+		}
+		SPA = {
+			BA_make_client = {
+				CLIENT = LZO
+			}
+		}
+		if = {
+			limit = {
+				LZO = {
+					is_subject_of = SPA
+				}
+			}
+			LZO = {
+				set_cosmetic_tag = BA_papal
+			}
+		}
+	}
+	if = {
+		limit = {
+			VNZ = {
+				NOT = {
+					AND = {
+						tag = VNZ
+						OR = {
+							has_global_flag = BA_venetian_ally
+							AND = {
+								has_global_flag = BA_venice
+								has_global_flag = BA_balkan_war
+							}
+						}
+					}
+				}
+			}
+		}
+		VNZ = {
+			add_state_core = 707
+			transfer_state = 707
+			add_state_core = 708
+			transfer_state = 708
+			add_state_core = 1502
+			transfer_state = 1502
+		}
+		VNZ = {
+			if = {
+				limit = {
+					owns_state = 708
+				}
+				set_capital = {
+					state = 708
+				}
+			}
+		}
+		SPA = {
+			BA_make_client = {
+				CLIENT = VNZ
+			}
+		}
+		if = {
+			limit = {
+				VNZ = {
+					is_subject_of = SPA
+				}
+			}
+			VNZ = {
+				set_cosmetic_tag = BA_veneto
+			}
+		}
+	}
+}
+
+BA_western_victory = {
+	if = {
+		limit = {
+			SPA = {
+				has_country_flag = BA_invader
+			}
+		}
+		BA_carlist_wins = yes
+	}
+	else = {
+		BA_portugal_wins = yes
+	}
+}
+
+BA_western_defeat = {
+	if = {
+		limit = {
+			POR = {
+				has_country_flag = BA_invader
+			}
+		}
+		BA_end_expedition = yes
+		POR = {
+			WE_end_fifth_empire = yes
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				UAS = {
+					has_country_flag = BA_defence
+				}
+				BA_libya = yes
+				699 = {
+					owner = {
+						BA_libyan_holder = yes
+					}
+				}
+				SPA = {
+					has_capitulated = yes
+				}
+			}
+			BA_end_expedition = yes
+			set_global_flag = BA_libyan_iberia
+			UAS = {
+				BA_make_client = {
+					CLIENT = SPA
+				}
+			}
+			if = {
+				limit = {
+					SPA = {
+						is_subject_of = UAS
+					}
+				}
+				SPA = {
+					set_cosmetic_tag = BA_iberia
+				}
+			}
+		}
+		else = {
+			BA_end_expedition = yes
+			SPA = {
+				WE_italian_defence = yes
+			}
+		}
+	}
+}
+
+BA_western_concession = {
+	every_owned_state = {
+		limit = {
+			has_state_flag = BA_western_target
+		}
+		set_state_flag = BA_western_conceded
+	}
+	every_enemy_country = {
+		limit = {
+			has_country_flag = BA_invader
+		}
+		white_peace = PREV
+	}
+}
+
+BA_check_expedition = {
+	if = {
+		limit = {
+			NOT = {
+				any_state = {
+					has_state_flag = BA_western_target
+					NOT = {
+						AND = {
+							OR = {
+								controller = {
+									has_country_flag = BA_invader
+								}
+								has_state_flag = BA_western_conceded
+							}
+						}
+					}
+				}
+			}
+		}
+		BA_western_victory = yes
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				any_country = {
+					has_country_flag = BA_invader
+					has_capitulated = no
+				}
+			}
+		}
+		BA_western_defeat = yes
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				has_global_flag = BA_western_limit
+			}
+		}
+		BA_western_defeat = yes
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				has_global_flag = BA_western_calm
+			}
+		}
+		every_country = {
+			limit = {
+				has_country_flag = BA_defence
+				NOT = {
+					has_dynamic_modifier = {
+						modifier = BA_campaign_fatigue
+					}
+				}
+			}
+			add_dynamic_modifier = {
+				modifier = BA_campaign_fatigue
+			}
+		}
+		every_country = {
+			limit = {
+				has_country_flag = BA_invader
+				NOT = {
+					has_dynamic_modifier = {
+						modifier = BA_campaign_fatigue
+					}
+				}
+			}
+			add_dynamic_modifier = {
+				modifier = BA_campaign_fatigue
+			}
+		}
+	}
+}

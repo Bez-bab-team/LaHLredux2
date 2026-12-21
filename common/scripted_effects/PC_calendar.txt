@@ -1,0 +1,1080 @@
+PC_calendar = {
+	if = {
+		limit = {
+			has_global_flag = PC_civil_open
+			has_global_flag = {
+				flag = PC_civil_open
+				days > 0
+			}
+		}
+		PC_resolve_civil = yes
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_outbreak
+			}
+			date > 2020.7.1
+			country_exists = JAP
+			JAP = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		set_global_flag = PC_outbreak
+		PC_start_civil = yes
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_first
+			}
+			has_global_flag = PC_left
+			has_global_flag = PC_left
+			has_global_flag = {
+				flag = PC_left
+				days > 29
+			}
+			JAP = {
+				has_country_flag = PC_jcp
+			}
+			NOT = {
+				has_global_flag = PC_aligned
+			}
+		}
+		set_global_flag = PC_first
+		random_list = {
+			50 = {
+				JAP = {
+					clr_country_flag = PC_jcp
+				}
+				JAP = {
+					set_country_flag = PC_committee
+					set_politics = {
+						ruling_party = left_authoritarianism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = left_authoritarianism
+						popularity = 1.0
+					}
+					create_country_leader = {
+						name = "Revolutionary Committee"
+						picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+						ideology = soviet_marxism
+						traits = {
+						}
+					}
+					set_cosmetic_tag = PC_committee
+				}
+				set_global_flag = PC_first_won
+			}
+			50 = {
+				set_global_flag = PC_aligned
+				JAP = {
+					AF_integrate = {
+						OTHER = OKI
+					}
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_second
+			}
+			has_global_flag = PC_left
+			has_global_flag = PC_first_won
+			has_global_flag = {
+				flag = PC_first_won
+				days > 29
+			}
+			JAP = {
+				has_country_flag = PC_committee
+			}
+			NOT = {
+				has_global_flag = PC_aligned
+			}
+		}
+		set_global_flag = PC_second
+		random_list = {
+			25 = {
+				JAP = {
+					clr_country_flag = PC_committee
+				}
+				JAP = {
+					set_country_flag = PC_karin
+					set_politics = {
+						ruling_party = national_bolshevism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = national_bolshevism
+						popularity = 1.0
+					}
+					create_country_leader = {
+						name = "Karin Amamiya"
+						picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+						ideology = nazbol_gang
+						traits = {
+						}
+					}
+					set_cosmetic_tag = PC_karin
+				}
+				set_global_flag = PC_second_won
+			}
+			75 = {
+				set_global_flag = PC_aligned
+				JAP = {
+					AF_integrate = {
+						OTHER = OKI
+					}
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_third
+			}
+			has_global_flag = PC_left
+			has_global_flag = PC_second_won
+			has_global_flag = {
+				flag = PC_second_won
+				days > 29
+			}
+			JAP = {
+				has_country_flag = PC_karin
+			}
+			NOT = {
+				has_global_flag = PC_aligned
+			}
+		}
+		set_global_flag = PC_third
+		random_list = {
+			12 = {
+				JAP = {
+					clr_country_flag = PC_karin
+				}
+				JAP = {
+					set_country_flag = PC_anti
+					set_politics = {
+						ruling_party = left_authoritarianism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = left_authoritarianism
+						popularity = 1.0
+					}
+					create_country_leader = {
+						name = "Anti-Japanese Front"
+						picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+						ideology = soviet_marxism
+						traits = {
+						}
+					}
+					set_cosmetic_tag = PC_anti
+				}
+				PC_start_bush = yes
+			}
+			88 = {
+				set_global_flag = PC_aligned
+				JAP = {
+					AF_integrate = {
+						OTHER = OKI
+					}
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = PC_bush_open
+			has_global_flag = {
+				flag = PC_bush_open
+				days > 0
+			}
+		}
+		PC_resolve_bush = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = PC_opening_open
+			has_global_flag = {
+				flag = PC_opening_open
+				days > 0
+			}
+		}
+		PC_resolve_opening = yes
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_first_war
+			}
+			date > 2022.1.31
+			country_exists = KOR
+			KOR = {
+				is_subject = no
+				has_capitulated = no
+			}
+			country_exists = PHI
+			PHI = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		set_global_flag = PC_first_war
+		if = {
+			limit = {
+				NOT = {
+					has_global_flag = PC_aligned
+				}
+			}
+			set_global_flag = PC_absent
+		}
+		else_if = {
+			limit = {
+				OR = {
+					JAP = {
+						has_country_flag = PC_anti
+					}
+					JAP = {
+						has_country_flag = PC_bush
+					}
+				}
+			}
+			set_global_flag = PC_absent
+		}
+		else_if = {
+			limit = {
+				has_global_flag = PC_right
+			}
+			set_global_flag = PC_with_manila
+		}
+		else = {
+			set_global_flag = PC_with_seoul
+		}
+		PC_start_opening = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = PC_final_KOR_open
+			has_global_flag = {
+				flag = PC_final_KOR_open
+				days > 0
+			}
+		}
+		PC_resolve_final_KOR = yes
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_launch_KOR
+			}
+			date > 2024.1.31
+			has_global_flag = PC_aligned
+			has_global_flag = PC_next_KOR
+			NOT = {
+				has_global_flag = PC_complete
+			}
+			has_global_flag = PC_opening_done
+			country_exists = JAP
+			JAP = {
+				is_subject = no
+				has_capitulated = no
+			}
+			country_exists = KOR
+			KOR = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		set_global_flag = PC_launch_KOR
+		if = {
+			limit = {
+				JAP = {
+					has_country_flag = PC_bush
+				}
+				always = no
+			}
+			JAP = {
+				clr_country_flag = PC_bush
+			}
+			JAP = {
+				set_country_flag = PC_toyoda
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Akio Toyoda"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+				set_cosmetic_tag = PC_japan
+			}
+			PC_manila = yes
+		}
+		else = {
+			PC_start_final_KOR = yes
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = PC_final_PHI_open
+			has_global_flag = {
+				flag = PC_final_PHI_open
+				days > 0
+			}
+		}
+		PC_resolve_final_PHI = yes
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_launch_PHI
+			}
+			date > 2024.1.31
+			has_global_flag = PC_aligned
+			has_global_flag = PC_next_PHI
+			NOT = {
+				has_global_flag = PC_complete
+			}
+			has_global_flag = PC_opening_done
+			country_exists = JAP
+			JAP = {
+				is_subject = no
+				has_capitulated = no
+			}
+			country_exists = PHI
+			PHI = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		set_global_flag = PC_launch_PHI
+		if = {
+			limit = {
+				JAP = {
+					has_country_flag = PC_bush
+				}
+				always = yes
+			}
+			JAP = {
+				clr_country_flag = PC_bush
+			}
+			JAP = {
+				set_country_flag = PC_toyoda
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Akio Toyoda"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+				set_cosmetic_tag = PC_japan
+			}
+			PC_manila = yes
+		}
+		else = {
+			PC_start_final_PHI = yes
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = PC_abroad
+			NOT = {
+				has_global_flag = PC_returned
+			}
+			has_global_flag = {
+				flag = PC_abroad
+				days > 0
+			}
+			OR = {
+				has_global_flag = PC_repelled
+				NOT = {
+					any_country = {
+						has_country_flag = PC_defender
+						NOT = {
+							has_country_flag = PC_fallen
+						}
+						has_capitulated = no
+					}
+				}
+			}
+		}
+		PC_end_intervention = yes
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_homefront
+			}
+			has_global_flag = PC_complete
+			country_exists = KOR
+			KOR = {
+				is_subject = no
+				has_capitulated = no
+			}
+			KOR = {
+				has_country_flag = PC_victor
+			}
+			date > 2026.1.1
+		}
+		set_global_flag = PC_homefront
+		set_global_flag = PC_abroad
+		KOR = {
+			set_country_flag = PC_invader
+			every_other_country = {
+				limit = {
+					OR = {
+						tag = THA
+						tag = KHM
+						tag = LAO
+						tag = VIE
+						tag = MLS
+						tag = SGP
+						tag = BNG
+						tag = ALF
+						tag = PGM
+						tag = MNM
+						tag = BMN
+						tag = MTA
+					}
+					NOT = {
+						is_in_faction_with = PREV
+					}
+					NOT = {
+						is_subject_of = PREV
+					}
+					is_subject = no
+					has_capitulated = no
+				}
+				set_country_flag = PC_defender
+				PREV = {
+					if = {
+						limit = {
+							country_exists = PREV
+							NOT = {
+								has_war_with = PREV
+							}
+						}
+						declare_war_on = {
+							target = PREV
+							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_manila_action
+			}
+			has_global_flag = PC_complete
+			country_exists = PHI
+			PHI = {
+				is_subject = no
+				has_capitulated = no
+			}
+			PHI = {
+				has_country_flag = PC_victor
+			}
+			date > 2029.1.2
+			has_global_flag = SA_election29
+			NOT = {
+				has_global_flag = SA_superpower
+			}
+			any_country = {
+				SE_expansionist = yes
+			}
+		}
+		set_global_flag = PC_manila_action
+		set_global_flag = PC_abroad
+		PHI = {
+			set_country_flag = PC_invader
+			every_other_country = {
+				limit = {
+					SE_expansionist = yes
+					NOT = {
+						is_in_faction_with = PREV
+					}
+					NOT = {
+						is_subject_of = PREV
+					}
+					is_subject = no
+					has_capitulated = no
+				}
+				set_country_flag = PC_defender
+				PREV = {
+					if = {
+						limit = {
+							country_exists = PREV
+							NOT = {
+								has_war_with = PREV
+							}
+						}
+						declare_war_on = {
+							target = PREV
+							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_megumi
+			}
+			has_global_flag = PC_complete
+			country_exists = JAP
+			JAP = {
+				is_subject = no
+				has_capitulated = no
+			}
+			JAP = {
+				has_country_flag = PC_victor
+			}
+			JAP = {
+				has_country_flag = PC_saito
+			}
+			date > 2026.1.1
+		}
+		set_global_flag = PC_megumi
+		set_global_flag = PC_abroad
+		JAP = {
+			set_country_flag = PC_invader
+			every_other_country = {
+				limit = {
+					OR = {
+						tag = THA
+						tag = KHM
+						tag = LAO
+						tag = VIE
+						tag = MLS
+						tag = SGP
+						tag = BNG
+						tag = ALF
+						tag = PGM
+						tag = MNM
+						tag = BMN
+						tag = MTA
+					}
+					NOT = {
+						is_in_faction_with = PREV
+					}
+					NOT = {
+						is_subject_of = PREV
+					}
+					is_subject = no
+					has_capitulated = no
+				}
+				set_country_flag = PC_defender
+				PREV = {
+					if = {
+						limit = {
+							country_exists = PREV
+							NOT = {
+								has_war_with = PREV
+							}
+						}
+						declare_war_on = {
+							target = PREV
+							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_committee_abroad
+			}
+			has_global_flag = PC_complete
+			country_exists = JAP
+			JAP = {
+				is_subject = no
+				has_capitulated = no
+			}
+			JAP = {
+				has_country_flag = PC_victor
+			}
+			JAP = {
+				has_country_flag = PC_committee
+			}
+			date > 2026.1.1
+		}
+		set_global_flag = PC_committee_abroad
+		if = {
+			limit = {
+				country_exists = ALF
+				ALF = {
+					is_subject = no
+					has_capitulated = no
+				}
+				ALF = {
+					has_country_flag = SE_unifier
+				}
+			}
+			if = {
+				limit = {
+					JAP = {
+						is_subject = no
+						has_capitulated = no
+						is_in_faction = no
+					}
+					ALF = {
+						is_subject = no
+						has_capitulated = no
+						is_in_faction = no
+					}
+				}
+				JAP = {
+					if = {
+						limit = {
+							is_subject = no
+							is_in_faction = no
+						}
+						create_faction_from_template = {
+							template = faction_template_generic
+							name = PC_pacific_socialism
+						}
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = ALF
+							ALF = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = ALF
+							}
+						}
+						add_to_faction = ALF
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					JAP = {
+						is_faction_leader = yes
+					}
+				}
+				JAP = {
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = ALF
+							ALF = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = ALF
+							}
+						}
+						add_to_faction = ALF
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					ALF = {
+						is_faction_leader = yes
+					}
+				}
+				ALF = {
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = JAP
+							JAP = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = JAP
+							}
+						}
+						add_to_faction = JAP
+					}
+				}
+			}
+			set_global_flag = PC_helping_alf
+		}
+		else = {
+			set_global_flag = PC_abroad
+			JAP = {
+				set_country_flag = PC_invader
+				every_other_country = {
+					limit = {
+						OR = {
+							tag = THA
+							tag = KHM
+							tag = LAO
+							tag = VIE
+							tag = MLS
+							tag = SGP
+							tag = BNG
+							tag = ALF
+							tag = PGM
+							tag = MNM
+							tag = BMN
+							tag = MTA
+						}
+						NOT = {
+							is_in_faction_with = PREV
+						}
+						NOT = {
+							is_subject_of = PREV
+						}
+						is_subject = no
+						has_capitulated = no
+					}
+					set_country_flag = PC_defender
+					PREV = {
+						if = {
+							limit = {
+								country_exists = PREV
+								NOT = {
+									has_war_with = PREV
+								}
+							}
+							declare_war_on = {
+								target = PREV
+								type = annex_everything
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_russian_campaign
+			}
+			has_global_flag = PC_complete
+			country_exists = JAP
+			JAP = {
+				is_subject = no
+				has_capitulated = no
+			}
+			JAP = {
+				has_country_flag = PC_victor
+			}
+			JAP = {
+				has_country_flag = PC_union
+			}
+			any_country = {
+				LHL_is_russian_government = yes
+			}
+		}
+		set_global_flag = PC_russian_campaign
+		set_global_flag = PC_abroad
+		JAP = {
+			set_country_flag = PC_invader
+			every_other_country = {
+				limit = {
+					LHL_is_russian_government = yes
+					NOT = {
+						is_in_faction_with = PREV
+					}
+					NOT = {
+						is_subject_of = PREV
+					}
+					is_subject = no
+					has_capitulated = no
+				}
+				set_country_flag = PC_defender
+				PREV = {
+					if = {
+						limit = {
+							country_exists = PREV
+							NOT = {
+								has_war_with = PREV
+							}
+						}
+						declare_war_on = {
+							target = PREV
+							type = annex_everything
+						}
+					}
+				}
+			}
+		}
+		JAP = {
+			set_country_flag = PC_russia
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_kimura_choice
+			}
+			has_global_flag = PC_complete
+			country_exists = JAP
+			JAP = {
+				is_subject = no
+				has_capitulated = no
+			}
+			JAP = {
+				has_country_flag = PC_victor
+			}
+			JAP = {
+				has_country_flag = PC_kimura
+			}
+			date > 2029.12.31
+		}
+		set_global_flag = PC_kimura_choice
+		if = {
+			limit = {
+				SA_eurasia = yes
+			}
+			if = {
+				limit = {
+					JAP = {
+						is_subject = no
+						has_capitulated = no
+						is_in_faction = no
+					}
+					MSC = {
+						is_subject = no
+						has_capitulated = no
+						is_in_faction = no
+					}
+				}
+				JAP = {
+					if = {
+						limit = {
+							is_subject = no
+							is_in_faction = no
+						}
+						create_faction_from_template = {
+							template = faction_template_generic
+							name = PC_eurasia
+						}
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = MSC
+							MSC = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = MSC
+							}
+						}
+						add_to_faction = MSC
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					JAP = {
+						is_faction_leader = yes
+					}
+				}
+				JAP = {
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = MSC
+							MSC = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = MSC
+							}
+						}
+						add_to_faction = MSC
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					MSC = {
+						is_faction_leader = yes
+					}
+				}
+				MSC = {
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = JAP
+							JAP = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = JAP
+							}
+						}
+						add_to_faction = JAP
+					}
+				}
+			}
+		}
+		else = {
+			SA_alliance = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_yamamoto_choice
+			}
+			has_global_flag = PC_complete
+			country_exists = JAP
+			JAP = {
+				is_subject = no
+				has_capitulated = no
+			}
+			JAP = {
+				has_country_flag = PC_victor
+			}
+			JAP = {
+				has_country_flag = PC_yamamoto
+			}
+			date > 2029.12.31
+		}
+		set_global_flag = PC_yamamoto_choice
+		if = {
+			limit = {
+				GER = {
+					CE_rottgen_partner = yes
+				}
+			}
+			if = {
+				limit = {
+					JAP = {
+						is_subject = no
+						has_capitulated = no
+						is_in_faction = no
+					}
+					GER = {
+						is_subject = no
+						has_capitulated = no
+						is_in_faction = no
+					}
+				}
+				JAP = {
+					if = {
+						limit = {
+							is_subject = no
+							is_in_faction = no
+						}
+						create_faction_from_template = {
+							template = faction_template_generic
+							name = PC_green_partnership
+						}
+					}
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = GER
+							GER = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = GER
+							}
+						}
+						add_to_faction = GER
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					JAP = {
+						is_faction_leader = yes
+					}
+				}
+				JAP = {
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = GER
+							GER = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = GER
+							}
+						}
+						add_to_faction = GER
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					GER = {
+						is_faction_leader = yes
+					}
+				}
+				GER = {
+					if = {
+						limit = {
+							is_faction_leader = yes
+							country_exists = JAP
+							JAP = {
+								is_subject = no
+								is_in_faction = no
+								has_capitulated = no
+							}
+							NOT = {
+								has_war_with = JAP
+							}
+						}
+						add_to_faction = JAP
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				SA_germany_absent = yes
+			}
+			SA_alliance = yes
+		}
+	}
+}

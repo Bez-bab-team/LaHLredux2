@@ -1,0 +1,95 @@
+division_template = {
+	name = "MAL Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "MAL Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "MAL Motorized 01"
+		location = 2720
+		division_template = "MAL Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MAL Infantry 02"
+		location = 5933
+		division_template = "MAL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MAL Infantry 03"
+		location = 8095
+		division_template = "MAL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MAL Infantry 04"
+		location = 14982
+		division_template = "MAL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MAL Motorized 05"
+		location = 6878
+		division_template = "MAL Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MAL Infantry 06"
+		location = 47
+		division_template = "MAL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MAL Infantry 07"
+		location = 14361
+		division_template = "MAL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

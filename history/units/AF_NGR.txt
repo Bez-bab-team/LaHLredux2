@@ -1,0 +1,74 @@
+division_template = {
+	name = "NGR Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "NGR Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "NGR Motorized 01"
+		location = 1466
+		division_template = "NGR Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "NGR Infantry 02"
+		location = 4896
+		division_template = "NGR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "NGR Infantry 03"
+		location = 8953
+		division_template = "NGR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "NGR Infantry 04"
+		location = 14470
+		division_template = "NGR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

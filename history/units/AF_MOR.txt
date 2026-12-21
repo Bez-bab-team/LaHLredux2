@@ -1,0 +1,102 @@
+division_template = {
+	name = "MOR Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "MOR Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "MOR Motorized 01"
+		location = 8683
+		division_template = "MOR Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MOR Infantry 02"
+		location = 9311
+		division_template = "MOR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MOR Infantry 03"
+		location = 12694
+		division_template = "MOR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MOR Infantry 04"
+		location = 4619
+		division_template = "MOR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MOR Motorized 05"
+		location = 12634
+		division_template = "MOR Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MOR Infantry 06"
+		location = 9789
+		division_template = "MOR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MOR Infantry 07"
+		location = 4680
+		division_template = "MOR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MOR Infantry 08"
+		location = 7274
+		division_template = "MOR Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

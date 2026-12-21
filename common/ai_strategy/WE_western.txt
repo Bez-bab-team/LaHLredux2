@@ -1,0 +1,527 @@
+WE_front_SPA_POR = {
+	allowed = {
+		tag = SPA
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = POR
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = POR
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_POR_SPA = {
+	allowed = {
+		tag = POR
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = SPA
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = SPA
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_SPA_CAT = {
+	allowed = {
+		tag = SPA
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = CAT
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = CAT
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_CAT_SPA = {
+	allowed = {
+		tag = CAT
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = SPA
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = SPA
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_SPA_AND = {
+	allowed = {
+		tag = SPA
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = AND
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = AND
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_AND_SPA = {
+	allowed = {
+		tag = AND
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = SPA
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = SPA
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_POR_CAT = {
+	allowed = {
+		tag = POR
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = CAT
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = CAT
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_CAT_POR = {
+	allowed = {
+		tag = CAT
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = POR
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = POR
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_POR_AND = {
+	allowed = {
+		tag = POR
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = AND
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = AND
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_AND_POR = {
+	allowed = {
+		tag = AND
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = POR
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = POR
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_CAT_AND = {
+	allowed = {
+		tag = CAT
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = AND
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = AND
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_AND_CAT = {
+	allowed = {
+		tag = AND
+	}
+	enable = {
+		has_global_flag = WE_iberian_war
+		has_war_with = CAT
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_iberian_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = CAT
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_HOL_BEL = {
+	allowed = {
+		tag = HOL
+	}
+	enable = {
+		has_global_flag = WE_lowlands_war
+		has_war_with = BEL
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_lowlands_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = BEL
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_BEL_HOL = {
+	allowed = {
+		tag = BEL
+	}
+	enable = {
+		has_global_flag = WE_lowlands_war
+		has_war_with = HOL
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_lowlands_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = HOL
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_HOL_LUX = {
+	allowed = {
+		tag = HOL
+	}
+	enable = {
+		has_global_flag = WE_lowlands_war
+		has_war_with = LUX
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_lowlands_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = LUX
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_LUX_HOL = {
+	allowed = {
+		tag = LUX
+	}
+	enable = {
+		has_global_flag = WE_lowlands_war
+		has_war_with = HOL
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_lowlands_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = HOL
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_BEL_LUX = {
+	allowed = {
+		tag = BEL
+	}
+	enable = {
+		has_global_flag = WE_lowlands_war
+		has_war_with = LUX
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_lowlands_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = LUX
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_LUX_BEL = {
+	allowed = {
+		tag = LUX
+	}
+	enable = {
+		has_global_flag = WE_lowlands_war
+		has_war_with = BEL
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_lowlands_war
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = BEL
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_HOL_FCR = {
+	allowed = {
+		tag = HOL
+	}
+	enable = {
+		has_global_flag = WE_march_active
+		has_war_with = FCR
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_march_active
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = FCR
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_FCR_HOL = {
+	allowed = {
+		tag = FCR
+	}
+	enable = {
+		has_global_flag = WE_march_active
+		has_war_with = HOL
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_march_active
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = HOL
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_BEL_FCR = {
+	allowed = {
+		tag = BEL
+	}
+	enable = {
+		has_global_flag = WE_march_active
+		has_war_with = FCR
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_march_active
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = FCR
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_FCR_BEL = {
+	allowed = {
+		tag = FCR
+	}
+	enable = {
+		has_global_flag = WE_march_active
+		has_war_with = BEL
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_march_active
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = BEL
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_LUX_FCR = {
+	allowed = {
+		tag = LUX
+	}
+	enable = {
+		has_global_flag = WE_march_active
+		has_war_with = FCR
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_march_active
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = FCR
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+WE_front_FCR_LUX = {
+	allowed = {
+		tag = FCR
+	}
+	enable = {
+		has_global_flag = WE_march_active
+		has_war_with = LUX
+	}
+	abort = {
+		NOT = {
+			has_global_flag = WE_march_active
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = LUX
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}

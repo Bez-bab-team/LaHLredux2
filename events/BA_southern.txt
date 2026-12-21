@@ -1,0 +1,379 @@
+add_namespace = LHL_BA
+
+country_event = {
+	id = LHL_BA.1
+	hidden = yes
+	is_triggered_only = yes
+	trigger = {
+		OR = {
+			tag = ROM
+			tag = ANR
+			tag = SBT
+			tag = SLV
+			tag = BOS
+			tag = YUG
+			tag = CRO
+			tag = GRE
+			tag = ALB
+			tag = BUL
+			tag = MAC
+			tag = ATH
+			tag = BYZ
+			tag = LZO
+			tag = LUM
+			tag = PAD
+			tag = TYR
+			tag = TUS
+			tag = VNZ
+			tag = SAN
+			tag = SIC
+			tag = UAS
+		}
+	}
+	immediate = {
+		if = {
+			limit = {
+				tag = ROM
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_ROM"
+			}
+		}
+		if = {
+			limit = {
+				tag = ANR
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_ANR"
+			}
+		}
+		if = {
+			limit = {
+				tag = SBT
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_SBT"
+			}
+		}
+		if = {
+			limit = {
+				tag = SLV
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_SLV"
+			}
+		}
+		if = {
+			limit = {
+				tag = BOS
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_BOS"
+			}
+		}
+		if = {
+			limit = {
+				tag = YUG
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_YUG"
+			}
+		}
+		if = {
+			limit = {
+				tag = CRO
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_CRO"
+			}
+		}
+		if = {
+			limit = {
+				tag = GRE
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_GRE"
+			}
+		}
+		if = {
+			limit = {
+				tag = ALB
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_ALB"
+			}
+		}
+		if = {
+			limit = {
+				tag = BUL
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_BUL"
+			}
+		}
+		if = {
+			limit = {
+				tag = MAC
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_MAC"
+			}
+		}
+		if = {
+			limit = {
+				tag = ATH
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_ATH"
+			}
+		}
+		if = {
+			limit = {
+				tag = BYZ
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_BYZ"
+			}
+		}
+		if = {
+			limit = {
+				tag = LZO
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_LZO"
+			}
+		}
+		if = {
+			limit = {
+				tag = LUM
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_LUM"
+			}
+		}
+		if = {
+			limit = {
+				tag = PAD
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_PAD"
+			}
+		}
+		if = {
+			limit = {
+				tag = TYR
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_TYR"
+			}
+		}
+		if = {
+			limit = {
+				tag = TUS
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_TUS"
+			}
+		}
+		if = {
+			limit = {
+				tag = VNZ
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_VNZ"
+			}
+		}
+		if = {
+			limit = {
+				tag = SAN
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_SAN"
+			}
+		}
+		if = {
+			limit = {
+				tag = SIC
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_SIC"
+			}
+		}
+		if = {
+			limit = {
+				tag = UAS
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+				}
+				load_oob = "BA_UAS"
+			}
+		}
+	}
+}
+
+country_event = {
+	id = LHL_BA.2
+	hidden = yes
+	is_triggered_only = yes
+	trigger = {
+		NOT = {
+			has_global_flag = BA_romanian_finished
+		}
+		NOT = {
+			has_global_flag = BA_romanian_war
+		}
+	}
+	immediate = {
+		BA_romanian_open = yes
+	}
+}
+
+country_event = {
+	id = LHL_BA.3
+	hidden = yes
+	is_triggered_only = yes
+	trigger = {
+		country_exists = TUR
+		TUR = {
+			owns_state = 685
+		}
+		NOT = {
+			has_global_flag = BA_cyprus
+		}
+	}
+	immediate = {
+		if = {
+			limit = {
+				country_exists = TUR
+			}
+			annex_country = {
+				target = TUR
+				transfer_troops = no
+			}
+		}
+		add_state_core = 685
+		add_ideas = BA_erdogan
+		set_global_flag = BA_cyprus
+	}
+}
+
+country_event = {
+	id = LHL_BA.10
+	title = LHL_BA.10.t
+	desc = LHL_BA.10.d
+	is_triggered_only = yes
+	trigger = {
+		has_global_flag = BA_partition
+		NOT = {
+			has_global_flag = BA_unthinkable_chosen
+		}
+		tag = HUN
+	}
+	option = {
+		name = LHL_BA.10.a
+		ai_chance = {
+			factor = 90
+		}
+		set_global_flag = BA_unthinkable_chosen
+	}
+	option = {
+		name = LHL_BA.10.b
+		ai_chance = {
+			factor = 10
+		}
+		set_global_flag = BA_unthinkable_chosen
+		BA_unthinkable = yes
+	}
+}
+
+country_event = {
+	id = LHL_BA.20
+	hidden = yes
+	is_triggered_only = yes
+	trigger = {
+		country_exists = SIC
+		SIC = {
+			is_subject = no
+			has_capitulated = no
+		}
+		country_exists = LUM
+		LUM = {
+			is_subject = no
+			has_capitulated = no
+		}
+		NOT = {
+			has_global_flag = BA_sicilian_war
+		}
+		NOT = {
+			has_global_flag = BA_sicily_done
+		}
+	}
+	immediate = {
+		BA_messina = yes
+	}
+}

@@ -1,0 +1,138 @@
+characters={
+	PGM_aung_san_suu_kyi={
+		name="Aung San Suu Kyi"
+		portraits={
+			civilian={
+				large="gfx/leaders/PGM/Portrait_PGM_aung_san_suu_kyi.dds"
+			}
+		}
+		country_leader={
+			ideology=nazbol_gang
+			expire="1.1.1.1"
+			id=-1
+		}
+	}
+	PGM_alexander_roberts={
+		name="Alexander Roberts"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=religious_millennialism
+			traits={ armaments_organizer }
+			expire="2030.1.1.14"
+			id=-1
+		}
+	}
+	PGM_john_taylor={
+		name="John Taylor"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=leftwing_chauvinism
+			expire="2033.1.1.14"
+			id=-1
+		}
+	}
+	PGM_jim_williams={
+		name="Jim Williams"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=soviet_marxism
+			traits={ ideological_crusader }
+			expire="2036.1.1.14"
+			id=-1
+		}
+	}
+	PGM_marcus_wilson={
+		name="Marcus Wilson"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=labor_socialism
+			traits={ armaments_organizer }
+			expire="2039.1.1.14"
+			id=-1
+		}
+	}
+	PGM_jonas_walker={
+		name="Jonas Walker"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=accelerationism
+			traits={ tenacious_negotiator captain_of_industry }
+			expire="2026.1.1.14"
+			id=-1
+		}
+	}
+	PGM_marcus_white={
+		name="Marcus White"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=nazbol_gang
+			expire="2029.1.1.14"
+			id=-1
+		}
+	}
+	PGM_johannes_jones={
+		name="Johannes Jones"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=christian_democracy
+			expire="2032.1.1.14"
+			id=-1
+		}
+	}
+	PGM_alex_roberts={
+		name="Alex Roberts"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=neoluddism
+			traits={ appeaser }
+			expire="2035.1.1.14"
+			id=-1
+		}
+	}
+	PGM_bob_smith={
+		name="Bob Smith"
+		portraits={
+			civilian={
+				large="gfx/leaders/Generics/leader_unknown.dds"
+			}
+		}
+		country_leader={
+			ideology=theodemocracy
+			traits={ compassionate_gentleman fortification_engineer }
+			expire="2037.1.1.14"
+			id=-1
+		}
+	}
+}

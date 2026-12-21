@@ -1,0 +1,9 @@
+SE_royalists = {
+	army_org_factor = -0.10
+	army_attack_factor = -0.10
+}
+
+SE_reconstruction = {
+	production_speed_buildings_factor = 0.1
+	stability_factor = 0.05
+}

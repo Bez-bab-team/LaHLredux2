@@ -1,0 +1,88 @@
+division_template = {
+	name = "BUL Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "BUL Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "BUL Motorized 01"
+		location = 11639
+		division_template = "BUL Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BUL Infantry 02"
+		location = 11640
+		division_template = "BUL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BUL Infantry 03"
+		location = 1157
+		division_template = "BUL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BUL Infantry 04"
+		location = 9809
+		division_template = "BUL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BUL Motorized 05"
+		location = 9257
+		division_template = "BUL Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BUL Infantry 06"
+		location = 2461
+		division_template = "BUL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

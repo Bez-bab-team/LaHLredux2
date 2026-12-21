@@ -1,0 +1,25 @@
+SCA_foreign_mission = {
+	send_volunteer_divisions_required = -1
+	send_volunteer_size = 1
+}
+
+SCA_reconstruction = {
+	industrial_capacity_factory = -0.10
+	training_time_army_factor = 0.1
+}
+
+SCA_setback = {
+	stability_factor = -0.12
+	war_support_factor = -0.15
+	army_org_factor = -0.08
+}
+
+SCA_disintegration = {
+	industrial_capacity_factory = -0.25
+	army_org_factor = -0.20
+	stability_factor = -0.15
+}
+
+SCA_winter_pressure = {
+	surrender_limit = -0.25
+}

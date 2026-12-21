@@ -1,0 +1,591 @@
+AF_calendar = {
+	if = {
+		limit = {
+			has_global_flag = AF_claimants_open
+			has_global_flag = {
+				flag = AF_claimants_open
+				days > 0
+			}
+		}
+		AF_resolve_claimants = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_tribes_open
+			has_global_flag = {
+				flag = AF_tribes_open
+				days > 0
+			}
+		}
+		AF_resolve_tribes = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = {
+				flag = AF_tripoli_winner
+				days > 29
+			}
+			NOT = {
+				has_global_flag = AF_tribes_open
+			}
+			NOT = {
+				has_global_flag = AF_tribes_done
+			}
+			country_exists = UAS
+			UAS = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		AF_start_tribes = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_fractured
+			NOT = {
+				has_global_flag = AF_orphan_checked
+			}
+			NOT = {
+				country_exists = HFT
+			}
+			NOT = {
+				country_exists = UAS
+			}
+		}
+		AF_orphaned_libya = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_fractured
+			NOT = {
+				has_global_flag = AF_orphan_checked
+			}
+			NOT = {
+				country_exists = HFT
+			}
+			country_exists = UAS
+			UAS = {
+				is_subject = no
+				has_capitulated = no
+			}
+			NOT = {
+				has_global_flag = AF_claimants_open
+			}
+		}
+		AF_tripoli_alliance = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_saif
+			NOT = {
+				has_global_flag = AF_italian_governor
+			}
+			has_global_flag = BA_south_done
+			any_country = {
+				OR = {
+					tag = SIC
+					tag = LUM
+					tag = LZO
+					tag = TUS
+					tag = PAD
+					tag = VNZ
+					tag = TYR
+				}
+				is_subject_of = UAS
+			}
+		}
+		set_global_flag = AF_italian_governor
+		random_country = {
+			limit = {
+				OR = {
+					tag = SIC
+					tag = LUM
+					tag = LZO
+					tag = TUS
+					tag = PAD
+					tag = VNZ
+					tag = TYR
+				}
+				is_subject_of = UAS
+			}
+			set_country_flag = AF_governor
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_governor
+			}
+			set_politics = {
+				ruling_party = hegemonism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = hegemonism
+				popularity = 1.0
+			}
+			create_country_leader = {
+				name = "Khalifa Haftar"
+				picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+				ideology = stratocracy
+				traits = {
+				}
+			}
+			set_cosmetic_tag = AF_republic
+			every_state = {
+				limit = {
+					has_state_flag = BA_italy
+					owner = {
+						is_subject_of = UAS
+					}
+					NOT = {
+						is_owned_by = PREV
+					}
+				}
+				transfer_state_to = PREV
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_sahara_open
+			has_global_flag = {
+				flag = AF_sahara_open
+				days > 0
+			}
+		}
+		AF_resolve_sahara = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_rematch_open
+			has_global_flag = {
+				flag = AF_rematch_open
+				days > 0
+			}
+		}
+		AF_resolve_rematch = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_rematch_done
+			NOT = {
+				has_global_flag = AF_algeria_open
+			}
+			NOT = {
+				has_global_flag = AF_algeria_done
+			}
+			country_exists = MOR
+			MOR = {
+				is_subject = no
+				has_capitulated = no
+			}
+			country_exists = ALG
+			ALG = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		AF_start_algeria = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_algeria_open
+			has_global_flag = {
+				flag = AF_algeria_open
+				days > 0
+			}
+		}
+		AF_resolve_algeria = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_submission_open
+			has_global_flag = {
+				flag = AF_submission_open
+				days > 0
+			}
+		}
+		AF_resolve_submission = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_maghreb_open
+			has_global_flag = {
+				flag = AF_maghreb_open
+				days > 0
+			}
+		}
+		AF_resolve_maghreb = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_algeria_done
+			has_global_flag = AF_stabilized
+			NOT = {
+				has_global_flag = AF_maghreb_ready
+			}
+			NOT = {
+				has_global_flag = AF_fractured
+			}
+			country_exists = UAS
+			UAS = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		AF_axis = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_orphan_checked
+			NOT = {
+				has_global_flag = AF_maghreb_ready
+			}
+		}
+		set_global_flag = AF_maghreb_ready
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_horn_open
+			has_global_flag = {
+				flag = AF_horn_open
+				days > 0
+			}
+		}
+		AF_resolve_horn = yes
+	}
+	if = {
+		limit = {
+			date > 2022.1.15
+			NOT = {
+				has_global_flag = AF_horn_done
+			}
+			NOT = {
+				has_global_flag = AF_horn_open
+			}
+			country_exists = SOM
+			SOM = {
+				is_subject = no
+				has_capitulated = no
+			}
+			country_exists = ETH
+			ETH = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		AF_start_horn = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_congress_open
+			has_global_flag = {
+				flag = AF_congress_open
+				days > 0
+			}
+		}
+		AF_resolve_congress = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_sahel_open
+			has_global_flag = {
+				flag = AF_sahel_open
+				days > 0
+			}
+		}
+		AF_resolve_sahel = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = {
+				flag = AF_sahel_talks
+				days > 29
+			}
+			date > 2022.1.1
+			NOT = {
+				has_global_flag = AF_conference_held
+			}
+		}
+		AF_conference = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_coast_open
+			has_global_flag = {
+				flag = AF_coast_open
+				days > 0
+			}
+		}
+		AF_resolve_coast = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_niger_open
+			has_global_flag = {
+				flag = AF_niger_open
+				days > 0
+			}
+		}
+		AF_resolve_niger = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_cameroon_open
+			has_global_flag = {
+				flag = AF_cameroon_open
+				days > 0
+			}
+		}
+		AF_resolve_cameroon = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_rivals_open
+			has_global_flag = {
+				flag = AF_rivals_open
+				days > 0
+			}
+		}
+		AF_resolve_rivals = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_breakaway_open
+			has_global_flag = {
+				flag = AF_breakaway_open
+				days > 0
+			}
+		}
+		AF_resolve_breakaway = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_against_cameroon_open
+			has_global_flag = {
+				flag = AF_against_cameroon_open
+				days > 0
+			}
+		}
+		AF_resolve_against_cameroon = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_niger_done
+			has_global_flag = AF_cameroon_done
+			NOT = {
+				has_global_flag = AF_gulf_second
+			}
+		}
+		AF_gulf_round = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_car_open
+			has_global_flag = {
+				flag = AF_car_open
+				days > 0
+			}
+		}
+		AF_resolve_car = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = {
+				flag = AF_gulf_decided
+				days > 6
+			}
+			NOT = {
+				has_global_flag = AF_car_open
+			}
+			NOT = {
+				has_global_flag = AF_car_done
+			}
+		}
+		AF_start_car = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_intervention_open
+			has_global_flag = {
+				flag = AF_intervention_open
+				days > 0
+			}
+		}
+		AF_resolve_intervention = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_west_ready
+			has_global_flag = AF_central_ready
+			NOT = {
+				has_global_flag = AF_intervention_checked
+			}
+			date > 2022.2.1
+		}
+		AF_proceed_coast = yes
+	}
+	if = {
+		limit = {
+			date > 2025.3.1
+			has_global_flag = AF_coastal_settlement
+			has_global_flag = AF_stabilized
+			has_global_flag = AF_sahel_ready
+			has_global_flag = AF_horn_done
+			has_global_flag = AF_maghreb_ready
+			NOT = {
+				has_global_flag = AF_continental_checked
+			}
+			NOT = {
+				has_global_flag = AF_maghreb_open
+			}
+			NOT = {
+				has_global_flag = AF_submission_open
+			}
+			NOT = {
+				has_global_flag = AF_tribes_open
+			}
+			NOT = {
+				has_global_flag = AF_claimants_open
+			}
+		}
+		AF_final_decision = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_continental_open
+			has_global_flag = {
+				flag = AF_continental_open
+				days > 0
+			}
+		}
+		AF_final_check = yes
+	}
+	if = {
+		limit = {
+			date > 2028.1.1
+			NOT = {
+				has_global_flag = AF_mankon_succession
+			}
+			country_exists = CMR
+			CMR = {
+				is_subject = no
+				has_capitulated = no
+			}
+			CMR = {
+				has_country_flag = AF_gulf_victor
+			}
+		}
+		set_global_flag = AF_mankon_succession
+		CMR = {
+			set_politics = {
+				ruling_party = regressionism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = regressionism
+				popularity = 1.0
+			}
+			create_country_leader = {
+				name = "Fon Angwafo IV"
+				picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+				ideology = neo_feudalism
+				traits = {
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_mandate
+			has_global_flag = AF_continental_done
+			NOT = {
+				has_global_flag = AF_mandate_resolved
+			}
+			date > 2029.12.31
+			country_exists = GHA
+			GHA = {
+				is_subject = no
+				has_capitulated = no
+			}
+			GHA = {
+				has_war = no
+			}
+		}
+		AF_mandate_end = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_europe_open
+			has_global_flag = {
+				flag = AF_europe_open
+				days > 0
+			}
+		}
+		AF_resolve_europe = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_continental_done
+			date > 2027.12.31
+			date < 2031.1.1
+			NOT = {
+				has_global_flag = AF_european_campaign
+			}
+			AF_european_mandate = yes
+			any_country = {
+				is_subject = no
+				has_capitulated = no
+				NOT = {
+					owns_state = 1160
+				}
+				NOT = {
+					has_country_flag = AF_combatant
+				}
+				NOT = {
+					tag = UAS
+				}
+				NOT = {
+					is_in_faction_with = UAS
+				}
+				NOT = {
+					OR = {
+						tag = ATH
+						tag = ESS
+						tag = UKS
+					}
+				}
+				OR = {
+					owns_state = 653
+					owns_state = 189
+				}
+			}
+		}
+		AF_start_europe = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_succession
+			NOT = {
+				has_global_flag = AF_stabilized
+			}
+			country_exists = UAS
+			OR = {
+				AND = {
+					has_global_flag = AF_standard
+					has_global_flag = {
+						flag = AF_succession
+						days > 364
+					}
+				}
+				AND = {
+					has_global_flag = AF_extended
+					has_global_flag = {
+						flag = AF_succession
+						days > 547
+					}
+				}
+			}
+		}
+		AF_stabilize = yes
+	}
+}

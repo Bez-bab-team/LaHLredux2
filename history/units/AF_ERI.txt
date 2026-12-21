@@ -1,0 +1,67 @@
+division_template = {
+	name = "ERI Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "ERI Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "ERI Motorized 01"
+		location = 2675
+		division_template = "ERI Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ERI Infantry 02"
+		location = 6867
+		division_template = "ERI Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ERI Infantry 03"
+		location = 2131
+		division_template = "ERI Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

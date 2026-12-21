@@ -1,0 +1,5428 @@
+ME_standstill = {
+	set_global_flag = ME_finished
+	set_global_flag = ME_detente
+}
+
+ME_iraqi_breakup = {
+	SHI = {
+		add_state_core = 784
+		transfer_state = 784
+		add_state_core = 785
+		transfer_state = 785
+		add_state_core = 786
+		transfer_state = 786
+		add_state_core = 787
+		transfer_state = 787
+		add_state_core = 788
+		transfer_state = 788
+		add_state_core = 789
+		transfer_state = 789
+		add_state_core = 790
+		transfer_state = 790
+		add_state_core = 792
+		transfer_state = 792
+	}
+	SHI = {
+		if = {
+			limit = {
+				owns_state = 785
+			}
+			set_capital = {
+				state = 785
+			}
+		}
+	}
+	if = {
+		limit = {
+			IRQ = {
+				controls_state = 960
+			}
+			960 = {
+				is_owned_by = IRQ
+			}
+		}
+		SHI = {
+			add_state_core = 960
+			transfer_state = 960
+		}
+	}
+	else = {
+		set_global_flag = ME_pending_dammam
+	}
+	if = {
+		limit = {
+			country_exists = SKD
+			SKD = {
+				is_subject = no
+				has_capitulated = no
+			}
+			NOT = {
+				has_global_flag = ME_hot
+			}
+		}
+		SKD = {
+			add_state_core = 798
+			transfer_state = 798
+			add_state_core = 799
+			transfer_state = 799
+			add_state_core = 800
+			transfer_state = 800
+		}
+		SKD = {
+			if = {
+				limit = {
+					owns_state = 799
+				}
+				set_capital = {
+					state = 799
+				}
+			}
+			set_cosmetic_tag = ME_union
+		}
+	}
+	else = {
+		IQK = {
+			add_state_core = 798
+			transfer_state = 798
+			add_state_core = 799
+			transfer_state = 799
+		}
+		IQK = {
+			if = {
+				limit = {
+					owns_state = 799
+				}
+				set_capital = {
+					state = 799
+				}
+			}
+		}
+	}
+	IRQ = {
+		if = {
+			limit = {
+				owns_state = 793
+			}
+			set_capital = {
+				state = 793
+			}
+		}
+	}
+}
+
+ME_collapse_irq = {
+	ME_iraqi_breakup = yes
+	if = {
+		limit = {
+			country_exists = IRQ
+		}
+		IRQ = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+	}
+	if = {
+		limit = {
+			country_exists = YEM
+		}
+		if = {
+			limit = {
+				country_exists = YEM
+				YEM = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					YEM = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = YEM
+				}
+				YEM = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = YEM
+						YEM = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = YEM
+						}
+					}
+					add_to_faction = YEM
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = HOU
+		}
+		if = {
+			limit = {
+				country_exists = HOU
+				HOU = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					HOU = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = HOU
+				}
+				HOU = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = HOU
+						HOU = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = HOU
+						}
+					}
+					add_to_faction = HOU
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ASS
+		}
+		if = {
+			limit = {
+				country_exists = ASS
+				ASS = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					ASS = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ASS
+				}
+				ASS = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = ASS
+						ASS = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = ASS
+						}
+					}
+					add_to_faction = ASS
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SYR
+		}
+		if = {
+			limit = {
+				country_exists = SYR
+				SYR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SYR = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SYR
+				}
+				SYR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SYR
+						SYR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SYR
+						}
+					}
+					add_to_faction = SYR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SKD
+		}
+		if = {
+			limit = {
+				country_exists = SKD
+				SKD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SKD = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SKD
+				}
+				SKD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SKD
+						SKD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SKD
+						}
+					}
+					add_to_faction = SKD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = DRU
+		}
+		if = {
+			limit = {
+				country_exists = DRU
+				DRU = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					DRU = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = DRU
+				}
+				DRU = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = DRU
+						DRU = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = DRU
+						}
+					}
+					add_to_faction = DRU
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = PAL
+		}
+		if = {
+			limit = {
+				country_exists = PAL
+				PAL = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					PAL = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = PAL
+				}
+				PAL = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = PAL
+						PAL = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = PAL
+						}
+					}
+					add_to_faction = PAL
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ISR
+		}
+		if = {
+			limit = {
+				country_exists = ISR
+				ISR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					ISR = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ISR
+				}
+				ISR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = ISR
+						ISR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = ISR
+						}
+					}
+					add_to_faction = ISR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = NJD
+		}
+		if = {
+			limit = {
+				country_exists = NJD
+				NJD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					NJD = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = NJD
+				}
+				NJD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = NJD
+						NJD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = NJD
+						}
+					}
+					add_to_faction = NJD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = EMI
+		}
+		if = {
+			limit = {
+				country_exists = EMI
+				EMI = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					EMI = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = EMI
+				}
+				EMI = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = EMI
+						EMI = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = EMI
+						}
+					}
+					add_to_faction = EMI
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = HAR
+		}
+		if = {
+			limit = {
+				country_exists = HAR
+				HAR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					HAR = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = HAR
+				}
+				HAR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = HAR
+						HAR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = HAR
+						}
+					}
+					add_to_faction = HAR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = QAT
+		}
+		if = {
+			limit = {
+				country_exists = QAT
+				QAT = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					QAT = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = QAT
+				}
+				QAT = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = QAT
+						QAT = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = QAT
+						}
+					}
+					add_to_faction = QAT
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = OMA
+		}
+		if = {
+			limit = {
+				country_exists = OMA
+				OMA = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					OMA = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = OMA
+				}
+				OMA = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = OMA
+						OMA = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = OMA
+						}
+					}
+					add_to_faction = OMA
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = LEB
+		}
+		if = {
+			limit = {
+				country_exists = LEB
+				LEB = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					LEB = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = LEB
+				}
+				LEB = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = LEB
+						LEB = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = LEB
+						}
+					}
+					add_to_faction = LEB
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BAH
+		}
+		if = {
+			limit = {
+				country_exists = BAH
+				BAH = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					BAH = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = BAH
+				}
+				BAH = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = BAH
+						BAH = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = BAH
+						}
+					}
+					add_to_faction = BAH
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = EGY
+			NOT = {
+				has_global_flag = ME_african_egypt
+			}
+		}
+		if = {
+			limit = {
+				country_exists = EGY
+				EGY = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					EGY = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = EGY
+				}
+				EGY = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = EGY
+						EGY = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = EGY
+						}
+					}
+					add_to_faction = EGY
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = IQK
+		}
+		if = {
+			limit = {
+				country_exists = IQK
+				IQK = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					IQK = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = IQK
+				}
+				IQK = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = IQK
+						IQK = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = IQK
+						}
+					}
+					add_to_faction = IQK
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = IKD
+		}
+		if = {
+			limit = {
+				country_exists = IKD
+				IKD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					IKD = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = IKD
+				}
+				IKD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = IKD
+						IKD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = IKD
+						}
+					}
+					add_to_faction = IKD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SHI
+		}
+		if = {
+			limit = {
+				country_exists = SHI
+				SHI = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SHI = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SHI
+				}
+				SHI = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SHI
+						SHI = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SHI
+						}
+					}
+					add_to_faction = SHI
+				}
+			}
+		}
+	}
+	set_global_flag = ME_finished
+	set_global_flag = ME_iraqi_collapse
+}
+
+ME_collapse_per = {
+	if = {
+		limit = {
+			country_exists = PER
+		}
+		PER = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+	}
+	PER = {
+		set_politics = {
+			ruling_party = socialism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = socialism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Federal Assembly"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = progressivism
+			traits = {
+			}
+		}
+	}
+	PER = {
+		set_cosmetic_tag = ME_persia
+	}
+	IKD = {
+		add_state_core = 516
+		transfer_state = 516
+	}
+	IKD = {
+		if = {
+			limit = {
+				owns_state = 516
+			}
+			set_capital = {
+				state = 516
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = BLC
+			}
+		}
+		BLC = {
+			add_state_core = 508
+			transfer_state = 508
+		}
+		BLC = {
+			if = {
+				limit = {
+					owns_state = 508
+				}
+				set_capital = {
+					state = 508
+				}
+			}
+			set_cosmetic_tag = ME_baloch
+		}
+	}
+	else = {
+		BLC = {
+			add_state_core = 508
+			transfer_state = 508
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BLC
+			BLC = {
+				is_subject = no
+				has_capitulated = no
+			}
+			country_exists = IRQ
+			IRQ = {
+				is_subject = no
+				has_capitulated = no
+			}
+			NOT = {
+				BLC = {
+					is_in_faction_with = IRQ
+				}
+			}
+		}
+		if = {
+			limit = {
+				country_exists = BLC
+			}
+			BLC = {
+				CE_leave_bloc = yes
+				CE_finish_bloc = yes
+			}
+		}
+		IRQ = {
+			if = {
+				limit = {
+					is_subject = no
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = faction_template_generic
+					name = ME_babylon
+				}
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = BLC
+					BLC = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = BLC
+					}
+				}
+				add_to_faction = BLC
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = YEM
+		}
+		if = {
+			limit = {
+				country_exists = YEM
+				YEM = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					YEM = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = YEM
+				}
+				YEM = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = YEM
+						YEM = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = YEM
+						}
+					}
+					add_to_faction = YEM
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = HOU
+		}
+		if = {
+			limit = {
+				country_exists = HOU
+				HOU = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					HOU = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = HOU
+				}
+				HOU = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = HOU
+						HOU = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = HOU
+						}
+					}
+					add_to_faction = HOU
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ASS
+		}
+		if = {
+			limit = {
+				country_exists = ASS
+				ASS = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					ASS = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ASS
+				}
+				ASS = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = ASS
+						ASS = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = ASS
+						}
+					}
+					add_to_faction = ASS
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SYR
+		}
+		if = {
+			limit = {
+				country_exists = SYR
+				SYR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SYR = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SYR
+				}
+				SYR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SYR
+						SYR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SYR
+						}
+					}
+					add_to_faction = SYR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SKD
+		}
+		if = {
+			limit = {
+				country_exists = SKD
+				SKD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SKD = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SKD
+				}
+				SKD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SKD
+						SKD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SKD
+						}
+					}
+					add_to_faction = SKD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = DRU
+		}
+		if = {
+			limit = {
+				country_exists = DRU
+				DRU = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					DRU = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = DRU
+				}
+				DRU = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = DRU
+						DRU = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = DRU
+						}
+					}
+					add_to_faction = DRU
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = PAL
+		}
+		if = {
+			limit = {
+				country_exists = PAL
+				PAL = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					PAL = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = PAL
+				}
+				PAL = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = PAL
+						PAL = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = PAL
+						}
+					}
+					add_to_faction = PAL
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ISR
+		}
+		if = {
+			limit = {
+				country_exists = ISR
+				ISR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					ISR = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ISR
+				}
+				ISR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = ISR
+						ISR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = ISR
+						}
+					}
+					add_to_faction = ISR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = NJD
+		}
+		if = {
+			limit = {
+				country_exists = NJD
+				NJD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					NJD = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = NJD
+				}
+				NJD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = NJD
+						NJD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = NJD
+						}
+					}
+					add_to_faction = NJD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = EMI
+		}
+		if = {
+			limit = {
+				country_exists = EMI
+				EMI = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					EMI = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = EMI
+				}
+				EMI = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = EMI
+						EMI = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = EMI
+						}
+					}
+					add_to_faction = EMI
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = HAR
+		}
+		if = {
+			limit = {
+				country_exists = HAR
+				HAR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					HAR = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = HAR
+				}
+				HAR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = HAR
+						HAR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = HAR
+						}
+					}
+					add_to_faction = HAR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = QAT
+		}
+		if = {
+			limit = {
+				country_exists = QAT
+				QAT = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					QAT = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = QAT
+				}
+				QAT = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = QAT
+						QAT = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = QAT
+						}
+					}
+					add_to_faction = QAT
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = OMA
+		}
+		if = {
+			limit = {
+				country_exists = OMA
+				OMA = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					OMA = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = OMA
+				}
+				OMA = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = OMA
+						OMA = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = OMA
+						}
+					}
+					add_to_faction = OMA
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = LEB
+		}
+		if = {
+			limit = {
+				country_exists = LEB
+				LEB = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					LEB = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = LEB
+				}
+				LEB = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = LEB
+						LEB = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = LEB
+						}
+					}
+					add_to_faction = LEB
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BAH
+		}
+		if = {
+			limit = {
+				country_exists = BAH
+				BAH = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					BAH = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = BAH
+				}
+				BAH = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = BAH
+						BAH = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = BAH
+						}
+					}
+					add_to_faction = BAH
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = EGY
+			NOT = {
+				has_global_flag = ME_african_egypt
+			}
+		}
+		if = {
+			limit = {
+				country_exists = EGY
+				EGY = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					EGY = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = EGY
+				}
+				EGY = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = EGY
+						EGY = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = EGY
+						}
+					}
+					add_to_faction = EGY
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = IQK
+		}
+		if = {
+			limit = {
+				country_exists = IQK
+				IQK = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					IQK = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = IQK
+				}
+				IQK = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = IQK
+						IQK = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = IQK
+						}
+					}
+					add_to_faction = IQK
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = IKD
+		}
+		if = {
+			limit = {
+				country_exists = IKD
+				IKD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					IKD = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = IKD
+				}
+				IKD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = IKD
+						IKD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = IKD
+						}
+					}
+					add_to_faction = IKD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SHI
+		}
+		if = {
+			limit = {
+				country_exists = SHI
+				SHI = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SHI = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SHI
+				}
+				SHI = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SHI
+						SHI = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SHI
+						}
+					}
+					add_to_faction = SHI
+				}
+			}
+		}
+	}
+	set_global_flag = ME_replaced
+	set_global_flag = ME_finished
+	set_global_flag = ME_iranian_collapse
+}
+
+ME_iraqi_victory = {
+	IRQ = {
+		add_state_core = 513
+		transfer_state = 513
+		add_state_core = 514
+		transfer_state = 514
+		add_state_core = 515
+		transfer_state = 515
+	}
+	if = {
+		limit = {
+			has_global_flag = ME_fiery
+			country_exists = TAJ
+			TAJ = {
+				is_subject = no
+				has_capitulated = no
+			}
+			TAJ = {
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+			}
+		}
+		TAJ = {
+			AF_integrate = {
+				OTHER = PER
+			}
+			AF_integrate = {
+				OTHER = AFG
+			}
+		}
+		TAJ = {
+			every_owned_state = {
+				add_core_of = PREV
+			}
+		}
+		if = {
+			limit = {
+				country_exists = TAJ
+				TAJ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					TAJ = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = TAJ
+				}
+				TAJ = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = TAJ
+						TAJ = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = TAJ
+						}
+					}
+					add_to_faction = TAJ
+				}
+			}
+		}
+		set_global_flag = ME_tajik_victory
+	}
+	else = {
+		IRQ = {
+			AF_protectorate = {
+				SUBJECT = PER
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = YEM
+		}
+		if = {
+			limit = {
+				country_exists = YEM
+				YEM = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					YEM = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = YEM
+				}
+				YEM = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = YEM
+						YEM = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = YEM
+						}
+					}
+					add_to_faction = YEM
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = HOU
+		}
+		if = {
+			limit = {
+				country_exists = HOU
+				HOU = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					HOU = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = HOU
+				}
+				HOU = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = HOU
+						HOU = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = HOU
+						}
+					}
+					add_to_faction = HOU
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ASS
+		}
+		if = {
+			limit = {
+				country_exists = ASS
+				ASS = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					ASS = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ASS
+				}
+				ASS = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = ASS
+						ASS = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = ASS
+						}
+					}
+					add_to_faction = ASS
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SYR
+		}
+		if = {
+			limit = {
+				country_exists = SYR
+				SYR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SYR = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SYR
+				}
+				SYR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SYR
+						SYR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SYR
+						}
+					}
+					add_to_faction = SYR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SKD
+		}
+		if = {
+			limit = {
+				country_exists = SKD
+				SKD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SKD = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SKD
+				}
+				SKD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SKD
+						SKD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SKD
+						}
+					}
+					add_to_faction = SKD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = DRU
+		}
+		if = {
+			limit = {
+				country_exists = DRU
+				DRU = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					DRU = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = DRU
+				}
+				DRU = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = DRU
+						DRU = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = DRU
+						}
+					}
+					add_to_faction = DRU
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = PAL
+		}
+		if = {
+			limit = {
+				country_exists = PAL
+				PAL = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					PAL = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = PAL
+				}
+				PAL = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = PAL
+						PAL = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = PAL
+						}
+					}
+					add_to_faction = PAL
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ISR
+		}
+		if = {
+			limit = {
+				country_exists = ISR
+				ISR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					ISR = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ISR
+				}
+				ISR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = ISR
+						ISR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = ISR
+						}
+					}
+					add_to_faction = ISR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = NJD
+		}
+		if = {
+			limit = {
+				country_exists = NJD
+				NJD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					NJD = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = NJD
+				}
+				NJD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = NJD
+						NJD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = NJD
+						}
+					}
+					add_to_faction = NJD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = EMI
+		}
+		if = {
+			limit = {
+				country_exists = EMI
+				EMI = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					EMI = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = EMI
+				}
+				EMI = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = EMI
+						EMI = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = EMI
+						}
+					}
+					add_to_faction = EMI
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = HAR
+		}
+		if = {
+			limit = {
+				country_exists = HAR
+				HAR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					HAR = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = HAR
+				}
+				HAR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = HAR
+						HAR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = HAR
+						}
+					}
+					add_to_faction = HAR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = QAT
+		}
+		if = {
+			limit = {
+				country_exists = QAT
+				QAT = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					QAT = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = QAT
+				}
+				QAT = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = QAT
+						QAT = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = QAT
+						}
+					}
+					add_to_faction = QAT
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = OMA
+		}
+		if = {
+			limit = {
+				country_exists = OMA
+				OMA = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					OMA = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = OMA
+				}
+				OMA = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = OMA
+						OMA = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = OMA
+						}
+					}
+					add_to_faction = OMA
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = LEB
+		}
+		if = {
+			limit = {
+				country_exists = LEB
+				LEB = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					LEB = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = LEB
+				}
+				LEB = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = LEB
+						LEB = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = LEB
+						}
+					}
+					add_to_faction = LEB
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BAH
+		}
+		if = {
+			limit = {
+				country_exists = BAH
+				BAH = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					BAH = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = BAH
+				}
+				BAH = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = BAH
+						BAH = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = BAH
+						}
+					}
+					add_to_faction = BAH
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = EGY
+			NOT = {
+				has_global_flag = ME_african_egypt
+			}
+		}
+		if = {
+			limit = {
+				country_exists = EGY
+				EGY = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					EGY = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = EGY
+				}
+				EGY = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = EGY
+						EGY = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = EGY
+						}
+					}
+					add_to_faction = EGY
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = IQK
+		}
+		if = {
+			limit = {
+				country_exists = IQK
+				IQK = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					IQK = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = IQK
+				}
+				IQK = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = IQK
+						IQK = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = IQK
+						}
+					}
+					add_to_faction = IQK
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = IKD
+		}
+		if = {
+			limit = {
+				country_exists = IKD
+				IKD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					IKD = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = IKD
+				}
+				IKD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = IKD
+						IKD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = IKD
+						}
+					}
+					add_to_faction = IKD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SHI
+		}
+		if = {
+			limit = {
+				country_exists = SHI
+				SHI = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = IRQ
+				IRQ = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SHI = {
+						is_in_faction_with = IRQ
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SHI
+				}
+				SHI = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			IRQ = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_babylon
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SHI
+						SHI = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SHI
+						}
+					}
+					add_to_faction = SHI
+				}
+			}
+		}
+	}
+	set_global_flag = ME_finished
+	set_global_flag = ME_babylon
+}
+
+ME_iranian_victory = {
+	ME_iraqi_breakup = yes
+	if = {
+		limit = {
+			has_global_flag = ME_abolished
+			NOT = {
+				has_global_flag = ME_fiery
+			}
+		}
+		PER = {
+			AF_integrate = {
+				OTHER = SHI
+			}
+		}
+		set_global_flag = ME_theocracy
+	}
+	else = {
+		PER = {
+			AF_protectorate = {
+				SUBJECT = SHI
+			}
+		}
+		PER = {
+			set_country_flag = AF_victory_iran
+		}
+		set_global_flag = ME_democracy
+	}
+	PER = {
+		AF_protectorate = {
+			SUBJECT = IQK
+		}
+	}
+	PER = {
+		AF_protectorate = {
+			SUBJECT = IRQ
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = ME_fiery
+		}
+		PER = {
+			AF_protectorate = {
+				SUBJECT = TAJ
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = YEM
+		}
+		if = {
+			limit = {
+				country_exists = YEM
+				YEM = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					YEM = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = YEM
+				}
+				YEM = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = YEM
+						YEM = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = YEM
+						}
+					}
+					add_to_faction = YEM
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = HOU
+		}
+		if = {
+			limit = {
+				country_exists = HOU
+				HOU = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					HOU = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = HOU
+				}
+				HOU = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = HOU
+						HOU = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = HOU
+						}
+					}
+					add_to_faction = HOU
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ASS
+		}
+		if = {
+			limit = {
+				country_exists = ASS
+				ASS = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					ASS = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ASS
+				}
+				ASS = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = ASS
+						ASS = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = ASS
+						}
+					}
+					add_to_faction = ASS
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SYR
+		}
+		if = {
+			limit = {
+				country_exists = SYR
+				SYR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SYR = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SYR
+				}
+				SYR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SYR
+						SYR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SYR
+						}
+					}
+					add_to_faction = SYR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SKD
+		}
+		if = {
+			limit = {
+				country_exists = SKD
+				SKD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SKD = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SKD
+				}
+				SKD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SKD
+						SKD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SKD
+						}
+					}
+					add_to_faction = SKD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = DRU
+		}
+		if = {
+			limit = {
+				country_exists = DRU
+				DRU = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					DRU = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = DRU
+				}
+				DRU = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = DRU
+						DRU = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = DRU
+						}
+					}
+					add_to_faction = DRU
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = PAL
+		}
+		if = {
+			limit = {
+				country_exists = PAL
+				PAL = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					PAL = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = PAL
+				}
+				PAL = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = PAL
+						PAL = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = PAL
+						}
+					}
+					add_to_faction = PAL
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ISR
+		}
+		if = {
+			limit = {
+				country_exists = ISR
+				ISR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					ISR = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ISR
+				}
+				ISR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = ISR
+						ISR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = ISR
+						}
+					}
+					add_to_faction = ISR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = NJD
+		}
+		if = {
+			limit = {
+				country_exists = NJD
+				NJD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					NJD = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = NJD
+				}
+				NJD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = NJD
+						NJD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = NJD
+						}
+					}
+					add_to_faction = NJD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = EMI
+		}
+		if = {
+			limit = {
+				country_exists = EMI
+				EMI = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					EMI = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = EMI
+				}
+				EMI = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = EMI
+						EMI = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = EMI
+						}
+					}
+					add_to_faction = EMI
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = HAR
+		}
+		if = {
+			limit = {
+				country_exists = HAR
+				HAR = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					HAR = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = HAR
+				}
+				HAR = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = HAR
+						HAR = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = HAR
+						}
+					}
+					add_to_faction = HAR
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = QAT
+		}
+		if = {
+			limit = {
+				country_exists = QAT
+				QAT = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					QAT = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = QAT
+				}
+				QAT = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = QAT
+						QAT = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = QAT
+						}
+					}
+					add_to_faction = QAT
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = OMA
+		}
+		if = {
+			limit = {
+				country_exists = OMA
+				OMA = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					OMA = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = OMA
+				}
+				OMA = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = OMA
+						OMA = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = OMA
+						}
+					}
+					add_to_faction = OMA
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = LEB
+		}
+		if = {
+			limit = {
+				country_exists = LEB
+				LEB = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					LEB = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = LEB
+				}
+				LEB = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = LEB
+						LEB = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = LEB
+						}
+					}
+					add_to_faction = LEB
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BAH
+		}
+		if = {
+			limit = {
+				country_exists = BAH
+				BAH = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					BAH = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = BAH
+				}
+				BAH = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = BAH
+						BAH = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = BAH
+						}
+					}
+					add_to_faction = BAH
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = EGY
+			NOT = {
+				has_global_flag = ME_african_egypt
+			}
+		}
+		if = {
+			limit = {
+				country_exists = EGY
+				EGY = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					EGY = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = EGY
+				}
+				EGY = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = EGY
+						EGY = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = EGY
+						}
+					}
+					add_to_faction = EGY
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = IQK
+		}
+		if = {
+			limit = {
+				country_exists = IQK
+				IQK = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					IQK = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = IQK
+				}
+				IQK = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = IQK
+						IQK = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = IQK
+						}
+					}
+					add_to_faction = IQK
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = IKD
+		}
+		if = {
+			limit = {
+				country_exists = IKD
+				IKD = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					IKD = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = IKD
+				}
+				IKD = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = IKD
+						IKD = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = IKD
+						}
+					}
+					add_to_faction = IKD
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SHI
+		}
+		if = {
+			limit = {
+				country_exists = SHI
+				SHI = {
+					is_subject = no
+					has_capitulated = no
+				}
+				country_exists = PER
+				PER = {
+					is_subject = no
+					has_capitulated = no
+				}
+				NOT = {
+					SHI = {
+						is_in_faction_with = PER
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SHI
+				}
+				SHI = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			PER = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = ME_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SHI
+						SHI = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SHI
+						}
+					}
+					add_to_faction = SHI
+				}
+			}
+		}
+	}
+	set_global_flag = ME_finished
+	set_global_flag = ME_league_wins
+}
+
+ME_blackout = {
+	set_global_flag = ME_finished
+	set_global_flag = ME_black
+	every_country = {
+		limit = {
+			OR = {
+				tag = IRQ
+				tag = PER
+				tag = YEM
+				tag = HOU
+				tag = ASS
+				tag = SYR
+				tag = SKD
+				tag = DRU
+				tag = PAL
+				tag = ISR
+				tag = NJD
+				tag = EMI
+				tag = HAR
+				tag = QAT
+				tag = OMA
+				tag = LEB
+				tag = BAH
+				tag = EGY
+				tag = IQK
+				tag = IKD
+				tag = SHI
+			}
+			NOT = {
+				AND = {
+					tag = EGY
+					has_global_flag = ME_african_egypt
+				}
+			}
+		}
+		CE_leave_bloc = yes
+		CE_finish_bloc = yes
+		set_cosmetic_tag = ME_black
+		add_dynamic_modifier = {
+			modifier = ME_black
+		}
+		set_country_flag = ME_inactive
+	}
+}
+
+ME_start_hotwar = {
+	set_global_flag = ME_hotwar_open
+	set_global_flag = ME_hot
+	every_country = {
+		limit = {
+			OR = {
+				AND = {
+					OR = {
+						tag = IRQ
+						tag = PER
+						tag = YEM
+						tag = HOU
+						tag = ASS
+						tag = SYR
+						tag = SKD
+						tag = DRU
+						tag = PAL
+						tag = ISR
+						tag = NJD
+						tag = EMI
+						tag = HAR
+						tag = QAT
+						tag = OMA
+						tag = LEB
+						tag = BAH
+						tag = EGY
+						tag = IQK
+						tag = IKD
+						tag = SHI
+					}
+					NOT = {
+						AND = {
+							tag = EGY
+							has_global_flag = ME_african_egypt
+						}
+					}
+					OR = {
+						tag = IRQ
+						is_in_faction_with = IRQ
+					}
+				}
+				AND = {
+					has_global_flag = ME_fiery
+					tag = TAJ
+				}
+			}
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 104
+			SIDE = 1
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = IRQ
+				tag = PER
+				tag = YEM
+				tag = HOU
+				tag = ASS
+				tag = SYR
+				tag = SKD
+				tag = DRU
+				tag = PAL
+				tag = ISR
+				tag = NJD
+				tag = EMI
+				tag = HAR
+				tag = QAT
+				tag = OMA
+				tag = LEB
+				tag = BAH
+				tag = EGY
+				tag = IQK
+				tag = IKD
+				tag = SHI
+			}
+			NOT = {
+				AND = {
+					tag = EGY
+					has_global_flag = ME_african_egypt
+				}
+			}
+			OR = {
+				tag = PER
+				is_in_faction_with = PER
+			}
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_deploy = {
+			FRONT = 104
+			SIDE = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 104
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+ME_end_hotwar = {
+	clr_global_flag = ME_hotwar_open
+	set_global_flag = ME_hotwar_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 104
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 104
+				}
+			}
+			white_peace = PREV
+		}
+		AF_stand_down = yes
+	}
+}
+
+ME_resolve_hotwar = {
+	if = {
+		limit = {
+			has_global_flag = ME_hotwar_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 104
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 104
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 104
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			ME_end_hotwar = yes
+			set_global_flag = ME_hotwar_side_1
+			ME_iraqi_victory = yes
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 104
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 104
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			ME_end_hotwar = yes
+			set_global_flag = ME_hotwar_side_2
+			ME_iranian_victory = yes
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 104
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			ME_end_hotwar = yes
+			set_global_flag = ME_hotwar_draw
+			ME_standstill = yes
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = ME_hotwar_open
+		}
+		if = {
+			limit = {
+				OR = {
+					NOT = {
+						country_exists = PER
+					}
+					PER = {
+						OR = {
+							has_country_flag = AF_beaten
+							has_capitulated = yes
+						}
+					}
+				}
+				NOT = {
+					AND = {
+						OR = {
+							NOT = {
+								country_exists = IRQ
+							}
+							IRQ = {
+								OR = {
+									has_country_flag = AF_beaten
+									has_capitulated = yes
+								}
+							}
+						}
+					}
+				}
+			}
+			ME_end_hotwar = yes
+			ME_iraqi_victory = yes
+		}
+		else_if = {
+			limit = {
+				OR = {
+					NOT = {
+						country_exists = IRQ
+					}
+					IRQ = {
+						OR = {
+							has_country_flag = AF_beaten
+							has_capitulated = yes
+						}
+					}
+				}
+				NOT = {
+					AND = {
+						OR = {
+							NOT = {
+								country_exists = PER
+							}
+							PER = {
+								OR = {
+									has_country_flag = AF_beaten
+									has_capitulated = yes
+								}
+							}
+						}
+					}
+				}
+			}
+			ME_end_hotwar = yes
+			ME_iranian_victory = yes
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					has_global_flag = ME_fiery
+				}
+				date > 2029.12.31
+			}
+			ME_end_hotwar = yes
+			ME_blackout = yes
+		}
+	}
+}
+
+ME_ordinary = {
+	IRQ = {
+		set_variable = {
+			ME_margin = ME_points
+		}
+		subtract_from_variable = {
+			ME_margin = PER.ME_points
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				IRQ.ME_margin < -1
+			}
+		}
+		random_list = {
+			80 = {
+				ME_collapse_irq = yes
+			}
+			20 = {
+				set_global_flag = ME_suppressed
+				ME_start_hotwar = yes
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				IRQ.ME_margin > 1
+			}
+		}
+		random_list = {
+			80 = {
+				ME_collapse_per = yes
+			}
+			20 = {
+				set_global_flag = ME_abolished
+				PER = {
+					set_politics = {
+						ruling_party = national_bolshevism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = national_bolshevism
+						popularity = 1.0
+					}
+					create_country_leader = {
+						name = "Supreme Leader"
+						picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+						ideology = nazbol_gang
+						traits = {
+						}
+					}
+				}
+				ME_start_hotwar = yes
+			}
+		}
+	}
+	else = {
+		ME_standstill = yes
+	}
+}

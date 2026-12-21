@@ -1,0 +1,245 @@
+ME_yemen_sanaa = {
+	allowed = {
+		OR = {
+			tag = IRQ
+		}
+	}
+	enable = {
+		has_global_flag = ME_yemen_open
+		YEM = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				has_global_flag = ME_yemen_open
+				YEM = {
+					has_war = yes
+				}
+			}
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = YEM
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = YEM
+		value = 450
+	}
+}
+
+ME_yemen_houthi = {
+	allowed = {
+		OR = {
+			tag = PER
+		}
+	}
+	enable = {
+		has_global_flag = ME_yemen_open
+		HOU = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				has_global_flag = ME_yemen_open
+				HOU = {
+					has_war = yes
+				}
+			}
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = HOU
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = HOU
+		value = 450
+	}
+}
+
+ME_syria_aleppo = {
+	allowed = {
+		OR = {
+			tag = IRQ
+		}
+	}
+	enable = {
+		has_global_flag = ME_syria_open
+		SYR = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				has_global_flag = ME_syria_open
+				SYR = {
+					has_war = yes
+				}
+			}
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = SYR
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = SYR
+		value = 450
+	}
+}
+
+ME_syria_assad = {
+	allowed = {
+		OR = {
+			tag = PER
+		}
+	}
+	enable = {
+		has_global_flag = ME_syria_open
+		ASS = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				has_global_flag = ME_syria_open
+				ASS = {
+					has_war = yes
+				}
+			}
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = ASS
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = ASS
+		value = 450
+	}
+}
+
+ME_arabia_najd = {
+	allowed = {
+		OR = {
+			tag = IRQ
+		}
+	}
+	enable = {
+		has_global_flag = ME_arabia_open
+		NJD = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				has_global_flag = ME_arabia_open
+				NJD = {
+					has_war = yes
+				}
+			}
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = NJD
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = NJD
+		value = 450
+	}
+}
+
+ME_tehran_red = {
+	allowed = {
+		OR = {
+			tag = PER
+		}
+	}
+	enable = {
+		has_global_flag = ME_arabia_open
+		has_global_flag = ME_iran_backs_red
+		EMI = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				has_global_flag = ME_arabia_open
+				has_global_flag = ME_iran_backs_red
+				EMI = {
+					has_war = yes
+				}
+			}
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = EMI
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = EMI
+		value = 450
+	}
+}
+
+ME_tehran_amman = {
+	allowed = {
+		OR = {
+			tag = PER
+		}
+	}
+	enable = {
+		has_global_flag = ME_arabia_open
+		NOT = {
+			has_global_flag = ME_iran_backs_red
+		}
+		HAR = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				has_global_flag = ME_arabia_open
+				NOT = {
+					has_global_flag = ME_iran_backs_red
+				}
+				HAR = {
+					has_war = yes
+				}
+			}
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = HAR
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = HAR
+		value = 450
+	}
+}

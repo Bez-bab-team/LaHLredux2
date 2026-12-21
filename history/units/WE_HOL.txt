@@ -1,0 +1,95 @@
+division_template = {
+	name = "HOL Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "HOL Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "HOL Motorized 01"
+		location = 4552
+		division_template = "HOL Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "HOL Infantry 02"
+		location = 511
+		division_template = "HOL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "HOL Infantry 03"
+		location = 3011
+		division_template = "HOL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "HOL Infantry 04"
+		location = 10610
+		division_template = "HOL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "HOL Motorized 05"
+		location = 15068
+		division_template = "HOL Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "HOL Infantry 06"
+		location = 10618
+		division_template = "HOL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "HOL Infantry 07"
+		location = 2361
+		division_template = "HOL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

@@ -1,0 +1,820 @@
+CE_restore_allies = {
+	if = {
+		limit = {
+			NLF = {
+				has_country_flag = CE_stonoga
+			}
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = NLF
+				NLF = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = NLF
+				}
+			}
+			add_to_faction = NLF
+		}
+	}
+	if = {
+		limit = {
+			PDE = {
+				has_country_flag = CE_western_ally
+			}
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = PDE
+				PDE = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = PDE
+				}
+			}
+			add_to_faction = PDE
+		}
+	}
+	if = {
+		limit = {
+			PLP = {
+				has_country_flag = CE_western_ally
+			}
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = PLP
+				PLP = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = PLP
+				}
+			}
+			add_to_faction = PLP
+		}
+	}
+	if = {
+		limit = {
+			POL = {
+				has_country_flag = CE_western_ally
+			}
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = POL
+				POL = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = POL
+				}
+			}
+			add_to_faction = POL
+		}
+	}
+}
+
+CE_rottgen_invites = {
+	every_other_country = {
+		limit = {
+			CE_german_audience = yes
+		}
+		PREV = {
+			add_to_faction = PREV
+		}
+	}
+	every_other_country = {
+		limit = {
+			has_country_flag = SCA_northern_winner
+			is_subject = no
+			is_in_faction = no
+			has_war = no
+			OR = {
+				has_country_flag = SCA_wetterberg
+				has_country_flag = SCA_schmidt
+			}
+		}
+		PREV = {
+			add_to_faction = PREV
+		}
+	}
+}
+
+CE_polish_diplomacy = {
+	if = {
+		limit = {
+			has_country_flag = CE_tarczynski
+			country_exists = LIT
+			has_global_flag = EUR_baltic_union_formed
+			LIT = {
+				is_faction_leader = yes
+			}
+		}
+		LIT = {
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = POL
+					POL = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = POL
+					}
+				}
+				add_to_faction = POL
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_country_flag = CE_tarczynski
+			country_exists = CZE
+			CZE = {
+				has_country_flag = CE_command
+			}
+		}
+		CZE = {
+			if = {
+				limit = {
+					is_in_faction = no
+					is_subject = no
+				}
+				create_faction_from_template = {
+					template = faction_template_generic
+					name = CE_central_command
+				}
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = POL
+					POL = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = POL
+					}
+				}
+				add_to_faction = POL
+			}
+		}
+	}
+}
+
+CE_berlin_restores_clients = {
+	if = {
+		limit = {
+			EST = {
+				OR = {
+					has_country_flag = CE_former_client
+					has_country_flag = CE_await_berlin
+				}
+				is_subject = no
+				has_war = no
+			}
+			country_exists = EST
+		}
+		if = {
+			limit = {
+				country_exists = EST
+			}
+			EST = {
+				CE_leave_bloc = yes
+				CE_finish_bloc = yes
+			}
+		}
+		if = {
+			limit = {
+				country_exists = EST
+			}
+			puppet = EST
+			EST = {
+				set_cosmetic_tag = EST_UNITED_REPUBLIC
+				clr_country_flag = CE_former_client
+				clr_country_flag = CE_await_berlin
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = POL
+			POL = {
+				has_country_flag = CE_await_berlin
+				is_subject = no
+				has_war = no
+			}
+		}
+		if = {
+			limit = {
+				country_exists = POL
+			}
+			POL = {
+				CE_leave_bloc = yes
+				CE_finish_bloc = yes
+			}
+		}
+		if = {
+			limit = {
+				country_exists = POL
+			}
+			puppet = POL
+			POL = {
+				set_cosmetic_tag = CE_polish_client
+				clr_country_flag = CE_await_berlin
+				set_politics = {
+					ruling_party = hegemonism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = hegemonism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Piotr Marciniak"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = green_autocracy
+					traits = {
+					}
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = NLF
+			NLF = {
+				has_country_flag = CE_await_berlin
+				is_subject = no
+				has_war = no
+			}
+		}
+		if = {
+			limit = {
+				country_exists = NLF
+			}
+			NLF = {
+				CE_leave_bloc = yes
+				CE_finish_bloc = yes
+			}
+		}
+		if = {
+			limit = {
+				country_exists = NLF
+			}
+			puppet = NLF
+			NLF = {
+				set_cosmetic_tag = CE_polish_client
+				clr_country_flag = CE_await_berlin
+				set_politics = {
+					ruling_party = hegemonism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = hegemonism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Piotr Marciniak"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = green_autocracy
+					traits = {
+					}
+				}
+			}
+		}
+	}
+}
+
+CE_successor_clients = {
+	if = {
+		limit = {
+			country_exists = EST
+			EST = {
+				has_country_flag = CE_await_berlin
+				is_subject = no
+				has_war = no
+			}
+			NOT = {
+				has_war_with = EST
+			}
+		}
+		EST = {
+			CE_finish_bloc = yes
+		}
+		puppet = EST
+		EST = {
+			if = {
+				limit = {
+					PREV = {
+						tag = AUS
+					}
+				}
+				set_cosmetic_tag = CE_baltic_AUS
+			}
+			else_if = {
+				limit = {
+					PREV = {
+						tag = GNR
+					}
+				}
+				set_cosmetic_tag = CE_baltic_GNR
+			}
+			else_if = {
+				limit = {
+					PREV = {
+						tag = CZE
+					}
+				}
+				set_cosmetic_tag = CE_baltic_CZE
+			}
+			clr_country_flag = CE_await_berlin
+			clr_country_flag = CE_former_client
+		}
+	}
+	if = {
+		limit = {
+			country_exists = POL
+			POL = {
+				has_country_flag = CE_await_berlin
+				is_subject = no
+				has_war = no
+			}
+			NOT = {
+				has_war_with = POL
+			}
+		}
+		POL = {
+			CE_finish_bloc = yes
+		}
+		puppet = POL
+		POL = {
+			if = {
+				limit = {
+					PREV = {
+						tag = AUS
+					}
+				}
+				set_cosmetic_tag = CE_polish_AUS
+			}
+			else_if = {
+				limit = {
+					PREV = {
+						tag = GNR
+					}
+				}
+				set_cosmetic_tag = CE_polish_GNR
+			}
+			else_if = {
+				limit = {
+					PREV = {
+						tag = CZE
+					}
+				}
+				set_cosmetic_tag = CE_polish_CZE
+			}
+			set_politics = {
+				ruling_party = hegemonism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = hegemonism
+				popularity = 1.0
+			}
+			create_country_leader = {
+				name = "Piotr Marciniak"
+				picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+				ideology = stratocracy
+				traits = {
+				}
+			}
+			clr_country_flag = CE_await_berlin
+			clr_country_flag = CE_former_client
+		}
+	}
+	if = {
+		limit = {
+			country_exists = NLF
+			NLF = {
+				has_country_flag = CE_await_berlin
+				is_subject = no
+				has_war = no
+			}
+			NOT = {
+				has_war_with = NLF
+			}
+		}
+		NLF = {
+			CE_finish_bloc = yes
+		}
+		puppet = NLF
+		NLF = {
+			if = {
+				limit = {
+					PREV = {
+						tag = AUS
+					}
+				}
+				set_cosmetic_tag = CE_polish_AUS
+			}
+			else_if = {
+				limit = {
+					PREV = {
+						tag = GNR
+					}
+				}
+				set_cosmetic_tag = CE_polish_GNR
+			}
+			else_if = {
+				limit = {
+					PREV = {
+						tag = CZE
+					}
+				}
+				set_cosmetic_tag = CE_polish_CZE
+			}
+			set_politics = {
+				ruling_party = hegemonism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = hegemonism
+				popularity = 1.0
+			}
+			create_country_leader = {
+				name = "Piotr Marciniak"
+				picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+				ideology = stratocracy
+				traits = {
+				}
+			}
+			clr_country_flag = CE_await_berlin
+			clr_country_flag = CE_former_client
+		}
+	}
+}
+
+CE_korwin_campaign = {
+	set_country_flag = CE_considered_neighbours
+	if = {
+		limit = {
+			any_country = {
+				CE_polish_neighbour = yes
+			}
+		}
+		random_country = {
+			limit = {
+				CE_polish_neighbour = yes
+			}
+			set_country_flag = CE_korwin_target
+			NLF = {
+				if = {
+					limit = {
+						country_exists = PREV
+						NOT = {
+							has_war_with = PREV
+						}
+					}
+					declare_war_on = {
+						target = PREV
+						type = annex_everything
+					}
+				}
+			}
+		}
+		set_global_flag = CE_korwin_war
+		set_country_flag = {
+			flag = CE_korwin_supply
+			days = 180
+		}
+	}
+	else = {
+		set_country_flag = CE_waiting
+	}
+}
+
+CE_korwin_client = {
+	clr_global_flag = CE_korwin_war
+	clr_country_flag = CE_korwin_target
+	if = {
+		limit = {
+			has_war_with = NLF
+		}
+		white_peace = NLF
+	}
+	if = {
+		limit = {
+			has_dynamic_modifier = {
+				modifier = CE_attrition
+			}
+		}
+		remove_dynamic_modifier = {
+			modifier = CE_attrition
+		}
+	}
+	NLF = {
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = CE_attrition
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = CE_attrition
+			}
+		}
+		puppet = PREV
+	}
+	if = {
+		limit = {
+			tag = CZE
+		}
+		set_cosmetic_tag = CE_korwin_CZE
+	}
+	if = {
+		limit = {
+			tag = SLO
+		}
+		set_cosmetic_tag = CE_korwin_SLO
+	}
+	if = {
+		limit = {
+			tag = AUS
+		}
+		set_cosmetic_tag = CE_korwin_AUS
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_government = neocameralism
+			}
+		}
+		set_politics = {
+			ruling_party = neocameralism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = neocameralism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Martin Novak"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = neo_reaction
+			traits = {
+			}
+		}
+	}
+	set_country_flag = CE_defeated
+}
+
+CE_korwin_retreat = {
+	clr_global_flag = CE_korwin_war
+	set_country_flag = CE_waiting
+	if = {
+		limit = {
+			has_dynamic_modifier = {
+				modifier = CE_attrition
+			}
+		}
+		remove_dynamic_modifier = {
+			modifier = CE_attrition
+		}
+	}
+	every_other_country = {
+		limit = {
+			has_country_flag = CE_korwin_target
+		}
+		if = {
+			limit = {
+				has_war_with = NLF
+			}
+			white_peace = NLF
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = CE_attrition
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = CE_attrition
+			}
+		}
+		clr_country_flag = CE_korwin_target
+	}
+}
+
+CE_haider_polish_terms = {
+	if = {
+		limit = {
+			tag = GNR
+			has_country_flag = CE_haider_empire
+			NOT = {
+				has_country_flag = CE_polish_terms
+			}
+			NOT = {
+				any_country = {
+					CE_protected_poland = yes
+				}
+			}
+		}
+		set_country_flag = CE_polish_terms
+		every_state = {
+			limit = {
+				has_state_flag = CE_krakow
+				owner = {
+					OR = {
+						tag = POL
+						tag = NLF
+						tag = URL
+						tag = PLP
+						tag = PDE
+						tag = GNR
+					}
+				}
+				NOT = {
+					is_owned_by = POL
+				}
+			}
+			add_core_of = POL
+			transfer_state_to = POL
+		}
+		every_state = {
+			limit = {
+				has_state_flag = CE_greater_claims
+				owner = {
+					OR = {
+						tag = POL
+						tag = NLF
+						tag = URL
+						tag = PLP
+						tag = PDE
+					}
+				}
+				NOT = {
+					is_owned_by = GNR
+				}
+			}
+			add_core_of = GNR
+			transfer_state_to = GNR
+		}
+		if = {
+			limit = {
+				86 = {
+					owner = {
+						OR = {
+							tag = POL
+							tag = NLF
+							tag = URL
+							tag = PLP
+							tag = PDE
+							tag = GER
+							tag = DDR
+							tag = RHF
+						}
+					}
+				}
+			}
+			add_state_core = 86
+			transfer_state = 86
+		}
+		if = {
+			limit = {
+				country_exists = POL
+			}
+			POL = {
+				CE_leave_bloc = yes
+				CE_finish_bloc = yes
+			}
+		}
+		if = {
+			limit = {
+				country_exists = POL
+			}
+			puppet = POL
+			POL = {
+				set_cosmetic_tag = CE_krakow
+				if = {
+					limit = {
+						owns_state = 180
+					}
+					set_capital = {
+						state = 180
+					}
+				}
+				set_politics = {
+					ruling_party = hegemonism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = hegemonism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Adam Kowal"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = nationalism
+					traits = {
+					}
+				}
+				set_country_flag = CE_defeated
+				clr_country_flag = CE_lechia
+				clr_country_flag = CE_radical
+			}
+		}
+	}
+}
+
+CE_haider_french_terms = {
+	if = {
+		limit = {
+			tag = GNR
+			has_country_flag = CE_haider_empire
+			NOT = {
+				has_country_flag = CE_french_terms
+			}
+			OR = {
+				NOT = {
+					has_global_flag = CE_joint_carlist_victory
+				}
+				has_global_flag = CE_iberia_defeated
+			}
+		}
+		set_country_flag = CE_french_terms
+		if = {
+			limit = {
+				654 = {
+					owner = {
+						has_country_flag = CE_french_power
+					}
+				}
+			}
+			add_state_core = 654
+			transfer_state = 654
+		}
+		if = {
+			limit = {
+				650 = {
+					owner = {
+						has_country_flag = CE_french_power
+					}
+				}
+			}
+			add_state_core = 650
+			transfer_state = 650
+		}
+		if = {
+			limit = {
+				664 = {
+					owner = {
+						has_country_flag = CE_french_power
+					}
+				}
+			}
+			add_state_core = 664
+			transfer_state = 664
+		}
+		if = {
+			limit = {
+				665 = {
+					owner = {
+						has_country_flag = CE_french_power
+					}
+				}
+			}
+			add_state_core = 665
+			transfer_state = 665
+		}
+	}
+}
+
+CE_federation = {
+	if = {
+		limit = {
+			tag = GER
+			has_country_flag = CE_baerbock
+			has_country_flag = CE_central_power
+		}
+		set_cosmetic_tag = CE_federation
+	}
+}

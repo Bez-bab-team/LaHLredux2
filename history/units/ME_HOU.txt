@@ -1,0 +1,74 @@
+division_template = {
+	name = "HOU Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "HOU Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "HOU Motorized 01"
+		location = 14439
+		division_template = "HOU Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "HOU Infantry 02"
+		location = 765
+		division_template = "HOU Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "HOU Infantry 03"
+		location = 4495
+		division_template = "HOU Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "HOU Infantry 04"
+		location = 7134
+		division_template = "HOU Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}
