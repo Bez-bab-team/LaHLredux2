@@ -2,9 +2,16 @@ RUS_civil_war_skeleton = {
 	icon = GFX_
 	picture = GFX_
 	visible_when_empty = yes
-	visible = { 
-		ROOT = {
+	visible = {
+		OR = {
 			has_country_flag = RUS_russian_unifier
+			AND = {
+				has_country_flag = RUS_central_asia_participant
+				has_global_flag = RUS_central_asian_war
+				NOT = {
+					has_global_flag = RUS_central_asia_united
+				}
+			}
 		}
 	}
 }

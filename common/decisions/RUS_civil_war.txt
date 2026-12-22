@@ -78,13 +78,24 @@ RUS_civil_war_skeleton = {
 	RUS_cores = {
 		icon = generic_prepare_civil_war
 		available = {
-			ROOT = {
-				has_war = no
-				any_owned_state = {
-					has_state_flag = RUS_russian_unification_territory
-					NOT = {
-						is_core_of = ROOT
+			any_owned_state = {
+				OR = {
+					AND = {
+						ROOT = {
+							has_country_flag = RUS_russian_unifier
+						}
+						has_state_flag = RUS_russian_unification_territory
 					}
+					AND = {
+						ROOT = {
+							has_country_flag = RUS_central_asia_participant
+						}
+						has_state_flag = RUS_central_asian_territory
+					}
+				}
+				is_fully_controlled_by = ROOT
+				NOT = {
+					is_core_of = ROOT
 				}
 			}
 		}
@@ -95,7 +106,24 @@ RUS_civil_war_skeleton = {
 		remove_effect = {
 			every_owned_state = {
 				limit = {
-					has_state_flag = RUS_russian_unification_territory
+					OR = {
+						AND = {
+							ROOT = {
+								has_country_flag = RUS_russian_unifier
+							}
+							has_state_flag = RUS_russian_unification_territory
+						}
+						AND = {
+							ROOT = {
+								has_country_flag = RUS_central_asia_participant
+							}
+							has_state_flag = RUS_central_asian_territory
+						}
+					}
+					is_fully_controlled_by = ROOT
+					NOT = {
+						is_core_of = ROOT
+					}
 				}
 				add_core_of = ROOT
 			}
@@ -126,6 +154,39 @@ RUS_civil_war_skeleton = {
 		complete_effect = {
 			country_event = {
 				id = RUS_event.3
+			}
+		}
+	}
+	GUL_capture_yakutsk = {
+		icon = generic_prepare_civil_war
+		fire_only_once = yes
+		allowed = {
+			original_tag = GUL
+		}
+		activation = {
+			always = no
+		}
+		days_mission_timeout = 365
+		selectable_mission = no
+		available = {
+			controls_province = 12013
+		}
+		complete_effect = {
+			clr_country_flag = RUS_yakutsk_mission
+			set_country_flag = RUS_yakutsk_taken
+		}
+		timeout_effect = {
+			if = {
+				limit = {
+					controls_province = 12013
+				}
+				clr_country_flag = RUS_yakutsk_mission
+				set_country_flag = RUS_yakutsk_taken
+			}
+			else = {
+				country_event = {
+					id = RUS_event.54
+				}
 			}
 		}
 	}

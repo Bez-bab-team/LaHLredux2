@@ -209,4 +209,16 @@ characters = {
 			expire = "2060.1.1.1"
 		}
 	}
+	TAJ_emomali_rahmon = {
+		name = "Emomali Rahmon"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SGD/Portrait_SGD_Emomali_Rahmon.dds"
+			}
+		}
+		country_leader = {
+			ideology = charismatic_dictatorship
+			expire = "2060.1.1.1"
+		}
+	}
 }

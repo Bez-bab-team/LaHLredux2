@@ -1,103 +1,67 @@
 ﻿l_english:
- LHL_NORTH:0 "Northern Russia"
- LHL_NORTH_DEF:0 "Northern Russia"
- LHL_NORTH_ADJ:0 "Northern Russian"
+ LHL_CA_KYR:0 "Central Asian Soviet Republic"
+ LHL_CA_KYR_DEF:0 "the Central Asian Soviet Republic"
+ LHL_CA_KYR_ADJ:0 "Central Asian"
 
- LHL_HEARTLAND:0 "Central Russia and Belarus"
- LHL_HEARTLAND_DEF:0 "Central Russia and Belarus"
- LHL_HEARTLAND_ADJ:0 "Russo-Belarusian"
+ LHL_CA_TAJ:0 "Central Asian State"
+ LHL_CA_TAJ_DEF:0 "the Central Asian State"
+ LHL_CA_TAJ_ADJ:0 "Central Asian"
 
- LHL_SOUTH:0 "Southern Russia"
- LHL_SOUTH_DEF:0 "Southern Russia"
- LHL_SOUTH_ADJ:0 "Southern Russian"
+ LHL_CA_TMS:0 "Democratic Republic of Central Asia"
+ LHL_CA_TMS_DEF:0 "the Democratic Republic of Central Asia"
+ LHL_CA_TMS_ADJ:0 "Central Asian"
 
- LHL_ORENBURG:0 "Orenburg"
- LHL_ORENBURG_DEF:0 "Orenburg"
- LHL_ORENBURG_ADJ:0 "Orenburg"
+ LHL_CA_UZB:0 "Central Asian Republic"
+ LHL_CA_UZB_DEF:0 "the Central Asian Republic"
+ LHL_CA_UZB_ADJ:0 "Central Asian"
 
- LHL_STEPPE:0 "Steppe"
- LHL_STEPPE_DEF:0 "the Steppe"
- LHL_STEPPE_ADJ:0 "Steppe"
+ LHL_FIN_LEN:0 "Finnish People's Republic"
+ LHL_FIN_LEN_DEF:0 "the Finnish People's Republic"
+ LHL_FIN_LEN_ADJ:0 "Finnish"
 
- LHL_URALS:0 "Ural Republic"
- LHL_URALS_DEF:0 "the Ural Republic"
- LHL_URALS_ADJ:0 "Ural"
+ LHL_FIN_LEN_FINAL:0 "Finnish People's Republic"
+ LHL_FIN_LEN_FINAL_DEF:0 "the Finnish People's Republic"
+ LHL_FIN_LEN_FINAL_ADJ:0 "Finnish"
 
- LHL_WORKERS:0 "Workers' Republic"
- LHL_WORKERS_DEF:0 "the Workers' Republic"
- LHL_WORKERS_ADJ:0 "Workers'"
+ LHL_FIN_LEN_WEST:0 "Finnish People's Republic"
+ LHL_FIN_LEN_WEST_DEF:0 "the Finnish People's Republic"
+ LHL_FIN_LEN_WEST_ADJ:0 "Finnish"
 
- LHL_GENERALS:0 "Western Siberia"
- LHL_GENERALS_DEF:0 "Western Siberia"
- LHL_GENERALS_ADJ:0 "Western Siberian"
+ LHL_FIN_NRU:0 "Hyperborea"
+ LHL_FIN_NRU_DEF:0 "Hyperborea"
+ LHL_FIN_NRU_ADJ:0 "Hyperborean"
 
- LHL_PACIFIC:0 "Russian Far East"
- LHL_PACIFIC_DEF:0 "the Russian Far East"
- LHL_PACIFIC_ADJ:0 "Far Eastern Russian"
+ LHL_FIN_NRU_FINAL:0 "Hyperborea"
+ LHL_FIN_NRU_FINAL_DEF:0 "Hyperborea"
+ LHL_FIN_NRU_FINAL_ADJ:0 "Hyperborean"
 
- LHL_SUPER_WEST:0 "Western Russia"
- LHL_SUPER_WEST_DEF:0 "Western Russia"
- LHL_SUPER_WEST_ADJ:0 "Western Russian"
+ LHL_FIN_NRU_WEST:0 "Hyperborea"
+ LHL_FIN_NRU_WEST_DEF:0 "Hyperborea"
+ LHL_FIN_NRU_WEST_ADJ:0 "Hyperborean"
 
- LHL_SUPER_CENTRAL:0 "Central Siberia"
- LHL_SUPER_CENTRAL_DEF:0 "Central Siberia"
- LHL_SUPER_CENTRAL_ADJ:0 "Central Siberian"
+ LHL_FIN_NSU:0 "Finnish People's Republic"
+ LHL_FIN_NSU_DEF:0 "the Finnish People's Republic"
+ LHL_FIN_NSU_ADJ:0 "Finnish"
 
- LHL_SUPER_FAR_EAST:0 "Far East"
- LHL_SUPER_FAR_EAST_DEF:0 "the Far East"
- LHL_SUPER_FAR_EAST_ADJ:0 "Far Eastern"
+ LHL_FIN_NSU_FINAL:0 "Finnish People's Republic"
+ LHL_FIN_NSU_FINAL_DEF:0 "the Finnish People's Republic"
+ LHL_FIN_NSU_FINAL_ADJ:0 "Finnish"
 
- BAL_SOVIET_UNION:0 "Soviet Union"
- BAL_SOVIET_UNION_DEF:0 "the Soviet Union"
- BAL_SOVIET_UNION_ADJ:0 "Soviet"
+ LHL_FIN_NSU_WEST:0 "Finnish People's Republic"
+ LHL_FIN_NSU_WEST_DEF:0 "the Finnish People's Republic"
+ LHL_FIN_NSU_WEST_ADJ:0 "Finnish"
 
- LHL_RUS_BAL:0 "Soviet Union"
- LHL_RUS_BAL_DEF:0 "the Soviet Union"
- LHL_RUS_BAL_ADJ:0 "Soviet"
-
- LHL_RUS_LEN:0 "Soviet Union"
- LHL_RUS_LEN_DEF:0 "the Soviet Union"
- LHL_RUS_LEN_ADJ:0 "Soviet"
-
- LHL_RUS_NSU:0 "Soviet Union"
- LHL_RUS_NSU_DEF:0 "the Soviet Union"
- LHL_RUS_NSU_ADJ:0 "Soviet"
-
- LHL_RUS_FRS:0 "Eurasian Confederation"
- LHL_RUS_FRS_DEF:0 "the Eurasian Confederation"
- LHL_RUS_FRS_ADJ:0 "Eurasian"
-
- LHL_RUS_GUL:0 "Eurasian Provisional Authority"
- LHL_RUS_GUL_DEF:0 "the Eurasian Provisional Authority"
- LHL_RUS_GUL_ADJ:0 "Eurasian"
-
- LHL_RUS_KAZ_EMPIRE:0 "Eurasian Empire"
- LHL_RUS_KAZ_EMPIRE_DEF:0 "the Eurasian Empire"
- LHL_RUS_KAZ_EMPIRE_ADJ:0 "Eurasian"
-
- LHL_RUS_MSC:0 "Eurasian Union"
- LHL_RUS_MSC_DEF:0 "the Eurasian Union"
- LHL_RUS_MSC_ADJ:0 "Eurasian"
-
- LHL_RUS_NOD:0 "Eurasian People's Republic"
- LHL_RUS_NOD_DEF:0 "the Eurasian People's Republic"
- LHL_RUS_NOD_ADJ:0 "Eurasian"
-
- LHL_RUS_RWR_EURASIA:0 "Eurasian Socialist Republic"
- LHL_RUS_RWR_EURASIA_DEF:0 "the Eurasian Socialist Republic"
- LHL_RUS_RWR_EURASIA_ADJ:0 "Eurasian"
-
- LHL_RUS_RZD:0 "Eurasia"
- LHL_RUS_RZD_DEF:0 "Eurasia"
- LHL_RUS_RZD_ADJ:0 "Eurasian"
-
- LHL_RUS_SAH:0 "Republic of Eurasia"
- LHL_RUS_SAH_DEF:0 "the Republic of Eurasia"
- LHL_RUS_SAH_ADJ:0 "Eurasian"
+ LHL_GUL_BLACK:0 " "
+ LHL_GUL_BLACK_DEF:0 " "
+ LHL_GUL_BLACK_ADJ:0 " "
 
  LHL_RUS_ACH:0 "Russian Commonwealth"
  LHL_RUS_ACH_DEF:0 "the Russian Commonwealth"
  LHL_RUS_ACH_ADJ:0 "Russian"
+
+ LHL_RUS_BAL:0 "Soviet Union"
+ LHL_RUS_BAL_DEF:0 "the Soviet Union"
+ LHL_RUS_BAL_ADJ:0 "Soviet"
 
  LHL_RUS_COU:0 "Russian Empire"
  LHL_RUS_COU_DEF:0 "the Russian Empire"
@@ -111,9 +75,17 @@
  LHL_RUS_EKB_DEF:0 "the Russian Republic"
  LHL_RUS_EKB_ADJ:0 "Russian"
 
+ LHL_RUS_FRS:0 "Eurasian Confederation"
+ LHL_RUS_FRS_DEF:0 "the Eurasian Confederation"
+ LHL_RUS_FRS_ADJ:0 "Eurasian"
+
  LHL_RUS_GOR:0 "Russian Free Commonwealth"
  LHL_RUS_GOR_DEF:0 "the Russian Free Commonwealth"
  LHL_RUS_GOR_ADJ:0 "Russian"
+
+ LHL_RUS_GUL:0 "Eurasian Provisional Authority"
+ LHL_RUS_GUL_DEF:0 "the Eurasian Provisional Authority"
+ LHL_RUS_GUL_ADJ:0 "Eurasian"
 
  LHL_RUS_IRK:0 "Russian National Soviet State"
  LHL_RUS_IRK_DEF:0 "the Russian National Soviet State"
@@ -123,13 +95,33 @@
  LHL_RUS_KADYROV_DEF:0 "the Russian Federation"
  LHL_RUS_KADYROV_ADJ:0 "Russian"
 
+ LHL_RUS_KAZ_EMPIRE:0 "Eurasian Empire"
+ LHL_RUS_KAZ_EMPIRE_DEF:0 "the Eurasian Empire"
+ LHL_RUS_KAZ_EMPIRE_ADJ:0 "Eurasian"
+
  LHL_RUS_KRS:0 "Russian State"
  LHL_RUS_KRS_DEF:0 "the Russian State"
  LHL_RUS_KRS_ADJ:0 "Russian"
 
+ LHL_RUS_LEN:0 "Soviet Union"
+ LHL_RUS_LEN_DEF:0 "the Soviet Union"
+ LHL_RUS_LEN_ADJ:0 "Soviet"
+
+ LHL_RUS_MSC:0 "Eurasian Union"
+ LHL_RUS_MSC_DEF:0 "the Eurasian Union"
+ LHL_RUS_MSC_ADJ:0 "Eurasian"
+
+ LHL_RUS_NOD:0 "Eurasian People's Republic"
+ LHL_RUS_NOD_DEF:0 "the Eurasian People's Republic"
+ LHL_RUS_NOD_ADJ:0 "Eurasian"
+
  LHL_RUS_NRU:0 "State of Rus'"
  LHL_RUS_NRU_DEF:0 "the State of Rus'"
  LHL_RUS_NRU_ADJ:0 "Russian"
+
+ LHL_RUS_NSU:0 "Soviet Union"
+ LHL_RUS_NSU_DEF:0 "the Soviet Union"
+ LHL_RUS_NSU_ADJ:0 "Soviet"
 
  LHL_RUS_NVS:0 "Russian Federation"
  LHL_RUS_NVS_DEF:0 "the Russian Federation"
@@ -142,6 +134,10 @@
  LHL_RUS_RIS:0 "Russian State"
  LHL_RUS_RIS_DEF:0 "the Russian State"
  LHL_RUS_RIS_ADJ:0 "Russian"
+
+ LHL_RUS_RLF:0 "Belovod'ye"
+ LHL_RUS_RLF_DEF:0 "Belovod'ye"
+ LHL_RUS_RLF_ADJ:0 "Belovodian"
 
  LHL_RUS_RNE:0 "Russian National State"
  LHL_RUS_RNE_DEF:0 "the Russian National State"
@@ -163,6 +159,18 @@
  LHL_RUS_RWR_DEF:0 "the Russian Socialist Federative Republic"
  LHL_RUS_RWR_ADJ:0 "Russian"
 
+ LHL_RUS_RWR_EURASIA:0 "Eurasian Socialist Republic"
+ LHL_RUS_RWR_EURASIA_DEF:0 "the Eurasian Socialist Republic"
+ LHL_RUS_RWR_EURASIA_ADJ:0 "Eurasian"
+
+ LHL_RUS_RZD:0 "Eurasia"
+ LHL_RUS_RZD_DEF:0 "Eurasia"
+ LHL_RUS_RZD_ADJ:0 "Eurasian"
+
+ LHL_RUS_SAH:0 "Republic of Eurasia"
+ LHL_RUS_SAH_DEF:0 "the Republic of Eurasia"
+ LHL_RUS_SAH_ADJ:0 "Eurasian"
+
  LHL_RUS_STM:0 "All-Russian Peasant Assembly"
  LHL_RUS_STM_DEF:0 "the All-Russian Peasant Assembly"
  LHL_RUS_STM_ADJ:0 "Russian"
@@ -170,10 +178,6 @@
  LHL_RUS_STR:0 "Russian Regency"
  LHL_RUS_STR_DEF:0 "the Russian Regency"
  LHL_RUS_STR_ADJ:0 "Russian"
-
- LHL_RUS_VER:0 "Russian Republic"
- LHL_RUS_VER_DEF:0 "the Russian Republic"
- LHL_RUS_VER_ADJ:0 "Russian"
 
  LHL_RUS_TVA:0 "Tartaria"
  LHL_RUS_TVA_DEF:0 "Tartaria"
@@ -183,6 +187,18 @@
  LHL_RUS_UST_DEF:0 "the Union State"
  LHL_RUS_UST_ADJ:0 "Russo-Belarusian"
 
- LHL_RUS_RLF:0 "Belovod'ye"
- LHL_RUS_RLF_DEF:0 "Belovod'ye"
- LHL_RUS_RLF_ADJ:0 "Belovodian"
+ LHL_RUS_VER:0 "Russian Republic"
+ LHL_RUS_VER_DEF:0 "the Russian Republic"
+ LHL_RUS_VER_ADJ:0 "Russian"
+
+ LHL_SUPER_CENTRAL:0 "Central Siberia"
+ LHL_SUPER_CENTRAL_DEF:0 "Central Siberia"
+ LHL_SUPER_CENTRAL_ADJ:0 "Central Siberian"
+
+ LHL_SUPER_FAR_EAST:0 "Eastern Russia"
+ LHL_SUPER_FAR_EAST_DEF:0 "Eastern Russia"
+ LHL_SUPER_FAR_EAST_ADJ:0 "Eastern Russian"
+
+ LHL_SUPER_WEST:0 "Western Russia"
+ LHL_SUPER_WEST_DEF:0 "Western Russia"
+ LHL_SUPER_WEST_ADJ:0 "Western Russian"

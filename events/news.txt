@@ -1243,3 +1243,1368 @@ news_event = { #Collapse of Eurasia
 		name = lhl_news.59.a
 	}
 }
+
+news_event = {
+	id = lhl_news.60
+	title = lhl_news.60.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.60"
+	}
+	desc = lhl_news.60.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.60.a
+	}
+}
+
+news_event = {
+	id = lhl_news.61
+	title = lhl_news.61.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.61"
+	}
+	desc = lhl_news.61.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.61.a
+	}
+}
+
+news_event = {
+	id = lhl_news.62
+	title = lhl_news.62.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.62"
+	}
+	desc = lhl_news.62.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.62.a
+	}
+}
+
+news_event = {
+	id = lhl_news.63
+	title = lhl_news.63.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.63"
+	}
+	desc = lhl_news.63.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.63.a
+	}
+}
+
+news_event = {
+	id = lhl_news.64
+	title = lhl_news.64.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.64"
+	}
+	desc = lhl_news.64.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.64.a
+	}
+}
+
+news_event = {
+	id = lhl_news.65
+	title = lhl_news.65.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.65"
+	}
+	desc = lhl_news.65.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.65.a
+	}
+}
+
+news_event = {
+	id = lhl_news.66
+	title = lhl_news.66.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.66"
+	}
+	desc = lhl_news.66.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.66.a
+	}
+}
+
+news_event = {
+	id = lhl_news.67
+	title = lhl_news.67.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.67"
+	}
+	desc = lhl_news.67.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.67.a
+	}
+}
+
+news_event = {
+	id = lhl_news.68
+	title = lhl_news.68.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.68"
+	}
+	desc = lhl_news.68.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.68.a
+	}
+}
+
+news_event = {
+	id = lhl_news.69
+	title = lhl_news.69.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.69"
+	}
+	desc = lhl_news.69.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.69.a
+	}
+}
+
+news_event = {
+	id = lhl_news.70
+	title = lhl_news.70.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.70"
+	}
+	desc = lhl_news.70.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.70.a
+	}
+}
+
+news_event = {
+	id = lhl_news.71
+	title = lhl_news.71.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.71"
+	}
+	desc = lhl_news.71.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.71.a
+	}
+}
+
+news_event = {
+	id = lhl_news.72
+	title = lhl_news.72.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.72"
+	}
+	desc = lhl_news.72.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.72.a
+	}
+}
+
+news_event = {
+	id = lhl_news.73
+	title = lhl_news.73.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.73"
+	}
+	desc = lhl_news.73.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.73.a
+	}
+}
+
+news_event = {
+	id = lhl_news.74
+	title = lhl_news.74.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.74"
+	}
+	desc = lhl_news.74.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.74.a
+	}
+}
+
+news_event = {
+	id = lhl_news.75
+	title = lhl_news.75.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.75"
+	}
+	desc = lhl_news.75.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.75.a
+	}
+}
+
+news_event = {
+	id = lhl_news.76
+	title = lhl_news.76.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.76"
+	}
+	desc = lhl_news.76.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.76.a
+	}
+}
+
+news_event = {
+	id = lhl_news.77
+	title = lhl_news.77.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.77"
+	}
+	desc = lhl_news.77.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.77.a
+	}
+}
+
+news_event = {
+	id = lhl_news.78
+	title = lhl_news.78.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.78"
+	}
+	desc = lhl_news.78.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.78.a
+	}
+}
+
+news_event = {
+	id = lhl_news.79
+	title = lhl_news.79.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.79"
+	}
+	desc = lhl_news.79.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.79.a
+	}
+}
+
+news_event = {
+	id = lhl_news.80
+	title = lhl_news.80.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.80"
+	}
+	desc = lhl_news.80.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.80.a
+	}
+}
+
+news_event = {
+	id = lhl_news.81
+	title = lhl_news.81.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.81"
+	}
+	desc = lhl_news.81.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.81.a
+	}
+}
+
+news_event = {
+	id = lhl_news.82
+	title = lhl_news.82.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.82"
+	}
+	desc = lhl_news.82.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.82.a
+	}
+}
+
+news_event = {
+	id = lhl_news.83
+	title = lhl_news.83.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.83"
+	}
+	desc = lhl_news.83.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.83.a
+	}
+}
+
+news_event = {
+	id = lhl_news.84
+	title = lhl_news.84.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.84"
+	}
+	desc = lhl_news.84.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.84.a
+	}
+}
+
+news_event = {
+	id = lhl_news.85
+	title = lhl_news.85.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.85"
+	}
+	desc = lhl_news.85.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.85.a
+	}
+}
+
+news_event = {
+	id = lhl_news.86
+	title = lhl_news.86.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.86"
+	}
+	desc = lhl_news.86.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.86.a
+	}
+}
+
+news_event = {
+	id = lhl_news.87
+	title = lhl_news.87.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.87"
+	}
+	desc = lhl_news.87.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.87.a
+	}
+}
+
+news_event = {
+	id = lhl_news.88
+	title = lhl_news.88.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.88"
+	}
+	desc = lhl_news.88.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.88.a
+	}
+}
+
+news_event = {
+	id = lhl_news.89
+	title = lhl_news.89.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.89"
+	}
+	desc = lhl_news.89.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.89.a
+	}
+}
+
+news_event = {
+	id = lhl_news.90
+	title = lhl_news.90.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.90"
+	}
+	desc = lhl_news.90.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.90.a
+	}
+}
+
+news_event = {
+	id = lhl_news.91
+	title = lhl_news.91.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.91"
+	}
+	desc = lhl_news.91.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.91.a
+	}
+}
+
+news_event = {
+	id = lhl_news.92
+	title = lhl_news.92.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.92"
+	}
+	desc = lhl_news.92.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.92.a
+	}
+}
+
+news_event = {
+	id = lhl_news.93
+	title = lhl_news.93.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.93"
+	}
+	desc = lhl_news.93.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.93.a
+	}
+}
+
+news_event = {
+	id = lhl_news.94
+	title = lhl_news.94.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.94"
+	}
+	desc = lhl_news.94.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.94.a
+	}
+}
+
+news_event = {
+	id = lhl_news.95
+	title = lhl_news.95.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.95"
+	}
+	desc = lhl_news.95.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.95.a
+	}
+}
+
+news_event = {
+	id = lhl_news.96
+	title = lhl_news.96.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.96"
+	}
+	desc = lhl_news.96.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.96.a
+	}
+}
+
+news_event = {
+	id = lhl_news.97
+	title = lhl_news.97.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.97"
+	}
+	desc = lhl_news.97.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.97.a
+	}
+}
+
+news_event = {
+	id = lhl_news.98
+	title = lhl_news.98.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.98"
+	}
+	desc = lhl_news.98.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.98.a
+	}
+}
+
+news_event = {
+	id = lhl_news.99
+	title = lhl_news.99.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.99"
+	}
+	desc = lhl_news.99.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.99.a
+	}
+}
+
+news_event = {
+	id = lhl_news.100
+	title = lhl_news.100.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.100"
+	}
+	desc = lhl_news.100.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.100.a
+	}
+}
+
+news_event = {
+	id = lhl_news.101
+	title = lhl_news.101.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.101"
+	}
+	desc = lhl_news.101.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.101.a
+	}
+}
+
+news_event = {
+	id = lhl_news.102
+	title = lhl_news.102.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.102"
+	}
+	desc = lhl_news.102.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.102.a
+	}
+}
+
+news_event = {
+	id = lhl_news.103
+	title = lhl_news.103.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.103"
+	}
+	desc = lhl_news.103.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.103.a
+	}
+}
+
+news_event = {
+	id = lhl_news.104
+	title = lhl_news.104.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.104"
+	}
+	desc = lhl_news.104.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.104.a
+	}
+}
+
+news_event = {
+	id = lhl_news.105
+	title = lhl_news.105.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.105"
+	}
+	desc = lhl_news.105.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.105.a
+	}
+}
+
+news_event = {
+	id = lhl_news.106
+	title = lhl_news.106.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.106"
+	}
+	desc = lhl_news.106.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.106.a
+	}
+}
+
+news_event = {
+	id = lhl_news.107
+	title = lhl_news.107.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.107"
+	}
+	desc = lhl_news.107.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.107.a
+	}
+}
+
+news_event = {
+	id = lhl_news.108
+	title = lhl_news.108.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.108"
+	}
+	desc = lhl_news.108.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.108.a
+	}
+}
+
+news_event = {
+	id = lhl_news.109
+	title = lhl_news.109.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.109"
+	}
+	desc = lhl_news.109.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.109.a
+	}
+}
+
+news_event = {
+	id = lhl_news.110
+	title = lhl_news.110.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.110"
+	}
+	desc = lhl_news.110.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.110.a
+	}
+}
+
+news_event = {
+	id = lhl_news.111
+	title = lhl_news.111.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.111"
+	}
+	desc = lhl_news.111.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.111.a
+	}
+}
+
+news_event = {
+	id = lhl_news.112
+	title = lhl_news.112.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.112"
+	}
+	desc = lhl_news.112.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.112.a
+	}
+}
+
+news_event = {
+	id = lhl_news.113
+	title = lhl_news.113.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.113"
+	}
+	desc = lhl_news.113.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.113.a
+	}
+}
+
+news_event = {
+	id = lhl_news.114
+	title = lhl_news.114.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.114"
+	}
+	desc = lhl_news.114.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.114.a
+	}
+}
+
+news_event = {
+	id = lhl_news.115
+	title = lhl_news.115.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.115"
+	}
+	desc = lhl_news.115.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.115.a
+	}
+}
+
+news_event = {
+	id = lhl_news.116
+	title = lhl_news.116.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.116"
+	}
+	desc = lhl_news.116.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.116.a
+	}
+}
+
+news_event = {
+	id = lhl_news.117
+	title = lhl_news.117.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.117"
+	}
+	desc = lhl_news.117.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.117.a
+	}
+}
+
+news_event = {
+	id = lhl_news.118
+	title = lhl_news.118.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.118"
+	}
+	desc = lhl_news.118.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.118.a
+	}
+}
+
+news_event = {
+	id = lhl_news.119
+	title = lhl_news.119.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.119"
+	}
+	desc = lhl_news.119.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.119.a
+	}
+}
+
+news_event = {
+	id = lhl_news.120
+	title = lhl_news.120.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.120"
+	}
+	desc = lhl_news.120.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.120.a
+	}
+}
+
+news_event = {
+	id = lhl_news.121
+	title = lhl_news.121.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.121"
+	}
+	desc = lhl_news.121.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.121.a
+	}
+}
+
+news_event = {
+	id = lhl_news.122
+	title = lhl_news.122.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.122"
+	}
+	desc = lhl_news.122.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.122.a
+	}
+}
+
+news_event = {
+	id = lhl_news.123
+	title = lhl_news.123.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.123"
+	}
+	desc = lhl_news.123.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.123.a
+	}
+}
+
+news_event = {
+	id = lhl_news.124
+	title = lhl_news.124.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.124"
+	}
+	desc = lhl_news.124.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.124.a
+	}
+}
+
+news_event = {
+	id = lhl_news.125
+	title = lhl_news.125.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.125"
+	}
+	desc = lhl_news.125.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.125.a
+	}
+}
+
+news_event = {
+	id = lhl_news.126
+	title = lhl_news.126.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.126"
+	}
+	desc = lhl_news.126.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.126.a
+	}
+}
+
+news_event = {
+	id = lhl_news.127
+	title = lhl_news.127.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.127"
+	}
+	desc = lhl_news.127.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.127.a
+	}
+}
+
+news_event = {
+	id = lhl_news.128
+	title = lhl_news.128.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.128"
+	}
+	desc = lhl_news.128.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.128.a
+	}
+}
+
+news_event = {
+	id = lhl_news.129
+	title = lhl_news.129.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.129"
+	}
+	desc = lhl_news.129.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.129.a
+	}
+}
+
+news_event = {
+	id = lhl_news.130
+	title = lhl_news.130.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.130"
+	}
+	desc = lhl_news.130.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.130.a
+	}
+}
+
+news_event = {
+	id = lhl_news.131
+	title = lhl_news.131.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.131"
+	}
+	desc = lhl_news.131.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.131.a
+	}
+}
+
+news_event = {
+	id = lhl_news.132
+	title = lhl_news.132.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.132"
+	}
+	desc = lhl_news.132.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.132.a
+	}
+}
+
+news_event = {
+	id = lhl_news.133
+	title = lhl_news.133.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.133"
+	}
+	desc = lhl_news.133.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.133.a
+	}
+}
+
+news_event = {
+	id = lhl_news.134
+	title = lhl_news.134.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.134"
+	}
+	desc = lhl_news.134.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.134.a
+	}
+}
+
+news_event = {
+	id = lhl_news.135
+	title = lhl_news.135.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.135"
+	}
+	desc = lhl_news.135.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.135.a
+	}
+}
+
+news_event = {
+	id = lhl_news.136
+	title = lhl_news.136.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.136"
+	}
+	desc = lhl_news.136.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.136.a
+	}
+}
+
+news_event = {
+	id = lhl_news.137
+	title = lhl_news.137.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.137"
+	}
+	desc = lhl_news.137.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.137.a
+	}
+}
+
+news_event = {
+	id = lhl_news.138
+	title = lhl_news.138.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.138"
+	}
+	desc = lhl_news.138.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.138.a
+	}
+}
+
+news_event = {
+	id = lhl_news.139
+	title = lhl_news.139.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.139"
+	}
+	desc = lhl_news.139.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.139.a
+	}
+}
+
+news_event = {
+	id = lhl_news.140
+	title = lhl_news.140.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.140"
+	}
+	desc = lhl_news.140.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.140.a
+	}
+}
+
+news_event = {
+	id = lhl_news.141
+	title = lhl_news.141.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.141"
+	}
+	desc = lhl_news.141.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.141.a
+	}
+}
+
+news_event = {
+	id = lhl_news.142
+	title = lhl_news.142.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.142"
+	}
+	desc = lhl_news.142.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.142.a
+	}
+}
+
+news_event = {
+	id = lhl_news.143
+	title = lhl_news.143.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.143"
+	}
+	desc = lhl_news.143.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.143.a
+	}
+}
+
+news_event = {
+	id = lhl_news.144
+	title = lhl_news.144.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.144"
+	}
+	desc = lhl_news.144.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.144.a
+	}
+}
+
+news_event = {
+	id = lhl_news.145
+	title = lhl_news.145.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.145"
+	}
+	desc = lhl_news.145.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.145.a
+	}
+}
+
+news_event = {
+	id = lhl_news.146
+	title = lhl_news.146.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.146"
+	}
+	desc = lhl_news.146.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.146.a
+	}
+}
+
+news_event = {
+	id = lhl_news.147
+	title = lhl_news.147.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.147"
+	}
+	desc = lhl_news.147.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.147.a
+	}
+}
+
+news_event = {
+	id = lhl_news.148
+	title = lhl_news.148.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.148"
+	}
+	desc = lhl_news.148.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.148.a
+	}
+}
+
+news_event = {
+	id = lhl_news.149
+	title = lhl_news.149.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.149"
+	}
+	desc = lhl_news.149.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.149.a
+	}
+}
+
+news_event = {
+	id = lhl_news.150
+	title = lhl_news.150.t
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: lhl_news.150"
+	}
+	desc = lhl_news.150.d
+	picture = GFX_report_event_diplomatic_message
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = lhl_news.150.a
+	}
+}

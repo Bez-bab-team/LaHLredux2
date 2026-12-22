@@ -175,29 +175,74 @@ KNT_COLLIDER = {
     color_ui = rgb { 10  10  10 }
 }
 
-LHL_GENERALS = {
-	color = rgb { 79 100 74 }
-	color_ui = rgb { 79 100 74 }
+LHL_CA_KYR = {
+	color = rgb { 162 50 53 }
+	color_ui = rgb { 162 50 53 }
 }
 
-LHL_HEARTLAND = {
-	color = rgb { 143 96 76 }
-	color_ui = rgb { 143 96 76 }
+LHL_CA_TAJ = {
+	color = rgb { 154 112 58 }
+	color_ui = rgb { 154 112 58 }
 }
 
-LHL_NORTH = {
-	color = rgb { 83 113 123 }
-	color_ui = rgb { 83 113 123 }
+LHL_CA_TMS = {
+	color = rgb { 65 132 83 }
+	color_ui = rgb { 65 132 83 }
 }
 
-LHL_ORENBURG = {
-	color = rgb { 124 106 86 }
-	color_ui = rgb { 124 106 86 }
+LHL_CA_UZB = {
+	color = rgb { 47 139 142 }
+	color_ui = rgb { 47 139 142 }
 }
 
-LHL_PACIFIC = {
-	color = rgb { 103 91 127 }
-	color_ui = rgb { 103 91 127 }
+LHL_FIN_LEN = {
+	color = rgb { 190 75 70 }
+	color_ui = rgb { 190 75 70 }
+}
+
+LHL_FIN_LEN_FINAL = {
+	color = rgb { 174 39 36 }
+	color_ui = rgb { 174 39 36 }
+}
+
+LHL_FIN_LEN_WEST = {
+	color = rgb { 109 81 82 }
+	color_ui = rgb { 109 81 82 }
+}
+
+LHL_FIN_NRU = {
+	color = rgb { 205 212 228 }
+	color_ui = rgb { 205 212 228 }
+}
+
+LHL_FIN_NRU_FINAL = {
+	color = rgb { 102 118 103 }
+	color_ui = rgb { 102 118 103 }
+}
+
+LHL_FIN_NRU_WEST = {
+	color = rgb { 109 81 82 }
+	color_ui = rgb { 109 81 82 }
+}
+
+LHL_FIN_NSU = {
+	color = rgb { 75 45 40 }
+	color_ui = rgb { 75 45 40 }
+}
+
+LHL_FIN_NSU_FINAL = {
+	color = rgb { 148 30 39 }
+	color_ui = rgb { 148 30 39 }
+}
+
+LHL_FIN_NSU_WEST = {
+	color = rgb { 109 81 82 }
+	color_ui = rgb { 109 81 82 }
+}
+
+LHL_GUL_BLACK = {
+	color = rgb { 0 0 0 }
+	color_ui = rgb { 0 0 0 }
 }
 
 LHL_RUS_ACH = {
@@ -370,16 +415,6 @@ LHL_RUS_VER = {
 	color_ui = rgb { 50 125 144 }
 }
 
-LHL_SOUTH = {
-	color = rgb { 126 83 63 }
-	color_ui = rgb { 126 83 63 }
-}
-
-LHL_STEPPE = {
-	color = rgb { 91 130 146 }
-	color_ui = rgb { 91 130 146 }
-}
-
 LHL_SUPER_CENTRAL = {
 	color = rgb { 64 115 106 }
 	color_ui = rgb { 64 115 106 }
@@ -393,19 +428,4 @@ LHL_SUPER_FAR_EAST = {
 LHL_SUPER_WEST = {
 	color = rgb { 109 81 82 }
 	color_ui = rgb { 109 81 82 }
-}
-
-LHL_URALS = {
-	color = rgb { 59 119 121 }
-	color_ui = rgb { 59 119 121 }
-}
-
-LHL_WORKERS = {
-	color = rgb { 170 54 42 }
-	color_ui = rgb { 170 54 42 }
-}
-
-BAL_SOVIET_UNION = {
-	color = rgb { 184 41 35 }
-	color_ui = rgb { 184 41 35 }
 }
