@@ -14,6 +14,108 @@ characters={
 			id=-1
 		}
 	}
+	RGD_ramzan_kadyrov = {
+		name = "Ramzan Kadyrov"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CHE/Portrait_CHE_Ramzan_Kadyrov.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_drunk = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_banquet = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_diplomat = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_kuchma = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_udmurt = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
+	RGD_putin_speech = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RGD/Portrait_RGD_Vladimir_Putin.dds"
+			}
+		}
+		country_leader = {
+			ideology = stratocracy
+			traits = {
+				possessed
+			}
+			expire = "2060.1.1.1"
+		}
+	}
 	RGD_dmitrij_enteo={
 		name=RGD_dmitrij_enteo
 		portraits={

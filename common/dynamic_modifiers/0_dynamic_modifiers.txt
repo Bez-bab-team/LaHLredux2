@@ -860,8 +860,32 @@ ESS_modifier_local_CEO_1145 = {
 ESS_modifier_local_CEO_1012 = {
 	icon = GFX_based
 }
+#Merica#
+MRC_rogue_land_mod = {
+	enable = { always = yes }
+
+	local_resources = -0.5 #Placeholder
+}
 ###Russian Civil War###
 RUS_exhaustion_modifier = {
 	icon = SUS_king_final_spirit
 	surrender_limit = RUS_we_penalty
 }
+RUS_volunteers = {
+	send_volunteer_divisions_required = -1
+	send_volunteer_size = 1
+}
+RUS_wartime_recruitment = {
+	training_time_army_factor = -0.25
+	industrial_capacity_factory = 0.20
+	conscription_factor = 0.15
+}
+
+GUL_disintegration = {
+	army_attack_factor = -0.90
+	army_defence_factor = -0.90
+	army_org_factor = -0.80
+	industrial_capacity_factory = -0.90
+	training_time_army_factor = 2
+}
+

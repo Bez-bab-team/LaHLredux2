@@ -14,6 +14,18 @@ characters={
 			id=-1
 		}
 	}
+	ACH_george_karageorgevich = {
+		name = "George Karageorgevich"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ACH/george_i_karageorgevich.dds"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1.1"
+		}
+	}
 	ACH_bob_smith={
 		name=ACH_bob_smith
 		portraits={

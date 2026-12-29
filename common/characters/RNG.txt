@@ -14,6 +14,30 @@ characters={
 			id=-1
 		}
 	}
+	RNG_ilja_davydov = {
+		name = "Ilja Davydov"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RNG/Portrait_RNG_Ilja_Davydov.dds"
+			}
+		}
+		country_leader = {
+			ideology = national_populism
+			expire = "2060.1.1.1"
+		}
+	}
+	RNG_jegor_prosvirnin = {
+		name = "Jegor Prosvirnin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RNG/Portrait_RNG_Jegor_Prosvirnin.dds"
+			}
+		}
+		country_leader = {
+			ideology = national_conservatism
+			expire = "2060.1.1.1"
+		}
+	}
 	RNG_alex_walker={
 		name="Alex Walker"
 		portraits={

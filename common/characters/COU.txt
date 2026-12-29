@@ -14,6 +14,18 @@ characters={
 			id=-1
 		}
 	}
+	COU_maria_romanova = {
+		name = "Maria Romanova"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/COU/Portrait_COU_Maria_I.dds"
+			}
+		}
+		country_leader = {
+			ideology = autocracy
+			expire = "2060.1.1.1"
+		}
+	}
 	COU_alex_walker={
 		name="Alex Walker"
 		portraits={

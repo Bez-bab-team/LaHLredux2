@@ -8,6 +8,9 @@ country_event = { #Estonia choosing leader
 	is_triggered_only = yes
 	option = {
 		name = EUR_event.1.a
+		ai_chance = {
+			base = 35
+		}
 		EST = {
 			set_country_flag = EST_german_victory
 		}
@@ -38,7 +41,7 @@ country_event = { #Estonia choosing leader
 			ideology = nazbol_gang
 		}
 		ai_chance = {
-			base = 100
+			base = 30
 		}
 		BAL = {
 			create_faction = riga_omon
@@ -64,14 +67,14 @@ country_event = { #Estonia choosing leader
 		}
 		promote_character = {
 			character = EST_european_candidate
-			ideology = atlantic_liberalism
+			ideology = neo_reaction
 		}
 		LIT = {
 			create_faction = european_union
 			add_to_faction = EST
 		}
 		ai_chance = {
-			base = 100
+			base = 35
 		}
     }  	
 }

@@ -29,6 +29,18 @@ characters={
 			id=-1
 		}
 	}
+	RNE_leonid_nikshich = {
+		name = "Leonid Simonovich-Nikshich"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RNE/Portrait_Leonid_Simonovich-Nikshich.dds"
+			}
+		}
+		country_leader = {
+			ideology = charismatic_dictatorship
+			expire = "2060.1.1.1"
+		}
+	}
 	RNE_alex_smith={
 		name="Alex Smith"
 		portraits={

@@ -14,6 +14,18 @@ characters={
 			id=-1
 		}
 	}
+	CPU_naslednik_petrova = {
+		name = "Naslednik Petrova"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BAL/Portrait_LHL_placeholder.dds"
+			}
+		}
+		country_leader = {
+			ideology = leftwing_chauvinism
+			expire = "2060.1.1.1"
+		}
+	}
 	CPU_jonas_evans={
 		name="Jonas Evans"
 		portraits={

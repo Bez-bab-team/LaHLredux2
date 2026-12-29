@@ -27,6 +27,42 @@ characters={
 			id=-1
 		}
 	}
+	RWR_gennadij_zjuganov = {
+		name = "Gennadij Zjuganov"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RWR/Portrait_RWR__Gennadij_Zyuganov.dds"
+			}
+		}
+		country_leader = {
+			ideology = soviet_marxism
+			expire = "2060.1.1.1"
+		}
+	}
+	RWR_sergej_kara_murza = {
+		name = "Sergej Kara-Murza"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BAL/Portrait_LHL_placeholder.dds"
+			}
+		}
+		country_leader = {
+			ideology = labor_socialism
+			expire = "2060.1.1.1"
+		}
+	}
+	RWR_sergej_kurginjan = {
+		name = "Sergej Kurginjan"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RST/Portrait_RST_Sergej_Kurginjan.dds"
+			}
+		}
+		country_leader = {
+			ideology = ultrahegelianism
+			expire = "2060.1.1.1"
+		}
+	}
 	RWR_johannes_smith={
 		name="Johannes Smith"
 		portraits={
