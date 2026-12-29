@@ -18,9 +18,9 @@ country_event = {
 	        ideology = agrarian_socialism
 	        traits = {}
 		}
-		hidden_effect = {
-			news_event = { id = lhl_news.1 days = 1 }
-		}
+		#hidden_effect = { #Old Merkel is alive
+		#	news_event = { id = lhl_news.1 days = 1 }
+		#}
 		#hidden_effect = {
 		#    GER = {
 		#	    country_event = { id = GER_event.3 days = 20 }
