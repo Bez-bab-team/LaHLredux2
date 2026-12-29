@@ -1,9 +1,11 @@
 capital = 272
+
 oob = "GRE_2020"
+
 set_research_slots = 3
 set_stability = 0.5
 set_war_support = 0.8
-
+# Starting tech
 set_technology = {
 	basic_machine_tools = 1
 	automatization_overall = 1
@@ -76,18 +78,18 @@ set_politics = {
 }
 
 set_popularities = {
-	regressionism = 100
+	regressionism  = 100
 }
 
 create_country_leader = {
 	name = "Artemis Sorras"
 	picture = "Portrait_GRE_Artemis_Sorras.dds"
-	expire = "2050.1.1"
+	expire = "1953.3.1"
 	ideology = neo_feudalism
-	traits = {
-		archon_basileus
+	traits = { archon_basileus
 	}
 }
+
 create_faction = holy_league
 add_to_faction = ALB
 add_to_faction = MAC

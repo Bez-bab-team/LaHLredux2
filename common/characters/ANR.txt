@@ -1,6 +1,6 @@
-﻿characters={
+characters={
 	ANR_sergiu_lascu={
-		name = "Sergiu Lasc"
+		name=ANR_sergiu_lascu
 		portraits={
 			civilian={
 				large="gfx/leaders/ANR/Portrait_ANR_Sergiu_Lascu.dds"
@@ -8,7 +8,7 @@
 		}
 		country_leader={
 			ideology=leftwing_chauvinism
-			expire="2050.1.1"
+			expire="1.1.1.1"
 			id=-1
 		}
 	}

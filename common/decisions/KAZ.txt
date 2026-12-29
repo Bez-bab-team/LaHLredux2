@@ -1,9 +1,6 @@
 
 KAZ_ai_mechanic = {
     KAZ_specialists = {
-		allowed = {
-			always = no
-		}
 	    cost = 10
 		days_remove = 1
 		complete_effect = {
@@ -19,4 +16,5 @@ KAZ_ai_mechanic = {
 			release = SGD
 		}
 	}
-}
+}	
+

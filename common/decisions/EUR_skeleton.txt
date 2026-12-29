@@ -2,7 +2,6 @@ EUR_baltic_states = {
 	EUR_BAL_unification = { #Baltic Soviet Union formation
 		icon = generic_prepare_civil_war
 		visible = {
-			has_global_flag = EUR_baltic_war_active
 			OR = {
 				original_tag = BAL
 			}
@@ -31,26 +30,16 @@ EUR_baltic_states = {
 		ai_will_do = {
 			factor = 100
 		}
-		complete_effect = {
-			clr_global_flag = EUR_baltic_war_active
+		remove_effect = {
 			BAL = {
-				if = {
-					limit = {
-						country_exists = EST
-					}
-					annex_country = {
-						target = EST
-						transfer_troops = yes
-					}
+				annex_country = {
+					target = EST
+					transfer_troops = yes
 				}
 				set_cosmetic_tag = BAL_SOVIET_UNION
-				set_country_flag = LHL_baltic_isolated
 				set_country_flag = RUS_russian_unifier
-				set_country_flag = RUS_heartland_participant
-				set_country_flag = RUS_west_participant
 				every_owned_state = {
 					set_state_flag = RUS_russian_unification_territory
-					set_state_flag = RUS_west_of_urals
 				}
 				country_event = { #Baltic War
 					days = 10
@@ -66,7 +55,6 @@ EUR_baltic_states = {
 	EUR_EST_unification = { #United Baltic States
 		icon = generic_prepare_civil_war
 		visible = {
-			has_global_flag = EUR_baltic_war_active
 			OR = {
 				original_tag = EST
 			}
@@ -86,8 +74,7 @@ EUR_baltic_states = {
 		ai_will_do = {
 			factor = 100
 		}
-		complete_effect = {
-			clr_global_flag = EUR_baltic_war_active
+		remove_effect = {
 			GER = {
 				puppet = EST
 			}
@@ -110,52 +97,6 @@ EUR_baltic_states = {
 				id = lhl_news.56
 				days = 1
 			}
-		}
-	}
-	EUR_LIT_unification = {
-		icon = generic_prepare_civil_war
-		visible = {
-			original_tag = LIT
-			has_global_flag = EUR_baltic_war_active
-			NOT = {
-				has_global_flag = EUR_baltic_union_formed
-			}
-		}
-		available = {
-			is_subject = no
-			NOT = {
-				country_exists = BAL
-			}
-			owns_state = 138
-			owns_state = 141
-			owns_state = 1122
-			owns_state = 1123
-			owns_state = 1354
-			OR = {
-				AND = {
-					NOT = {
-						country_exists = EST
-					}
-					owns_state = 152
-					owns_state = 153
-					owns_state = 1353
-				}
-				AND = {
-					country_exists = EST
-					EST = {
-						has_country_flag = EST_european_victory
-						is_in_faction_with = LIT
-					}
-				}
-			}
-		}
-		fire_only_once = yes
-		ai_will_do = {
-			factor = 100
-		}
-		complete_effect = {
-			clr_global_flag = EUR_baltic_war_active
-			EUR_form_baltic_union = yes
 		}
 	}
 }

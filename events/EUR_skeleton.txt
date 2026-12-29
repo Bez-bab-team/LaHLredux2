@@ -8,9 +8,6 @@ country_event = { #Estonia choosing leader
 	is_triggered_only = yes
 	option = {
 		name = EUR_event.1.a
-		ai_chance = {
-			base = 35
-		}
 		EST = {
 			set_country_flag = EST_german_victory
 		}
@@ -41,13 +38,10 @@ country_event = { #Estonia choosing leader
 			ideology = nazbol_gang
 		}
 		ai_chance = {
-			base = 30
+			base = 100
 		}
 		BAL = {
-			create_faction_from_template = {
-				template = faction_template_generic
-				name = riga_omon
-			}
+			create_faction = riga_omon
 			add_to_faction = EST
 		}
     }
@@ -70,17 +64,14 @@ country_event = { #Estonia choosing leader
 		}
 		promote_character = {
 			character = EST_european_candidate
-			ideology = neo_reaction
+			ideology = atlantic_liberalism
 		}
 		LIT = {
-			create_faction_from_template = {
-				template = faction_template_generic
-				name = european_union
-			}
+			create_faction = european_union
 			add_to_faction = EST
 		}
 		ai_chance = {
-			base = 35
+			base = 100
 		}
     }  	
 }
@@ -93,65 +84,113 @@ country_event = { #Alksnis War
 	is_triggered_only = yes
 	option = {
 		name = EUR_event.2.a
-		set_global_flag = EUR_baltic_war_active
-		BAL = {
-			if = {
-				limit = {
-					NOT = {
-						has_war_with = LIT
-					}
+		if = {
+			limit = {
+				EST = {
+					has_country_flag = EST_german_victory
+				}
+			}
+			BAL = {
+				declare_war_on = {
+					target = EST
+					type = annex_everything
 				}
 				declare_war_on = {
 					target = LIT
 					type = annex_everything
 				}
+				add_civil_war_target = LIT
+				add_civil_war_target = EST
 			}
-			add_civil_war_target = LIT
+			LIT = {
+				declare_war_on = {
+					target = EST
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = BAL
+					type = annex_everything
+				}
+				add_civil_war_target = BAL
+				add_civil_war_target = EST
+			}
+			EST = {
+				declare_war_on = {
+					target = BAL
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = LIT
+					type = annex_everything
+				}
+				add_civil_war_target = BAL
+				add_civil_war_target = LIT
+			}
 		}
 		if = {
 			limit = {
 				EST = {
-					NOT = {
-						has_country_flag = EST_russian_victory
-					}
+					has_country_flag = EST_russian_victory
 				}
 			}
 			BAL = {
-				if = {
-					limit = {
-						NOT = {
-							has_war_with = EST
-						}
-					}
-					declare_war_on = {
-						target = EST
-						type = annex_everything
-					}
+				declare_war_on = {
+					target = LIT
+					type = annex_everything
 				}
+				add_civil_war_target = LIT
+			}
+			LIT = {
+				declare_war_on = {
+					target = EST
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = BAL
+					type = annex_everything
+				}
+				add_civil_war_target = BAL
 				add_civil_war_target = EST
+			}
+			EST = {
+				declare_war_on = {
+					target = LIT
+					type = annex_everything
+				}
+				add_civil_war_target = LIT
 			}
 		}
 		if = {
 			limit = {
 				EST = {
-					NOT = {
-						has_country_flag = EST_european_victory
-					}
+					has_country_flag = EST_european_victory
 				}
 			}
-			LIT = {
-				if = {
-					limit = {
-						NOT = {
-							has_war_with = EST
-						}
-					}
-					declare_war_on = {
-						target = EST
-						type = annex_everything
-					}
+			BAL = {
+				declare_war_on = {
+					target = LIT
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = EST
+					type = annex_everything
 				}
 				add_civil_war_target = EST
+				add_civil_war_target = LIT
+			}
+			LIT = {
+				declare_war_on = {
+					target = BAL
+					type = annex_everything
+				}
+				add_civil_war_target = BAL
+			}
+			EST = {
+				declare_war_on = {
+					target = BAL
+					type = annex_everything
+				}
+				add_civil_war_target = BAL
 			}
 		}
 		every_country = {

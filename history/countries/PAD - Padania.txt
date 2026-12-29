@@ -1,9 +1,10 @@
 capital = 703
 oob = "PAD_2020"
+
 set_research_slots = 3
 set_stability = 0.5
 set_war_support = 0.8
-
+# Starting tech
 set_technology = {
 	basic_machine_tools = 1
 	automatization_overall = 1
@@ -82,7 +83,7 @@ set_popularities = {
 create_country_leader = {
 	name = "Umberto Bossi"
 	picture = "Portrait_PAD_Umberto_Bossi.dds"
-	expire = "2050.1.1"
+	expire = "1953.3.1"
 	ideology = social_conservatism
 	traits = {
 	}

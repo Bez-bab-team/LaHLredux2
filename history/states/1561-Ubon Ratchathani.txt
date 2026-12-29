@@ -11,7 +11,13 @@ state = {
 			397 2
 		}
 		victory_points = {
+			4563 2
+		}
+		victory_points = {
 			9942 2
+		}
+		victory_points = {
+			14455 2
 		}
 		buildings = {
 			infrastructure = 3
@@ -22,9 +28,9 @@ state = {
 		}
 	}
 	provinces = {
-		397 5459 5998 6019 6460 7693 8525 9942 14431 14451 14474
+		397 1136 4086 4563 5459 5998 6019 6460 7693 8525 9942 14431 14451 14455 14474
 	}
-	manpower = 3487839
+	manpower = 4958632
 	state_category = large_town
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000

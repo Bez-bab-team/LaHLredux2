@@ -26,6 +26,9 @@ state={
 			471 5
 		}
 		victory_points = {
+			7023 5
+		}
+		victory_points = {
 			8510 5
 		}
 		victory_points = {
@@ -36,6 +39,12 @@ state={
 		}
 		victory_points = {
 			14778 5
+		}
+		victory_points = {
+			3920 3
+		}
+		victory_points = {
+			14721 3
 		}
 		victory_points = {
 			14745 3
@@ -60,9 +69,9 @@ state={
 	}
 
 	provinces={
-		461 471 5305 8510 8786 8909 9969 14701 14704 14708 14745 14746 14753 14768 14778
+		461 471 3920 5305 7023 8510 8786 8909 9969 14701 14704 14708 14721 14744 14745 14746 14753 14768 14778 
 	}
-	manpower=18079303
+	manpower=19798778
 	buildings_max_level_factor=1.000
 	state_category=large_city
 	local_supplies=0.000

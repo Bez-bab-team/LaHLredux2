@@ -1,4 +1,4 @@
-capital = 675
+capital = 299
 
 oob = "AND_2020"
 
@@ -73,13 +73,13 @@ set_technology = {
 set_convoys = 50
 
 set_politics = {
-	ruling_party = socialism
+	ruling_party = left_authoritarianism
 	elections_allowed = no
 }
 
 set_popularities = {
-	left_authoritarianism  = 45
-	socialism = 55
+	left_authoritarianism  = 55
+	socialism = 45
 }
 
 create_country_leader = {
