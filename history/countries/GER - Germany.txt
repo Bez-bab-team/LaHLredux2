@@ -122,41 +122,38 @@ if = {
 		target = EAG
 		autonomous_state = autonomy_integrated_puppet
 	}
-	else = {
-		puppet = EAG
-	}
-
 	set_autonomy = {
 		target = FRA
 		autonomous_state = autonomy_integrated_puppet
 	}
-	else = {
-		puppet = FRA
-	}
-
 	set_autonomy = {
 		target = LUX
 		autonomous_state = autonomy_integrated_puppet
 	}
-	else = {
-		puppet = LUX
-	}
-
 	set_autonomy = {
 		target = BEL
 		autonomous_state = autonomy_integrated_puppet
 	}
-	else = {
-		puppet = BEL
-	}
-
 	set_autonomy = {
 		target = HOL
 		autonomous_state = autonomy_integrated_puppet
 	}
-	else = {
-		puppet = HOL
+}
+
+if = {
+	limit = {
+		NOT = {
+			has_dlc = "Together for Victory"
+		}
+		NOT = {
+			has_dlc = "Man the Guns"
+		}
 	}
+	puppet = EAG
+	puppet = FRA
+	puppet = LUX
+	puppet = BEL
+	puppet = HOL
 }
 create_faction = european_commonwealth
 add_to_faction = FRA
@@ -164,3 +161,4 @@ add_to_faction = LUX
 add_to_faction = BEL
 add_to_faction = HOL
 add_to_faction = EAG
+puppet = POL

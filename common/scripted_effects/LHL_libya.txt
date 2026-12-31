@@ -1,0 +1,92 @@
+LHL_mark_libyan_holdings = {
+	every_owned_state = {
+		limit = {
+			has_state_flag = EU_europe
+		}
+		set_state_flag = LHL_tripoli
+	}
+	every_enemy_country = {
+		limit = {
+			OR = {
+				has_country_flag = EU_hegemon
+				has_country_flag = EU_continental_winner
+				has_country_flag = AF_northern_target
+			}
+		}
+		set_country_flag = {
+			flag = LHL_libya_front
+			days = 3
+		}
+	}
+}
+
+LHL_release_europe = {
+	if = {
+		limit = {
+			any_owned_state = {
+				has_state_flag = LHL_tripoli
+				has_state_flag = EU_europe
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					LHL_european_claimant = yes
+					has_country_flag = EU_hegemon
+				}
+			}
+			random_country = {
+				limit = {
+					LHL_european_claimant = yes
+					has_country_flag = EU_hegemon
+				}
+				PREV = {
+					set_variable = {
+						LHL_europe_recipient = PREV
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					LHL_european_claimant = yes
+				}
+			}
+			random_country = {
+				limit = {
+					LHL_european_claimant = yes
+				}
+				PREV = {
+					set_variable = {
+						LHL_europe_recipient = PREV
+					}
+				}
+			}
+		}
+		every_owned_state = {
+			limit = {
+				has_state_flag = LHL_tripoli
+				has_state_flag = EU_europe
+			}
+			clr_state_flag = LHL_tripoli
+			clr_state_flag = LHL_front_tracked
+			clear_variable = LHL_initial_owner
+			clear_variable = LHL_front
+			clear_variable = LHL_front_recipient
+			if = {
+				limit = {
+					PREV = {
+						has_variable = LHL_europe_recipient
+					}
+				}
+				transfer_state_to = var:PREV.LHL_europe_recipient
+			}
+			else = {
+				transfer_state_to = var:LHL_europe_home
+			}
+		}
+		clear_variable = LHL_europe_recipient
+		log = "[GetDateText] LHL_33 separated Libyan holdings in Europe"
+	}
+}

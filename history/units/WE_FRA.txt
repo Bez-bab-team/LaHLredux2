@@ -1,0 +1,193 @@
+division_template = {
+	name = "FRA Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "FRA Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "FRA Motorized 01"
+		location = 21257
+		division_template = "FRA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 02"
+		location = 4182
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 03"
+		location = 10910
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 04"
+		location = 10796
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Motorized 05"
+		location = 8355
+		division_template = "FRA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 06"
+		location = 3554
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 07"
+		location = 8230
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 08"
+		location = 10933
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Motorized 09"
+		location = 7555
+		division_template = "FRA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 10"
+		location = 8156
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 11"
+		location = 11011
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 12"
+		location = 8096
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Motorized 13"
+		location = 3715
+		division_template = "FRA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 14"
+		location = 5713
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 15"
+		location = 11569
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 16"
+		location = 5146
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Motorized 17"
+		location = 21371
+		division_template = "FRA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 18"
+		location = 8720
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 19"
+		location = 1863
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Infantry 20"
+		location = 8950
+		division_template = "FRA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "FRA Motorized 21"
+		location = 2259
+		division_template = "FRA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

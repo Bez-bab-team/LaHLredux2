@@ -1,0 +1,3055 @@
+BA_holy_winner = {
+	if = {
+		limit = {
+			NOT = {
+				AND = {
+					country_exists = GRE
+					GRE = {
+						has_country_flag = BA_belligerent
+						has_capitulated = no
+						NOT = {
+							has_country_flag = BA_fallen
+						}
+						NOT = {
+							has_country_flag = BA_withdrawn
+						}
+					}
+				}
+			}
+			country_exists = ALB
+			ALB = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+		}
+		ALB = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_ALB
+	}
+	else_if = {
+		limit = {
+			country_exists = GRE
+			GRE = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			NOT = {
+				AND = {
+					country_exists = ALB
+					ALB = {
+						has_country_flag = BA_belligerent
+						has_capitulated = no
+						NOT = {
+							has_country_flag = BA_fallen
+						}
+						NOT = {
+							has_country_flag = BA_withdrawn
+						}
+					}
+				}
+			}
+		}
+		GRE = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_GRE
+	}
+	else_if = {
+		limit = {
+			country_exists = BUL
+			BUL = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				BUL.BA_score > GRE.BA_score
+			}
+			check_variable = {
+				BUL.BA_score > ALB.BA_score
+			}
+		}
+		GRE = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_GRE
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				GRE.BA_score > ALB.BA_score
+			}
+		}
+		GRE = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_GRE
+	}
+	else = {
+		ALB = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_ALB
+	}
+}
+
+BA_western_winner = {
+	set_variable = {
+		global.BA_best = -1
+	}
+	if = {
+		limit = {
+			country_exists = YUG
+			YUG = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				YUG.BA_score > global.BA_best
+			}
+		}
+		set_variable = {
+			global.BA_best = YUG.BA_score
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BOS
+			BOS = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				BOS.BA_score > global.BA_best
+			}
+		}
+		set_variable = {
+			global.BA_best = BOS.BA_score
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SLV
+			SLV = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				SLV.BA_score > global.BA_best
+			}
+		}
+		set_variable = {
+			global.BA_best = SLV.BA_score
+		}
+	}
+	if = {
+		limit = {
+			country_exists = CRO
+			CRO = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				CRO.BA_score > global.BA_best
+			}
+		}
+		set_variable = {
+			global.BA_best = CRO.BA_score
+		}
+	}
+	if = {
+		limit = {
+			country_exists = HUN
+			HUN = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				HUN.BA_score > global.BA_best
+			}
+		}
+		set_variable = {
+			global.BA_best = HUN.BA_score
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BYZ
+			BYZ = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				BYZ.BA_score > global.BA_best
+			}
+		}
+		set_variable = {
+			global.BA_best = BYZ.BA_score
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BOS
+			BOS = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				BOS.BA_score = global.BA_best
+			}
+			NOT = {
+				BA_libya = yes
+			}
+		}
+		if = {
+			limit = {
+				country_exists = HUN
+				HUN = {
+					has_country_flag = BA_belligerent
+					has_capitulated = no
+					NOT = {
+						has_country_flag = BA_fallen
+					}
+					NOT = {
+						has_country_flag = BA_withdrawn
+					}
+				}
+			}
+			HUN = {
+				set_country_flag = BA_winner
+			}
+			set_global_flag = BA_win_HUN
+		}
+		else = {
+			YUG = {
+				set_country_flag = BA_winner
+			}
+			set_global_flag = BA_win_YUG
+		}
+	}
+	else_if = {
+		limit = {
+			country_exists = YUG
+			YUG = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				YUG.BA_score = global.BA_best
+			}
+		}
+		YUG = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_YUG
+	}
+	else_if = {
+		limit = {
+			country_exists = BOS
+			BOS = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				BOS.BA_score = global.BA_best
+			}
+		}
+		BOS = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_BOS
+	}
+	else_if = {
+		limit = {
+			country_exists = SLV
+			SLV = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				SLV.BA_score = global.BA_best
+			}
+		}
+		SLV = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_SLV
+	}
+	else_if = {
+		limit = {
+			country_exists = CRO
+			CRO = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				CRO.BA_score = global.BA_best
+			}
+		}
+		CRO = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_CRO
+	}
+	else_if = {
+		limit = {
+			country_exists = HUN
+			HUN = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				HUN.BA_score = global.BA_best
+			}
+		}
+		HUN = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_HUN
+	}
+	else_if = {
+		limit = {
+			country_exists = BYZ
+			BYZ = {
+				has_country_flag = BA_belligerent
+				has_capitulated = no
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+			}
+			check_variable = {
+				BYZ.BA_score = global.BA_best
+			}
+		}
+		BYZ = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_BYZ
+	}
+	else = {
+		YUG = {
+			set_country_flag = BA_winner
+		}
+		set_global_flag = BA_win_YUG
+	}
+	clear_variable = global.BA_best
+}
+
+BA_select_winner = {
+	set_global_flag = BA_settled
+	if = {
+		limit = {
+			BA_greek_standing = yes
+		}
+		BA_holy_winner = yes
+	}
+	else_if = {
+		limit = {
+			BA_east_standing = yes
+		}
+		set_global_flag = BA_win_romania
+	}
+	else = {
+		BA_western_winner = yes
+	}
+}
+
+BA_decide_balkans = {
+	every_country = {
+		limit = {
+			has_country_flag = BA_belligerent
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_attrition
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_attrition
+			}
+		}
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = BA_campaign_fatigue
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = BA_campaign_fatigue
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = BA_promoted
+			}
+			clr_country_flag = BA_promoted
+			set_major = no
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_home_YUG
+			owner = {
+				OR = {
+					tag = YUG
+					tag = BOS
+					tag = SLV
+					tag = CRO
+					tag = HUN
+					tag = BYZ
+					tag = GRE
+					tag = ALB
+					tag = BUL
+					tag = MAC
+					tag = ATH
+					tag = VNZ
+					tag = ROM
+					tag = ANR
+					tag = SBT
+				}
+			}
+			NOT = {
+				is_owned_by = YUG
+			}
+		}
+		add_core_of = YUG
+		transfer_state_to = YUG
+	}
+	YUG = {
+		if = {
+			limit = {
+				owns_state = 1508
+			}
+			set_capital = {
+				state = 1508
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_home_BOS
+			owner = {
+				OR = {
+					tag = YUG
+					tag = BOS
+					tag = SLV
+					tag = CRO
+					tag = HUN
+					tag = BYZ
+					tag = GRE
+					tag = ALB
+					tag = BUL
+					tag = MAC
+					tag = ATH
+					tag = VNZ
+					tag = ROM
+					tag = ANR
+					tag = SBT
+				}
+			}
+			NOT = {
+				is_owned_by = BOS
+			}
+		}
+		add_core_of = BOS
+		transfer_state_to = BOS
+	}
+	BOS = {
+		if = {
+			limit = {
+				owns_state = 123
+			}
+			set_capital = {
+				state = 123
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_home_ALB
+			owner = {
+				OR = {
+					tag = YUG
+					tag = BOS
+					tag = SLV
+					tag = CRO
+					tag = HUN
+					tag = BYZ
+					tag = GRE
+					tag = ALB
+					tag = BUL
+					tag = MAC
+					tag = ATH
+					tag = VNZ
+					tag = ROM
+					tag = ANR
+					tag = SBT
+				}
+			}
+			NOT = {
+				is_owned_by = ALB
+			}
+		}
+		add_core_of = ALB
+		transfer_state_to = ALB
+	}
+	ALB = {
+		if = {
+			limit = {
+				owns_state = 253
+			}
+			set_capital = {
+				state = 253
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_home_GRE
+			owner = {
+				OR = {
+					tag = YUG
+					tag = BOS
+					tag = SLV
+					tag = CRO
+					tag = HUN
+					tag = BYZ
+					tag = GRE
+					tag = ALB
+					tag = BUL
+					tag = MAC
+					tag = ATH
+					tag = VNZ
+					tag = ROM
+					tag = ANR
+					tag = SBT
+				}
+			}
+			NOT = {
+				is_owned_by = GRE
+			}
+		}
+		add_core_of = GRE
+		transfer_state_to = GRE
+	}
+	GRE = {
+		if = {
+			limit = {
+				owns_state = 272
+			}
+			set_capital = {
+				state = 272
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_home_BUL
+			owner = {
+				OR = {
+					tag = YUG
+					tag = BOS
+					tag = SLV
+					tag = CRO
+					tag = HUN
+					tag = BYZ
+					tag = GRE
+					tag = ALB
+					tag = BUL
+					tag = MAC
+					tag = ATH
+					tag = VNZ
+					tag = ROM
+					tag = ANR
+					tag = SBT
+				}
+			}
+			NOT = {
+				is_owned_by = BUL
+			}
+		}
+		add_core_of = BUL
+		transfer_state_to = BUL
+	}
+	BUL = {
+		if = {
+			limit = {
+				owns_state = 264
+			}
+			set_capital = {
+				state = 264
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_home_MAC
+			owner = {
+				OR = {
+					tag = YUG
+					tag = BOS
+					tag = SLV
+					tag = CRO
+					tag = HUN
+					tag = BYZ
+					tag = GRE
+					tag = ALB
+					tag = BUL
+					tag = MAC
+					tag = ATH
+					tag = VNZ
+					tag = ROM
+					tag = ANR
+					tag = SBT
+				}
+			}
+			NOT = {
+				is_owned_by = MAC
+			}
+		}
+		add_core_of = MAC
+		transfer_state_to = MAC
+	}
+	MAC = {
+		if = {
+			limit = {
+				owns_state = 252
+			}
+			set_capital = {
+				state = 252
+			}
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_home_ATH
+			owner = {
+				OR = {
+					tag = YUG
+					tag = BOS
+					tag = SLV
+					tag = CRO
+					tag = HUN
+					tag = BYZ
+					tag = GRE
+					tag = ALB
+					tag = BUL
+					tag = MAC
+					tag = ATH
+					tag = VNZ
+					tag = ROM
+					tag = ANR
+					tag = SBT
+				}
+			}
+			NOT = {
+				is_owned_by = ATH
+			}
+		}
+		add_core_of = ATH
+		transfer_state_to = ATH
+	}
+	ATH = {
+		if = {
+			limit = {
+				owns_state = 282
+			}
+			set_capital = {
+				state = 282
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_reinforced
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_home_CRO
+				owner = {
+					OR = {
+						tag = YUG
+						tag = BOS
+						tag = SLV
+						tag = CRO
+						tag = HUN
+						tag = BYZ
+						tag = GRE
+						tag = ALB
+						tag = BUL
+						tag = MAC
+						tag = ATH
+						tag = VNZ
+						tag = ROM
+						tag = ANR
+						tag = SBT
+					}
+				}
+				NOT = {
+					is_owned_by = CRO
+				}
+			}
+			add_core_of = CRO
+			transfer_state_to = CRO
+		}
+		CRO = {
+			if = {
+				limit = {
+					owns_state = 242
+				}
+				set_capital = {
+					state = 242
+				}
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_home_SLV
+				owner = {
+					OR = {
+						tag = YUG
+						tag = BOS
+						tag = SLV
+						tag = CRO
+						tag = HUN
+						tag = BYZ
+						tag = GRE
+						tag = ALB
+						tag = BUL
+						tag = MAC
+						tag = ATH
+						tag = VNZ
+						tag = ROM
+						tag = ANR
+						tag = SBT
+					}
+				}
+				NOT = {
+					is_owned_by = SLV
+				}
+			}
+			add_core_of = SLV
+			transfer_state_to = SLV
+		}
+		SLV = {
+			if = {
+				limit = {
+					owns_state = 241
+				}
+				set_capital = {
+					state = 241
+				}
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_home_HUN
+				owner = {
+					OR = {
+						tag = YUG
+						tag = BOS
+						tag = SLV
+						tag = CRO
+						tag = HUN
+						tag = BYZ
+						tag = GRE
+						tag = ALB
+						tag = BUL
+						tag = MAC
+						tag = ATH
+						tag = VNZ
+						tag = ROM
+						tag = ANR
+						tag = SBT
+					}
+				}
+				NOT = {
+					is_owned_by = HUN
+				}
+			}
+			add_core_of = HUN
+			transfer_state_to = HUN
+		}
+		HUN = {
+			if = {
+				limit = {
+					owns_state = 234
+				}
+				set_capital = {
+					state = 234
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_entry_BYZ
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_home_BYZ
+				owner = {
+					OR = {
+						tag = YUG
+						tag = BOS
+						tag = SLV
+						tag = CRO
+						tag = HUN
+						tag = BYZ
+						tag = GRE
+						tag = ALB
+						tag = BUL
+						tag = MAC
+						tag = ATH
+						tag = VNZ
+						tag = ROM
+						tag = ANR
+						tag = SBT
+					}
+				}
+				NOT = {
+					is_owned_by = BYZ
+				}
+			}
+			add_core_of = BYZ
+			transfer_state_to = BYZ
+		}
+		BYZ = {
+			if = {
+				limit = {
+					owns_state = 712
+				}
+				set_capital = {
+					state = 712
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			ROM = {
+				has_country_flag = BA_romanian_victor
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_romania
+				owner = {
+					OR = {
+						tag = YUG
+						tag = BOS
+						tag = SLV
+						tag = CRO
+						tag = HUN
+						tag = BYZ
+						tag = GRE
+						tag = ALB
+						tag = BUL
+						tag = MAC
+						tag = ATH
+						tag = VNZ
+						tag = ROM
+						tag = ANR
+						tag = SBT
+					}
+				}
+				NOT = {
+					is_owned_by = ROM
+				}
+			}
+			add_core_of = ROM
+			transfer_state_to = ROM
+		}
+		ROM = {
+			if = {
+				limit = {
+					owns_state = 256
+				}
+				set_capital = {
+					state = 256
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			ANR = {
+				has_country_flag = BA_romanian_victor
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_romania
+				owner = {
+					OR = {
+						tag = YUG
+						tag = BOS
+						tag = SLV
+						tag = CRO
+						tag = HUN
+						tag = BYZ
+						tag = GRE
+						tag = ALB
+						tag = BUL
+						tag = MAC
+						tag = ATH
+						tag = VNZ
+						tag = ROM
+						tag = ANR
+						tag = SBT
+					}
+				}
+				NOT = {
+					is_owned_by = ANR
+				}
+			}
+			add_core_of = ANR
+			transfer_state_to = ANR
+		}
+		ANR = {
+			if = {
+				limit = {
+					owns_state = 256
+				}
+				set_capital = {
+					state = 256
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			SBT = {
+				has_country_flag = BA_romanian_victor
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_romania
+				owner = {
+					OR = {
+						tag = YUG
+						tag = BOS
+						tag = SLV
+						tag = CRO
+						tag = HUN
+						tag = BYZ
+						tag = GRE
+						tag = ALB
+						tag = BUL
+						tag = MAC
+						tag = ATH
+						tag = VNZ
+						tag = ROM
+						tag = ANR
+						tag = SBT
+					}
+				}
+				NOT = {
+					is_owned_by = SBT
+				}
+			}
+			add_core_of = SBT
+			transfer_state_to = SBT
+		}
+		SBT = {
+			if = {
+				limit = {
+					owns_state = 256
+				}
+				set_capital = {
+					state = 256
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_venice
+			country_exists = VNZ
+			OR = {
+				has_global_flag = BA_win_GRE
+				has_global_flag = BA_win_ALB
+			}
+		}
+		set_global_flag = BA_venetian_coast
+		VNZ = {
+			add_state_core = 246
+			transfer_state = 246
+			add_state_core = 1505
+			transfer_state = 1505
+			add_state_core = 244
+			transfer_state = 244
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_venice
+			country_exists = VNZ
+			has_global_flag = BA_win_ALB
+		}
+		set_global_flag = BA_venetian_ally
+		if = {
+			limit = {
+				country_exists = VNZ
+				VNZ = {
+					is_subject = no
+					has_capitulated = no
+				}
+			}
+			VNZ = {
+				CE_leave_bloc = yes
+				CE_finish_bloc = yes
+			}
+			GRE = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = BA_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = VNZ
+						VNZ = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = VNZ
+						}
+					}
+					add_to_faction = VNZ
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_global_flag = BA_venice
+			country_exists = VNZ
+			country_exists = LZO
+			LZO = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		if = {
+			limit = {
+				country_exists = VNZ
+				VNZ = {
+					is_subject = no
+					has_capitulated = no
+				}
+			}
+			VNZ = {
+				CE_leave_bloc = yes
+				CE_finish_bloc = yes
+			}
+			LZO = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = BA_league
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = VNZ
+						VNZ = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = VNZ
+						}
+					}
+					add_to_faction = VNZ
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_win_YUG
+		}
+		BA_outcome_YUG = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_win_BOS
+		}
+		BA_outcome_BOS = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_win_SLV
+		}
+		BA_outcome_SLV = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_win_CRO
+		}
+		BA_outcome_CRO = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_win_HUN
+		}
+		BA_outcome_HUN = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_win_BYZ
+		}
+		BA_outcome_BYZ = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_win_ALB
+		}
+		BA_outcome_ALB = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_win_GRE
+		}
+		BA_outcome_GRE = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_win_romania
+		}
+		BA_outcome_romania = yes
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_belligerent
+		}
+		clr_country_flag = BA_belligerent
+		clr_country_flag = BA_fallen
+		clr_country_flag = BA_withdrawn
+		clear_variable = BA_score
+	}
+}
+
+BA_straits = {
+	BYZ = {
+		if = {
+			limit = {
+				country_exists = GRE
+			}
+			annex_country = {
+				target = GRE
+				transfer_troops = yes
+			}
+		}
+	}
+	BYZ = {
+		if = {
+			limit = {
+				owns_state = 712
+			}
+			set_capital = {
+				state = 712
+			}
+		}
+	}
+}
+
+BA_outcome_YUG = {
+	if = {
+		limit = {
+			has_global_flag = BA_reinforced
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_yugoslav
+				owner = {
+					OR = {
+						tag = YUG
+						tag = BOS
+						tag = SLV
+						tag = CRO
+					}
+				}
+				NOT = {
+					is_owned_by = YUG
+				}
+			}
+			add_core_of = YUG
+			transfer_state_to = YUG
+		}
+		YUG = {
+			if = {
+				limit = {
+					country_exists = ALB
+				}
+				annex_country = {
+					target = ALB
+					transfer_troops = yes
+				}
+			}
+		}
+		YUG = {
+			BA_make_client_MAC = yes
+		}
+		YUG = {
+			set_cosmetic_tag = BA_yugoslavia
+			if = {
+				limit = {
+					owns_state = 1508
+				}
+				set_capital = {
+					state = 1508
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = BA_entry_HUN
+				NOT = {
+					has_global_flag = BA_routed_HUN
+				}
+			}
+			if = {
+				limit = {
+					ROM = {
+						has_country_flag = BA_romanian_victor
+					}
+				}
+				HUN = {
+					BA_make_client_ROM = yes
+				}
+			}
+			if = {
+				limit = {
+					ANR = {
+						has_country_flag = BA_romanian_victor
+					}
+				}
+				HUN = {
+					BA_make_client_ANR = yes
+				}
+			}
+			if = {
+				limit = {
+					SBT = {
+						has_country_flag = BA_romanian_victor
+					}
+				}
+				HUN = {
+					BA_make_client_SBT = yes
+				}
+			}
+		}
+		else = {
+			if = {
+				limit = {
+					ROM = {
+						has_country_flag = BA_romanian_victor
+					}
+				}
+				YUG = {
+					BA_make_client_ROM = yes
+				}
+			}
+			if = {
+				limit = {
+					ANR = {
+						has_country_flag = BA_romanian_victor
+					}
+				}
+				YUG = {
+					BA_make_client_ANR = yes
+				}
+			}
+			if = {
+				limit = {
+					SBT = {
+						has_country_flag = BA_romanian_victor
+					}
+				}
+				YUG = {
+					BA_make_client_SBT = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = BA_entry_BYZ
+				NOT = {
+					has_global_flag = BA_routed_BYZ
+				}
+			}
+			BA_straits = yes
+			BYZ = {
+				BA_make_client_BUL = yes
+			}
+		}
+		else = {
+			YUG = {
+				BA_make_client_GRE = yes
+			}
+			YUG = {
+				BA_make_client_BUL = yes
+			}
+		}
+	}
+	else = {
+		YUG = {
+			if = {
+				limit = {
+					country_exists = BOS
+				}
+				annex_country = {
+					target = BOS
+					transfer_troops = yes
+				}
+			}
+		}
+		YUG = {
+			if = {
+				limit = {
+					country_exists = ALB
+				}
+				annex_country = {
+					target = ALB
+					transfer_troops = yes
+				}
+			}
+		}
+		YUG = {
+			if = {
+				limit = {
+					country_exists = MAC
+				}
+				annex_country = {
+					target = MAC
+					transfer_troops = yes
+				}
+			}
+		}
+		YUG = {
+			if = {
+				limit = {
+					country_exists = ROM
+				}
+				annex_country = {
+					target = ROM
+					transfer_troops = yes
+				}
+			}
+		}
+		YUG = {
+			if = {
+				limit = {
+					country_exists = ANR
+				}
+				annex_country = {
+					target = ANR
+					transfer_troops = yes
+				}
+			}
+		}
+		YUG = {
+			if = {
+				limit = {
+					country_exists = SBT
+				}
+				annex_country = {
+					target = SBT
+					transfer_troops = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = BA_entry_BYZ
+				NOT = {
+					has_global_flag = BA_routed_BYZ
+				}
+			}
+			BA_straits = yes
+			BYZ = {
+				BA_make_client_BUL = yes
+			}
+		}
+		else = {
+			YUG = {
+				if = {
+					limit = {
+						country_exists = GRE
+					}
+					annex_country = {
+						target = GRE
+						transfer_troops = yes
+					}
+				}
+			}
+			YUG = {
+				if = {
+					limit = {
+						country_exists = BUL
+					}
+					annex_country = {
+						target = BUL
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+		YUG = {
+			set_cosmetic_tag = BA_federation
+			if = {
+				limit = {
+					owns_state = 1508
+				}
+				set_capital = {
+					state = 1508
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = YUG
+		}
+		YUG = {
+			add_dynamic_modifier = {
+				modifier = BA_recovery
+				days = 540
+			}
+		}
+	}
+	YUG = {
+		set_country_flag = BA_pro_russian
+	}
+}
+
+BA_outcome_SLV = {
+	every_state = {
+		limit = {
+			has_state_flag = BA_yugoslav
+			owner = {
+				OR = {
+					tag = YUG
+					tag = BOS
+					tag = SLV
+					tag = CRO
+				}
+			}
+			NOT = {
+				is_owned_by = SLV
+			}
+		}
+		add_core_of = SLV
+		transfer_state_to = SLV
+	}
+	SLV = {
+		if = {
+			limit = {
+				country_exists = ALB
+			}
+			annex_country = {
+				target = ALB
+				transfer_troops = yes
+			}
+		}
+	}
+	SLV = {
+		BA_make_client_MAC = yes
+	}
+	SLV = {
+		set_cosmetic_tag = BA_yugoslavia
+		if = {
+			limit = {
+				owns_state = 241
+			}
+			set_capital = {
+				state = 241
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_entry_HUN
+			NOT = {
+				has_global_flag = BA_routed_HUN
+			}
+		}
+		if = {
+			limit = {
+				ROM = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			HUN = {
+				BA_make_client_ROM = yes
+			}
+		}
+		if = {
+			limit = {
+				ANR = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			HUN = {
+				BA_make_client_ANR = yes
+			}
+		}
+		if = {
+			limit = {
+				SBT = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			HUN = {
+				BA_make_client_SBT = yes
+			}
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				ROM = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			SLV = {
+				BA_make_client_ROM = yes
+			}
+		}
+		if = {
+			limit = {
+				ANR = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			SLV = {
+				BA_make_client_ANR = yes
+			}
+		}
+		if = {
+			limit = {
+				SBT = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			SLV = {
+				BA_make_client_SBT = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_entry_BYZ
+			NOT = {
+				has_global_flag = BA_routed_BYZ
+			}
+		}
+		BA_straits = yes
+		BYZ = {
+			BA_make_client_BUL = yes
+		}
+	}
+	else = {
+		SLV = {
+			BA_make_client_GRE = yes
+		}
+		SLV = {
+			BA_make_client_BUL = yes
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SLV
+		}
+		SLV = {
+			add_dynamic_modifier = {
+				modifier = BA_recovery
+				days = 540
+			}
+		}
+	}
+}
+
+BA_outcome_CRO = {
+	every_state = {
+		limit = {
+			has_state_flag = BA_yugoslav
+			owner = {
+				OR = {
+					tag = YUG
+					tag = BOS
+					tag = SLV
+					tag = CRO
+				}
+			}
+			NOT = {
+				is_owned_by = CRO
+			}
+		}
+		add_core_of = CRO
+		transfer_state_to = CRO
+	}
+	CRO = {
+		if = {
+			limit = {
+				country_exists = ALB
+			}
+			annex_country = {
+				target = ALB
+				transfer_troops = yes
+			}
+		}
+	}
+	CRO = {
+		if = {
+			limit = {
+				country_exists = BUL
+			}
+			annex_country = {
+				target = BUL
+				transfer_troops = yes
+			}
+		}
+	}
+	CRO = {
+		BA_make_client_MAC = yes
+	}
+	CRO = {
+		set_cosmetic_tag = BA_danube
+		if = {
+			limit = {
+				owns_state = 242
+			}
+			set_capital = {
+				state = 242
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_entry_HUN
+			NOT = {
+				has_global_flag = BA_routed_HUN
+			}
+		}
+		if = {
+			limit = {
+				ROM = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			HUN = {
+				BA_make_client_ROM = yes
+			}
+		}
+		if = {
+			limit = {
+				ANR = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			HUN = {
+				BA_make_client_ANR = yes
+			}
+		}
+		if = {
+			limit = {
+				SBT = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			HUN = {
+				BA_make_client_SBT = yes
+			}
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				ROM = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			CRO = {
+				BA_make_client_ROM = yes
+			}
+		}
+		if = {
+			limit = {
+				ANR = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			CRO = {
+				BA_make_client_ANR = yes
+			}
+		}
+		if = {
+			limit = {
+				SBT = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			CRO = {
+				BA_make_client_SBT = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_entry_BYZ
+			NOT = {
+				has_global_flag = BA_routed_BYZ
+			}
+		}
+		BA_straits = yes
+	}
+	else = {
+		CRO = {
+			BA_make_client_GRE = yes
+		}
+	}
+	if = {
+		limit = {
+			country_exists = CRO
+		}
+		CRO = {
+			add_dynamic_modifier = {
+				modifier = BA_recovery
+				days = 540
+			}
+		}
+	}
+	CRO = {
+		set_country_flag = BA_european_candidate
+	}
+}
+
+BA_outcome_BOS = {
+	BOS = {
+		if = {
+			limit = {
+				country_exists = ALB
+			}
+			annex_country = {
+				target = ALB
+				transfer_troops = yes
+			}
+		}
+	}
+	UAS = {
+		BA_make_client_YUG = yes
+	}
+	UAS = {
+		BA_make_client_MAC = yes
+	}
+	if = {
+		limit = {
+			ROM = {
+				has_country_flag = BA_romanian_victor
+			}
+		}
+		UAS = {
+			BA_make_client_ROM = yes
+		}
+	}
+	if = {
+		limit = {
+			ANR = {
+				has_country_flag = BA_romanian_victor
+			}
+		}
+		UAS = {
+			BA_make_client_ANR = yes
+		}
+	}
+	if = {
+		limit = {
+			SBT = {
+				has_country_flag = BA_romanian_victor
+			}
+		}
+		UAS = {
+			BA_make_client_SBT = yes
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_reinforced
+		}
+		UAS = {
+			BA_make_client_SLV = yes
+		}
+		UAS = {
+			BA_make_client_CRO = yes
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_entry_BYZ
+			NOT = {
+				has_global_flag = BA_routed_BYZ
+			}
+		}
+		BA_straits = yes
+		BYZ = {
+			BA_make_client_BUL = yes
+		}
+	}
+	else = {
+		UAS = {
+			BA_make_client_GRE = yes
+		}
+		UAS = {
+			BA_make_client_BUL = yes
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BOS
+			BOS = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		BOS = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		UAS = {
+			if = {
+				limit = {
+					is_subject = no
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = faction_template_generic
+					name = BA_league
+				}
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = BOS
+					BOS = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = BOS
+					}
+				}
+				add_to_faction = BOS
+			}
+		}
+	}
+	set_global_flag = BA_libyan_balkans
+	if = {
+		limit = {
+			country_exists = BOS
+		}
+		BOS = {
+			add_dynamic_modifier = {
+				modifier = BA_recovery
+				days = 540
+			}
+		}
+	}
+}
+
+BA_divide_greece = {
+	set_global_flag = BA_partition
+	AEG = {
+		add_state_core = 270
+		transfer_state = 270
+		add_state_core = 271
+		transfer_state = 271
+		add_state_core = 275
+		transfer_state = 275
+		add_state_core = 276
+		transfer_state = 276
+		add_state_core = 686
+		transfer_state = 686
+	}
+	EBG = {
+		add_state_core = 266
+		transfer_state = 266
+		add_state_core = 267
+		transfer_state = 267
+		add_state_core = 268
+		transfer_state = 268
+		add_state_core = 269
+		transfer_state = 269
+		add_state_core = 1597
+		transfer_state = 1597
+	}
+	AEG = {
+		if = {
+			limit = {
+				owns_state = 275
+			}
+			set_capital = {
+				state = 275
+			}
+		}
+	}
+	EBG = {
+		if = {
+			limit = {
+				owns_state = 267
+			}
+			set_capital = {
+				state = 267
+			}
+		}
+	}
+	BYZ = {
+		if = {
+			limit = {
+				country_exists = AEG
+				NOT = {
+					tag = AEG
+				}
+				NOT = {
+					has_war_with = AEG
+				}
+				NOT = {
+					tag = ATH
+				}
+				AEG = {
+					NOT = {
+						tag = ATH
+					}
+				}
+			}
+			AEG = {
+				CE_leave_bloc = yes
+				CE_finish_bloc = yes
+				set_country_flag = BA_client
+			}
+			puppet = AEG
+		}
+	}
+	BYZ = {
+		if = {
+			limit = {
+				country_exists = EBG
+				NOT = {
+					tag = EBG
+				}
+				NOT = {
+					has_war_with = EBG
+				}
+				NOT = {
+					tag = ATH
+				}
+				EBG = {
+					NOT = {
+						tag = ATH
+					}
+				}
+			}
+			EBG = {
+				CE_leave_bloc = yes
+				CE_finish_bloc = yes
+				set_country_flag = BA_client
+			}
+			puppet = EBG
+		}
+	}
+	if = {
+		limit = {
+			country_exists = GRE
+		}
+		GRE = {
+			set_cosmetic_tag = BA_west_greece
+			if = {
+				limit = {
+					owns_state = 272
+				}
+				set_capital = {
+					state = 272
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BUL
+		}
+		BUL = {
+			set_cosmetic_tag = BA_west_bulgaria
+			if = {
+				limit = {
+					owns_state = 264
+				}
+				set_capital = {
+					state = 264
+				}
+			}
+		}
+	}
+}
+
+BA_outcome_HUN = {
+	HUN = {
+		BA_rebuild_client_YUG = yes
+	}
+	HUN = {
+		BA_rebuild_client_BOS = yes
+	}
+	HUN = {
+		BA_rebuild_client_SLV = yes
+	}
+	HUN = {
+		BA_rebuild_client_CRO = yes
+	}
+	if = {
+		limit = {
+			ROM = {
+				has_country_flag = BA_romanian_victor
+			}
+		}
+		HUN = {
+			BA_rebuild_client_ROM = yes
+		}
+	}
+	if = {
+		limit = {
+			ANR = {
+				has_country_flag = BA_romanian_victor
+			}
+		}
+		HUN = {
+			BA_rebuild_client_ANR = yes
+		}
+	}
+	if = {
+		limit = {
+			SBT = {
+				has_country_flag = BA_romanian_victor
+			}
+		}
+		HUN = {
+			BA_rebuild_client_SBT = yes
+		}
+	}
+	HUN = {
+		BA_make_client_ALB = yes
+		ALB = {
+			if = {
+				limit = {
+					is_subject_of = PREV
+				}
+				add_dynamic_modifier = {
+					modifier = BA_reconstruction
+					days = 730
+				}
+			}
+		}
+	}
+	HUN = {
+		BA_make_client_MAC = yes
+		MAC = {
+			if = {
+				limit = {
+					is_subject_of = PREV
+				}
+				add_dynamic_modifier = {
+					modifier = BA_reconstruction
+					days = 730
+				}
+			}
+		}
+	}
+	HUN = {
+		BA_make_client_GRE = yes
+		GRE = {
+			if = {
+				limit = {
+					is_subject_of = PREV
+				}
+				add_dynamic_modifier = {
+					modifier = BA_reconstruction
+					days = 730
+				}
+			}
+		}
+	}
+	HUN = {
+		BA_make_client_BUL = yes
+		BUL = {
+			if = {
+				limit = {
+					is_subject_of = PREV
+				}
+				add_dynamic_modifier = {
+					modifier = BA_reconstruction
+					days = 730
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_entry_BYZ
+			NOT = {
+				has_global_flag = BA_routed_BYZ
+			}
+		}
+		BA_divide_greece = yes
+	}
+}
+
+BA_outcome_BYZ = {
+	BA_straits = yes
+	BYZ = {
+		BA_make_client_ALB = yes
+	}
+	BYZ = {
+		BA_make_client_MAC = yes
+	}
+	BYZ = {
+		BA_make_client_BUL = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_entry_HUN
+			NOT = {
+				has_global_flag = BA_routed_HUN
+			}
+		}
+		HUN = {
+			BA_rebuild_client_YUG = yes
+		}
+		HUN = {
+			BA_rebuild_client_BOS = yes
+		}
+		HUN = {
+			BA_rebuild_client_SLV = yes
+		}
+		HUN = {
+			BA_rebuild_client_CRO = yes
+		}
+		if = {
+			limit = {
+				ROM = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			HUN = {
+				BA_rebuild_client_ROM = yes
+			}
+		}
+		if = {
+			limit = {
+				ANR = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			HUN = {
+				BA_rebuild_client_ANR = yes
+			}
+		}
+		if = {
+			limit = {
+				SBT = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			HUN = {
+				BA_rebuild_client_SBT = yes
+			}
+		}
+	}
+	else = {
+		BYZ = {
+			BA_make_client_BOS = yes
+		}
+		BYZ = {
+			BA_make_client_YUG = yes
+		}
+		if = {
+			limit = {
+				ROM = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			BYZ = {
+				BA_make_client_ROM = yes
+			}
+		}
+		if = {
+			limit = {
+				ANR = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			BYZ = {
+				BA_make_client_ANR = yes
+			}
+		}
+		if = {
+			limit = {
+				SBT = {
+					has_country_flag = BA_romanian_victor
+				}
+			}
+			BYZ = {
+				BA_make_client_SBT = yes
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = BA_reinforced
+			}
+			BYZ = {
+				BA_make_client_SLV = yes
+			}
+			BYZ = {
+				BA_make_client_CRO = yes
+			}
+		}
+	}
+}
+
+BA_orthodox_bloc = {
+	set_cosmetic_tag = BA_orthodox
+	if = {
+		limit = {
+			owns_state = 256
+		}
+		set_capital = {
+			state = 256
+		}
+	}
+	add_state_core = 1597
+	transfer_state = 1597
+	add_state_core = 1598
+	transfer_state = 1598
+	BA_make_client_YUG = yes
+	BA_make_client_BOS = yes
+	BA_make_client_MAC = yes
+	BA_make_client_GRE = yes
+	BA_make_client_BUL = yes
+	if = {
+		limit = {
+			country_exists = CNP
+			NOT = {
+				tag = CNP
+			}
+			NOT = {
+				has_war_with = CNP
+			}
+			NOT = {
+				tag = ATH
+			}
+			CNP = {
+				NOT = {
+					tag = ATH
+				}
+			}
+		}
+		CNP = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+			set_country_flag = BA_client
+		}
+		puppet = CNP
+	}
+	if = {
+		limit = {
+			has_global_flag = BA_reinforced
+		}
+		BA_make_client_SLV = yes
+		BA_make_client_CRO = yes
+	}
+}
+
+BA_outcome_romania = {
+	YUG = {
+		add_state_core = 212
+		transfer_state = 212
+		add_state_core = 250
+		transfer_state = 250
+		add_state_core = 251
+		transfer_state = 251
+		add_state_core = 1509
+		transfer_state = 1509
+		add_state_core = 1510
+		transfer_state = 1510
+	}
+	GRE = {
+		add_state_core = 253
+		transfer_state = 253
+	}
+	CNP = {
+		add_state_core = 712
+		transfer_state = 712
+	}
+	CNP = {
+		if = {
+			limit = {
+				owns_state = 712
+			}
+			set_capital = {
+				state = 712
+			}
+		}
+	}
+	BYZ = {
+		if = {
+			limit = {
+				owns_state = 727
+			}
+			set_capital = {
+				state = 727
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_romanian_victor
+		}
+		BA_orthodox_bloc = yes
+	}
+}
+
+BA_anatolian_states = {
+	BTH = {
+		add_state_core = 716
+		transfer_state = 716
+		add_state_core = 717
+		transfer_state = 717
+		add_state_core = 718
+		transfer_state = 718
+		add_state_core = 721
+		transfer_state = 721
+	}
+	BTH = {
+		if = {
+			limit = {
+				owns_state = 716
+			}
+			set_capital = {
+				state = 716
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BTH
+			NOT = {
+				tag = BTH
+			}
+			NOT = {
+				has_war_with = BTH
+			}
+			NOT = {
+				tag = ATH
+			}
+			BTH = {
+				NOT = {
+					tag = ATH
+				}
+			}
+		}
+		BTH = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+			set_country_flag = BA_client
+		}
+		puppet = BTH
+	}
+	PNT = {
+		add_state_core = 722
+		transfer_state = 722
+		add_state_core = 723
+		transfer_state = 723
+		add_state_core = 724
+		transfer_state = 724
+	}
+	PNT = {
+		if = {
+			limit = {
+				owns_state = 723
+			}
+			set_capital = {
+				state = 723
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = PNT
+			NOT = {
+				tag = PNT
+			}
+			NOT = {
+				has_war_with = PNT
+			}
+			NOT = {
+				tag = ATH
+			}
+			PNT = {
+				NOT = {
+					tag = ATH
+				}
+			}
+		}
+		PNT = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+			set_country_flag = BA_client
+		}
+		puppet = PNT
+	}
+	ANK = {
+		add_state_core = 727
+		transfer_state = 727
+		add_state_core = 728
+		transfer_state = 728
+		add_state_core = 729
+		transfer_state = 729
+		add_state_core = 730
+		transfer_state = 730
+		add_state_core = 731
+		transfer_state = 731
+	}
+	ANK = {
+		if = {
+			limit = {
+				owns_state = 727
+			}
+			set_capital = {
+				state = 727
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = ANK
+			NOT = {
+				tag = ANK
+			}
+			NOT = {
+				has_war_with = ANK
+			}
+			NOT = {
+				tag = ATH
+			}
+			ANK = {
+				NOT = {
+					tag = ATH
+				}
+			}
+		}
+		ANK = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+			set_country_flag = BA_client
+		}
+		puppet = ANK
+	}
+	CLC = {
+		add_state_core = 598
+		transfer_state = 598
+		add_state_core = 732
+		transfer_state = 732
+		add_state_core = 733
+		transfer_state = 733
+		add_state_core = 734
+		transfer_state = 734
+	}
+	CLC = {
+		if = {
+			limit = {
+				owns_state = 733
+			}
+			set_capital = {
+				state = 733
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = CLC
+			NOT = {
+				tag = CLC
+			}
+			NOT = {
+				has_war_with = CLC
+			}
+			NOT = {
+				tag = ATH
+			}
+			CLC = {
+				NOT = {
+					tag = ATH
+				}
+			}
+		}
+		CLC = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+			set_country_flag = BA_client
+		}
+		puppet = CLC
+	}
+	PHR = {
+		add_state_core = 735
+		transfer_state = 735
+		add_state_core = 736
+		transfer_state = 736
+		add_state_core = 737
+		transfer_state = 737
+		add_state_core = 738
+		transfer_state = 738
+	}
+	PHR = {
+		if = {
+			limit = {
+				owns_state = 738
+			}
+			set_capital = {
+				state = 738
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = PHR
+			NOT = {
+				tag = PHR
+			}
+			NOT = {
+				has_war_with = PHR
+			}
+			NOT = {
+				tag = ATH
+			}
+			PHR = {
+				NOT = {
+					tag = ATH
+				}
+			}
+		}
+		PHR = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+			set_country_flag = BA_client
+		}
+		puppet = PHR
+	}
+}
+
+BA_hellenic_coast = {
+	if = {
+		limit = {
+			has_global_flag = BA_entry_BYZ
+		}
+		GRE = {
+			add_state_core = 712
+			transfer_state = 712
+			add_state_core = 713
+			transfer_state = 713
+			add_state_core = 714
+			transfer_state = 714
+			add_state_core = 715
+			transfer_state = 715
+			add_state_core = 719
+			transfer_state = 719
+			add_state_core = 720
+			transfer_state = 720
+			add_state_core = 685
+			transfer_state = 685
+		}
+		GRE = {
+			BA_anatolian_states = yes
+		}
+		if = {
+			limit = {
+				country_exists = BTH
+			}
+			BTH = {
+				add_ideas = BA_hellenization
+			}
+		}
+		if = {
+			limit = {
+				country_exists = PNT
+			}
+			PNT = {
+				add_ideas = BA_hellenization
+			}
+		}
+		if = {
+			limit = {
+				country_exists = ANK
+			}
+			ANK = {
+				add_ideas = BA_hellenization
+			}
+		}
+		if = {
+			limit = {
+				country_exists = CLC
+			}
+			CLC = {
+				add_ideas = BA_hellenization
+			}
+		}
+		if = {
+			limit = {
+				country_exists = PHR
+			}
+			PHR = {
+				add_ideas = BA_hellenization
+			}
+		}
+	}
+}
+
+BA_romanian_thirds = {
+	ROM = {
+		add_state_core = 128
+		transfer_state = 128
+		add_state_core = 259
+		transfer_state = 259
+		add_state_core = 260
+		transfer_state = 260
+		add_state_core = 261
+		transfer_state = 261
+		add_state_core = 262
+		transfer_state = 262
+	}
+	if = {
+		limit = {
+			country_exists = ROM
+		}
+		ROM = {
+			set_cosmetic_tag = BA_transylvania
+			if = {
+				limit = {
+					owns_state = 128
+				}
+				set_capital = {
+					state = 128
+				}
+			}
+		}
+	}
+	ROM = {
+		clr_country_flag = BA_romanian_victor
+	}
+	BA_make_client_ROM = yes
+	if = {
+		limit = {
+			country_exists = ROM
+		}
+		ROM = {
+			add_ideas = BA_hellenization
+		}
+	}
+	ANR = {
+		add_state_core = 139
+		transfer_state = 139
+		add_state_core = 257
+		transfer_state = 257
+		add_state_core = 258
+		transfer_state = 258
+	}
+	if = {
+		limit = {
+			country_exists = ANR
+		}
+		ANR = {
+			set_cosmetic_tag = BA_moldavia
+			if = {
+				limit = {
+					owns_state = 139
+				}
+				set_capital = {
+					state = 139
+				}
+			}
+		}
+	}
+	ANR = {
+		clr_country_flag = BA_romanian_victor
+	}
+	BA_make_client_ANR = yes
+	if = {
+		limit = {
+			country_exists = ANR
+		}
+		ANR = {
+			add_ideas = BA_hellenization
+		}
+	}
+	SBT = {
+		add_state_core = 254
+		transfer_state = 254
+		add_state_core = 255
+		transfer_state = 255
+		add_state_core = 256
+		transfer_state = 256
+	}
+	if = {
+		limit = {
+			country_exists = SBT
+		}
+		SBT = {
+			set_cosmetic_tag = BA_wallachia
+			if = {
+				limit = {
+					owns_state = 256
+				}
+				set_capital = {
+					state = 256
+				}
+			}
+		}
+	}
+	SBT = {
+		clr_country_flag = BA_romanian_victor
+	}
+	BA_make_client_SBT = yes
+	if = {
+		limit = {
+			country_exists = SBT
+		}
+		SBT = {
+			add_ideas = BA_hellenization
+		}
+	}
+}
+
+BA_greek_protectorates = {
+	BA_hellenic_coast = yes
+	if = {
+		limit = {
+			has_global_flag = BA_entry_HUN
+		}
+		GRE = {
+			BA_make_client_HUN = yes
+		}
+		if = {
+			limit = {
+				HUN = {
+					is_subject_of = GRE
+				}
+			}
+			HUN = {
+				add_ideas = BA_greek_debts
+			}
+		}
+	}
+	GRE = {
+		if = {
+			limit = {
+				owns_state = 272
+			}
+			set_capital = {
+				state = 272
+			}
+		}
+		if = {
+			limit = {
+				is_subject = no
+				is_in_faction = no
+			}
+			create_faction_from_template = {
+				template = faction_template_generic
+				name = BA_holy_league
+			}
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = ALB
+				ALB = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = ALB
+				}
+			}
+			add_to_faction = ALB
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = BUL
+				BUL = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = BUL
+				}
+			}
+			add_to_faction = BUL
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = MAC
+				MAC = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = MAC
+				}
+			}
+			add_to_faction = MAC
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = ATH
+				ATH = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = ATH
+				}
+			}
+			add_to_faction = ATH
+		}
+	}
+}
+
+BA_outcome_GRE = {
+	GRE = {
+		BA_romanian_thirds = yes
+	}
+	BUL = {
+		add_state_core = 254
+		transfer_state = 254
+	}
+	ALB = {
+		add_state_core = 212
+		transfer_state = 212
+		add_state_core = 213
+		transfer_state = 213
+		add_state_core = 1596
+		transfer_state = 1596
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_yugoslav
+			owner = {
+				OR = {
+					tag = SLV
+					tag = BOS
+				}
+			}
+			NOT = {
+				is_owned_by = CRO
+			}
+		}
+		add_core_of = CRO
+		transfer_state_to = CRO
+	}
+	if = {
+		limit = {
+			country_exists = CRO
+		}
+		CRO = {
+			set_cosmetic_tag = BA_illyria
+			if = {
+				limit = {
+					owns_state = 242
+				}
+				set_capital = {
+					state = 242
+				}
+			}
+		}
+	}
+	GRE = {
+		BA_make_client_YUG = yes
+	}
+	if = {
+		limit = {
+			YUG = {
+				is_subject_of = GRE
+			}
+		}
+		YUG = {
+			add_ideas = BA_hellenization
+		}
+	}
+	GRE = {
+		BA_make_client_CRO = yes
+	}
+	if = {
+		limit = {
+			CRO = {
+				is_subject_of = GRE
+			}
+		}
+		CRO = {
+			add_ideas = BA_hellenization
+		}
+	}
+	BA_greek_protectorates = yes
+	set_global_flag = BA_holy_final
+}
+
+BA_outcome_ALB = {
+	every_state = {
+		limit = {
+			has_state_flag = BA_yugoslav
+			owner = {
+				OR = {
+					tag = YUG
+					tag = BOS
+					tag = SLV
+					tag = CRO
+				}
+			}
+			NOT = {
+				is_owned_by = ALB
+			}
+		}
+		add_core_of = ALB
+		transfer_state_to = ALB
+	}
+	ALB = {
+		set_cosmetic_tag = BA_epirus
+		if = {
+			limit = {
+				owns_state = 253
+			}
+			set_capital = {
+				state = 253
+			}
+		}
+	}
+	BUL = {
+		BA_romanian_thirds = yes
+	}
+	BA_greek_protectorates = yes
+	set_global_flag = BA_epirus_ready
+}

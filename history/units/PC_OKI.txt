@@ -1,0 +1,60 @@
+division_template = {
+	name = "OKI Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "OKI Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "OKI Motorized 01"
+		location = 15143
+		division_template = "OKI Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "OKI Infantry 02"
+		location = 15146
+		division_template = "OKI Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

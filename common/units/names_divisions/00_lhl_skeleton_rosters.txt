@@ -1,0 +1,39 @@
+GER_INF_01 = {
+	name = "Infantry Division"
+	for_countries = {
+		GER
+	}
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"infantry" "IFV"
+	}
+	fallback_name = "%d. Infantry Division"
+	ordered = {
+		1 = {
+			"1. Infantry Division"
+		}
+	}
+}
+
+RUS_INF_01 = {
+	name = "Infantry Division"
+	for_countries = {
+		ACH ARM BAL CMD COU CPU EKB EST FRS GEO GOR GUL IRK KAL
+		KAZ KRS KYR LEN LIT MSC NOD NRU NSU NVS NZZ RGD RIS RNE
+		RNG RTS RWR RZD SAH STM STR TAJ TMS TVA UST UZB VER
+	}
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"infantry" "IFV"
+	}
+	fallback_name = "%d. Infantry Division"
+	ordered = {
+		1 = {
+			"1. Infantry Division"
+		}
+	}
+}

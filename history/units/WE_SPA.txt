@@ -1,0 +1,172 @@
+division_template = {
+	name = "SPA Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "SPA Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "SPA Motorized 01"
+		location = 6221
+		division_template = "SPA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 02"
+		location = 2039
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 03"
+		location = 6681
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 04"
+		location = 6966
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Motorized 05"
+		location = 2325
+		division_template = "SPA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 06"
+		location = 7392
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 07"
+		location = 3849
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 08"
+		location = 9888
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Motorized 09"
+		location = 12028
+		division_template = "SPA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 10"
+		location = 5141
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 11"
+		location = 9497
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 12"
+		location = 12205
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Motorized 13"
+		location = 5702
+		division_template = "SPA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 14"
+		location = 8225
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 15"
+		location = 7860
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 16"
+		location = 9555
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Motorized 17"
+		location = 4028
+		division_template = "SPA Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SPA Infantry 18"
+		location = 6935
+		division_template = "SPA Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

@@ -93,3 +93,8 @@ recruit_character = POL_grzegorz_braun
 recruit_character = POL_robert_winnicki
 recruit_character = POL_lech_kaczynski
 recruit_character = POL_zdzislaw_jankowski
+promote_character = {
+	character = POL_andrzej_lepper
+	ideology = paternalism
+}
+set_cosmetic_tag = LHL_POL_BERLIN

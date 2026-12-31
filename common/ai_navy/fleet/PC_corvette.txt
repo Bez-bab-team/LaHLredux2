@@ -1,0 +1,20 @@
+PC_coastal_fleet = {
+	required_taskforces = {
+		PC_Screen = 1
+		PC_Strike = 1
+	}
+	optional_taskforces = {
+		PC_Screen = 2
+		PC_Strike = 1
+		PC_Escort = 1
+	}
+}
+
+PC_escort_fleet = {
+	required_taskforces = {
+		PC_Escort = 1
+	}
+	optional_taskforces = {
+		PC_Escort = 1
+	}
+}

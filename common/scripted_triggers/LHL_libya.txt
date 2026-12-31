@@ -1,0 +1,68 @@
+LHL_african_recipient = {
+	NOT = {
+		tag = UAS
+	}
+	OR = {
+		has_country_flag = AF_principal
+		has_country_flag = AF_continental_winner
+		OR = {
+			tag = ALG
+			tag = AMB
+			tag = BIA
+			tag = BKF
+			tag = BNN
+			tag = CAR
+			tag = CHD
+			tag = CMR
+			tag = DJI
+			tag = ERI
+			tag = ETH
+			tag = FRJ
+			tag = GBS
+			tag = GHA
+			tag = GMB
+			tag = GUI
+			tag = HFT
+			tag = IVC
+			tag = LIB
+			tag = MAL
+			tag = MAU
+			tag = MGH
+			tag = MOR
+			tag = NGR
+			tag = NIG
+			tag = NWA
+			tag = ODU
+			tag = SAD
+			tag = SNG
+			tag = SOM
+			tag = SRL
+			tag = SUD
+			tag = TBU
+			tag = TOG
+			tag = TRQ
+			tag = TUN
+			tag = WRF
+			tag = WSH
+			tag = ZWY
+		}
+	}
+}
+
+LHL_european_claimant = {
+	is_subject = no
+	has_capitulated = no
+	NOT = {
+		has_country_flag = AF_beaten
+	}
+	OR = {
+		has_country_flag = EU_hegemon
+		has_country_flag = EU_continental_winner
+		has_country_flag = AF_northern_target
+	}
+	OR = {
+		has_war_with = UAS
+		has_country_flag = LHL_libya_front
+		has_country_flag = AF_northern_target
+	}
+}

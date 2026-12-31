@@ -1,0 +1,32 @@
+SA_ruin = {
+	industrial_capacity_factory = -0.95
+	army_org_factor = -0.95
+	recruitable_population_factor = -0.98
+}
+
+SA_recovery = {
+	industrial_capacity_factory = -0.3
+	stability_factor = -0.15
+}
+
+SA_insurgent_surge = {
+	army_attack_factor = 0.6
+	army_defence_factor = 0.45
+	army_org_factor = 0.4
+}
+
+SA_depression = {
+	stability_factor = -0.20
+	industrial_capacity_factory = -0.20
+}
+
+SA_modernization = {
+	stability_factor = 0.1
+	industrial_capacity_factory = 0.20
+	research_speed_factor = 0.12
+	army_org_factor = 0.10
+}
+
+SA_unrest = {
+	stability_factor = -0.08
+}

@@ -1,0 +1,25 @@
+MRC_national_fervor_category = {
+	icon = MRC_flag
+	allowed = {
+		original_tag = MRC
+	}
+	visible = {
+		tag = MRC
+	}
+	visible_when_empty = yes
+	priority = 9
+	scripted_gui = lhl_MRC_national_fervor
+}
+
+MRC_english_will_category = {
+	icon = MRC_helmet
+	allowed = {
+		original_tag = MRC
+	}
+	visible = {
+		tag = MRC
+	}
+	visible_when_empty = yes
+	priority = 8
+	scripted_gui = lhl_MRC_english_will
+}

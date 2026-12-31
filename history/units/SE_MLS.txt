@@ -1,0 +1,88 @@
+division_template = {
+	name = "MLS Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "MLS Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "MLS Motorized 01"
+		location = 9748
+		division_template = "MLS Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MLS Infantry 02"
+		location = 6202
+		division_template = "MLS Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MLS Infantry 03"
+		location = 4101
+		division_template = "MLS Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MLS Infantry 04"
+		location = 14999
+		division_template = "MLS Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MLS Motorized 05"
+		location = 14968
+		division_template = "MLS Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "MLS Infantry 06"
+		location = 7350
+		division_template = "MLS Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

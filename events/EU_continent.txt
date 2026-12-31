@@ -1,0 +1,13 @@
+add_namespace = LHL_EU
+
+news_event = {
+	id = LHL_EU.1
+	title = LHL_EU.1.t
+	desc = LHL_EU.1.d
+	picture = GFX_news_event_generic_sign_treaty
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = LHL_EU.1.a
+	}
+}

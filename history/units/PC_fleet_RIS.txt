@@ -1,0 +1,98 @@
+﻿units = {
+	fleet = {
+		name = "RIS Fleet"
+		naval_base = 6415
+		task_force = {
+			name = "RIS Escort Group"
+			location = 6415
+			ship = {
+				name = "RIS 01"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_1 = {
+						amount = 1
+						owner = RIS
+						version_name = "RIS Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "RIS 02"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_1 = {
+						amount = 1
+						owner = RIS
+						version_name = "RIS Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "RIS 03"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_1 = {
+						amount = 1
+						owner = RIS
+						version_name = "RIS Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "RIS 04"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_1 = {
+						amount = 1
+						owner = RIS
+						version_name = "RIS Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "RIS 05"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_1 = {
+						amount = 1
+						owner = RIS
+						version_name = "RIS Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "RIS 06"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_1 = {
+						amount = 1
+						owner = RIS
+						version_name = "RIS Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "RIS 07"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_1 = {
+						amount = 1
+						owner = RIS
+						version_name = "RIS Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "RIS 08"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_1 = {
+						amount = 1
+						owner = RIS
+						version_name = "RIS Coastal Escort"
+					}
+				}
+			}
+		}
+	}
+}

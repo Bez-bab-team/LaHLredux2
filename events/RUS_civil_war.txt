@@ -1,6 +1,6 @@
 add_namespace = RUS_event
 
-country_event = { #North Russian War Stage 1
+country_event = {
 	id = RUS_event.1
 	title = RUS_event.1.t
 	desc = RUS_event.1.d
@@ -13,7 +13,15 @@ country_event = { #North Russian War Stage 1
 				target = NSU
 				type = annex_everything
 			}
-			add_civil_war_target = NSU
+			if = {
+				limit = {
+					has_war_with = NSU
+					NOT = {
+						civilwar_target = NSU
+					}
+				}
+				add_civil_war_target = NSU
+			}
 		}
 		every_country = {
 			limit = {
@@ -42,7 +50,7 @@ country_event = { #North Russian War Stage 1
 	}
 }
 
-country_event = { #North Russian War Stage 2
+country_event = {
 	id = RUS_event.2
 	title = RUS_event.2.t
 	desc = RUS_event.2.d
@@ -62,7 +70,15 @@ country_event = { #North Russian War Stage 2
 					target = NSU
 					type = annex_everything
 				}
-				add_civil_war_target = NSU
+				if = {
+					limit = {
+						has_war_with = NSU
+						NOT = {
+							civilwar_target = NSU
+						}
+					}
+					add_civil_war_target = NSU
+				}
 			}
 			if = {
 				limit = {
@@ -75,7 +91,15 @@ country_event = { #North Russian War Stage 2
 					target = LEN
 					type = annex_everything
 				}
-				add_civil_war_target = LEN
+				if = {
+					limit = {
+						has_war_with = LEN
+						NOT = {
+							civilwar_target = LEN
+						}
+					}
+					add_civil_war_target = LEN
+				}
 			}
 		}
 		every_country = {
@@ -116,7 +140,7 @@ country_event = { #North Russian War Stage 2
 	}
 }
 
-country_event = { #Choose leader Gardariki
+country_event = {
 	id = RUS_event.3
 	title = RUS_event.3.t
 	desc = RUS_event.3.d
@@ -391,7 +415,7 @@ country_event = { #Choose leader Gardariki
 	}
 }
 
-country_event = { #Central War Stage 1
+country_event = {
 	id = RUS_event.4
 	title = RUS_event.4.t
 	desc = RUS_event.4.d
@@ -608,7 +632,15 @@ country_event = {
 							target = FRS
 							type = annex_everything
 						}
-						add_civil_war_target = FRS
+						if = {
+							limit = {
+								has_war_with = FRS
+								NOT = {
+									civilwar_target = FRS
+								}
+							}
+							add_civil_war_target = FRS
+						}
 					}
 					if = {
 						limit = {
@@ -621,7 +653,15 @@ country_event = {
 							target = STM
 							type = annex_everything
 						}
-						add_civil_war_target = STM
+						if = {
+							limit = {
+								has_war_with = STM
+								NOT = {
+									civilwar_target = STM
+								}
+							}
+							add_civil_war_target = STM
+						}
 					}
 				}
 			}
@@ -641,7 +681,15 @@ country_event = {
 							target = STM
 							type = annex_everything
 						}
-						add_civil_war_target = STM
+						if = {
+							limit = {
+								has_war_with = STM
+								NOT = {
+									civilwar_target = STM
+								}
+							}
+							add_civil_war_target = STM
+						}
 					}
 				}
 			}
@@ -698,7 +746,15 @@ country_event = {
 							target = RNE
 							type = annex_everything
 						}
-						add_civil_war_target = RNE
+						if = {
+							limit = {
+								has_war_with = RNE
+								NOT = {
+									civilwar_target = RNE
+								}
+							}
+							add_civil_war_target = RNE
+						}
 					}
 				}
 			}
@@ -753,7 +809,15 @@ country_event = {
 				target = UST
 				type = annex_everything
 			}
-			add_civil_war_target = UST
+			if = {
+				limit = {
+					has_war_with = UST
+					NOT = {
+						civilwar_target = UST
+					}
+				}
+				add_civil_war_target = UST
+			}
 		}
 		every_country = {
 			limit = {
@@ -798,7 +862,11 @@ country_event = {
 	trigger = {
 		country_exists = UST
 		NOT = {
-			has_global_flag = RUS_west_war
+			OR = {
+				has_global_flag = RUS_west_war
+				has_global_flag = RUS_west_united
+				has_global_flag = RUS_western_finalist
+			}
 		}
 	}
 }
@@ -823,7 +891,15 @@ country_event = {
 				target = MSC
 				type = annex_everything
 			}
-			add_civil_war_target = MSC
+			if = {
+				limit = {
+					has_war_with = MSC
+					NOT = {
+						civilwar_target = MSC
+					}
+				}
+				add_civil_war_target = MSC
+			}
 		}
 		if = {
 			limit = {
@@ -836,7 +912,15 @@ country_event = {
 				target = STM
 				type = annex_everything
 			}
-			add_civil_war_target = STM
+			if = {
+				limit = {
+					has_war_with = STM
+					NOT = {
+						civilwar_target = STM
+					}
+				}
+				add_civil_war_target = STM
+			}
 		}
 		if = {
 			limit = {
@@ -849,7 +933,15 @@ country_event = {
 				target = FRS
 				type = annex_everything
 			}
-			add_civil_war_target = FRS
+			if = {
+				limit = {
+					has_war_with = FRS
+					NOT = {
+						civilwar_target = FRS
+					}
+				}
+				add_civil_war_target = FRS
+			}
 		}
 		if = {
 			limit = {
@@ -862,7 +954,15 @@ country_event = {
 				target = RTS
 				type = annex_everything
 			}
-			add_civil_war_target = RTS
+			if = {
+				limit = {
+					has_war_with = RTS
+					NOT = {
+						civilwar_target = RTS
+					}
+				}
+				add_civil_war_target = RTS
+			}
 		}
 		if = {
 			limit = {
@@ -875,7 +975,15 @@ country_event = {
 				target = RNE
 				type = annex_everything
 			}
-			add_civil_war_target = RNE
+			if = {
+				limit = {
+					has_war_with = RNE
+					NOT = {
+						civilwar_target = RNE
+					}
+				}
+				add_civil_war_target = RNE
+			}
 		}
 		every_country = {
 			limit = {
@@ -933,7 +1041,11 @@ country_event = {
 			has_global_flag = RUS_coalition_war
 		}
 		NOT = {
-			has_global_flag = RUS_west_war
+			OR = {
+				has_global_flag = RUS_west_war
+				has_global_flag = RUS_west_united
+				has_global_flag = RUS_western_finalist
+			}
 		}
 	}
 }
@@ -963,10 +1075,42 @@ country_event = {
 				target = COU
 				type = annex_everything
 			}
-			add_civil_war_target = ACH
-			add_civil_war_target = KAL
-			add_civil_war_target = COU
-			add_civil_war_target = STR
+			if = {
+				limit = {
+					has_war_with = ACH
+					NOT = {
+						civilwar_target = ACH
+					}
+				}
+				add_civil_war_target = ACH
+			}
+			if = {
+				limit = {
+					has_war_with = KAL
+					NOT = {
+						civilwar_target = KAL
+					}
+				}
+				add_civil_war_target = KAL
+			}
+			if = {
+				limit = {
+					has_war_with = COU
+					NOT = {
+						civilwar_target = COU
+					}
+				}
+				add_civil_war_target = COU
+			}
+			if = {
+				limit = {
+					has_war_with = STR
+					NOT = {
+						civilwar_target = STR
+					}
+				}
+				add_civil_war_target = STR
+			}
 		}
 		every_country = {
 			limit = {
@@ -1022,7 +1166,15 @@ country_event = {
 						target = ACH
 						type = annex_everything
 					}
-					add_civil_war_target = ACH
+					if = {
+						limit = {
+							has_war_with = ACH
+							NOT = {
+								civilwar_target = ACH
+							}
+						}
+						add_civil_war_target = ACH
+					}
 				}
 				if = {
 					limit = {
@@ -1035,7 +1187,15 @@ country_event = {
 						target = STR
 						type = annex_everything
 					}
-					add_civil_war_target = STR
+					if = {
+						limit = {
+							has_war_with = STR
+							NOT = {
+								civilwar_target = STR
+							}
+						}
+						add_civil_war_target = STR
+					}
 				}
 				if = {
 					limit = {
@@ -1048,7 +1208,15 @@ country_event = {
 						target = KAL
 						type = annex_everything
 					}
-					add_civil_war_target = KAL
+					if = {
+						limit = {
+							has_war_with = KAL
+							NOT = {
+								civilwar_target = KAL
+							}
+						}
+						add_civil_war_target = KAL
+					}
 				}
 			}
 		}
@@ -1068,7 +1236,15 @@ country_event = {
 						target = STR
 						type = annex_everything
 					}
-					add_civil_war_target = STR
+					if = {
+						limit = {
+							has_war_with = STR
+							NOT = {
+								civilwar_target = STR
+							}
+						}
+						add_civil_war_target = STR
+					}
 				}
 				if = {
 					limit = {
@@ -1081,7 +1257,15 @@ country_event = {
 						target = KAL
 						type = annex_everything
 					}
-					add_civil_war_target = KAL
+					if = {
+						limit = {
+							has_war_with = KAL
+							NOT = {
+								civilwar_target = KAL
+							}
+						}
+						add_civil_war_target = KAL
+					}
 				}
 			}
 		}
@@ -1101,7 +1285,15 @@ country_event = {
 						target = KAL
 						type = annex_everything
 					}
-					add_civil_war_target = KAL
+					if = {
+						limit = {
+							has_war_with = KAL
+							NOT = {
+								civilwar_target = KAL
+							}
+						}
+						add_civil_war_target = KAL
+					}
 				}
 			}
 		}
@@ -1220,6 +1412,12 @@ country_event = {
 			}
 		}
 		else = {
+			set_global_flag = SCA_kalevala_resolved
+			set_country_flag = {
+				flag = LHL_ufc_pending
+				value = 1
+				days = 24
+			}
 			country_event = {
 				id = RUS_event.15
 				days = 21
@@ -1239,6 +1437,8 @@ country_event = {
 	immediate = {
 		clr_country_flag = RUS_kalevala
 		clr_global_flag = RUS_kalevala_active
+		set_global_flag = SCA_kalevala_resolved
+		set_global_flag = SCA_kalevala_russian_victory
 		if = {
 			limit = {
 				has_war_with = FIN
@@ -1272,6 +1472,11 @@ country_event = {
 				clear_variable = RUS_we_daily_loss
 				clear_variable = RUS_exhaustion_war_days
 			}
+		}
+		set_country_flag = {
+			flag = LHL_ufc_pending
+			value = 1
+			days = 24
 		}
 		country_event = {
 			id = RUS_event.15
@@ -1322,6 +1527,8 @@ country_event = {
 	immediate = {
 		clr_country_flag = RUS_kalevala
 		clr_global_flag = RUS_kalevala_active
+		set_global_flag = SCA_kalevala_resolved
+		set_global_flag = SCA_kalevala_finnish_victory
 		if = {
 			limit = {
 				has_war_with = FIN
@@ -1355,6 +1562,11 @@ country_event = {
 				clear_variable = RUS_we_daily_loss
 				clear_variable = RUS_exhaustion_war_days
 			}
+		}
+		set_country_flag = {
+			flag = LHL_ufc_pending
+			value = 1
+			days = 24
 		}
 		country_event = {
 			id = RUS_event.15
@@ -1458,13 +1670,18 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		NOT = {
-			has_global_flag = RUS_west_war
+			OR = {
+				has_global_flag = RUS_west_war
+				has_global_flag = RUS_west_united
+				has_global_flag = RUS_western_finalist
+			}
 		}
 	}
 	title = RUS_event.15.t
 	desc = RUS_event.15.d
 	option = {
 		name = RUS_event.15.a
+		clr_country_flag = LHL_ufc_pending
 		if = {
 			limit = {
 				country_exists = UFC
@@ -1480,7 +1697,15 @@ country_event = {
 					target = UFC
 					type = annex_everything
 				}
-				add_civil_war_target = UFC
+				if = {
+					limit = {
+						has_war_with = UFC
+						NOT = {
+							civilwar_target = UFC
+						}
+					}
+					add_civil_war_target = UFC
+				}
 			}
 			set_variable = {
 				RUS_exhaustion_war_days = 100
@@ -1508,6 +1733,8 @@ country_event = {
 				}
 			}
 			UFC = {
+				set_country_flag = RUS_north_participant
+				set_country_flag = RUS_west_participant
 				set_variable = {
 					RUS_exhaustion_war_days = 100
 				}
@@ -1547,7 +1774,12 @@ country_event = {
 	option = {
 		name = RUS_event.16.a
 		set_country_flag = RUS_putin_drunk
-		recruit_character = RGD_putin_drunk
+		if = {
+			limit = {
+				has_country_flag = RUS_regional_unifier
+			}
+			LHL_name_region = yes
+		}
 		promote_character = {
 			character = RGD_putin_drunk
 			ideology = stratocracy
@@ -1559,7 +1791,6 @@ country_event = {
 	option = {
 		name = RUS_event.16.b
 		set_country_flag = RUS_putin_banquet
-		recruit_character = RGD_putin_banquet
 		promote_character = {
 			character = RGD_putin_banquet
 			ideology = stratocracy
@@ -1571,7 +1802,6 @@ country_event = {
 	option = {
 		name = RUS_event.16.c
 		set_country_flag = RUS_putin_diplomat
-		recruit_character = RGD_putin_diplomat
 		promote_character = {
 			character = RGD_putin_diplomat
 			ideology = stratocracy
@@ -1583,7 +1813,6 @@ country_event = {
 	option = {
 		name = RUS_event.16.e
 		set_country_flag = RUS_putin_kuchma
-		recruit_character = RGD_putin_kuchma
 		promote_character = {
 			character = RGD_putin_kuchma
 			ideology = stratocracy
@@ -1595,7 +1824,6 @@ country_event = {
 	option = {
 		name = RUS_event.16.f
 		set_country_flag = RUS_putin_udmurt
-		recruit_character = RGD_putin_udmurt
 		promote_character = {
 			character = RGD_putin_udmurt
 			ideology = stratocracy
@@ -1607,7 +1835,6 @@ country_event = {
 	option = {
 		name = RUS_event.16.g
 		set_country_flag = RUS_putin_speech
-		recruit_character = RGD_putin_speech
 		promote_character = {
 			character = RGD_putin_speech
 			ideology = stratocracy
@@ -1702,7 +1929,15 @@ country_event = {
 							target = PREV
 							type = annex_everything
 						}
-						add_civil_war_target = PREV
+						if = {
+							limit = {
+								has_war_with = PREV
+								NOT = {
+									civilwar_target = PREV
+								}
+							}
+							add_civil_war_target = PREV
+						}
 					}
 				}
 				set_variable = {
@@ -1782,6 +2017,42 @@ country_event = {
 				declare_war_on = {
 					target = ARM
 					type = annex_everything
+				}
+			}
+			every_country = {
+				limit = {
+					OR = {
+						has_country_flag = RUS_in_caucasus
+						tag = GEO
+						tag = ARM
+					}
+					RUS_unification_enemy_present = yes
+					has_war = yes
+				}
+				set_variable = {
+					RUS_exhaustion_war_days = 365
+				}
+				set_variable = {
+					RUS_we_penalty = 0
+				}
+				set_variable = {
+					RUS_we_daily_loss = -1
+				}
+				divide_variable = {
+					var = RUS_we_daily_loss
+					value = RUS_exhaustion_war_days
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = RUS_exhaustion_modifier
+							}
+						}
+					}
+					add_dynamic_modifier = {
+						modifier = RUS_exhaustion_modifier
+					}
 				}
 			}
 			country_event = {
@@ -1927,7 +2198,15 @@ country_event = {
 			target = KAZ
 			type = annex_everything
 		}
-		add_civil_war_target = KAZ
+		if = {
+			limit = {
+				has_war_with = KAZ
+				NOT = {
+					civilwar_target = KAZ
+				}
+			}
+			add_civil_war_target = KAZ
+		}
 		every_country = {
 			limit = {
 				OR = {
@@ -2026,7 +2305,17 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		NOT = {
-			has_global_flag = RUS_middle_war
+			AND = {
+				country_exists = CMD
+				country_exists = KAZ
+			}
+		}
+		NOT = {
+			OR = {
+				has_global_flag = RUS_middle_war
+				has_global_flag = RUS_middle_united
+				has_global_flag = RUS_western_finalist
+			}
 		}
 	}
 	title = RUS_event.21.t
@@ -2179,7 +2468,15 @@ country_event = {
 				target = KAZ
 				type = annex_everything
 			}
-			add_civil_war_target = KAZ
+			if = {
+				limit = {
+					has_war_with = KAZ
+					NOT = {
+						civilwar_target = KAZ
+					}
+				}
+				add_civil_war_target = KAZ
+			}
 			every_country = {
 				limit = {
 					OR = {
@@ -2257,7 +2554,11 @@ country_event = {
 			country_exists = RLF
 		}
 		NOT = {
-			has_global_flag = RUS_middle_war
+			OR = {
+				has_global_flag = RUS_middle_war
+				has_global_flag = RUS_middle_united
+				has_global_flag = RUS_western_finalist
+			}
 		}
 	}
 	title = RUS_event.23.t
@@ -2274,7 +2575,15 @@ country_event = {
 				target = KAZ
 				type = annex_everything
 			}
-			add_civil_war_target = KAZ
+			if = {
+				limit = {
+					has_war_with = KAZ
+					NOT = {
+						civilwar_target = KAZ
+					}
+				}
+				add_civil_war_target = KAZ
+			}
 			set_variable = {
 				RUS_exhaustion_war_days = 160
 			}
@@ -2389,7 +2698,15 @@ country_event = {
 			target = NZZ
 			type = annex_everything
 		}
-		add_civil_war_target = NZZ
+		if = {
+			limit = {
+				has_war_with = NZZ
+				NOT = {
+					civilwar_target = NZZ
+				}
+			}
+			add_civil_war_target = NZZ
+		}
 		every_country = {
 			limit = {
 				OR = {
@@ -2446,7 +2763,15 @@ country_event = {
 				target = GOR
 				type = annex_everything
 			}
-			add_civil_war_target = GOR
+			if = {
+				limit = {
+					has_war_with = GOR
+					NOT = {
+						civilwar_target = GOR
+					}
+				}
+				add_civil_war_target = GOR
+			}
 		}
 		if = {
 			limit = {
@@ -2459,7 +2784,15 @@ country_event = {
 				target = NZZ
 				type = annex_everything
 			}
-			add_civil_war_target = NZZ
+			if = {
+				limit = {
+					has_war_with = NZZ
+					NOT = {
+						civilwar_target = NZZ
+					}
+				}
+				add_civil_war_target = NZZ
+			}
 		}
 		every_country = {
 			limit = {
@@ -2507,6 +2840,7 @@ country_event = {
 	desc = RUS_event.27.d
 	immediate = {
 		set_country_flag = RUS_regional_unifier
+		LHL_name_region = yes
 	}
 	option = {
 		name = RUS_event.27.a
@@ -2530,6 +2864,12 @@ country_event = {
 			ideology = soviet_marxism
 		}
 		set_country_flag = RUS_eurasian_socialist
+		if = {
+			limit = {
+				has_country_flag = RUS_regional_unifier
+			}
+			LHL_name_region = yes
+		}
 		ai_chance = {
 			base = 100
 		}
@@ -2567,6 +2907,12 @@ country_event = {
 			ideology = ultrahegelianism
 		}
 		set_country_flag = RUS_eurasian_socialist
+		if = {
+			limit = {
+				has_country_flag = RUS_regional_unifier
+			}
+			LHL_name_region = yes
+		}
 		ai_chance = {
 			base = 100
 		}
@@ -2600,83 +2946,7 @@ country_event = {
 			}
 		}
 		set_country_flag = RUS_regional_unifier
-	}
-}
-
-country_event = {
-	id = RUS_event.29
-	is_triggered_only = yes
-	fire_only_once = yes
-	hidden = yes
-	immediate = {
-		release = RNG
-		if = {
-			limit = {
-				country_exists = RNG
-			}
-			RNG = {
-				annex_country = {
-					target = CMD
-					transfer_troops = yes
-				}
-				set_country_flag = RUS_russian_unifier
-				set_country_flag = RUS_steppe_participant
-				set_country_flag = RUS_middle_participant
-				every_other_country = {
-					limit = {
-						exists = yes
-						NOT = {
-							has_war_with = PREV
-						}
-						OR = {
-							AND = {
-								has_global_flag = RUS_western_front
-								has_country_flag = RUS_west_participant
-							}
-							AND = {
-								has_global_flag = RUS_final_war
-								has_country_flag = RUS_east_participant
-							}
-						}
-					}
-					declare_war_on = {
-						target = PREV
-						type = annex_everything
-					}
-					add_civil_war_target = PREV
-				}
-				if = {
-					limit = {
-						has_war = yes
-					}
-					set_variable = {
-						RUS_exhaustion_war_days = 410
-					}
-					set_variable = {
-						RUS_we_penalty = 0
-					}
-					set_variable = {
-						RUS_we_daily_loss = -1
-					}
-					divide_variable = {
-						var = RUS_we_daily_loss
-						value = RUS_exhaustion_war_days
-					}
-					if = {
-						limit = {
-							NOT = {
-								has_dynamic_modifier = {
-									modifier = RUS_exhaustion_modifier
-								}
-							}
-						}
-						add_dynamic_modifier = {
-							modifier = RUS_exhaustion_modifier
-						}
-					}
-				}
-			}
-		}
+		LHL_name_region = yes
 	}
 }
 
@@ -2705,7 +2975,15 @@ country_event = {
 					target = PREV
 					type = annex_everything
 				}
-				add_civil_war_target = PREV
+				if = {
+					limit = {
+						has_war_with = PREV
+						NOT = {
+							civilwar_target = PREV
+						}
+					}
+					add_civil_war_target = PREV
+				}
 			}
 			set_variable = {
 				RUS_exhaustion_war_days = 365
@@ -2785,7 +3063,15 @@ country_event = {
 						target = RIS
 						type = annex_everything
 					}
-					add_civil_war_target = RIS
+					if = {
+						limit = {
+							has_war_with = RIS
+							NOT = {
+								civilwar_target = RIS
+							}
+						}
+						add_civil_war_target = RIS
+					}
 				}
 			}
 		}
@@ -2805,7 +3091,15 @@ country_event = {
 						target = RIS
 						type = annex_everything
 					}
-					add_civil_war_target = RIS
+					if = {
+						limit = {
+							has_war_with = RIS
+							NOT = {
+								civilwar_target = RIS
+							}
+						}
+						add_civil_war_target = RIS
+					}
 				}
 			}
 		}
@@ -2889,7 +3183,15 @@ country_event = {
 					target = PREV
 					type = annex_everything
 				}
-				add_civil_war_target = PREV
+				if = {
+					limit = {
+						has_war_with = PREV
+						NOT = {
+							civilwar_target = PREV
+						}
+					}
+					add_civil_war_target = PREV
+				}
 			}
 			set_variable = {
 				RUS_exhaustion_war_days = 565
@@ -2924,83 +3226,6 @@ country_event = {
 			GUL = {
 				set_country_flag = RUS_yakutsk_mission
 				activate_mission = GUL_capture_yakutsk
-			}
-		}
-	}
-}
-
-country_event = {
-	id = RUS_event.34
-	is_triggered_only = yes
-	fire_only_once = yes
-	hidden = yes
-	immediate = {
-		release = LEN
-		if = {
-			limit = {
-				country_exists = LEN
-			}
-			LEN = {
-				annex_country = {
-					target = UFC
-					transfer_troops = yes
-				}
-				set_country_flag = RUS_russian_unifier
-				set_country_flag = RUS_north_participant
-				set_country_flag = RUS_west_participant
-				every_other_country = {
-					limit = {
-						exists = yes
-						NOT = {
-							has_war_with = PREV
-						}
-						OR = {
-							AND = {
-								has_global_flag = RUS_western_front
-								has_country_flag = RUS_middle_participant
-							}
-							AND = {
-								has_global_flag = RUS_final_war
-								has_country_flag = RUS_east_participant
-							}
-						}
-					}
-					declare_war_on = {
-						target = PREV
-						type = annex_everything
-					}
-					add_civil_war_target = PREV
-				}
-				if = {
-					limit = {
-						has_war = yes
-					}
-					set_variable = {
-						RUS_exhaustion_war_days = 410
-					}
-					set_variable = {
-						RUS_we_penalty = 0
-					}
-					set_variable = {
-						RUS_we_daily_loss = -1
-					}
-					divide_variable = {
-						var = RUS_we_daily_loss
-						value = RUS_exhaustion_war_days
-					}
-					if = {
-						limit = {
-							NOT = {
-								has_dynamic_modifier = {
-									modifier = RUS_exhaustion_modifier
-								}
-							}
-						}
-						add_dynamic_modifier = {
-							modifier = RUS_exhaustion_modifier
-						}
-					}
-				}
 			}
 		}
 	}
@@ -3148,160 +3373,6 @@ country_event = {
 }
 
 country_event = {
-	id = RUS_event.36
-	is_triggered_only = yes
-	fire_only_once = yes
-	hidden = yes
-	immediate = {
-		release = ACH
-		if = {
-			limit = {
-				country_exists = ACH
-			}
-			ACH = {
-				annex_country = {
-					target = KAL
-					transfer_troops = yes
-				}
-				set_country_flag = RUS_russian_unifier
-				set_country_flag = RUS_south_participant
-				set_country_flag = RUS_west_participant
-				every_other_country = {
-					limit = {
-						exists = yes
-						NOT = {
-							has_war_with = PREV
-						}
-						OR = {
-							AND = {
-								has_global_flag = RUS_western_front
-								has_country_flag = RUS_middle_participant
-							}
-							AND = {
-								has_global_flag = RUS_final_war
-								has_country_flag = RUS_east_participant
-							}
-						}
-					}
-					declare_war_on = {
-						target = PREV
-						type = annex_everything
-					}
-					add_civil_war_target = PREV
-				}
-				if = {
-					limit = {
-						has_war = yes
-					}
-					set_variable = {
-						RUS_exhaustion_war_days = 410
-					}
-					set_variable = {
-						RUS_we_penalty = 0
-					}
-					set_variable = {
-						RUS_we_daily_loss = -1
-					}
-					divide_variable = {
-						var = RUS_we_daily_loss
-						value = RUS_exhaustion_war_days
-					}
-					if = {
-						limit = {
-							NOT = {
-								has_dynamic_modifier = {
-									modifier = RUS_exhaustion_modifier
-								}
-							}
-						}
-						add_dynamic_modifier = {
-							modifier = RUS_exhaustion_modifier
-						}
-					}
-				}
-			}
-		}
-	}
-}
-
-country_event = {
-	id = RUS_event.37
-	is_triggered_only = yes
-	fire_only_once = yes
-	hidden = yes
-	immediate = {
-		release = VER
-		if = {
-			limit = {
-				country_exists = VER
-			}
-			VER = {
-				annex_country = {
-					target = NZZ
-					transfer_troops = yes
-				}
-				set_country_flag = RUS_russian_unifier
-				set_country_flag = RUS_orenburg_participant
-				set_country_flag = RUS_middle_participant
-				every_other_country = {
-					limit = {
-						exists = yes
-						NOT = {
-							has_war_with = PREV
-						}
-						OR = {
-							AND = {
-								has_global_flag = RUS_western_front
-								has_country_flag = RUS_west_participant
-							}
-							AND = {
-								has_global_flag = RUS_final_war
-								has_country_flag = RUS_east_participant
-							}
-						}
-					}
-					declare_war_on = {
-						target = PREV
-						type = annex_everything
-					}
-					add_civil_war_target = PREV
-				}
-				if = {
-					limit = {
-						has_war = yes
-					}
-					set_variable = {
-						RUS_exhaustion_war_days = 410
-					}
-					set_variable = {
-						RUS_we_penalty = 0
-					}
-					set_variable = {
-						RUS_we_daily_loss = -1
-					}
-					divide_variable = {
-						var = RUS_we_daily_loss
-						value = RUS_exhaustion_war_days
-					}
-					if = {
-						limit = {
-							NOT = {
-								has_dynamic_modifier = {
-									modifier = RUS_exhaustion_modifier
-								}
-							}
-						}
-						add_dynamic_modifier = {
-							modifier = RUS_exhaustion_modifier
-						}
-					}
-				}
-			}
-		}
-	}
-}
-
-country_event = {
 	id = RUS_event.38
 	is_triggered_only = yes
 	fire_only_once = yes
@@ -3437,6 +3508,12 @@ country_event = {
 			ideology = charismatic_dictatorship
 		}
 		set_country_flag = RUS_bojko
+		if = {
+			limit = {
+				has_country_flag = RUS_regional_unifier
+			}
+			LHL_name_region = yes
+		}
 		ai_chance = {
 			base = 100
 		}
@@ -3505,7 +3582,15 @@ country_event = {
 					target = PREV
 					type = annex_everything
 				}
-				add_civil_war_target = PREV
+				if = {
+					limit = {
+						has_war_with = PREV
+						NOT = {
+							civilwar_target = PREV
+						}
+					}
+					add_civil_war_target = PREV
+				}
 			}
 			set_variable = {
 				RUS_exhaustion_war_days = 400
@@ -3545,21 +3630,6 @@ country_event = {
 	}
 	hidden = yes
 	immediate = {
-		if = {
-			limit = {
-				country_exists = CMD
-				country_exists = RNG
-				NOT = {
-					country_exists = KAZ
-				}
-			}
-			RNG = {
-				annex_country = {
-					target = CMD
-					transfer_troops = yes
-				}
-			}
-		}
 		if = {
 			limit = {
 				UZB = {
@@ -3702,7 +3772,15 @@ country_event = {
 					target = PREV
 					type = annex_everything
 				}
-				add_civil_war_target = PREV
+				if = {
+					limit = {
+						has_war_with = PREV
+						NOT = {
+							civilwar_target = PREV
+						}
+					}
+					add_civil_war_target = PREV
+				}
 			}
 			set_variable = {
 				RUS_exhaustion_war_days = 400
@@ -3769,7 +3847,15 @@ country_event = {
 						target = PREV
 						type = annex_everything
 					}
-					add_civil_war_target = PREV
+					if = {
+						limit = {
+							has_war_with = PREV
+							NOT = {
+								civilwar_target = PREV
+							}
+						}
+						add_civil_war_target = PREV
+					}
 				}
 			}
 			every_country = {
@@ -3826,7 +3912,15 @@ country_event = {
 						target = PREV
 						type = annex_everything
 					}
-					add_civil_war_target = PREV
+					if = {
+						limit = {
+							has_war_with = PREV
+							NOT = {
+								civilwar_target = PREV
+							}
+						}
+						add_civil_war_target = PREV
+					}
 				}
 			}
 			every_country = {
@@ -3877,6 +3971,7 @@ country_event = {
 		clr_country_flag = RUS_regional_unifier
 		set_country_flag = RUS_superregional_unifier
 		set_cosmetic_tag = LHL_SUPER_WEST
+		SCA_recognize_west = yes
 		if = {
 			limit = {
 				has_war = no
@@ -4077,6 +4172,24 @@ country_event = {
 		}
 		if = {
 			limit = {
+				tag = KAL
+			}
+			news_event = {
+				id = lhl_news.151
+				days = 1
+			}
+		}
+		if = {
+			limit = {
+				tag = UFC
+			}
+			news_event = {
+				id = lhl_news.157
+				days = 1
+			}
+		}
+		if = {
+			limit = {
 				tag = LEN
 				country_exists = FIN
 				FIN = {
@@ -4114,6 +4227,22 @@ country_event = {
 				set_cosmetic_tag = LHL_FIN_NRU_WEST
 			}
 		}
+		if = {
+			limit = {
+				OR = {
+					tag = UST
+					tag = BAL
+				}
+			}
+			every_other_country = {
+				limit = {
+					has_country_flag = LHL_polish_protected
+					is_subject_of = PREV
+				}
+				set_cosmetic_tag = LHL_POL_WEST
+			}
+		}
+		LHL_refresh_finnish_colour = yes
 	}
 }
 
@@ -4177,6 +4306,15 @@ country_event = {
 			}
 			news_event = {
 				id = lhl_news.77
+				days = 1
+			}
+		}
+		if = {
+			limit = {
+				tag = NZZ
+			}
+			news_event = {
+				id = lhl_news.152
 				days = 1
 			}
 		}
@@ -4381,7 +4519,15 @@ country_event = {
 						target = PREV
 						type = annex_everything
 					}
-					add_civil_war_target = PREV
+					if = {
+						limit = {
+							has_war_with = PREV
+							NOT = {
+								civilwar_target = PREV
+							}
+						}
+						add_civil_war_target = PREV
+					}
 				}
 			}
 			every_country = {
@@ -4458,7 +4604,15 @@ country_event = {
 						target = PREV
 						type = annex_everything
 					}
-					add_civil_war_target = PREV
+					if = {
+						limit = {
+							has_war_with = PREV
+							NOT = {
+								civilwar_target = PREV
+							}
+						}
+						add_civil_war_target = PREV
+					}
 				}
 			}
 			every_country = {
@@ -4712,6 +4866,26 @@ country_event = {
 		}
 		else_if = {
 			limit = {
+				tag = KAL
+			}
+			set_cosmetic_tag = LHL_RUS_KAL
+			news_event = {
+				id = lhl_news.155
+				days = 1
+			}
+		}
+		else_if = {
+			limit = {
+				tag = UFC
+			}
+			set_cosmetic_tag = LHL_RUS_UFC
+			news_event = {
+				id = lhl_news.159
+				days = 1
+			}
+		}
+		else_if = {
+			limit = {
 				tag = RWR
 			}
 			set_cosmetic_tag = LHL_RUS_RWR
@@ -4747,6 +4921,16 @@ country_event = {
 			set_cosmetic_tag = LHL_RUS_VER
 			news_event = {
 				id = lhl_news.129
+				days = 1
+			}
+		}
+		else_if = {
+			limit = {
+				tag = NZZ
+			}
+			set_cosmetic_tag = LHL_RUS_NZZ
+			news_event = {
+				id = lhl_news.156
 				days = 1
 			}
 		}
@@ -4882,18 +5066,6 @@ country_event = {
 		}
 		if = {
 			limit = {
-				tag = UST
-				POL = {
-					is_subject_of = UST
-				}
-			}
-			annex_country = {
-				target = POL
-				transfer_troops = yes
-			}
-		}
-		if = {
-			limit = {
 				tag = LEN
 				country_exists = FIN
 				FIN = {
@@ -4931,6 +5103,31 @@ country_event = {
 				set_cosmetic_tag = LHL_FIN_NRU_FINAL
 			}
 		}
+		if = {
+			limit = {
+				tag = UST
+			}
+			every_other_country = {
+				limit = {
+					has_country_flag = LHL_polish_protected
+					is_subject_of = PREV
+				}
+				set_cosmetic_tag = LHL_POL_UNION_FINAL
+			}
+		}
+		else_if = {
+			limit = {
+				tag = BAL
+			}
+			every_other_country = {
+				limit = {
+					has_country_flag = LHL_polish_protected
+					is_subject_of = PREV
+				}
+				set_cosmetic_tag = LHL_POL_ALKSNIS
+			}
+		}
+		LHL_refresh_finnish_colour = yes
 	}
 }
 
@@ -5028,6 +5225,7 @@ country_event = {
 			id = lhl_news.146
 			days = 1
 		}
+		LHL_refresh_finnish_colour = yes
 	}
 }
 
@@ -5061,7 +5259,15 @@ country_event = {
 						target = PREV
 						type = annex_everything
 					}
-					add_civil_war_target = PREV
+					if = {
+						limit = {
+							has_war_with = PREV
+							NOT = {
+								civilwar_target = PREV
+							}
+						}
+						add_civil_war_target = PREV
+					}
 				}
 			}
 			every_country = {
@@ -5118,7 +5324,15 @@ country_event = {
 						target = PREV
 						type = annex_everything
 					}
-					add_civil_war_target = PREV
+					if = {
+						limit = {
+							has_war_with = PREV
+							NOT = {
+								civilwar_target = PREV
+							}
+						}
+						add_civil_war_target = PREV
+					}
 				}
 			}
 			every_country = {
@@ -5301,6 +5515,24 @@ country_event = {
 		}
 		if = {
 			limit = {
+				tag = KAL
+			}
+			news_event = {
+				id = lhl_news.153
+				days = 1
+			}
+		}
+		if = {
+			limit = {
+				tag = UFC
+			}
+			news_event = {
+				id = lhl_news.158
+				days = 1
+			}
+		}
+		if = {
+			limit = {
 				tag = RWR
 			}
 			news_event = {
@@ -5332,6 +5564,15 @@ country_event = {
 			}
 			news_event = {
 				id = lhl_news.108
+				days = 1
+			}
+		}
+		if = {
+			limit = {
+				tag = NZZ
+			}
+			news_event = {
+				id = lhl_news.154
 				days = 1
 			}
 		}
@@ -5388,7 +5629,15 @@ country_event = {
 				target = SAH
 				type = annex_everything
 			}
-			add_civil_war_target = SAH
+			if = {
+				limit = {
+					has_war_with = SAH
+					NOT = {
+						civilwar_target = SAH
+					}
+				}
+				add_civil_war_target = SAH
+			}
 		}
 		every_country = {
 			limit = {
@@ -5430,6 +5679,15 @@ country_event = {
 country_event = {
 	id = RUS_event.52
 	is_triggered_only = yes
+	trigger = {
+		has_country_flag = RUS_central_asia_participant
+		NOT = {
+			OR = {
+				has_global_flag = RUS_central_asian_war
+				has_global_flag = RUS_central_asia_united
+			}
+		}
+	}
 	fire_only_once = yes
 	title = RUS_event.52.t
 	desc = RUS_event.52.d
@@ -5553,7 +5811,15 @@ country_event = {
 					target = PREV
 					type = annex_everything
 				}
-				add_civil_war_target = PREV
+				if = {
+					limit = {
+						has_war_with = PREV
+						NOT = {
+							civilwar_target = PREV
+						}
+					}
+					add_civil_war_target = PREV
+				}
 			}
 			set_variable = {
 				RUS_exhaustion_war_days = 360
@@ -5605,6 +5871,12 @@ country_event = {
 		}
 		clr_country_flag = RUS_central_asia_participant
 		set_country_flag = RUS_central_asia_unified
+		if = {
+			limit = {
+				tag = TAJ
+			}
+			set_global_flag = LHL_tajik_victor
+		}
 		every_owned_state = {
 			limit = {
 				has_state_flag = RUS_central_asian_territory

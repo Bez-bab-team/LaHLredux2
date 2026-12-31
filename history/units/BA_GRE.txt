@@ -1,0 +1,109 @@
+division_template = {
+	name = "GRE Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "GRE Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "GRE Motorized 01"
+		location = 12179
+		division_template = "GRE Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "GRE Infantry 02"
+		location = 4665
+		division_template = "GRE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "GRE Infantry 03"
+		location = 9165
+		division_template = "GRE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "GRE Infantry 04"
+		location = 4109
+		division_template = "GRE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "GRE Motorized 05"
+		location = 8847
+		division_template = "GRE Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "GRE Infantry 06"
+		location = 9883
+		division_template = "GRE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "GRE Infantry 07"
+		location = 15101
+		division_template = "GRE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "GRE Infantry 08"
+		location = 18166
+		division_template = "GRE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "GRE Motorized 09"
+		location = 5914
+		division_template = "GRE Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

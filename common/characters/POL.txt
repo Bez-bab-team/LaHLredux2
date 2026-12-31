@@ -22,7 +22,7 @@ characters={
 		country_leader={
 			desc="POLITICS_ANDZEJ_LEPPER_DESC"
 			ideology=paternalism
-			expire="1.1.1.1"
+			expire="2100.1.1.1"
 			id=-1
 		}
 	}
@@ -70,7 +70,7 @@ characters={
 		name="Adam Szlapka"
 		portraits={
 			civilian={
-				large="gfx/leaders/POL/Portrait_POL_Adam_Szlapka.dds"
+				large="gfx/leaders/EST/Portrait_LHL_placeholder.dds"
 			}
 		}
 		country_leader={
@@ -112,7 +112,7 @@ characters={
 		name="Lech Kaczynski"
 		portraits={
 			civilian={
-				large="gfx/leaders/POL/Portrait_POL_Lech_Kaczynski.dds"
+				large="gfx/leaders/POL/old/Portrait_POL_Lech_Kaczynski_old.dds"
 			}
 		}
 		country_leader={

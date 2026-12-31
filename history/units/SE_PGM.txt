@@ -1,0 +1,88 @@
+division_template = {
+	name = "PGM Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "PGM Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "PGM Motorized 01"
+		location = 14343
+		division_template = "PGM Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "PGM Infantry 02"
+		location = 7250
+		division_template = "PGM Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "PGM Infantry 03"
+		location = 7462
+		division_template = "PGM Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "PGM Infantry 04"
+		location = 14359
+		division_template = "PGM Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "PGM Motorized 05"
+		location = 8076
+		division_template = "PGM Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "PGM Infantry 06"
+		location = 2146
+		division_template = "PGM Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

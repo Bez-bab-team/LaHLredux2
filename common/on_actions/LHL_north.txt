@@ -1,0 +1,266 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			SCA = {
+				every_owned_state = {
+					set_state_flag = SCA_homeland
+				}
+				country_event = {
+					id = SCA_event.4
+					days = 210
+				}
+			}
+		}
+	}
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					tag = POL
+					has_cosmetic_tag = LHL_POL_BERLIN
+					NOT = {
+						is_subject_of = GER
+					}
+				}
+				drop_cosmetic_tag = yes
+			}
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = SCA_civil_side
+						has_country_flag = SCA_northern_winner
+					}
+				}
+				SCA_northern_tick = yes
+			}
+			if = {
+				limit = {
+					has_country_flag = SCA_western_authority
+				}
+				SCA_launch_check = yes
+			}
+			if = {
+				limit = {
+					has_country_flag = LHL_polish_protected
+					NOT = {
+						OR = {
+							is_subject_of = UST
+							is_subject_of = BAL
+						}
+					}
+				}
+				LHL_end_polish_protection = yes
+			}
+		}
+	}
+	on_monthly = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = RUS_west_participant
+					has_global_flag = RUS_kalevala_active
+					OR = {
+						NOT = {
+							country_exists = FIN
+						}
+						NOT = {
+							any_country = {
+								exists = yes
+								has_country_flag = RUS_kalevala
+							}
+						}
+					}
+				}
+				clr_global_flag = RUS_kalevala_active
+				set_global_flag = SCA_kalevala_resolved
+				every_country = {
+					limit = {
+						exists = yes
+						has_country_flag = RUS_kalevala
+					}
+					clr_country_flag = RUS_kalevala
+					country_event = {
+						id = RUS_event.15
+						days = 21
+					}
+				}
+			}
+			if = {
+				limit = {
+					tag = EST
+					date > 2020.12.31
+					NOT = {
+						has_global_flag = EUR_baltic_war_active
+					}
+					OR = {
+						has_global_flag = EUR_baltic_union_formed
+						has_country_flag = EST_german_victory
+					}
+					has_war = no
+					country_exists = TRG
+					NOT = {
+						has_country_flag = LHL_torgu_approached
+					}
+				}
+				country_event = {
+					id = SCA_event.10
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = RUS_west_participant
+					date > 2021.6.30
+					NOT = {
+						has_global_flag = SCA_kalevala_resolved
+					}
+					NOT = {
+						has_global_flag = RUS_kalevala_active
+					}
+					NOT = {
+						any_country = {
+							exists = yes
+							has_country_flag = RUS_north_participant
+						}
+					}
+				}
+				set_global_flag = SCA_kalevala_resolved
+			}
+			if = {
+				limit = {
+					has_country_flag = RUS_central_asia_participant
+					date > 2022.3.1
+					NOT = {
+						OR = {
+							has_global_flag = RUS_central_asian_war
+							has_global_flag = RUS_central_asia_united
+						}
+					}
+					NOT = {
+						country_exists = UZB
+					}
+					NOT = {
+						has_global_flag = LHL_central_asia_called
+					}
+				}
+				set_global_flag = LHL_central_asia_called
+				country_event = {
+					id = RUS_event.52
+				}
+			}
+		}
+	}
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					tag = RIS
+					FROM = {
+						OR = {
+							tag = SAH
+							tag = CPU
+						}
+					}
+					NOT = {
+						has_global_flag = LHL_japanese_civil_war_over
+					}
+					NOT = {
+						has_global_flag = LHL_poklonskaya_eligible
+					}
+				}
+				set_global_flag = LHL_poklonskaya_eligible
+			}
+			if = {
+				limit = {
+					tag = FIN
+					FROM = {
+						has_country_flag = SCA_at_war_for_finland
+						NOT = {
+							has_country_flag = SCA_petersburg_phase
+						}
+					}
+				}
+				FROM = {
+					SCA_finnish_capitulation = yes
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = SCA_at_war_for_finland
+				}
+				if = {
+					limit = {
+						has_country_flag = SCA_russian_campaign
+					}
+					SCA_defeat = yes
+				}
+				else = {
+					SCA_retreat = yes
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = SCA_western_authority
+					FROM = {
+						has_country_flag = SCA_russian_campaign
+					}
+				}
+				FROM = {
+					if = {
+						limit = {
+							controls_province = 6668
+							OR = {
+								has_country_flag = SCA_petersburg_phase
+								FIN = {
+									has_capitulated = yes
+								}
+							}
+						}
+						SCA_secure_karelia = yes
+					}
+					else_if = {
+						limit = {
+							OR = {
+								has_country_flag = SCA_petersburg_phase
+								FIN = {
+									has_capitulated = yes
+								}
+							}
+						}
+						SCA_settle_finland = yes
+					}
+					else = {
+						SCA_retreat = yes
+					}
+				}
+			}
+		}
+	}
+	on_annex = {
+		effect = {
+			if = {
+				limit = {
+					tag = BAL
+					FROM = {
+						tag = UST
+					}
+					has_country_flag = RUS_heartland_participant
+				}
+				set_country_flag = LHL_alksnis_union
+				set_country_flag = LHL_baltic_isolated
+				set_cosmetic_tag = LHL_ALKSNIS_USSR
+			}
+			if = {
+				limit = {
+					tag = UST
+					FROM = {
+						tag = BAL
+					}
+				}
+				set_country_flag = LHL_baltic_isolated
+			}
+			FROM = {
+				LHL_check_patron_loss = yes
+			}
+		}
+	}
+}

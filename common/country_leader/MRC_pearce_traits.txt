@@ -1,0 +1,14 @@
+leader_traits = {
+	MRC_the_doomed_soldier = {
+		random = no
+		political_power_gain = 0.02
+		stability_factor = -0.15
+	}
+
+	MRC_supreme_leader_of_england = {
+		random = no
+		political_power_gain = 0.05
+		stability_factor = -0.10
+		custom_modifier_tooltip = MRC_weekly_fervor_tt
+	}
+}

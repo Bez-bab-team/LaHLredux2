@@ -1,0 +1,59 @@
+﻿division_template = {
+	name = "BEL Volunteers"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "Michel Guard 1"
+		location = 10820
+		division_template = "BEL Volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Michel Guard 2"
+		location = 151
+		division_template = "BEL Volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Michel Guard 3"
+		location = 4079
+		division_template = "BEL Volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Michel Guard 4"
+		location = 9454
+		division_template = "BEL Volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Michel Guard 5"
+		location = 10820
+		division_template = "BEL Volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+}

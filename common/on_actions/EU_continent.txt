@@ -1,0 +1,2908 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			313 = {
+				set_state_flag = EU_d1
+			}
+			315 = {
+				set_state_flag = EU_d1
+			}
+			317 = {
+				set_state_flag = EU_d1
+			}
+			321 = {
+				set_state_flag = EU_d1
+			}
+			326 = {
+				set_state_flag = EU_d1
+			}
+			327 = {
+				set_state_flag = EU_d1
+			}
+			328 = {
+				set_state_flag = EU_d1
+			}
+			333 = {
+				set_state_flag = EU_d1
+			}
+			334 = {
+				set_state_flag = EU_d1
+			}
+			335 = {
+				set_state_flag = EU_d1
+			}
+			339 = {
+				set_state_flag = EU_d1
+			}
+			341 = {
+				set_state_flag = EU_d1
+			}
+			342 = {
+				set_state_flag = EU_d1
+			}
+			343 = {
+				set_state_flag = EU_d1
+			}
+			344 = {
+				set_state_flag = EU_d1
+			}
+			345 = {
+				set_state_flag = EU_d1
+			}
+			346 = {
+				set_state_flag = EU_d1
+			}
+			347 = {
+				set_state_flag = EU_d1
+			}
+			348 = {
+				set_state_flag = EU_d1
+			}
+			349 = {
+				set_state_flag = EU_d1
+			}
+			351 = {
+				set_state_flag = EU_d1
+			}
+			352 = {
+				set_state_flag = EU_d1
+			}
+			354 = {
+				set_state_flag = EU_d1
+			}
+			313 = {
+				set_state_flag = EU_europe
+			}
+			315 = {
+				set_state_flag = EU_europe
+			}
+			317 = {
+				set_state_flag = EU_europe
+			}
+			321 = {
+				set_state_flag = EU_europe
+			}
+			326 = {
+				set_state_flag = EU_europe
+			}
+			327 = {
+				set_state_flag = EU_europe
+			}
+			328 = {
+				set_state_flag = EU_europe
+			}
+			333 = {
+				set_state_flag = EU_europe
+			}
+			334 = {
+				set_state_flag = EU_europe
+			}
+			335 = {
+				set_state_flag = EU_europe
+			}
+			339 = {
+				set_state_flag = EU_europe
+			}
+			341 = {
+				set_state_flag = EU_europe
+			}
+			342 = {
+				set_state_flag = EU_europe
+			}
+			343 = {
+				set_state_flag = EU_europe
+			}
+			344 = {
+				set_state_flag = EU_europe
+			}
+			345 = {
+				set_state_flag = EU_europe
+			}
+			346 = {
+				set_state_flag = EU_europe
+			}
+			347 = {
+				set_state_flag = EU_europe
+			}
+			348 = {
+				set_state_flag = EU_europe
+			}
+			349 = {
+				set_state_flag = EU_europe
+			}
+			351 = {
+				set_state_flag = EU_europe
+			}
+			352 = {
+				set_state_flag = EU_europe
+			}
+			354 = {
+				set_state_flag = EU_europe
+			}
+			194 = {
+				set_state_flag = EU_d2
+			}
+			195 = {
+				set_state_flag = EU_d2
+			}
+			197 = {
+				set_state_flag = EU_d2
+			}
+			298 = {
+				set_state_flag = EU_d2
+			}
+			301 = {
+				set_state_flag = EU_d2
+			}
+			302 = {
+				set_state_flag = EU_d2
+			}
+			303 = {
+				set_state_flag = EU_d2
+			}
+			304 = {
+				set_state_flag = EU_d2
+			}
+			305 = {
+				set_state_flag = EU_d2
+			}
+			307 = {
+				set_state_flag = EU_d2
+			}
+			308 = {
+				set_state_flag = EU_d2
+			}
+			309 = {
+				set_state_flag = EU_d2
+			}
+			310 = {
+				set_state_flag = EU_d2
+			}
+			311 = {
+				set_state_flag = EU_d2
+			}
+			316 = {
+				set_state_flag = EU_d2
+			}
+			330 = {
+				set_state_flag = EU_d2
+			}
+			336 = {
+				set_state_flag = EU_d2
+			}
+			337 = {
+				set_state_flag = EU_d2
+			}
+			338 = {
+				set_state_flag = EU_d2
+			}
+			340 = {
+				set_state_flag = EU_d2
+			}
+			684 = {
+				set_state_flag = EU_d2
+			}
+			1480 = {
+				set_state_flag = EU_d2
+			}
+			194 = {
+				set_state_flag = EU_europe
+			}
+			195 = {
+				set_state_flag = EU_europe
+			}
+			197 = {
+				set_state_flag = EU_europe
+			}
+			298 = {
+				set_state_flag = EU_europe
+			}
+			301 = {
+				set_state_flag = EU_europe
+			}
+			302 = {
+				set_state_flag = EU_europe
+			}
+			303 = {
+				set_state_flag = EU_europe
+			}
+			304 = {
+				set_state_flag = EU_europe
+			}
+			305 = {
+				set_state_flag = EU_europe
+			}
+			307 = {
+				set_state_flag = EU_europe
+			}
+			308 = {
+				set_state_flag = EU_europe
+			}
+			309 = {
+				set_state_flag = EU_europe
+			}
+			310 = {
+				set_state_flag = EU_europe
+			}
+			311 = {
+				set_state_flag = EU_europe
+			}
+			316 = {
+				set_state_flag = EU_europe
+			}
+			330 = {
+				set_state_flag = EU_europe
+			}
+			336 = {
+				set_state_flag = EU_europe
+			}
+			337 = {
+				set_state_flag = EU_europe
+			}
+			338 = {
+				set_state_flag = EU_europe
+			}
+			340 = {
+				set_state_flag = EU_europe
+			}
+			684 = {
+				set_state_flag = EU_europe
+			}
+			1480 = {
+				set_state_flag = EU_europe
+			}
+			86 = {
+				set_state_flag = EU_d3
+			}
+			138 = {
+				set_state_flag = EU_d3
+			}
+			141 = {
+				set_state_flag = EU_d3
+			}
+			142 = {
+				set_state_flag = EU_d3
+			}
+			143 = {
+				set_state_flag = EU_d3
+			}
+			145 = {
+				set_state_flag = EU_d3
+			}
+			146 = {
+				set_state_flag = EU_d3
+			}
+			149 = {
+				set_state_flag = EU_d3
+			}
+			150 = {
+				set_state_flag = EU_d3
+			}
+			152 = {
+				set_state_flag = EU_d3
+			}
+			153 = {
+				set_state_flag = EU_d3
+			}
+			172 = {
+				set_state_flag = EU_d3
+			}
+			174 = {
+				set_state_flag = EU_d3
+			}
+			175 = {
+				set_state_flag = EU_d3
+			}
+			188 = {
+				set_state_flag = EU_d3
+			}
+			312 = {
+				set_state_flag = EU_d3
+			}
+			314 = {
+				set_state_flag = EU_d3
+			}
+			318 = {
+				set_state_flag = EU_d3
+			}
+			319 = {
+				set_state_flag = EU_d3
+			}
+			320 = {
+				set_state_flag = EU_d3
+			}
+			322 = {
+				set_state_flag = EU_d3
+			}
+			323 = {
+				set_state_flag = EU_d3
+			}
+			324 = {
+				set_state_flag = EU_d3
+			}
+			325 = {
+				set_state_flag = EU_d3
+			}
+			329 = {
+				set_state_flag = EU_d3
+			}
+			331 = {
+				set_state_flag = EU_d3
+			}
+			332 = {
+				set_state_flag = EU_d3
+			}
+			350 = {
+				set_state_flag = EU_d3
+			}
+			353 = {
+				set_state_flag = EU_d3
+			}
+			355 = {
+				set_state_flag = EU_d3
+			}
+			356 = {
+				set_state_flag = EU_d3
+			}
+			357 = {
+				set_state_flag = EU_d3
+			}
+			358 = {
+				set_state_flag = EU_d3
+			}
+			359 = {
+				set_state_flag = EU_d3
+			}
+			1122 = {
+				set_state_flag = EU_d3
+			}
+			1123 = {
+				set_state_flag = EU_d3
+			}
+			1353 = {
+				set_state_flag = EU_d3
+			}
+			1354 = {
+				set_state_flag = EU_d3
+			}
+			1478 = {
+				set_state_flag = EU_d3
+			}
+			86 = {
+				set_state_flag = EU_europe
+			}
+			138 = {
+				set_state_flag = EU_europe
+			}
+			141 = {
+				set_state_flag = EU_europe
+			}
+			142 = {
+				set_state_flag = EU_europe
+			}
+			143 = {
+				set_state_flag = EU_europe
+			}
+			145 = {
+				set_state_flag = EU_europe
+			}
+			146 = {
+				set_state_flag = EU_europe
+			}
+			149 = {
+				set_state_flag = EU_europe
+			}
+			150 = {
+				set_state_flag = EU_europe
+			}
+			152 = {
+				set_state_flag = EU_europe
+			}
+			153 = {
+				set_state_flag = EU_europe
+			}
+			172 = {
+				set_state_flag = EU_europe
+			}
+			174 = {
+				set_state_flag = EU_europe
+			}
+			175 = {
+				set_state_flag = EU_europe
+			}
+			188 = {
+				set_state_flag = EU_europe
+			}
+			312 = {
+				set_state_flag = EU_europe
+			}
+			314 = {
+				set_state_flag = EU_europe
+			}
+			318 = {
+				set_state_flag = EU_europe
+			}
+			319 = {
+				set_state_flag = EU_europe
+			}
+			320 = {
+				set_state_flag = EU_europe
+			}
+			322 = {
+				set_state_flag = EU_europe
+			}
+			323 = {
+				set_state_flag = EU_europe
+			}
+			324 = {
+				set_state_flag = EU_europe
+			}
+			325 = {
+				set_state_flag = EU_europe
+			}
+			329 = {
+				set_state_flag = EU_europe
+			}
+			331 = {
+				set_state_flag = EU_europe
+			}
+			332 = {
+				set_state_flag = EU_europe
+			}
+			350 = {
+				set_state_flag = EU_europe
+			}
+			353 = {
+				set_state_flag = EU_europe
+			}
+			355 = {
+				set_state_flag = EU_europe
+			}
+			356 = {
+				set_state_flag = EU_europe
+			}
+			357 = {
+				set_state_flag = EU_europe
+			}
+			358 = {
+				set_state_flag = EU_europe
+			}
+			359 = {
+				set_state_flag = EU_europe
+			}
+			1122 = {
+				set_state_flag = EU_europe
+			}
+			1123 = {
+				set_state_flag = EU_europe
+			}
+			1353 = {
+				set_state_flag = EU_europe
+			}
+			1354 = {
+				set_state_flag = EU_europe
+			}
+			1478 = {
+				set_state_flag = EU_europe
+			}
+			198 = {
+				set_state_flag = EU_d4
+			}
+			199 = {
+				set_state_flag = EU_d4
+			}
+			200 = {
+				set_state_flag = EU_d4
+			}
+			201 = {
+				set_state_flag = EU_d4
+			}
+			202 = {
+				set_state_flag = EU_d4
+			}
+			284 = {
+				set_state_flag = EU_d4
+			}
+			285 = {
+				set_state_flag = EU_d4
+			}
+			286 = {
+				set_state_flag = EU_d4
+			}
+			288 = {
+				set_state_flag = EU_d4
+			}
+			289 = {
+				set_state_flag = EU_d4
+			}
+			291 = {
+				set_state_flag = EU_d4
+			}
+			294 = {
+				set_state_flag = EU_d4
+			}
+			295 = {
+				set_state_flag = EU_d4
+			}
+			296 = {
+				set_state_flag = EU_d4
+			}
+			297 = {
+				set_state_flag = EU_d4
+			}
+			299 = {
+				set_state_flag = EU_d4
+			}
+			300 = {
+				set_state_flag = EU_d4
+			}
+			650 = {
+				set_state_flag = EU_d4
+			}
+			664 = {
+				set_state_flag = EU_d4
+			}
+			682 = {
+				set_state_flag = EU_d4
+			}
+			1481 = {
+				set_state_flag = EU_d4
+			}
+			1482 = {
+				set_state_flag = EU_d4
+			}
+			1483 = {
+				set_state_flag = EU_d4
+			}
+			1484 = {
+				set_state_flag = EU_d4
+			}
+			1485 = {
+				set_state_flag = EU_d4
+			}
+			1588 = {
+				set_state_flag = EU_d4
+			}
+			198 = {
+				set_state_flag = EU_europe
+			}
+			199 = {
+				set_state_flag = EU_europe
+			}
+			200 = {
+				set_state_flag = EU_europe
+			}
+			201 = {
+				set_state_flag = EU_europe
+			}
+			202 = {
+				set_state_flag = EU_europe
+			}
+			284 = {
+				set_state_flag = EU_europe
+			}
+			285 = {
+				set_state_flag = EU_europe
+			}
+			286 = {
+				set_state_flag = EU_europe
+			}
+			288 = {
+				set_state_flag = EU_europe
+			}
+			289 = {
+				set_state_flag = EU_europe
+			}
+			291 = {
+				set_state_flag = EU_europe
+			}
+			294 = {
+				set_state_flag = EU_europe
+			}
+			295 = {
+				set_state_flag = EU_europe
+			}
+			296 = {
+				set_state_flag = EU_europe
+			}
+			297 = {
+				set_state_flag = EU_europe
+			}
+			299 = {
+				set_state_flag = EU_europe
+			}
+			300 = {
+				set_state_flag = EU_europe
+			}
+			650 = {
+				set_state_flag = EU_europe
+			}
+			664 = {
+				set_state_flag = EU_europe
+			}
+			682 = {
+				set_state_flag = EU_europe
+			}
+			1481 = {
+				set_state_flag = EU_europe
+			}
+			1482 = {
+				set_state_flag = EU_europe
+			}
+			1483 = {
+				set_state_flag = EU_europe
+			}
+			1484 = {
+				set_state_flag = EU_europe
+			}
+			1485 = {
+				set_state_flag = EU_europe
+			}
+			1588 = {
+				set_state_flag = EU_europe
+			}
+			189 = {
+				set_state_flag = EU_d5
+			}
+			190 = {
+				set_state_flag = EU_d5
+			}
+			191 = {
+				set_state_flag = EU_d5
+			}
+			192 = {
+				set_state_flag = EU_d5
+			}
+			193 = {
+				set_state_flag = EU_d5
+			}
+			196 = {
+				set_state_flag = EU_d5
+			}
+			218 = {
+				set_state_flag = EU_d5
+			}
+			219 = {
+				set_state_flag = EU_d5
+			}
+			220 = {
+				set_state_flag = EU_d5
+			}
+			221 = {
+				set_state_flag = EU_d5
+			}
+			222 = {
+				set_state_flag = EU_d5
+			}
+			223 = {
+				set_state_flag = EU_d5
+			}
+			224 = {
+				set_state_flag = EU_d5
+			}
+			225 = {
+				set_state_flag = EU_d5
+			}
+			226 = {
+				set_state_flag = EU_d5
+			}
+			683 = {
+				set_state_flag = EU_d5
+			}
+			1479 = {
+				set_state_flag = EU_d5
+			}
+			1583 = {
+				set_state_flag = EU_d5
+			}
+			1584 = {
+				set_state_flag = EU_d5
+			}
+			1585 = {
+				set_state_flag = EU_d5
+			}
+			189 = {
+				set_state_flag = EU_europe
+			}
+			190 = {
+				set_state_flag = EU_europe
+			}
+			191 = {
+				set_state_flag = EU_europe
+			}
+			192 = {
+				set_state_flag = EU_europe
+			}
+			193 = {
+				set_state_flag = EU_europe
+			}
+			196 = {
+				set_state_flag = EU_europe
+			}
+			218 = {
+				set_state_flag = EU_europe
+			}
+			219 = {
+				set_state_flag = EU_europe
+			}
+			220 = {
+				set_state_flag = EU_europe
+			}
+			221 = {
+				set_state_flag = EU_europe
+			}
+			222 = {
+				set_state_flag = EU_europe
+			}
+			223 = {
+				set_state_flag = EU_europe
+			}
+			224 = {
+				set_state_flag = EU_europe
+			}
+			225 = {
+				set_state_flag = EU_europe
+			}
+			226 = {
+				set_state_flag = EU_europe
+			}
+			683 = {
+				set_state_flag = EU_europe
+			}
+			1479 = {
+				set_state_flag = EU_europe
+			}
+			1583 = {
+				set_state_flag = EU_europe
+			}
+			1584 = {
+				set_state_flag = EU_europe
+			}
+			1585 = {
+				set_state_flag = EU_europe
+			}
+			173 = {
+				set_state_flag = EU_d6
+			}
+			176 = {
+				set_state_flag = EU_d6
+			}
+			177 = {
+				set_state_flag = EU_d6
+			}
+			178 = {
+				set_state_flag = EU_d6
+			}
+			179 = {
+				set_state_flag = EU_d6
+			}
+			180 = {
+				set_state_flag = EU_d6
+			}
+			181 = {
+				set_state_flag = EU_d6
+			}
+			182 = {
+				set_state_flag = EU_d6
+			}
+			183 = {
+				set_state_flag = EU_d6
+			}
+			184 = {
+				set_state_flag = EU_d6
+			}
+			185 = {
+				set_state_flag = EU_d6
+			}
+			186 = {
+				set_state_flag = EU_d6
+			}
+			187 = {
+				set_state_flag = EU_d6
+			}
+			216 = {
+				set_state_flag = EU_d6
+			}
+			217 = {
+				set_state_flag = EU_d6
+			}
+			173 = {
+				set_state_flag = EU_europe
+			}
+			176 = {
+				set_state_flag = EU_europe
+			}
+			177 = {
+				set_state_flag = EU_europe
+			}
+			178 = {
+				set_state_flag = EU_europe
+			}
+			179 = {
+				set_state_flag = EU_europe
+			}
+			180 = {
+				set_state_flag = EU_europe
+			}
+			181 = {
+				set_state_flag = EU_europe
+			}
+			182 = {
+				set_state_flag = EU_europe
+			}
+			183 = {
+				set_state_flag = EU_europe
+			}
+			184 = {
+				set_state_flag = EU_europe
+			}
+			185 = {
+				set_state_flag = EU_europe
+			}
+			186 = {
+				set_state_flag = EU_europe
+			}
+			187 = {
+				set_state_flag = EU_europe
+			}
+			216 = {
+				set_state_flag = EU_europe
+			}
+			217 = {
+				set_state_flag = EU_europe
+			}
+			287 = {
+				set_state_flag = EU_d7
+			}
+			290 = {
+				set_state_flag = EU_d7
+			}
+			292 = {
+				set_state_flag = EU_d7
+			}
+			293 = {
+				set_state_flag = EU_d7
+			}
+			649 = {
+				set_state_flag = EU_d7
+			}
+			652 = {
+				set_state_flag = EU_d7
+			}
+			653 = {
+				set_state_flag = EU_d7
+			}
+			654 = {
+				set_state_flag = EU_d7
+			}
+			655 = {
+				set_state_flag = EU_d7
+			}
+			665 = {
+				set_state_flag = EU_d7
+			}
+			951 = {
+				set_state_flag = EU_d7
+			}
+			959 = {
+				set_state_flag = EU_d7
+			}
+			287 = {
+				set_state_flag = EU_europe
+			}
+			290 = {
+				set_state_flag = EU_europe
+			}
+			292 = {
+				set_state_flag = EU_europe
+			}
+			293 = {
+				set_state_flag = EU_europe
+			}
+			649 = {
+				set_state_flag = EU_europe
+			}
+			652 = {
+				set_state_flag = EU_europe
+			}
+			653 = {
+				set_state_flag = EU_europe
+			}
+			654 = {
+				set_state_flag = EU_europe
+			}
+			655 = {
+				set_state_flag = EU_europe
+			}
+			665 = {
+				set_state_flag = EU_europe
+			}
+			951 = {
+				set_state_flag = EU_europe
+			}
+			959 = {
+				set_state_flag = EU_europe
+			}
+			645 = {
+				set_state_flag = EU_d8
+			}
+			651 = {
+				set_state_flag = EU_d8
+			}
+			656 = {
+				set_state_flag = EU_d8
+			}
+			668 = {
+				set_state_flag = EU_d8
+			}
+			670 = {
+				set_state_flag = EU_d8
+			}
+			671 = {
+				set_state_flag = EU_d8
+			}
+			672 = {
+				set_state_flag = EU_d8
+			}
+			676 = {
+				set_state_flag = EU_d8
+			}
+			677 = {
+				set_state_flag = EU_d8
+			}
+			678 = {
+				set_state_flag = EU_d8
+			}
+			801 = {
+				set_state_flag = EU_d8
+			}
+			802 = {
+				set_state_flag = EU_d8
+			}
+			957 = {
+				set_state_flag = EU_d8
+			}
+			1470 = {
+				set_state_flag = EU_d8
+			}
+			1471 = {
+				set_state_flag = EU_d8
+			}
+			645 = {
+				set_state_flag = EU_europe
+			}
+			651 = {
+				set_state_flag = EU_europe
+			}
+			656 = {
+				set_state_flag = EU_europe
+			}
+			668 = {
+				set_state_flag = EU_europe
+			}
+			670 = {
+				set_state_flag = EU_europe
+			}
+			671 = {
+				set_state_flag = EU_europe
+			}
+			672 = {
+				set_state_flag = EU_europe
+			}
+			676 = {
+				set_state_flag = EU_europe
+			}
+			677 = {
+				set_state_flag = EU_europe
+			}
+			678 = {
+				set_state_flag = EU_europe
+			}
+			801 = {
+				set_state_flag = EU_europe
+			}
+			802 = {
+				set_state_flag = EU_europe
+			}
+			957 = {
+				set_state_flag = EU_europe
+			}
+			1470 = {
+				set_state_flag = EU_europe
+			}
+			1471 = {
+				set_state_flag = EU_europe
+			}
+			660 = {
+				set_state_flag = EU_d9
+			}
+			661 = {
+				set_state_flag = EU_d9
+			}
+			667 = {
+				set_state_flag = EU_d9
+			}
+			669 = {
+				set_state_flag = EU_d9
+			}
+			673 = {
+				set_state_flag = EU_d9
+			}
+			674 = {
+				set_state_flag = EU_d9
+			}
+			675 = {
+				set_state_flag = EU_d9
+			}
+			679 = {
+				set_state_flag = EU_d9
+			}
+			680 = {
+				set_state_flag = EU_d9
+			}
+			687 = {
+				set_state_flag = EU_d9
+			}
+			1462 = {
+				set_state_flag = EU_d9
+			}
+			1463 = {
+				set_state_flag = EU_d9
+			}
+			1464 = {
+				set_state_flag = EU_d9
+			}
+			1469 = {
+				set_state_flag = EU_d9
+			}
+			1472 = {
+				set_state_flag = EU_d9
+			}
+			1473 = {
+				set_state_flag = EU_d9
+			}
+			1474 = {
+				set_state_flag = EU_d9
+			}
+			1475 = {
+				set_state_flag = EU_d9
+			}
+			1476 = {
+				set_state_flag = EU_d9
+			}
+			1477 = {
+				set_state_flag = EU_d9
+			}
+			1577 = {
+				set_state_flag = EU_d9
+			}
+			1579 = {
+				set_state_flag = EU_d9
+			}
+			1580 = {
+				set_state_flag = EU_d9
+			}
+			1581 = {
+				set_state_flag = EU_d9
+			}
+			1582 = {
+				set_state_flag = EU_d9
+			}
+			660 = {
+				set_state_flag = EU_europe
+			}
+			661 = {
+				set_state_flag = EU_europe
+			}
+			667 = {
+				set_state_flag = EU_europe
+			}
+			669 = {
+				set_state_flag = EU_europe
+			}
+			673 = {
+				set_state_flag = EU_europe
+			}
+			674 = {
+				set_state_flag = EU_europe
+			}
+			675 = {
+				set_state_flag = EU_europe
+			}
+			679 = {
+				set_state_flag = EU_europe
+			}
+			680 = {
+				set_state_flag = EU_europe
+			}
+			687 = {
+				set_state_flag = EU_europe
+			}
+			1462 = {
+				set_state_flag = EU_europe
+			}
+			1463 = {
+				set_state_flag = EU_europe
+			}
+			1464 = {
+				set_state_flag = EU_europe
+			}
+			1469 = {
+				set_state_flag = EU_europe
+			}
+			1472 = {
+				set_state_flag = EU_europe
+			}
+			1473 = {
+				set_state_flag = EU_europe
+			}
+			1474 = {
+				set_state_flag = EU_europe
+			}
+			1475 = {
+				set_state_flag = EU_europe
+			}
+			1476 = {
+				set_state_flag = EU_europe
+			}
+			1477 = {
+				set_state_flag = EU_europe
+			}
+			1577 = {
+				set_state_flag = EU_europe
+			}
+			1579 = {
+				set_state_flag = EU_europe
+			}
+			1580 = {
+				set_state_flag = EU_europe
+			}
+			1581 = {
+				set_state_flag = EU_europe
+			}
+			1582 = {
+				set_state_flag = EU_europe
+			}
+			126 = {
+				set_state_flag = EU_d10
+			}
+			130 = {
+				set_state_flag = EU_d10
+			}
+			646 = {
+				set_state_flag = EU_d10
+			}
+			647 = {
+				set_state_flag = EU_d10
+			}
+			662 = {
+				set_state_flag = EU_d10
+			}
+			663 = {
+				set_state_flag = EU_d10
+			}
+			666 = {
+				set_state_flag = EU_d10
+			}
+			688 = {
+				set_state_flag = EU_d10
+			}
+			689 = {
+				set_state_flag = EU_d10
+			}
+			954 = {
+				set_state_flag = EU_d10
+			}
+			1269 = {
+				set_state_flag = EU_d10
+			}
+			1271 = {
+				set_state_flag = EU_d10
+			}
+			1465 = {
+				set_state_flag = EU_d10
+			}
+			1466 = {
+				set_state_flag = EU_d10
+			}
+			1467 = {
+				set_state_flag = EU_d10
+			}
+			1468 = {
+				set_state_flag = EU_d10
+			}
+			1578 = {
+				set_state_flag = EU_d10
+			}
+			126 = {
+				set_state_flag = EU_europe
+			}
+			130 = {
+				set_state_flag = EU_europe
+			}
+			646 = {
+				set_state_flag = EU_europe
+			}
+			647 = {
+				set_state_flag = EU_europe
+			}
+			662 = {
+				set_state_flag = EU_europe
+			}
+			663 = {
+				set_state_flag = EU_europe
+			}
+			666 = {
+				set_state_flag = EU_europe
+			}
+			688 = {
+				set_state_flag = EU_europe
+			}
+			689 = {
+				set_state_flag = EU_europe
+			}
+			954 = {
+				set_state_flag = EU_europe
+			}
+			1269 = {
+				set_state_flag = EU_europe
+			}
+			1271 = {
+				set_state_flag = EU_europe
+			}
+			1465 = {
+				set_state_flag = EU_europe
+			}
+			1466 = {
+				set_state_flag = EU_europe
+			}
+			1467 = {
+				set_state_flag = EU_europe
+			}
+			1468 = {
+				set_state_flag = EU_europe
+			}
+			1578 = {
+				set_state_flag = EU_europe
+			}
+			203 = {
+				set_state_flag = EU_d11
+			}
+			204 = {
+				set_state_flag = EU_d11
+			}
+			205 = {
+				set_state_flag = EU_d11
+			}
+			206 = {
+				set_state_flag = EU_d11
+			}
+			207 = {
+				set_state_flag = EU_d11
+			}
+			208 = {
+				set_state_flag = EU_d11
+			}
+			609 = {
+				set_state_flag = EU_d11
+			}
+			648 = {
+				set_state_flag = EU_d11
+			}
+			657 = {
+				set_state_flag = EU_d11
+			}
+			658 = {
+				set_state_flag = EU_d11
+			}
+			659 = {
+				set_state_flag = EU_d11
+			}
+			705 = {
+				set_state_flag = EU_d11
+			}
+			709 = {
+				set_state_flag = EU_d11
+			}
+			808 = {
+				set_state_flag = EU_d11
+			}
+			952 = {
+				set_state_flag = EU_d11
+			}
+			1270 = {
+				set_state_flag = EU_d11
+			}
+			1486 = {
+				set_state_flag = EU_d11
+			}
+			1586 = {
+				set_state_flag = EU_d11
+			}
+			1589 = {
+				set_state_flag = EU_d11
+			}
+			203 = {
+				set_state_flag = EU_europe
+			}
+			204 = {
+				set_state_flag = EU_europe
+			}
+			205 = {
+				set_state_flag = EU_europe
+			}
+			206 = {
+				set_state_flag = EU_europe
+			}
+			207 = {
+				set_state_flag = EU_europe
+			}
+			208 = {
+				set_state_flag = EU_europe
+			}
+			609 = {
+				set_state_flag = EU_europe
+			}
+			648 = {
+				set_state_flag = EU_europe
+			}
+			657 = {
+				set_state_flag = EU_europe
+			}
+			658 = {
+				set_state_flag = EU_europe
+			}
+			659 = {
+				set_state_flag = EU_europe
+			}
+			705 = {
+				set_state_flag = EU_europe
+			}
+			709 = {
+				set_state_flag = EU_europe
+			}
+			808 = {
+				set_state_flag = EU_europe
+			}
+			952 = {
+				set_state_flag = EU_europe
+			}
+			1270 = {
+				set_state_flag = EU_europe
+			}
+			1486 = {
+				set_state_flag = EU_europe
+			}
+			1586 = {
+				set_state_flag = EU_europe
+			}
+			1589 = {
+				set_state_flag = EU_europe
+			}
+			124 = {
+				set_state_flag = EU_d12
+			}
+			241 = {
+				set_state_flag = EU_d12
+			}
+			246 = {
+				set_state_flag = EU_d12
+			}
+			703 = {
+				set_state_flag = EU_d12
+			}
+			704 = {
+				set_state_flag = EU_d12
+			}
+			706 = {
+				set_state_flag = EU_d12
+			}
+			707 = {
+				set_state_flag = EU_d12
+			}
+			708 = {
+				set_state_flag = EU_d12
+			}
+			1268 = {
+				set_state_flag = EU_d12
+			}
+			1487 = {
+				set_state_flag = EU_d12
+			}
+			1499 = {
+				set_state_flag = EU_d12
+			}
+			1500 = {
+				set_state_flag = EU_d12
+			}
+			1501 = {
+				set_state_flag = EU_d12
+			}
+			1502 = {
+				set_state_flag = EU_d12
+			}
+			124 = {
+				set_state_flag = EU_europe
+			}
+			241 = {
+				set_state_flag = EU_europe
+			}
+			246 = {
+				set_state_flag = EU_europe
+			}
+			703 = {
+				set_state_flag = EU_europe
+			}
+			704 = {
+				set_state_flag = EU_europe
+			}
+			706 = {
+				set_state_flag = EU_europe
+			}
+			707 = {
+				set_state_flag = EU_europe
+			}
+			708 = {
+				set_state_flag = EU_europe
+			}
+			1268 = {
+				set_state_flag = EU_europe
+			}
+			1487 = {
+				set_state_flag = EU_europe
+			}
+			1499 = {
+				set_state_flag = EU_europe
+			}
+			1500 = {
+				set_state_flag = EU_europe
+			}
+			1501 = {
+				set_state_flag = EU_europe
+			}
+			1502 = {
+				set_state_flag = EU_europe
+			}
+			128 = {
+				set_state_flag = EU_d13
+			}
+			139 = {
+				set_state_flag = EU_d13
+			}
+			209 = {
+				set_state_flag = EU_d13
+			}
+			210 = {
+				set_state_flag = EU_d13
+			}
+			211 = {
+				set_state_flag = EU_d13
+			}
+			214 = {
+				set_state_flag = EU_d13
+			}
+			215 = {
+				set_state_flag = EU_d13
+			}
+			227 = {
+				set_state_flag = EU_d13
+			}
+			228 = {
+				set_state_flag = EU_d13
+			}
+			229 = {
+				set_state_flag = EU_d13
+			}
+			230 = {
+				set_state_flag = EU_d13
+			}
+			231 = {
+				set_state_flag = EU_d13
+			}
+			232 = {
+				set_state_flag = EU_d13
+			}
+			233 = {
+				set_state_flag = EU_d13
+			}
+			234 = {
+				set_state_flag = EU_d13
+			}
+			235 = {
+				set_state_flag = EU_d13
+			}
+			236 = {
+				set_state_flag = EU_d13
+			}
+			237 = {
+				set_state_flag = EU_d13
+			}
+			238 = {
+				set_state_flag = EU_d13
+			}
+			239 = {
+				set_state_flag = EU_d13
+			}
+			240 = {
+				set_state_flag = EU_d13
+			}
+			242 = {
+				set_state_flag = EU_d13
+			}
+			243 = {
+				set_state_flag = EU_d13
+			}
+			248 = {
+				set_state_flag = EU_d13
+			}
+			249 = {
+				set_state_flag = EU_d13
+			}
+			254 = {
+				set_state_flag = EU_d13
+			}
+			255 = {
+				set_state_flag = EU_d13
+			}
+			256 = {
+				set_state_flag = EU_d13
+			}
+			257 = {
+				set_state_flag = EU_d13
+			}
+			258 = {
+				set_state_flag = EU_d13
+			}
+			259 = {
+				set_state_flag = EU_d13
+			}
+			260 = {
+				set_state_flag = EU_d13
+			}
+			261 = {
+				set_state_flag = EU_d13
+			}
+			262 = {
+				set_state_flag = EU_d13
+			}
+			265 = {
+				set_state_flag = EU_d13
+			}
+			268 = {
+				set_state_flag = EU_d13
+			}
+			269 = {
+				set_state_flag = EU_d13
+			}
+			681 = {
+				set_state_flag = EU_d13
+			}
+			1504 = {
+				set_state_flag = EU_d13
+			}
+			1507 = {
+				set_state_flag = EU_d13
+			}
+			1508 = {
+				set_state_flag = EU_d13
+			}
+			1587 = {
+				set_state_flag = EU_d13
+			}
+			1590 = {
+				set_state_flag = EU_d13
+			}
+			1591 = {
+				set_state_flag = EU_d13
+			}
+			1592 = {
+				set_state_flag = EU_d13
+			}
+			1593 = {
+				set_state_flag = EU_d13
+			}
+			1595 = {
+				set_state_flag = EU_d13
+			}
+			128 = {
+				set_state_flag = EU_europe
+			}
+			139 = {
+				set_state_flag = EU_europe
+			}
+			209 = {
+				set_state_flag = EU_europe
+			}
+			210 = {
+				set_state_flag = EU_europe
+			}
+			211 = {
+				set_state_flag = EU_europe
+			}
+			214 = {
+				set_state_flag = EU_europe
+			}
+			215 = {
+				set_state_flag = EU_europe
+			}
+			227 = {
+				set_state_flag = EU_europe
+			}
+			228 = {
+				set_state_flag = EU_europe
+			}
+			229 = {
+				set_state_flag = EU_europe
+			}
+			230 = {
+				set_state_flag = EU_europe
+			}
+			231 = {
+				set_state_flag = EU_europe
+			}
+			232 = {
+				set_state_flag = EU_europe
+			}
+			233 = {
+				set_state_flag = EU_europe
+			}
+			234 = {
+				set_state_flag = EU_europe
+			}
+			235 = {
+				set_state_flag = EU_europe
+			}
+			236 = {
+				set_state_flag = EU_europe
+			}
+			237 = {
+				set_state_flag = EU_europe
+			}
+			238 = {
+				set_state_flag = EU_europe
+			}
+			239 = {
+				set_state_flag = EU_europe
+			}
+			240 = {
+				set_state_flag = EU_europe
+			}
+			242 = {
+				set_state_flag = EU_europe
+			}
+			243 = {
+				set_state_flag = EU_europe
+			}
+			248 = {
+				set_state_flag = EU_europe
+			}
+			249 = {
+				set_state_flag = EU_europe
+			}
+			254 = {
+				set_state_flag = EU_europe
+			}
+			255 = {
+				set_state_flag = EU_europe
+			}
+			256 = {
+				set_state_flag = EU_europe
+			}
+			257 = {
+				set_state_flag = EU_europe
+			}
+			258 = {
+				set_state_flag = EU_europe
+			}
+			259 = {
+				set_state_flag = EU_europe
+			}
+			260 = {
+				set_state_flag = EU_europe
+			}
+			261 = {
+				set_state_flag = EU_europe
+			}
+			262 = {
+				set_state_flag = EU_europe
+			}
+			265 = {
+				set_state_flag = EU_europe
+			}
+			268 = {
+				set_state_flag = EU_europe
+			}
+			269 = {
+				set_state_flag = EU_europe
+			}
+			681 = {
+				set_state_flag = EU_europe
+			}
+			1504 = {
+				set_state_flag = EU_europe
+			}
+			1507 = {
+				set_state_flag = EU_europe
+			}
+			1508 = {
+				set_state_flag = EU_europe
+			}
+			1587 = {
+				set_state_flag = EU_europe
+			}
+			1590 = {
+				set_state_flag = EU_europe
+			}
+			1591 = {
+				set_state_flag = EU_europe
+			}
+			1592 = {
+				set_state_flag = EU_europe
+			}
+			1593 = {
+				set_state_flag = EU_europe
+			}
+			1595 = {
+				set_state_flag = EU_europe
+			}
+			123 = {
+				set_state_flag = EU_d14
+			}
+			212 = {
+				set_state_flag = EU_d14
+			}
+			213 = {
+				set_state_flag = EU_d14
+			}
+			244 = {
+				set_state_flag = EU_d14
+			}
+			245 = {
+				set_state_flag = EU_d14
+			}
+			247 = {
+				set_state_flag = EU_d14
+			}
+			250 = {
+				set_state_flag = EU_d14
+			}
+			251 = {
+				set_state_flag = EU_d14
+			}
+			253 = {
+				set_state_flag = EU_d14
+			}
+			283 = {
+				set_state_flag = EU_d14
+			}
+			1503 = {
+				set_state_flag = EU_d14
+			}
+			1505 = {
+				set_state_flag = EU_d14
+			}
+			1506 = {
+				set_state_flag = EU_d14
+			}
+			1509 = {
+				set_state_flag = EU_d14
+			}
+			1510 = {
+				set_state_flag = EU_d14
+			}
+			1594 = {
+				set_state_flag = EU_d14
+			}
+			1596 = {
+				set_state_flag = EU_d14
+			}
+			123 = {
+				set_state_flag = EU_europe
+			}
+			212 = {
+				set_state_flag = EU_europe
+			}
+			213 = {
+				set_state_flag = EU_europe
+			}
+			244 = {
+				set_state_flag = EU_europe
+			}
+			245 = {
+				set_state_flag = EU_europe
+			}
+			247 = {
+				set_state_flag = EU_europe
+			}
+			250 = {
+				set_state_flag = EU_europe
+			}
+			251 = {
+				set_state_flag = EU_europe
+			}
+			253 = {
+				set_state_flag = EU_europe
+			}
+			283 = {
+				set_state_flag = EU_europe
+			}
+			1503 = {
+				set_state_flag = EU_europe
+			}
+			1505 = {
+				set_state_flag = EU_europe
+			}
+			1506 = {
+				set_state_flag = EU_europe
+			}
+			1509 = {
+				set_state_flag = EU_europe
+			}
+			1510 = {
+				set_state_flag = EU_europe
+			}
+			1594 = {
+				set_state_flag = EU_europe
+			}
+			1596 = {
+				set_state_flag = EU_europe
+			}
+			690 = {
+				set_state_flag = EU_d15
+			}
+			691 = {
+				set_state_flag = EU_d15
+			}
+			692 = {
+				set_state_flag = EU_d15
+			}
+			693 = {
+				set_state_flag = EU_d15
+			}
+			694 = {
+				set_state_flag = EU_d15
+			}
+			695 = {
+				set_state_flag = EU_d15
+			}
+			696 = {
+				set_state_flag = EU_d15
+			}
+			697 = {
+				set_state_flag = EU_d15
+			}
+			698 = {
+				set_state_flag = EU_d15
+			}
+			699 = {
+				set_state_flag = EU_d15
+			}
+			700 = {
+				set_state_flag = EU_d15
+			}
+			701 = {
+				set_state_flag = EU_d15
+			}
+			702 = {
+				set_state_flag = EU_d15
+			}
+			1488 = {
+				set_state_flag = EU_d15
+			}
+			1489 = {
+				set_state_flag = EU_d15
+			}
+			1490 = {
+				set_state_flag = EU_d15
+			}
+			1491 = {
+				set_state_flag = EU_d15
+			}
+			1492 = {
+				set_state_flag = EU_d15
+			}
+			1493 = {
+				set_state_flag = EU_d15
+			}
+			1494 = {
+				set_state_flag = EU_d15
+			}
+			1495 = {
+				set_state_flag = EU_d15
+			}
+			1496 = {
+				set_state_flag = EU_d15
+			}
+			1497 = {
+				set_state_flag = EU_d15
+			}
+			1498 = {
+				set_state_flag = EU_d15
+			}
+			690 = {
+				set_state_flag = EU_europe
+			}
+			691 = {
+				set_state_flag = EU_europe
+			}
+			692 = {
+				set_state_flag = EU_europe
+			}
+			693 = {
+				set_state_flag = EU_europe
+			}
+			694 = {
+				set_state_flag = EU_europe
+			}
+			695 = {
+				set_state_flag = EU_europe
+			}
+			696 = {
+				set_state_flag = EU_europe
+			}
+			697 = {
+				set_state_flag = EU_europe
+			}
+			698 = {
+				set_state_flag = EU_europe
+			}
+			699 = {
+				set_state_flag = EU_europe
+			}
+			700 = {
+				set_state_flag = EU_europe
+			}
+			701 = {
+				set_state_flag = EU_europe
+			}
+			702 = {
+				set_state_flag = EU_europe
+			}
+			1488 = {
+				set_state_flag = EU_europe
+			}
+			1489 = {
+				set_state_flag = EU_europe
+			}
+			1490 = {
+				set_state_flag = EU_europe
+			}
+			1491 = {
+				set_state_flag = EU_europe
+			}
+			1492 = {
+				set_state_flag = EU_europe
+			}
+			1493 = {
+				set_state_flag = EU_europe
+			}
+			1494 = {
+				set_state_flag = EU_europe
+			}
+			1495 = {
+				set_state_flag = EU_europe
+			}
+			1496 = {
+				set_state_flag = EU_europe
+			}
+			1497 = {
+				set_state_flag = EU_europe
+			}
+			1498 = {
+				set_state_flag = EU_europe
+			}
+			252 = {
+				set_state_flag = EU_d16
+			}
+			263 = {
+				set_state_flag = EU_d16
+			}
+			264 = {
+				set_state_flag = EU_d16
+			}
+			266 = {
+				set_state_flag = EU_d16
+			}
+			267 = {
+				set_state_flag = EU_d16
+			}
+			270 = {
+				set_state_flag = EU_d16
+			}
+			271 = {
+				set_state_flag = EU_d16
+			}
+			272 = {
+				set_state_flag = EU_d16
+			}
+			273 = {
+				set_state_flag = EU_d16
+			}
+			274 = {
+				set_state_flag = EU_d16
+			}
+			275 = {
+				set_state_flag = EU_d16
+			}
+			276 = {
+				set_state_flag = EU_d16
+			}
+			277 = {
+				set_state_flag = EU_d16
+			}
+			278 = {
+				set_state_flag = EU_d16
+			}
+			279 = {
+				set_state_flag = EU_d16
+			}
+			280 = {
+				set_state_flag = EU_d16
+			}
+			281 = {
+				set_state_flag = EU_d16
+			}
+			1511 = {
+				set_state_flag = EU_d16
+			}
+			1512 = {
+				set_state_flag = EU_d16
+			}
+			252 = {
+				set_state_flag = EU_europe
+			}
+			263 = {
+				set_state_flag = EU_europe
+			}
+			264 = {
+				set_state_flag = EU_europe
+			}
+			266 = {
+				set_state_flag = EU_europe
+			}
+			267 = {
+				set_state_flag = EU_europe
+			}
+			270 = {
+				set_state_flag = EU_europe
+			}
+			271 = {
+				set_state_flag = EU_europe
+			}
+			272 = {
+				set_state_flag = EU_europe
+			}
+			273 = {
+				set_state_flag = EU_europe
+			}
+			274 = {
+				set_state_flag = EU_europe
+			}
+			275 = {
+				set_state_flag = EU_europe
+			}
+			276 = {
+				set_state_flag = EU_europe
+			}
+			277 = {
+				set_state_flag = EU_europe
+			}
+			278 = {
+				set_state_flag = EU_europe
+			}
+			279 = {
+				set_state_flag = EU_europe
+			}
+			280 = {
+				set_state_flag = EU_europe
+			}
+			281 = {
+				set_state_flag = EU_europe
+			}
+			1511 = {
+				set_state_flag = EU_europe
+			}
+			1512 = {
+				set_state_flag = EU_europe
+			}
+			1597 = {
+				if = {
+					limit = {
+						owner = {
+							OR = {
+								tag = HUN
+								tag = BUL
+							}
+						}
+					}
+					set_state_flag = EU_d13
+					set_state_flag = EU_europe
+				}
+			}
+			1598 = {
+				if = {
+					limit = {
+						owner = {
+							OR = {
+								tag = HUN
+								tag = BUL
+							}
+						}
+					}
+					set_state_flag = EU_d13
+					set_state_flag = EU_europe
+				}
+			}
+			1599 = {
+				if = {
+					limit = {
+						owner = {
+							OR = {
+								tag = HUN
+								tag = BUL
+							}
+						}
+					}
+					set_state_flag = EU_d13
+					set_state_flag = EU_europe
+				}
+			}
+			1600 = {
+				if = {
+					limit = {
+						owner = {
+							OR = {
+								tag = HUN
+								tag = BUL
+							}
+						}
+					}
+					set_state_flag = EU_d13
+					set_state_flag = EU_europe
+				}
+			}
+			86 = {
+				set_state_flag = EU_german
+			}
+			188 = {
+				set_state_flag = EU_german
+			}
+			189 = {
+				set_state_flag = EU_german
+			}
+			190 = {
+				set_state_flag = EU_german
+			}
+			191 = {
+				set_state_flag = EU_german
+			}
+			192 = {
+				set_state_flag = EU_german
+			}
+			193 = {
+				set_state_flag = EU_german
+			}
+			194 = {
+				set_state_flag = EU_german
+			}
+			195 = {
+				set_state_flag = EU_german
+			}
+			196 = {
+				set_state_flag = EU_german
+			}
+			197 = {
+				set_state_flag = EU_german
+			}
+			198 = {
+				set_state_flag = EU_german
+			}
+			199 = {
+				set_state_flag = EU_german
+			}
+			200 = {
+				set_state_flag = EU_german
+			}
+			201 = {
+				set_state_flag = EU_german
+			}
+			202 = {
+				set_state_flag = EU_german
+			}
+			203 = {
+				set_state_flag = EU_german
+			}
+			204 = {
+				set_state_flag = EU_german
+			}
+			205 = {
+				set_state_flag = EU_german
+			}
+			206 = {
+				set_state_flag = EU_german
+			}
+			207 = {
+				set_state_flag = EU_german
+			}
+			208 = {
+				set_state_flag = EU_german
+			}
+			209 = {
+				set_state_flag = EU_german
+			}
+			210 = {
+				set_state_flag = EU_german
+			}
+			211 = {
+				set_state_flag = EU_german
+			}
+			214 = {
+				set_state_flag = EU_german
+			}
+			215 = {
+				set_state_flag = EU_german
+			}
+			216 = {
+				set_state_flag = EU_german
+			}
+			217 = {
+				set_state_flag = EU_german
+			}
+			218 = {
+				set_state_flag = EU_german
+			}
+			219 = {
+				set_state_flag = EU_german
+			}
+			220 = {
+				set_state_flag = EU_german
+			}
+			221 = {
+				set_state_flag = EU_german
+			}
+			222 = {
+				set_state_flag = EU_german
+			}
+			223 = {
+				set_state_flag = EU_german
+			}
+			224 = {
+				set_state_flag = EU_german
+			}
+			225 = {
+				set_state_flag = EU_german
+			}
+			226 = {
+				set_state_flag = EU_german
+			}
+			681 = {
+				set_state_flag = EU_german
+			}
+			682 = {
+				set_state_flag = EU_german
+			}
+			683 = {
+				set_state_flag = EU_german
+			}
+			684 = {
+				set_state_flag = EU_german
+			}
+			1478 = {
+				set_state_flag = EU_german
+			}
+			1479 = {
+				set_state_flag = EU_german
+			}
+			1480 = {
+				set_state_flag = EU_german
+			}
+			1481 = {
+				set_state_flag = EU_german
+			}
+			1482 = {
+				set_state_flag = EU_german
+			}
+			1483 = {
+				set_state_flag = EU_german
+			}
+			1484 = {
+				set_state_flag = EU_german
+			}
+			1485 = {
+				set_state_flag = EU_german
+			}
+			1486 = {
+				set_state_flag = EU_german
+			}
+			1583 = {
+				set_state_flag = EU_german
+			}
+			1584 = {
+				set_state_flag = EU_german
+			}
+			1585 = {
+				set_state_flag = EU_german
+			}
+			1586 = {
+				set_state_flag = EU_german
+			}
+			1587 = {
+				set_state_flag = EU_german
+			}
+			1588 = {
+				set_state_flag = EU_german
+			}
+			1589 = {
+				set_state_flag = EU_german
+			}
+			284 = {
+				set_state_flag = EU_low
+			}
+			285 = {
+				set_state_flag = EU_low
+			}
+			286 = {
+				set_state_flag = EU_low
+			}
+			287 = {
+				set_state_flag = EU_low
+			}
+			288 = {
+				set_state_flag = EU_low
+			}
+			289 = {
+				set_state_flag = EU_low
+			}
+			290 = {
+				set_state_flag = EU_low
+			}
+			291 = {
+				set_state_flag = EU_low
+			}
+			292 = {
+				set_state_flag = EU_low
+			}
+			293 = {
+				set_state_flag = EU_low
+			}
+			294 = {
+				set_state_flag = EU_low
+			}
+			295 = {
+				set_state_flag = EU_low
+			}
+			296 = {
+				set_state_flag = EU_low
+			}
+			297 = {
+				set_state_flag = EU_low
+			}
+			298 = {
+				set_state_flag = EU_low
+			}
+			299 = {
+				set_state_flag = EU_low
+			}
+			300 = {
+				set_state_flag = EU_low
+			}
+			301 = {
+				set_state_flag = EU_low
+			}
+			302 = {
+				set_state_flag = EU_low
+			}
+			303 = {
+				set_state_flag = EU_low
+			}
+			304 = {
+				set_state_flag = EU_low
+			}
+			305 = {
+				set_state_flag = EU_low
+			}
+			172 = {
+				set_state_flag = EU_east
+			}
+			173 = {
+				set_state_flag = EU_east
+			}
+			174 = {
+				set_state_flag = EU_east
+			}
+			175 = {
+				set_state_flag = EU_east
+			}
+			176 = {
+				set_state_flag = EU_east
+			}
+			177 = {
+				set_state_flag = EU_east
+			}
+			178 = {
+				set_state_flag = EU_east
+			}
+			179 = {
+				set_state_flag = EU_east
+			}
+			180 = {
+				set_state_flag = EU_east
+			}
+			181 = {
+				set_state_flag = EU_east
+			}
+			182 = {
+				set_state_flag = EU_east
+			}
+			183 = {
+				set_state_flag = EU_east
+			}
+			184 = {
+				set_state_flag = EU_east
+			}
+			185 = {
+				set_state_flag = EU_east
+			}
+			186 = {
+				set_state_flag = EU_east
+			}
+			187 = {
+				set_state_flag = EU_east
+			}
+			204 = {
+				set_state_flag = EU_east
+			}
+			205 = {
+				set_state_flag = EU_east
+			}
+			206 = {
+				set_state_flag = EU_east
+			}
+			207 = {
+				set_state_flag = EU_east
+			}
+			208 = {
+				set_state_flag = EU_east
+			}
+			209 = {
+				set_state_flag = EU_east
+			}
+			210 = {
+				set_state_flag = EU_east
+			}
+			211 = {
+				set_state_flag = EU_east
+			}
+			214 = {
+				set_state_flag = EU_east
+			}
+			215 = {
+				set_state_flag = EU_east
+			}
+			216 = {
+				set_state_flag = EU_east
+			}
+			217 = {
+				set_state_flag = EU_east
+			}
+			218 = {
+				set_state_flag = EU_east
+			}
+			219 = {
+				set_state_flag = EU_east
+			}
+			220 = {
+				set_state_flag = EU_east
+			}
+			221 = {
+				set_state_flag = EU_east
+			}
+			222 = {
+				set_state_flag = EU_east
+			}
+			223 = {
+				set_state_flag = EU_east
+			}
+			224 = {
+				set_state_flag = EU_east
+			}
+			225 = {
+				set_state_flag = EU_east
+			}
+			226 = {
+				set_state_flag = EU_east
+			}
+			227 = {
+				set_state_flag = EU_east
+			}
+			228 = {
+				set_state_flag = EU_east
+			}
+			229 = {
+				set_state_flag = EU_east
+			}
+			230 = {
+				set_state_flag = EU_east
+			}
+			231 = {
+				set_state_flag = EU_east
+			}
+			232 = {
+				set_state_flag = EU_east
+			}
+			233 = {
+				set_state_flag = EU_east
+			}
+			284 = {
+				set_state_flag = EU_east
+			}
+			285 = {
+				set_state_flag = EU_east
+			}
+			286 = {
+				set_state_flag = EU_east
+			}
+			287 = {
+				set_state_flag = EU_east
+			}
+			288 = {
+				set_state_flag = EU_east
+			}
+			289 = {
+				set_state_flag = EU_east
+			}
+			290 = {
+				set_state_flag = EU_east
+			}
+			291 = {
+				set_state_flag = EU_east
+			}
+			292 = {
+				set_state_flag = EU_east
+			}
+			293 = {
+				set_state_flag = EU_east
+			}
+			294 = {
+				set_state_flag = EU_east
+			}
+			295 = {
+				set_state_flag = EU_east
+			}
+			296 = {
+				set_state_flag = EU_east
+			}
+			297 = {
+				set_state_flag = EU_east
+			}
+			298 = {
+				set_state_flag = EU_east
+			}
+			299 = {
+				set_state_flag = EU_east
+			}
+			300 = {
+				set_state_flag = EU_east
+			}
+			301 = {
+				set_state_flag = EU_east
+			}
+			302 = {
+				set_state_flag = EU_east
+			}
+			303 = {
+				set_state_flag = EU_east
+			}
+			304 = {
+				set_state_flag = EU_east
+			}
+			305 = {
+				set_state_flag = EU_east
+			}
+			657 = {
+				set_state_flag = EU_east
+			}
+			658 = {
+				set_state_flag = EU_east
+			}
+			659 = {
+				set_state_flag = EU_east
+			}
+			808 = {
+				set_state_flag = EU_east
+			}
+			124 = {
+				set_state_flag = EU_italy
+			}
+			126 = {
+				set_state_flag = EU_italy
+			}
+			609 = {
+				set_state_flag = EU_italy
+			}
+			690 = {
+				set_state_flag = EU_italy
+			}
+			691 = {
+				set_state_flag = EU_italy
+			}
+			693 = {
+				set_state_flag = EU_italy
+			}
+			694 = {
+				set_state_flag = EU_italy
+			}
+			695 = {
+				set_state_flag = EU_italy
+			}
+			696 = {
+				set_state_flag = EU_italy
+			}
+			697 = {
+				set_state_flag = EU_italy
+			}
+			698 = {
+				set_state_flag = EU_italy
+			}
+			699 = {
+				set_state_flag = EU_italy
+			}
+			700 = {
+				set_state_flag = EU_italy
+			}
+			701 = {
+				set_state_flag = EU_italy
+			}
+			702 = {
+				set_state_flag = EU_italy
+			}
+			703 = {
+				set_state_flag = EU_italy
+			}
+			704 = {
+				set_state_flag = EU_italy
+			}
+			705 = {
+				set_state_flag = EU_italy
+			}
+			706 = {
+				set_state_flag = EU_italy
+			}
+			707 = {
+				set_state_flag = EU_italy
+			}
+			708 = {
+				set_state_flag = EU_italy
+			}
+			709 = {
+				set_state_flag = EU_italy
+			}
+			1487 = {
+				set_state_flag = EU_italy
+			}
+			1488 = {
+				set_state_flag = EU_italy
+			}
+			1489 = {
+				set_state_flag = EU_italy
+			}
+			1490 = {
+				set_state_flag = EU_italy
+			}
+			1491 = {
+				set_state_flag = EU_italy
+			}
+			1492 = {
+				set_state_flag = EU_italy
+			}
+			1493 = {
+				set_state_flag = EU_italy
+			}
+			1494 = {
+				set_state_flag = EU_italy
+			}
+			1495 = {
+				set_state_flag = EU_italy
+			}
+			1496 = {
+				set_state_flag = EU_italy
+			}
+			1497 = {
+				set_state_flag = EU_italy
+			}
+			1498 = {
+				set_state_flag = EU_italy
+			}
+			1499 = {
+				set_state_flag = EU_italy
+			}
+			1500 = {
+				set_state_flag = EU_italy
+			}
+			1501 = {
+				set_state_flag = EU_italy
+			}
+			1502 = {
+				set_state_flag = EU_italy
+			}
+			660 = {
+				set_state_flag = EU_iberia
+			}
+			661 = {
+				set_state_flag = EU_iberia
+			}
+			662 = {
+				set_state_flag = EU_iberia
+			}
+			663 = {
+				set_state_flag = EU_iberia
+			}
+			666 = {
+				set_state_flag = EU_iberia
+			}
+			667 = {
+				set_state_flag = EU_iberia
+			}
+			669 = {
+				set_state_flag = EU_iberia
+			}
+			670 = {
+				set_state_flag = EU_iberia
+			}
+			671 = {
+				set_state_flag = EU_iberia
+			}
+			672 = {
+				set_state_flag = EU_iberia
+			}
+			673 = {
+				set_state_flag = EU_iberia
+			}
+			674 = {
+				set_state_flag = EU_iberia
+			}
+			675 = {
+				set_state_flag = EU_iberia
+			}
+			676 = {
+				set_state_flag = EU_iberia
+			}
+			677 = {
+				set_state_flag = EU_iberia
+			}
+			678 = {
+				set_state_flag = EU_iberia
+			}
+			679 = {
+				set_state_flag = EU_iberia
+			}
+			680 = {
+				set_state_flag = EU_iberia
+			}
+			687 = {
+				set_state_flag = EU_iberia
+			}
+			688 = {
+				set_state_flag = EU_iberia
+			}
+			1118 = {
+				set_state_flag = EU_iberia
+			}
+			1119 = {
+				set_state_flag = EU_iberia
+			}
+			1462 = {
+				set_state_flag = EU_iberia
+			}
+			1463 = {
+				set_state_flag = EU_iberia
+			}
+			1464 = {
+				set_state_flag = EU_iberia
+			}
+			1465 = {
+				set_state_flag = EU_iberia
+			}
+			1466 = {
+				set_state_flag = EU_iberia
+			}
+			1467 = {
+				set_state_flag = EU_iberia
+			}
+			1468 = {
+				set_state_flag = EU_iberia
+			}
+			1469 = {
+				set_state_flag = EU_iberia
+			}
+			1470 = {
+				set_state_flag = EU_iberia
+			}
+			1471 = {
+				set_state_flag = EU_iberia
+			}
+			1472 = {
+				set_state_flag = EU_iberia
+			}
+			1473 = {
+				set_state_flag = EU_iberia
+			}
+			1474 = {
+				set_state_flag = EU_iberia
+			}
+			1475 = {
+				set_state_flag = EU_iberia
+			}
+			1476 = {
+				set_state_flag = EU_iberia
+			}
+			1477 = {
+				set_state_flag = EU_iberia
+			}
+			1577 = {
+				set_state_flag = EU_iberia
+			}
+			1578 = {
+				set_state_flag = EU_iberia
+			}
+			1579 = {
+				set_state_flag = EU_iberia
+			}
+			1580 = {
+				set_state_flag = EU_iberia
+			}
+			1581 = {
+				set_state_flag = EU_iberia
+			}
+			1582 = {
+				set_state_flag = EU_iberia
+			}
+			every_state = {
+				limit = {
+					has_state_flag = EU_europe
+				}
+				set_variable = {
+					LHL_europe_home = owner
+				}
+			}
+		}
+	}
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						tag = ATH
+						AND = {
+							NOT = {
+								country_exists = ATH
+							}
+							tag = ESS
+						}
+					}
+				}
+				EU_calendar = yes
+			}
+		}
+	}
+}

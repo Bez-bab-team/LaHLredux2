@@ -1,0 +1,274 @@
+EU_representatives = {
+	if = {
+		limit = {
+			NOT = {
+				any_country = {
+					EU_french = yes
+				}
+			}
+		}
+		653 = {
+			owner = {
+				if = {
+					limit = {
+						EU_free = yes
+						any_owned_state = {
+							has_state_flag = EU_europe
+						}
+					}
+					set_country_flag = CE_french_power
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				any_country = {
+					EU_german = yes
+				}
+			}
+		}
+		189 = {
+			owner = {
+				if = {
+					limit = {
+						EU_free = yes
+						any_owned_state = {
+							has_state_flag = EU_europe
+						}
+					}
+					set_country_flag = CE_central_power
+				}
+			}
+		}
+	}
+}
+
+EU_choose = {
+	every_country = {
+		limit = {
+			has_country_flag = EU_hegemon
+		}
+		clr_country_flag = EU_hegemon
+	}
+	set_country_flag = EU_hegemon
+	set_country_flag = EU_acquired
+	set_global_flag = EU_crowned
+}
+
+EU_mark_sides = {
+	every_country = {
+		limit = {
+			EU_german = yes
+		}
+		set_country_flag = EU_centre
+	}
+	every_country = {
+		limit = {
+			EU_french = yes
+		}
+		set_country_flag = EU_west
+	}
+	if = {
+		limit = {
+			has_global_flag = WE_joint_revolution
+		}
+		if = {
+			limit = {
+				country_exists = BEL
+				BEL = {
+					is_subject = no
+					has_capitulated = no
+					NOT = {
+						has_country_flag = AF_combatant
+					}
+					CE_protected_poland = no
+					NOT = {
+						owns_state = 1160
+					}
+				}
+			}
+			BEL = {
+				set_country_flag = EU_west
+			}
+		}
+		if = {
+			limit = {
+				country_exists = FCR
+				FCR = {
+					is_subject = no
+					has_capitulated = no
+					NOT = {
+						has_country_flag = AF_combatant
+					}
+					CE_protected_poland = no
+					NOT = {
+						owns_state = 1160
+					}
+				}
+			}
+			FCR = {
+				set_country_flag = EU_west
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = WE_luxembourg_pact
+			country_exists = LUX
+			LUX = {
+				is_subject = no
+				has_capitulated = no
+				NOT = {
+					has_country_flag = AF_combatant
+				}
+				CE_protected_poland = no
+				NOT = {
+					owns_state = 1160
+				}
+			}
+		}
+		LUX = {
+			set_country_flag = EU_west
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SPA
+			SPA = {
+				is_subject = no
+				has_capitulated = no
+			}
+			SPA = {
+				WE_carlist_partner = yes
+				has_war = no
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = WE_catholic_compact
+				country_exists = FCR
+				FCR = {
+					is_subject = no
+					has_capitulated = no
+				}
+			}
+			SPA = {
+				set_country_flag = EU_west
+			}
+			set_global_flag = EU_compact
+		}
+		else = {
+			SPA = {
+				set_country_flag = EU_centre
+			}
+			set_global_flag = EU_joint
+		}
+	}
+	if = {
+		limit = {
+			country_exists = HOL
+			HOL = {
+				is_subject = no
+				has_capitulated = no
+			}
+			HOL = {
+				has_country_flag = WE_mabel
+				NOT = {
+					has_country_flag = EU_west
+				}
+				has_war = no
+				is_in_faction = no
+			}
+		}
+		random_list = {
+			50 = {
+				HOL = {
+					set_country_flag = EU_west
+				}
+			}
+			50 = {
+				HOL = {
+					set_country_flag = EU_centre
+				}
+			}
+		}
+	}
+}
+
+EU_start = {
+	EU_representatives = yes
+	EU_mark_sides = yes
+	if = {
+		limit = {
+			any_country = {
+				has_country_flag = EU_centre
+				has_country_flag = EU_west
+			}
+		}
+		every_country = {
+			limit = {
+				has_country_flag = EU_centre
+				has_country_flag = EU_west
+			}
+			EU_choose = yes
+		}
+		set_global_flag = EU_aligned
+	}
+	else_if = {
+		limit = {
+			any_country = {
+				has_country_flag = EU_centre
+				any_country = {
+					has_country_flag = EU_west
+					is_in_faction_with = PREV
+				}
+			}
+		}
+		every_country = {
+			limit = {
+				EU_german = yes
+			}
+			EU_choose = yes
+		}
+		set_global_flag = EU_aligned
+	}
+	else_if = {
+		limit = {
+			any_country = {
+				has_country_flag = EU_centre
+			}
+			any_country = {
+				has_country_flag = EU_west
+			}
+		}
+		EU_start_confrontation = yes
+	}
+	else_if = {
+		limit = {
+			any_country = {
+				has_country_flag = EU_centre
+			}
+		}
+		every_country = {
+			limit = {
+				has_country_flag = EU_centre
+			}
+			EU_choose = yes
+		}
+	}
+	else_if = {
+		limit = {
+			any_country = {
+				has_country_flag = EU_west
+			}
+		}
+		every_country = {
+			limit = {
+				has_country_flag = EU_west
+			}
+			EU_choose = yes
+		}
+	}
+}

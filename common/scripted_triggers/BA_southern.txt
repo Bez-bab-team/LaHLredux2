@@ -1,0 +1,216 @@
+BA_libya = {
+	country_exists = UAS
+	UAS = {
+		is_subject = no
+		has_capitulated = no
+	}
+}
+
+BA_balkan_enemy = {
+	any_enemy_country = {
+		has_country_flag = BA_belligerent
+		NOT = {
+			has_country_flag = BA_withdrawn
+		}
+	}
+}
+
+BA_balkan_front = {
+	any_country = {
+		has_country_flag = BA_belligerent
+		NOT = {
+			has_country_flag = BA_withdrawn
+		}
+		BA_balkan_enemy = yes
+	}
+}
+
+BA_greek_standing = {
+	any_country = {
+		has_country_flag = BA_belligerent
+		has_country_flag = BA_holy
+		has_capitulated = no
+		NOT = {
+			has_country_flag = BA_fallen
+		}
+		NOT = {
+			has_country_flag = BA_withdrawn
+		}
+		OR = {
+			tag = GRE
+			tag = ALB
+			tag = BUL
+			tag = MAC
+			tag = ATH
+		}
+	}
+}
+
+BA_west_standing = {
+	any_country = {
+		has_country_flag = BA_belligerent
+		has_country_flag = BA_defender
+		has_capitulated = no
+		NOT = {
+			has_country_flag = BA_fallen
+		}
+		NOT = {
+			has_country_flag = BA_withdrawn
+		}
+	}
+}
+
+BA_east_standing = {
+	any_country = {
+		has_country_flag = BA_belligerent
+		has_country_flag = BA_romanian
+		has_capitulated = no
+		NOT = {
+			has_country_flag = BA_fallen
+		}
+		NOT = {
+			has_country_flag = BA_withdrawn
+		}
+	}
+}
+
+BA_libyan_holder = {
+	OR = {
+		tag = UAS
+		is_subject_of = UAS
+		AND = {
+			tag = SIC
+			is_in_faction_with = UAS
+		}
+	}
+}
+
+BA_italian_foothold = {
+	BA_libya = yes
+	696 = {
+		owner = {
+			BA_libyan_holder = yes
+		}
+	}
+	1494 = {
+		owner = {
+			BA_libyan_holder = yes
+		}
+	}
+	696 = {
+		controller = {
+			BA_libyan_holder = yes
+		}
+	}
+	1494 = {
+		controller = {
+			BA_libyan_holder = yes
+		}
+	}
+	NOT = {
+		has_global_flag = BA_liberation
+	}
+	NOT = {
+		has_global_flag = BA_western_expedition
+	}
+	NOT = {
+		has_global_flag = BA_italian_campaign
+	}
+}
+
+BA_target_available = {
+	has_state_flag = BA_italy
+	NOT = {
+		AND = {
+			has_state_flag = BA_home_VNZ
+			has_global_flag = BA_venetian_ally
+		}
+	}
+	NOT = {
+		AND = {
+			has_state_flag = BA_home_SIC
+			has_global_flag = BA_island_only
+			owner = {
+				BA_libyan_holder = yes
+			}
+		}
+	}
+}
+
+BA_secured = {
+	OR = {
+		controller = {
+			has_country_flag = BA_expedition
+		}
+		AND = {
+			has_state_flag = BA_conceded
+			is_owned_by = var:BA_origin
+		}
+	}
+}
+
+BA_all_italy = {
+	any_state = {
+		has_state_flag = BA_target
+		always = yes
+	}
+	NOT = {
+		any_state = {
+			has_state_flag = BA_target
+			NOT = {
+				AND = {
+					BA_secured = yes
+				}
+			}
+		}
+	}
+}
+
+BA_libyan_counteroffensive = {
+	has_global_flag = BA_tripoli_involved
+	BA_libya = yes
+	UAS = {
+		NOT = {
+			has_country_flag = BA_out
+		}
+	}
+	has_global_flag = BA_athos_fell
+	NOT = {
+		any_country = {
+			has_country_flag = BA_expedition
+			NOT = {
+				has_country_flag = BA_surrendered
+			}
+		}
+	}
+	check_variable = {
+		global.BA_surrenders = global.BA_members
+	}
+}
+
+BA_line_active = {
+	has_country_flag = BA_belligerent
+	has_capitulated = no
+	NOT = {
+		has_country_flag = BA_fallen
+	}
+	NOT = {
+		has_country_flag = BA_withdrawn
+	}
+}
+
+BA_opposition = {
+	OR = {
+		AND = {
+			BA_east_standing = yes
+			OR = {
+				BA_greek_standing = yes
+				BA_west_standing = yes
+			}
+		}
+		AND = {
+			BA_greek_standing = yes
+			BA_west_standing = yes
+		}
+	}
+}

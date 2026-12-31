@@ -1,0 +1,21 @@
+﻿units = {
+	fleet = {
+		name = "RIS Coastal Command"
+		naval_base = 6415
+		task_force = {
+			name = "RIS Patrol"
+			location = 6415
+			ship = {
+				name = "RIS Patrol Escort"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_1 = {
+						amount = 1
+						owner = RIS
+						version_name = "RIS Coastal Escort"
+					}
+				}
+			}
+		}
+	}
+}

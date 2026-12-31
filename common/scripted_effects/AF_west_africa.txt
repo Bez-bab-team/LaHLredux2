@@ -1,0 +1,3489 @@
+AF_benin_union = {
+	BNN = {
+		AF_integrate_TOG = yes
+	}
+	BNN = {
+		every_owned_state = {
+			add_core_of = PREV
+		}
+		if = {
+			limit = {
+				owns_state = 1095
+			}
+			set_capital = {
+				state = 1095
+			}
+		}
+		set_cosmetic_tag = AF_coast
+		random_list = {
+			50 = {
+				set_country_flag = AF_seba
+			}
+			50 = {
+				set_country_flag = AF_behanzin
+				set_politics = {
+					ruling_party = national_bolshevism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = national_bolshevism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Egountchi Behanzin"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = national_conservatism
+					traits = {
+					}
+				}
+			}
+		}
+	}
+	set_global_flag = AF_union
+}
+
+AF_west_BNN = {
+	if = {
+		limit = {
+			NOT = {
+				country_exists = BNN
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_BNN
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = BNN
+				}
+			}
+			add_core_of = BNN
+			transfer_state_to = BNN
+		}
+		BNN = {
+			if = {
+				limit = {
+					owns_state = 1095
+				}
+				set_capital = {
+					state = 1095
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = AF_coast_scored
+			}
+			NOT = {
+				has_global_flag = AF_stabilized
+			}
+		}
+		set_global_flag = AF_coast_scored
+		UAS = {
+			add_to_variable = {
+				AF_balance = -1
+			}
+		}
+	}
+	set_global_flag = AF_west_ready
+	set_global_flag = AF_leader_BNN
+	BNN = {
+		set_country_flag = AF_west_leader
+		set_country_flag = AF_offensive
+		if = {
+			limit = {
+				owns_state = 1095
+			}
+			set_capital = {
+				state = 1095
+			}
+		}
+		add_dynamic_modifier = {
+			modifier = AF_rebuild
+			days = 420
+		}
+	}
+	BNN = {
+		AF_integrate_TOG = yes
+		AF_integrate_GHA = yes
+		AF_integrate_IVC = yes
+		AF_integrate_LIB = yes
+		AF_integrate_SRL = yes
+		AF_integrate_GUI = yes
+		AF_integrate_GBS = yes
+		AF_integrate_SNG = yes
+		AF_integrate_GMB = yes
+	}
+	BNN = {
+		every_owned_state = {
+			add_core_of = PREV
+		}
+		set_cosmetic_tag = AF_coast
+	}
+}
+
+AF_west_GHA = {
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GHA
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GHA
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GHA
+				}
+			}
+			add_core_of = GHA
+			transfer_state_to = GHA
+		}
+		GHA = {
+			if = {
+				limit = {
+					owns_state = 1390
+				}
+				set_capital = {
+					state = 1390
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = AF_coast_scored
+			}
+			NOT = {
+				has_global_flag = AF_stabilized
+			}
+		}
+		set_global_flag = AF_coast_scored
+		UAS = {
+			add_to_variable = {
+				AF_balance = -1
+			}
+		}
+	}
+	set_global_flag = AF_west_ready
+	set_global_flag = AF_leader_GHA
+	GHA = {
+		set_country_flag = AF_west_leader
+		set_country_flag = AF_offensive
+		if = {
+			limit = {
+				owns_state = 1390
+			}
+			set_capital = {
+				state = 1390
+			}
+		}
+		add_dynamic_modifier = {
+			modifier = AF_rebuild
+			days = 420
+		}
+	}
+	GHA = {
+		AF_integrate_BNN = yes
+		AF_integrate_TOG = yes
+		AF_integrate_IVC = yes
+		AF_integrate_LIB = yes
+		AF_integrate_SRL = yes
+		AF_integrate_GUI = yes
+		AF_integrate_GBS = yes
+		AF_integrate_SNG = yes
+		AF_integrate_GMB = yes
+	}
+	GHA = {
+		every_owned_state = {
+			add_core_of = PREV
+		}
+		set_cosmetic_tag = AF_mandate
+	}
+	set_global_flag = AF_mandate
+}
+
+AF_west_LIB = {
+	if = {
+		limit = {
+			NOT = {
+				country_exists = LIB
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_LIB
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = LIB
+				}
+			}
+			add_core_of = LIB
+			transfer_state_to = LIB
+		}
+		LIB = {
+			if = {
+				limit = {
+					owns_state = 1056
+				}
+				set_capital = {
+					state = 1056
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = AF_coast_scored
+			}
+			NOT = {
+				has_global_flag = AF_stabilized
+			}
+		}
+		set_global_flag = AF_coast_scored
+		UAS = {
+			add_to_variable = {
+				AF_balance = 1
+			}
+		}
+	}
+	set_global_flag = AF_west_ready
+	set_global_flag = AF_leader_LIB
+	LIB = {
+		set_country_flag = AF_west_leader
+		set_country_flag = AF_offensive
+		if = {
+			limit = {
+				owns_state = 1056
+			}
+			set_capital = {
+				state = 1056
+			}
+		}
+		add_dynamic_modifier = {
+			modifier = AF_rebuild
+			days = 420
+		}
+	}
+	LIB = {
+		AF_integrate_BNN = yes
+		AF_integrate_TOG = yes
+		AF_integrate_GHA = yes
+		AF_integrate_IVC = yes
+		AF_integrate_SRL = yes
+		AF_integrate_GUI = yes
+		AF_integrate_GBS = yes
+		AF_integrate_SNG = yes
+		AF_integrate_GMB = yes
+	}
+	LIB = {
+		every_owned_state = {
+			add_core_of = PREV
+		}
+		set_cosmetic_tag = AF_usa
+	}
+	LIB = {
+		random_list = {
+			30 = {
+				set_country_flag = AF_democracy
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Interim President"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = christian_democracy
+					traits = {
+					}
+				}
+			}
+			70 = {
+				set_country_flag = AF_taylor
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = AF_strong
+			}
+			AF_maghreb_partner = yes
+		}
+	}
+}
+
+AF_west_SNG = {
+	if = {
+		limit = {
+			NOT = {
+				country_exists = SNG
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_SNG
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = SNG
+				}
+			}
+			add_core_of = SNG
+			transfer_state_to = SNG
+		}
+		SNG = {
+			if = {
+				limit = {
+					owns_state = 1076
+				}
+				set_capital = {
+					state = 1076
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = AF_coast_scored
+			}
+			NOT = {
+				has_global_flag = AF_stabilized
+			}
+		}
+		set_global_flag = AF_coast_scored
+		UAS = {
+			add_to_variable = {
+				AF_balance = -1
+			}
+		}
+	}
+	set_global_flag = AF_west_ready
+	set_global_flag = AF_leader_SNG
+	SNG = {
+		set_country_flag = AF_west_leader
+		if = {
+			limit = {
+				owns_state = 1076
+			}
+			set_capital = {
+				state = 1076
+			}
+		}
+		add_dynamic_modifier = {
+			modifier = AF_rebuild
+			days = 420
+		}
+	}
+	SNG = {
+		AF_integrate_BNN = yes
+		AF_integrate_TOG = yes
+		AF_integrate_GHA = yes
+		AF_integrate_IVC = yes
+		AF_integrate_LIB = yes
+		AF_integrate_SRL = yes
+		AF_integrate_GUI = yes
+		AF_integrate_GBS = yes
+		AF_integrate_GMB = yes
+	}
+	SNG = {
+		every_owned_state = {
+			add_core_of = PREV
+		}
+		set_cosmetic_tag = AF_senegal
+	}
+}
+
+AF_west_GMB = {
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GMB
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GMB
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GMB
+				}
+			}
+			add_core_of = GMB
+			transfer_state_to = GMB
+		}
+		GMB = {
+			if = {
+				limit = {
+					owns_state = 1262
+				}
+				set_capital = {
+					state = 1262
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = AF_coast_scored
+			}
+			NOT = {
+				has_global_flag = AF_stabilized
+			}
+		}
+		set_global_flag = AF_coast_scored
+		UAS = {
+			add_to_variable = {
+				AF_balance = -1
+			}
+		}
+	}
+	set_global_flag = AF_west_ready
+	set_global_flag = AF_leader_GMB
+	GMB = {
+		set_country_flag = AF_west_leader
+		if = {
+			limit = {
+				owns_state = 1262
+			}
+			set_capital = {
+				state = 1262
+			}
+		}
+		add_dynamic_modifier = {
+			modifier = AF_rebuild
+			days = 420
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = BNN
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_BNN
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = BNN
+				}
+			}
+			add_core_of = BNN
+			transfer_state_to = BNN
+		}
+		BNN = {
+			if = {
+				limit = {
+					owns_state = 1095
+				}
+				set_capital = {
+					state = 1095
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = TOG
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_TOG
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = TOG
+				}
+			}
+			add_core_of = TOG
+			transfer_state_to = TOG
+		}
+		TOG = {
+			if = {
+				limit = {
+					owns_state = 1091
+				}
+				set_capital = {
+					state = 1091
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GHA
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GHA
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GHA
+				}
+			}
+			add_core_of = GHA
+			transfer_state_to = GHA
+		}
+		GHA = {
+			if = {
+				limit = {
+					owns_state = 1390
+				}
+				set_capital = {
+					state = 1390
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = IVC
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_IVC
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = IVC
+				}
+			}
+			add_core_of = IVC
+			transfer_state_to = IVC
+		}
+		IVC = {
+			if = {
+				limit = {
+					owns_state = 1067
+				}
+				set_capital = {
+					state = 1067
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = LIB
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_LIB
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = LIB
+				}
+			}
+			add_core_of = LIB
+			transfer_state_to = LIB
+		}
+		LIB = {
+			if = {
+				limit = {
+					owns_state = 1056
+				}
+				set_capital = {
+					state = 1056
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = SRL
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_SRL
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = SRL
+				}
+			}
+			add_core_of = SRL
+			transfer_state_to = SRL
+		}
+		SRL = {
+			if = {
+				limit = {
+					owns_state = 1054
+				}
+				set_capital = {
+					state = 1054
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GUI
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GUI
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GUI
+				}
+			}
+			add_core_of = GUI
+			transfer_state_to = GUI
+		}
+		GUI = {
+			if = {
+				limit = {
+					owns_state = 1053
+				}
+				set_capital = {
+					state = 1053
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GBS
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GBS
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GBS
+				}
+			}
+			add_core_of = GBS
+			transfer_state_to = GBS
+		}
+		GBS = {
+			if = {
+				limit = {
+					owns_state = 1378
+				}
+				set_capital = {
+					state = 1378
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = SNG
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_SNG
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = SNG
+				}
+			}
+			add_core_of = SNG
+			transfer_state_to = SNG
+		}
+		SNG = {
+			if = {
+				limit = {
+					owns_state = 1076
+				}
+				set_capital = {
+					state = 1076
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GMB
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GMB
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GMB
+				}
+			}
+			add_core_of = GMB
+			transfer_state_to = GMB
+		}
+		GMB = {
+			if = {
+				limit = {
+					owns_state = 1262
+				}
+				set_capital = {
+					state = 1262
+				}
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = BNN
+				tag = TOG
+				tag = GHA
+				tag = IVC
+				tag = LIB
+				tag = SRL
+				tag = GUI
+				tag = GBS
+				tag = SNG
+				tag = GMB
+			}
+			NOT = {
+				tag = GMB
+			}
+		}
+		set_politics = {
+			ruling_party = neocameralism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = neocameralism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Interim Parliament"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = atlantic_liberalism
+			traits = {
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = GMB
+		}
+		GMB = {
+			if = {
+				limit = {
+					is_subject = no
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = faction_template_generic
+					name = AF_coastal_union
+				}
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = BNN
+					BNN = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = BNN
+					}
+				}
+				add_to_faction = BNN
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = TOG
+					TOG = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = TOG
+					}
+				}
+				add_to_faction = TOG
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = GHA
+					GHA = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = GHA
+					}
+				}
+				add_to_faction = GHA
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = IVC
+					IVC = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = IVC
+					}
+				}
+				add_to_faction = IVC
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = LIB
+					LIB = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = LIB
+					}
+				}
+				add_to_faction = LIB
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = SRL
+					SRL = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = SRL
+					}
+				}
+				add_to_faction = SRL
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = GUI
+					GUI = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = GUI
+					}
+				}
+				add_to_faction = GUI
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = GBS
+					GBS = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = GBS
+					}
+				}
+				add_to_faction = GBS
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = SNG
+					SNG = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = SNG
+					}
+				}
+				add_to_faction = SNG
+			}
+		}
+	}
+}
+
+AF_west_IVC = {
+	if = {
+		limit = {
+			NOT = {
+				country_exists = IVC
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_IVC
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = IVC
+				}
+			}
+			add_core_of = IVC
+			transfer_state_to = IVC
+		}
+		IVC = {
+			if = {
+				limit = {
+					owns_state = 1067
+				}
+				set_capital = {
+					state = 1067
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = AF_coast_scored
+			}
+			NOT = {
+				has_global_flag = AF_stabilized
+			}
+		}
+		set_global_flag = AF_coast_scored
+		UAS = {
+			add_to_variable = {
+				AF_balance = -1
+			}
+		}
+	}
+	set_global_flag = AF_west_ready
+	set_global_flag = AF_leader_IVC
+	IVC = {
+		set_country_flag = AF_west_leader
+		if = {
+			limit = {
+				owns_state = 1067
+			}
+			set_capital = {
+				state = 1067
+			}
+		}
+		add_dynamic_modifier = {
+			modifier = AF_rebuild
+			days = 420
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = BNN
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_BNN
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = BNN
+				}
+			}
+			add_core_of = BNN
+			transfer_state_to = BNN
+		}
+		BNN = {
+			if = {
+				limit = {
+					owns_state = 1095
+				}
+				set_capital = {
+					state = 1095
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = TOG
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_TOG
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = TOG
+				}
+			}
+			add_core_of = TOG
+			transfer_state_to = TOG
+		}
+		TOG = {
+			if = {
+				limit = {
+					owns_state = 1091
+				}
+				set_capital = {
+					state = 1091
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GHA
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GHA
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GHA
+				}
+			}
+			add_core_of = GHA
+			transfer_state_to = GHA
+		}
+		GHA = {
+			if = {
+				limit = {
+					owns_state = 1390
+				}
+				set_capital = {
+					state = 1390
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = IVC
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_IVC
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = IVC
+				}
+			}
+			add_core_of = IVC
+			transfer_state_to = IVC
+		}
+		IVC = {
+			if = {
+				limit = {
+					owns_state = 1067
+				}
+				set_capital = {
+					state = 1067
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = LIB
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_LIB
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = LIB
+				}
+			}
+			add_core_of = LIB
+			transfer_state_to = LIB
+		}
+		LIB = {
+			if = {
+				limit = {
+					owns_state = 1056
+				}
+				set_capital = {
+					state = 1056
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = SRL
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_SRL
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = SRL
+				}
+			}
+			add_core_of = SRL
+			transfer_state_to = SRL
+		}
+		SRL = {
+			if = {
+				limit = {
+					owns_state = 1054
+				}
+				set_capital = {
+					state = 1054
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GUI
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GUI
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GUI
+				}
+			}
+			add_core_of = GUI
+			transfer_state_to = GUI
+		}
+		GUI = {
+			if = {
+				limit = {
+					owns_state = 1053
+				}
+				set_capital = {
+					state = 1053
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GBS
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GBS
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GBS
+				}
+			}
+			add_core_of = GBS
+			transfer_state_to = GBS
+		}
+		GBS = {
+			if = {
+				limit = {
+					owns_state = 1378
+				}
+				set_capital = {
+					state = 1378
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = SNG
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_SNG
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = SNG
+				}
+			}
+			add_core_of = SNG
+			transfer_state_to = SNG
+		}
+		SNG = {
+			if = {
+				limit = {
+					owns_state = 1076
+				}
+				set_capital = {
+					state = 1076
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GMB
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GMB
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GMB
+				}
+			}
+			add_core_of = GMB
+			transfer_state_to = GMB
+		}
+		GMB = {
+			if = {
+				limit = {
+					owns_state = 1262
+				}
+				set_capital = {
+					state = 1262
+				}
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = BNN
+				tag = TOG
+				tag = GHA
+				tag = IVC
+				tag = LIB
+				tag = SRL
+				tag = GUI
+				tag = GBS
+				tag = SNG
+				tag = GMB
+			}
+			NOT = {
+				tag = IVC
+			}
+		}
+		set_politics = {
+			ruling_party = hegemonism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = hegemonism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "National Assembly"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = autocracy
+			traits = {
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = IVC
+		}
+		IVC = {
+			if = {
+				limit = {
+					is_subject = no
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = faction_template_generic
+					name = AF_coastal_union
+				}
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = BNN
+					BNN = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = BNN
+					}
+				}
+				add_to_faction = BNN
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = TOG
+					TOG = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = TOG
+					}
+				}
+				add_to_faction = TOG
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = GHA
+					GHA = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = GHA
+					}
+				}
+				add_to_faction = GHA
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = LIB
+					LIB = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = LIB
+					}
+				}
+				add_to_faction = LIB
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = SRL
+					SRL = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = SRL
+					}
+				}
+				add_to_faction = SRL
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = GUI
+					GUI = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = GUI
+					}
+				}
+				add_to_faction = GUI
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = GBS
+					GBS = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = GBS
+					}
+				}
+				add_to_faction = GBS
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = SNG
+					SNG = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = SNG
+					}
+				}
+				add_to_faction = SNG
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = GMB
+					GMB = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = GMB
+					}
+				}
+				add_to_faction = GMB
+			}
+		}
+	}
+}
+
+AF_west_GUI = {
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GUI
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GUI
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GUI
+				}
+			}
+			add_core_of = GUI
+			transfer_state_to = GUI
+		}
+		GUI = {
+			if = {
+				limit = {
+					owns_state = 1053
+				}
+				set_capital = {
+					state = 1053
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = AF_coast_scored
+			}
+			NOT = {
+				has_global_flag = AF_stabilized
+			}
+		}
+		set_global_flag = AF_coast_scored
+		UAS = {
+			add_to_variable = {
+				AF_balance = -1
+			}
+		}
+	}
+	set_global_flag = AF_west_ready
+	set_global_flag = AF_leader_GUI
+	GUI = {
+		set_country_flag = AF_west_leader
+		if = {
+			limit = {
+				owns_state = 1053
+			}
+			set_capital = {
+				state = 1053
+			}
+		}
+		add_dynamic_modifier = {
+			modifier = AF_rebuild
+			days = 420
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = BNN
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_BNN
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = BNN
+				}
+			}
+			add_core_of = BNN
+			transfer_state_to = BNN
+		}
+		BNN = {
+			if = {
+				limit = {
+					owns_state = 1095
+				}
+				set_capital = {
+					state = 1095
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = TOG
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_TOG
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = TOG
+				}
+			}
+			add_core_of = TOG
+			transfer_state_to = TOG
+		}
+		TOG = {
+			if = {
+				limit = {
+					owns_state = 1091
+				}
+				set_capital = {
+					state = 1091
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GHA
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GHA
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GHA
+				}
+			}
+			add_core_of = GHA
+			transfer_state_to = GHA
+		}
+		GHA = {
+			if = {
+				limit = {
+					owns_state = 1390
+				}
+				set_capital = {
+					state = 1390
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = IVC
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_IVC
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = IVC
+				}
+			}
+			add_core_of = IVC
+			transfer_state_to = IVC
+		}
+		IVC = {
+			if = {
+				limit = {
+					owns_state = 1067
+				}
+				set_capital = {
+					state = 1067
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = LIB
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_LIB
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = LIB
+				}
+			}
+			add_core_of = LIB
+			transfer_state_to = LIB
+		}
+		LIB = {
+			if = {
+				limit = {
+					owns_state = 1056
+				}
+				set_capital = {
+					state = 1056
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = SRL
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_SRL
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = SRL
+				}
+			}
+			add_core_of = SRL
+			transfer_state_to = SRL
+		}
+		SRL = {
+			if = {
+				limit = {
+					owns_state = 1054
+				}
+				set_capital = {
+					state = 1054
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GUI
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GUI
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GUI
+				}
+			}
+			add_core_of = GUI
+			transfer_state_to = GUI
+		}
+		GUI = {
+			if = {
+				limit = {
+					owns_state = 1053
+				}
+				set_capital = {
+					state = 1053
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GBS
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GBS
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GBS
+				}
+			}
+			add_core_of = GBS
+			transfer_state_to = GBS
+		}
+		GBS = {
+			if = {
+				limit = {
+					owns_state = 1378
+				}
+				set_capital = {
+					state = 1378
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = SNG
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_SNG
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = SNG
+				}
+			}
+			add_core_of = SNG
+			transfer_state_to = SNG
+		}
+		SNG = {
+			if = {
+				limit = {
+					owns_state = 1076
+				}
+				set_capital = {
+					state = 1076
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				country_exists = GMB
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = AF_land_GMB
+				owner = {
+					OR = {
+						tag = BNN
+						tag = TOG
+						tag = GHA
+						tag = IVC
+						tag = LIB
+						tag = SRL
+						tag = GUI
+						tag = GBS
+						tag = SNG
+						tag = GMB
+						tag = NIG
+						tag = ODU
+						tag = BIA
+						tag = CMR
+						tag = AMB
+						tag = CAR
+					}
+				}
+				NOT = {
+					is_owned_by = GMB
+				}
+			}
+			add_core_of = GMB
+			transfer_state_to = GMB
+		}
+		GMB = {
+			if = {
+				limit = {
+					owns_state = 1262
+				}
+				set_capital = {
+					state = 1262
+				}
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = BNN
+				tag = TOG
+				tag = GHA
+				tag = IVC
+				tag = LIB
+				tag = SRL
+				tag = GUI
+				tag = GBS
+				tag = SNG
+				tag = GMB
+			}
+			NOT = {
+				tag = GUI
+			}
+			NOT = {
+				OR = {
+					tag = SNG
+					tag = GMB
+				}
+			}
+		}
+		set_politics = {
+			ruling_party = socialism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = socialism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Green Council"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = left_greens
+			traits = {
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = GUI
+		}
+		GUI = {
+			if = {
+				limit = {
+					is_subject = no
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = faction_template_generic
+					name = AF_coastal_union
+				}
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = BNN
+					BNN = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = BNN
+					}
+				}
+				add_to_faction = BNN
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = TOG
+					TOG = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = TOG
+					}
+				}
+				add_to_faction = TOG
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = GHA
+					GHA = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = GHA
+					}
+				}
+				add_to_faction = GHA
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = IVC
+					IVC = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = IVC
+					}
+				}
+				add_to_faction = IVC
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = LIB
+					LIB = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = LIB
+					}
+				}
+				add_to_faction = LIB
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = SRL
+					SRL = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = SRL
+					}
+				}
+				add_to_faction = SRL
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = GBS
+					GBS = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = GBS
+					}
+				}
+				add_to_faction = GBS
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = SNG
+					SNG = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = SNG
+					}
+				}
+				add_to_faction = SNG
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+					country_exists = GMB
+					GMB = {
+						is_subject = no
+						is_in_faction = no
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = GMB
+					}
+				}
+				add_to_faction = GMB
+			}
+		}
+	}
+}
+
+AF_senegambia = {
+	log = "[GetDateText] LHL_WARS opening AF_senegambia"
+	set_global_flag = AF_senegambia
+	every_country = {
+		limit = {
+			OR = {
+				tag = GMB
+				tag = SNG
+			}
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 11
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 5
+		}
+	}
+	if = {
+		limit = {
+			country_exists = SNG
+			country_exists = GMB
+			SNG = {
+				is_in_faction = no
+				is_subject = no
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 11
+				}
+			}
+			GMB = {
+				is_in_faction = no
+				is_subject = no
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 11
+				}
+			}
+		}
+		SNG = {
+			create_faction_from_template = {
+				template = faction_template_generic
+				name = "Senegambian Pact"
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+				}
+				add_to_faction = GMB
+				set_country_flag = AF_coast_pact
+				GMB = {
+					set_country_flag = AF_coast_pact
+				}
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 11
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+AF_start_coast = {
+	log = "[GetDateText] LHL_WARS opening AF_start_coast"
+	set_global_flag = AF_coast_open
+	if = {
+		limit = {
+			country_exists = UAS
+		}
+		UAS = {
+			LIB = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 350
+					producer = PREV
+				}
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			tag = BNN
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 11
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 1
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = GHA
+				tag = IVC
+			}
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 11
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 2
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = LIB
+				tag = SRL
+			}
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 11
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 3
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = GUI
+				tag = GBS
+			}
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 11
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 4
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = GMB
+				tag = SNG
+			}
+			always = no
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 11
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 5
+		}
+	}
+	if = {
+		limit = {
+			country_exists = GHA
+			country_exists = IVC
+			GHA = {
+				is_in_faction = no
+				is_subject = no
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 11
+				}
+			}
+			IVC = {
+				is_in_faction = no
+				is_subject = no
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 11
+				}
+			}
+		}
+		GHA = {
+			create_faction_from_template = {
+				template = faction_template_generic
+				name = "Volta Entente"
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+				}
+				add_to_faction = IVC
+				set_country_flag = AF_coast_pact
+				IVC = {
+					set_country_flag = AF_coast_pact
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = LIB
+			country_exists = SRL
+			LIB = {
+				is_in_faction = no
+				is_subject = no
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 11
+				}
+			}
+			SRL = {
+				is_in_faction = no
+				is_subject = no
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 11
+				}
+			}
+		}
+		LIB = {
+			create_faction_from_template = {
+				template = faction_template_generic
+				name = "Mano River Alliance"
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+				}
+				add_to_faction = SRL
+				set_country_flag = AF_coast_pact
+				SRL = {
+					set_country_flag = AF_coast_pact
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = GUI
+			country_exists = GBS
+			GUI = {
+				is_in_faction = no
+				is_subject = no
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 11
+				}
+			}
+			GBS = {
+				is_in_faction = no
+				is_subject = no
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 11
+				}
+			}
+		}
+		GUI = {
+			create_faction_from_template = {
+				template = faction_template_generic
+				name = "Guinean Union"
+			}
+			if = {
+				limit = {
+					is_faction_leader = yes
+				}
+				add_to_faction = GBS
+				set_country_flag = AF_coast_pact
+				GBS = {
+					set_country_flag = AF_coast_pact
+				}
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 11
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+AF_end_coast = {
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 11
+			}
+			OR = {
+				has_country_flag = AF_beaten
+				has_capitulated = yes
+			}
+			has_war = yes
+		}
+		LHL_complete_defeat = yes
+	}
+	clr_global_flag = AF_coast_open
+	every_state = {
+		limit = {
+			has_state_flag = LHL_front_tracked
+			check_variable = {
+				LHL_front = 11
+			}
+		}
+		LHL_state_settlement = yes
+	}
+	set_global_flag = AF_coast_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 11
+			}
+		}
+		AF_stand_down = yes
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_coast_pact
+		}
+		CE_finish_bloc = yes
+		clr_country_flag = AF_coast_pact
+	}
+}
+
+AF_resolve_coast = {
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = AF_senegambia
+			}
+			NOT = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 11
+					}
+					check_variable = {
+						AF_side = 4
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+			}
+		}
+		AF_senegambia = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = AF_coast_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 11
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 11
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 11
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			AF_end_coast = yes
+			set_global_flag = AF_coast_side_1
+			AF_west_BNN = yes
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 11
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 11
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			AF_end_coast = yes
+			set_global_flag = AF_coast_side_2
+			if = {
+				limit = {
+					OR = {
+						AND = {
+							country_exists = GHA
+							GHA = {
+								has_capitulated = no
+								NOT = {
+									has_country_flag = AF_beaten
+								}
+							}
+							NOT = {
+								AND = {
+									country_exists = IVC
+									IVC = {
+										has_capitulated = no
+										NOT = {
+											has_country_flag = AF_beaten
+										}
+									}
+								}
+							}
+						}
+						AND = {
+							country_exists = GHA
+							GHA = {
+								has_capitulated = no
+								NOT = {
+									has_country_flag = AF_beaten
+								}
+							}
+							check_variable = {
+								GHA.AF_share > IVC.AF_share
+							}
+						}
+					}
+				}
+				AF_west_GHA = yes
+			}
+			else_if = {
+				limit = {
+					OR = {
+						AND = {
+							country_exists = IVC
+							IVC = {
+								has_capitulated = no
+								NOT = {
+									has_country_flag = AF_beaten
+								}
+							}
+							NOT = {
+								AND = {
+									country_exists = GHA
+									GHA = {
+										has_capitulated = no
+										NOT = {
+											has_country_flag = AF_beaten
+										}
+									}
+								}
+							}
+						}
+						AND = {
+							country_exists = IVC
+							IVC = {
+								has_capitulated = no
+								NOT = {
+									has_country_flag = AF_beaten
+								}
+							}
+							check_variable = {
+								IVC.AF_share > GHA.AF_share
+							}
+						}
+					}
+				}
+				AF_west_IVC = yes
+			}
+			else = {
+				random_list = {
+					50 = {
+						AF_west_GHA = yes
+					}
+					50 = {
+						AF_west_IVC = yes
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 11
+					}
+					check_variable = {
+						AF_side = 3
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 11
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 3
+							}
+						}
+					}
+				}
+			}
+			AF_end_coast = yes
+			set_global_flag = AF_coast_side_3
+			AF_west_LIB = yes
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 11
+					}
+					check_variable = {
+						AF_side = 4
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 11
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 4
+							}
+						}
+					}
+				}
+			}
+			AF_end_coast = yes
+			set_global_flag = AF_coast_side_4
+			AF_west_GUI = yes
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 11
+					}
+					check_variable = {
+						AF_side = 5
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 11
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 5
+							}
+						}
+					}
+				}
+			}
+			AF_end_coast = yes
+			set_global_flag = AF_coast_side_5
+			if = {
+				limit = {
+					OR = {
+						AND = {
+							country_exists = SNG
+							SNG = {
+								has_capitulated = no
+								NOT = {
+									has_country_flag = AF_beaten
+								}
+							}
+							NOT = {
+								AND = {
+									country_exists = GMB
+									GMB = {
+										has_capitulated = no
+										NOT = {
+											has_country_flag = AF_beaten
+										}
+									}
+								}
+							}
+						}
+						AND = {
+							country_exists = SNG
+							SNG = {
+								has_capitulated = no
+								NOT = {
+									has_country_flag = AF_beaten
+								}
+							}
+							check_variable = {
+								SNG.AF_share > GMB.AF_share
+							}
+						}
+					}
+				}
+				AF_west_SNG = yes
+			}
+			else_if = {
+				limit = {
+					OR = {
+						AND = {
+							country_exists = GMB
+							GMB = {
+								has_capitulated = no
+								NOT = {
+									has_country_flag = AF_beaten
+								}
+							}
+							NOT = {
+								AND = {
+									country_exists = SNG
+									SNG = {
+										has_capitulated = no
+										NOT = {
+											has_country_flag = AF_beaten
+										}
+									}
+								}
+							}
+						}
+						AND = {
+							country_exists = GMB
+							GMB = {
+								has_capitulated = no
+								NOT = {
+									has_country_flag = AF_beaten
+								}
+							}
+							check_variable = {
+								GMB.AF_share > SNG.AF_share
+							}
+						}
+					}
+				}
+				AF_west_GMB = yes
+			}
+			else = {
+				random_list = {
+					50 = {
+						AF_west_SNG = yes
+					}
+					50 = {
+						AF_west_GMB = yes
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 11
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			AF_end_coast = yes
+			set_global_flag = AF_coast_draw
+		}
+	}
+}

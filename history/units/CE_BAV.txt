@@ -1,0 +1,95 @@
+division_template = {
+	name = "BAV Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "BAV Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "BAV Motorized 01"
+		location = 3044
+		division_template = "BAV Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BAV Infantry 02"
+		location = 10899
+		division_template = "BAV Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BAV Infantry 03"
+		location = 10958
+		division_template = "BAV Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BAV Infantry 04"
+		location = 7731
+		division_template = "BAV Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BAV Motorized 05"
+		location = 5562
+		division_template = "BAV Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BAV Infantry 06"
+		location = 10853
+		division_template = "BAV Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BAV Infantry 07"
+		location = 21256
+		division_template = "BAV Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

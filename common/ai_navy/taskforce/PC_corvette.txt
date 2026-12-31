@@ -1,0 +1,56 @@
+PC_Screen = {
+	ai_will_do = {
+		factor = 12
+	}
+	mission = {
+		naval_patrol
+	}
+	min_composition = {
+		modern_corvette = {
+			amount = 1
+		}
+	}
+	optimal_composition = {
+		modern_corvette = {
+			amount = 3
+		}
+	}
+}
+
+PC_Strike = {
+	ai_will_do = {
+		factor = 12
+	}
+	mission = {
+		naval_strike
+	}
+	min_composition = {
+		modern_corvette = {
+			amount = 2
+		}
+	}
+	optimal_composition = {
+		modern_corvette = {
+			amount = 5
+		}
+	}
+}
+
+PC_Escort = {
+	ai_will_do = {
+		factor = 12
+	}
+	mission = {
+		convoy_escort
+	}
+	min_composition = {
+		modern_corvette = {
+			amount = 1
+		}
+	}
+	optimal_composition = {
+		modern_corvette = {
+			amount = 2
+		}
+	}
+}

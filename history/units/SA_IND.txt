@@ -1,0 +1,228 @@
+division_template = {
+	name = "IND Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "IND Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "IND Motorized 01"
+		location = 9329
+		division_template = "IND Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 02"
+		location = 21344
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 03"
+		location = 13913
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 04"
+		location = 8867
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Motorized 05"
+		location = 2819
+		division_template = "IND Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 06"
+		location = 13519
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 07"
+		location = 14264
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 08"
+		location = 6794
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Motorized 09"
+		location = 6207
+		division_template = "IND Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 10"
+		location = 2638
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 11"
+		location = 14108
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 12"
+		location = 2001
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Motorized 13"
+		location = 5397
+		division_template = "IND Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 14"
+		location = 1491
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 15"
+		location = 5631
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 16"
+		location = 13035
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Motorized 17"
+		location = 9334
+		division_template = "IND Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 18"
+		location = 6796
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 19"
+		location = 3623
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 20"
+		location = 13985
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Motorized 21"
+		location = 13307
+		division_template = "IND Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 22"
+		location = 177
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 23"
+		location = 14312
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 24"
+		location = 6833
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Motorized 25"
+		location = 13941
+		division_template = "IND Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "IND Infantry 26"
+		location = 5339
+		division_template = "IND Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

@@ -1,0 +1,151 @@
+division_template = {
+	name = "JRT Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "JRT Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "JRT Motorized 01"
+		location = 12624
+		division_template = "JRT Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Infantry 02"
+		location = 12566
+		division_template = "JRT Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Infantry 03"
+		location = 12564
+		division_template = "JRT Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Infantry 04"
+		location = 4862
+		division_template = "JRT Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Motorized 05"
+		location = 5772
+		division_template = "JRT Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Infantry 06"
+		location = 12670
+		division_template = "JRT Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Infantry 07"
+		location = 12764
+		division_template = "JRT Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Infantry 08"
+		location = 12653
+		division_template = "JRT Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Motorized 09"
+		location = 4699
+		division_template = "JRT Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Infantry 10"
+		location = 6123
+		division_template = "JRT Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Infantry 11"
+		location = 7926
+		division_template = "JRT Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Infantry 12"
+		location = 3986
+		division_template = "JRT Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Motorized 13"
+		location = 12709
+		division_template = "JRT Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Infantry 14"
+		location = 12632
+		division_template = "JRT Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "JRT Infantry 15"
+		location = 12616
+		division_template = "JRT Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

@@ -1,0 +1,29 @@
+LHL_subject_claimant = {
+	is_subject = yes
+	overlord = {
+		exists = yes
+	}
+}
+
+LHL_balkan_terms = {
+	OR = {
+		has_global_flag = BA_balkan_war
+		has_global_flag = BA_closing
+	}
+	has_country_flag = BA_belligerent
+	FROM = {
+		has_country_flag = BA_belligerent
+	}
+}
+
+LHL_african_winner = {
+	OR = {
+		LHL_african_recipient = yes
+		AND = {
+			is_subject = yes
+			overlord = {
+				LHL_african_recipient = yes
+			}
+		}
+	}
+}

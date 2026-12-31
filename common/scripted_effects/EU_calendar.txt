@@ -1,0 +1,298 @@
+EU_calendar = {
+	if = {
+		limit = {
+			has_global_flag = EU_confrontation_open
+			has_global_flag = {
+				flag = EU_confrontation_open
+				days > 0
+			}
+		}
+		EU_resolve_confrontation = yes
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = EU_started
+			}
+			date > 2025.1.1
+			has_global_flag = WE_west_ready
+			has_global_flag = CE_central_ready
+			OR = {
+				any_country = {
+					EU_german = yes
+				}
+				any_country = {
+					EU_french = yes
+				}
+			}
+		}
+		set_global_flag = EU_started
+		EU_start = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = EU_rematch_open
+			has_global_flag = {
+				flag = EU_rematch_open
+				days > 0
+			}
+		}
+		EU_resolve_rematch = yes
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = EU_second
+			}
+			has_global_flag = EU_rematch
+			has_global_flag = {
+				flag = EU_rematch
+				days > 29
+			}
+		}
+		set_global_flag = EU_second
+		if = {
+			limit = {
+				country_exists = SPA
+				SPA = {
+					is_subject = no
+					has_capitulated = no
+				}
+				any_country = {
+					EU_german = yes
+				}
+			}
+			EU_start_rematch = yes
+		}
+		else_if = {
+			limit = {
+				country_exists = SPA
+				SPA = {
+					is_subject = no
+					has_capitulated = no
+				}
+			}
+			EU_iberian_win = yes
+		}
+		else = {
+			EU_iberian_loss = yes
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = EU_first_open
+			has_global_flag = {
+				flag = EU_first_open
+				days > 0
+			}
+		}
+		EU_resolve_first = yes
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = EU_first_campaign
+			}
+			has_global_flag = EU_crowned
+			date > 2027.1.1
+			NOT = {
+				has_global_flag = EU_catholic
+			}
+			any_country = {
+				EU_principal = yes
+				has_war = no
+			}
+		}
+		set_global_flag = EU_first_campaign
+		every_country = {
+			limit = {
+				EU_principal = yes
+			}
+			every_other_country = {
+				limit = {
+					EU_active = yes
+					NOT = {
+						has_country_flag = EU_acquired
+					}
+					NOT = {
+						has_country_flag = EU_hegemon
+					}
+					NOT = {
+						is_in_faction_with = PREV
+					}
+					NOT = {
+						EU_protected = yes
+					}
+					any_owned_state = {
+						has_state_flag = EU_east
+					}
+					OR = {
+						AND = {
+							PREV = {
+								has_country_flag = CE_haider_empire
+							}
+							OR = {
+								any_owned_state = {
+									has_state_flag = EU_german
+								}
+								any_owned_state = {
+									has_state_flag = EU_low
+								}
+								OR = {
+									tag = URL
+									tag = POL
+									tag = PDE
+									tag = PLP
+									tag = NLF
+								}
+							}
+						}
+						AND = {
+							PREV = {
+								EU_elective = yes
+							}
+							OR = {
+								has_country_flag = CE_radical
+								OR = {
+									tag = CZE
+									tag = AUS
+								}
+							}
+						}
+						PREV = {
+							AND = {
+								NOT = {
+									has_country_flag = CE_haider_empire
+								}
+								NOT = {
+									EU_elective = yes
+								}
+								NOT = {
+									has_country_flag = WE_defensive
+								}
+							}
+						}
+					}
+				}
+				set_country_flag = EU_opponent
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = EU_opponent
+				}
+			}
+			EU_start_first = yes
+		}
+		else = {
+			set_global_flag = EU_first_done
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = EU_second_wave_open
+			has_global_flag = {
+				flag = EU_second_wave_open
+				days > 0
+			}
+		}
+		EU_resolve_second_wave = yes
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = EU_second_wave_campaign
+			}
+			has_global_flag = EU_first_done
+			date > 2028.1.1
+			NOT = {
+				has_global_flag = EU_catholic
+			}
+			any_country = {
+				EU_principal = yes
+				has_war = no
+			}
+		}
+		set_global_flag = EU_second_wave_campaign
+		every_country = {
+			limit = {
+				EU_principal = yes
+			}
+			every_other_country = {
+				limit = {
+					EU_active = yes
+					NOT = {
+						has_country_flag = EU_acquired
+					}
+					NOT = {
+						has_country_flag = EU_hegemon
+					}
+					NOT = {
+						is_in_faction_with = PREV
+					}
+					NOT = {
+						EU_protected = yes
+					}
+					OR = {
+						PREV = {
+							AND = {
+								NOT = {
+									has_country_flag = CE_haider_empire
+								}
+								NOT = {
+									EU_elective = yes
+								}
+								NOT = {
+									has_country_flag = WE_defensive
+								}
+							}
+						}
+						AND = {
+							PREV = {
+								EU_elective = yes
+							}
+							OR = {
+								has_country_flag = BA_tripoli
+								has_country_flag = WE_gordillo
+								has_country_flag = WE_carlist
+								has_country_flag = CE_radical
+								has_country_flag = BA_european_candidate
+							}
+						}
+					}
+				}
+				set_country_flag = EU_opponent
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = EU_opponent
+				}
+			}
+			EU_start_second_wave = yes
+		}
+		else = {
+			set_global_flag = EU_second_wave_done
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = EU_conclusion
+			}
+			has_global_flag = EU_second_wave_done
+			any_country = {
+				EU_principal = yes
+			}
+		}
+		set_global_flag = EU_conclusion
+		every_country = {
+			limit = {
+				EU_principal = yes
+			}
+			EU_complete = yes
+		}
+	}
+}

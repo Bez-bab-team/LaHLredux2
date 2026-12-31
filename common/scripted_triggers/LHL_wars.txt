@@ -1,0 +1,327 @@
+LHL_limited_relation = {
+	OR = {
+		AND = {
+			has_country_flag = AF_combatant
+			FROM = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = PREV.AF_front
+				}
+			}
+			OR = {
+				check_variable = {
+					AF_front = 3
+				}
+				check_variable = {
+					AF_front = 4
+				}
+				check_variable = {
+					AF_front = 72
+				}
+				check_variable = {
+					AF_front = 74
+				}
+				check_variable = {
+					AF_front = 104
+				}
+			}
+		}
+		AND = {
+			has_global_flag = RUS_kalevala_active
+			OR = {
+				AND = {
+					tag = FIN
+					FROM = {
+						OR = {
+							has_country_flag = RUS_russian_unifier
+							has_country_flag = RUS_kalevala
+						}
+					}
+				}
+				AND = {
+					OR = {
+						has_country_flag = RUS_russian_unifier
+						has_country_flag = RUS_kalevala
+					}
+					FROM = {
+						tag = FIN
+					}
+				}
+			}
+		}
+		AND = {
+			has_global_flag = RUS_caucasus_active
+			OR = {
+				AND = {
+					OR = {
+						tag = GEO
+						tag = ARM
+					}
+					FROM = {
+						has_country_flag = RUS_in_caucasus
+					}
+				}
+				AND = {
+					has_country_flag = RUS_in_caucasus
+					FROM = {
+						OR = {
+							tag = GEO
+							tag = ARM
+						}
+					}
+				}
+			}
+		}
+		OR = {
+			AND = {
+				has_country_flag = SCA_at_war_for_finland
+				FROM = {
+					OR = {
+						tag = FIN
+						has_country_flag = SCA_western_authority
+						has_country_flag = RUS_russian_unifier
+					}
+				}
+			}
+			AND = {
+				OR = {
+					tag = FIN
+					has_country_flag = SCA_western_authority
+					has_country_flag = RUS_russian_unifier
+				}
+				FROM = {
+					has_country_flag = SCA_at_war_for_finland
+				}
+			}
+		}
+		AND = {
+			has_global_flag = CE_slovak_war
+			OR = {
+				AND = {
+					tag = SLO
+					FROM = {
+						OR = {
+							tag = CZE
+							tag = HUN
+						}
+					}
+				}
+				AND = {
+					OR = {
+						tag = CZE
+						tag = HUN
+					}
+					FROM = {
+						tag = SLO
+					}
+				}
+			}
+		}
+		AND = {
+			has_global_flag = CE_intervention
+			OR = {
+				AND = {
+					tag = POL
+					FROM = {
+						tag = NLF
+					}
+				}
+				AND = {
+					tag = NLF
+					FROM = {
+						tag = POL
+					}
+				}
+			}
+		}
+		AND = {
+			has_global_flag = CE_eastern_war
+			OR = {
+				AND = {
+					has_country_flag = CE_belarus_campaign
+					FROM = {
+						has_country_flag = CE_union_target
+					}
+				}
+				AND = {
+					has_country_flag = CE_union_target
+					FROM = {
+						has_country_flag = CE_belarus_campaign
+					}
+				}
+			}
+		}
+		AND = {
+			has_global_flag = CE_german_war
+			has_global_flag = CE_kurz_path
+			OR = {
+				AND = {
+					tag = GER
+					FROM = {
+						OR = {
+							tag = AUS
+							tag = GNR
+							tag = BAV
+						}
+					}
+				}
+				AND = {
+					OR = {
+						tag = AUS
+						tag = GNR
+						tag = BAV
+					}
+					FROM = {
+						tag = GER
+					}
+				}
+			}
+		}
+		AND = {
+			has_global_flag = CE_northern_intervention
+			OR = {
+				AND = {
+					tag = AUS
+					FROM = {
+						OR = {
+							tag = RHF
+							tag = DDR
+						}
+					}
+				}
+				AND = {
+					OR = {
+						tag = RHF
+						tag = DDR
+					}
+					FROM = {
+						tag = AUS
+					}
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_sicilian_war
+			OR = {
+				AND = {
+					tag = LUM
+					FROM = {
+						tag = SIC
+					}
+				}
+				AND = {
+					tag = SIC
+					FROM = {
+						tag = LUM
+					}
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_balkan_war
+			OR = {
+				AND = {
+					OR = {
+						tag = HUN
+						tag = BYZ
+					}
+					FROM = {
+						has_country_flag = BA_belligerent
+					}
+				}
+				AND = {
+					has_country_flag = BA_belligerent
+					FROM = {
+						OR = {
+							tag = HUN
+							tag = BYZ
+						}
+					}
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_italian_campaign
+			OR = {
+				AND = {
+					has_country_flag = BA_expedition
+					FROM = {
+						has_country_flag = BA_opposition
+					}
+				}
+				AND = {
+					has_country_flag = BA_opposition
+					FROM = {
+						has_country_flag = BA_expedition
+					}
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_western_expedition
+			OR = {
+				AND = {
+					has_country_flag = BA_invader
+					FROM = {
+						has_country_flag = BA_defence
+					}
+				}
+				AND = {
+					has_country_flag = BA_defence
+					FROM = {
+						has_country_flag = BA_invader
+					}
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_liberation
+			OR = {
+				AND = {
+					OR = {
+						has_country_flag = BA_league
+						has_country_flag = BA_observer
+					}
+					FROM = {
+						has_country_flag = BA_tripoli
+					}
+				}
+				AND = {
+					has_country_flag = BA_tripoli
+					FROM = {
+						OR = {
+							has_country_flag = BA_league
+							has_country_flag = BA_observer
+						}
+					}
+				}
+			}
+		}
+		AND = {
+			has_global_flag = WE_march_active
+			AND = {
+				has_country_flag = WE_western_combatant
+				FROM = {
+					has_country_flag = WE_western_combatant
+				}
+			}
+		}
+		AND = {
+			has_global_flag = WE_rising
+			OR = {
+				AND = {
+					tag = FRA
+					FROM = {
+						tag = FCR
+					}
+				}
+				AND = {
+					tag = FCR
+					FROM = {
+						tag = FRA
+					}
+				}
+			}
+		}
+	}
+}

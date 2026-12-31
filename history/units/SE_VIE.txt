@@ -1,0 +1,109 @@
+division_template = {
+	name = "VIE Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "VIE Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "VIE Motorized 01"
+		location = 846
+		division_template = "VIE Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "VIE Infantry 02"
+		location = 3957
+		division_template = "VIE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "VIE Infantry 03"
+		location = 9969
+		division_template = "VIE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "VIE Infantry 04"
+		location = 1571
+		division_template = "VIE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "VIE Motorized 05"
+		location = 5701
+		division_template = "VIE Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "VIE Infantry 06"
+		location = 5783
+		division_template = "VIE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "VIE Infantry 07"
+		location = 6716
+		division_template = "VIE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "VIE Infantry 08"
+		location = 2364
+		division_template = "VIE Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "VIE Motorized 09"
+		location = 7549
+		division_template = "VIE Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

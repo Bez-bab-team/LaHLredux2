@@ -1,0 +1,640 @@
+PC_ready_KOR = {
+	if = {
+		limit = {
+			owns_state = 497
+			NOT = {
+				has_country_flag = PC_fleet
+			}
+		}
+		set_country_flag = PC_fleet
+		set_variable = {
+			PC_fleet_last = 15
+		}
+		set_technology = {
+			transport = 1
+			landing_craft = 1
+			outdated_modern_corvette = 1
+			marines = 1
+			basic_battery = 1
+			early_ship_hull_light = 1
+			basic_torpedo = 1
+			basic_depth_charges = 1
+			basic_modern_corvette = 1
+			outdated_modern_frigate = 1
+			basic_modern_frigate = 1
+			outdated_modern_destroyer = 1
+			basic_modern_destroyer = 1
+			basic_ship_hull_light = 1
+			basic_light_battery = 1
+			improved_ship_torpedo_launcher = 1
+			improved_depth_charges = 1
+			sonar = 1
+		}
+		if = {
+			limit = {
+				has_dlc = "Man the Guns"
+			}
+			set_technology = {
+				mtg_transport = 1
+				mtg_landing_craft = 1
+			}
+		}
+		create_equipment_variant = {
+			name = "KOR Coastal Escort"
+			type = modern_corvette_2
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery_2
+				fixed_ship_anti_air_slot = empty
+				fixed_ship_fire_control_system_slot = ship_sonar_1
+				fixed_ship_radar_slot = empty
+				fixed_ship_torpedo_slot = ship_torpedo_2
+				fixed_ship_engine_slot = light_ship_engine_2
+				mid_1_custom_slot = empty
+				rear_1_custom_slot = ship_depth_charge_2
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = convoy_1
+			amount = 90
+			producer = KOR
+		}
+		load_oob = "PC_fleet_KOR"
+		add_equipment_production = {
+			equipment = {
+				type = modern_corvette_2
+				creator = KOR
+				version_name = "KOR Coastal Escort"
+			}
+			requested_factories = 4
+			amount = 100
+			progress = 0.65
+		}
+		set_country_flag = PC_shipyard_review
+		log = "[GetDateText] LHL_NAVY KOR fleet and escort construction"
+		add_dynamic_modifier = {
+			modifier = PC_landings
+		}
+		add_dynamic_modifier = {
+			modifier = PC_escort_range
+		}
+		if = {
+			limit = {
+				num_divisions < 1
+				owns_state = 488
+				owns_state = 489
+				owns_state = 490
+				owns_state = 491
+				owns_state = 492
+				owns_state = 493
+				owns_state = 494
+				owns_state = 495
+				owns_state = 496
+				owns_state = 497
+				owns_state = 498
+				owns_state = 499
+				owns_state = 500
+				owns_state = 501
+				owns_state = 502
+				owns_state = 503
+				owns_state = 504
+				owns_state = 505
+				owns_state = 506
+				owns_state = 507
+			}
+			load_oob = "PC_KOR"
+		}
+	}
+}
+
+PC_ready_PHI = {
+	if = {
+		limit = {
+			owns_state = 1454
+			NOT = {
+				has_country_flag = PC_fleet
+			}
+		}
+		set_country_flag = PC_fleet
+		set_variable = {
+			PC_fleet_last = 14
+		}
+		set_technology = {
+			transport = 1
+			landing_craft = 1
+			outdated_modern_corvette = 1
+			marines = 1
+			basic_battery = 1
+			early_ship_hull_light = 1
+			basic_torpedo = 1
+			basic_depth_charges = 1
+			basic_modern_corvette = 1
+			outdated_modern_frigate = 1
+			basic_modern_frigate = 1
+			outdated_modern_destroyer = 1
+			basic_modern_destroyer = 1
+			basic_ship_hull_light = 1
+			basic_light_battery = 1
+			improved_ship_torpedo_launcher = 1
+			improved_depth_charges = 1
+			sonar = 1
+		}
+		if = {
+			limit = {
+				has_dlc = "Man the Guns"
+			}
+			set_technology = {
+				mtg_transport = 1
+				mtg_landing_craft = 1
+			}
+		}
+		create_equipment_variant = {
+			name = "PHI Coastal Escort"
+			type = modern_corvette_2
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery_2
+				fixed_ship_anti_air_slot = empty
+				fixed_ship_fire_control_system_slot = ship_sonar_1
+				fixed_ship_radar_slot = empty
+				fixed_ship_torpedo_slot = ship_torpedo_2
+				fixed_ship_engine_slot = light_ship_engine_2
+				mid_1_custom_slot = empty
+				rear_1_custom_slot = ship_depth_charge_2
+			}
+		}
+		if = {
+			limit = {
+				controls_state = 1454
+				num_of_naval_factories < 3
+			}
+			1454 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = convoy_1
+			amount = 84
+			producer = PHI
+		}
+		load_oob = "PC_fleet_PHI"
+		add_equipment_production = {
+			equipment = {
+				type = modern_corvette_2
+				creator = PHI
+				version_name = "PHI Coastal Escort"
+			}
+			requested_factories = 2
+			amount = 100
+			progress = 0.65
+		}
+		set_country_flag = PC_shipyard_review
+		log = "[GetDateText] LHL_NAVY PHI fleet and escort construction"
+		add_dynamic_modifier = {
+			modifier = PC_landings
+		}
+		add_dynamic_modifier = {
+			modifier = PC_escort_range
+		}
+		if = {
+			limit = {
+				num_divisions < 1
+				owns_state = 781
+				owns_state = 782
+				owns_state = 783
+				owns_state = 1442
+				owns_state = 1443
+				owns_state = 1444
+				owns_state = 1445
+				owns_state = 1446
+				owns_state = 1447
+				owns_state = 1448
+				owns_state = 1451
+				owns_state = 1452
+				owns_state = 1453
+				owns_state = 1454
+				owns_state = 1455
+				owns_state = 1456
+				owns_state = 1458
+			}
+			load_oob = "PC_PHI"
+		}
+	}
+}
+
+PC_ready_JAP = {
+	if = {
+		limit = {
+			owns_state = 464
+			NOT = {
+				has_country_flag = PC_fleet
+			}
+		}
+		set_country_flag = PC_fleet
+		set_variable = {
+			PC_fleet_last = 12
+		}
+		set_technology = {
+			transport = 1
+			landing_craft = 1
+			outdated_modern_corvette = 1
+			marines = 1
+			basic_battery = 1
+			early_ship_hull_light = 1
+			basic_torpedo = 1
+			basic_depth_charges = 1
+		}
+		if = {
+			limit = {
+				has_dlc = "Man the Guns"
+			}
+			set_technology = {
+				mtg_transport = 1
+				mtg_landing_craft = 1
+			}
+		}
+		create_equipment_variant = {
+			name = "JAP Coastal Escort"
+			type = modern_corvette_1
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery_1
+				fixed_ship_anti_air_slot = empty
+				fixed_ship_fire_control_system_slot = empty
+				fixed_ship_radar_slot = empty
+				fixed_ship_torpedo_slot = ship_torpedo_1
+				fixed_ship_engine_slot = light_ship_engine_1
+				mid_1_custom_slot = empty
+				rear_1_custom_slot = ship_depth_charge_1
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = convoy_1
+			amount = 72
+			producer = JAP
+		}
+		load_oob = "PC_fleet_JAP"
+		add_equipment_production = {
+			equipment = {
+				type = modern_corvette_1
+				creator = JAP
+				version_name = "JAP Coastal Escort"
+			}
+			requested_factories = 5
+			amount = 100
+			progress = 0.65
+		}
+		set_country_flag = PC_shipyard_review
+		log = "[GetDateText] LHL_NAVY JAP fleet and escort construction"
+		add_dynamic_modifier = {
+			modifier = PC_landings
+		}
+		add_dynamic_modifier = {
+			modifier = PC_escort_range
+		}
+		if = {
+			limit = {
+				num_divisions < 1
+				owns_state = 443
+				owns_state = 444
+				owns_state = 445
+				owns_state = 446
+				owns_state = 447
+				owns_state = 448
+				owns_state = 449
+				owns_state = 450
+				owns_state = 451
+				owns_state = 458
+				owns_state = 459
+				owns_state = 460
+				owns_state = 461
+				owns_state = 462
+				owns_state = 464
+			}
+			load_oob = "PC_JAP"
+		}
+	}
+}
+
+PC_ready_JRT = {
+	if = {
+		limit = {
+			owns_state = 469
+			NOT = {
+				has_country_flag = PC_fleet
+			}
+		}
+		set_country_flag = PC_fleet
+		set_variable = {
+			PC_fleet_last = 12
+		}
+		set_technology = {
+			transport = 1
+			landing_craft = 1
+			outdated_modern_corvette = 1
+			marines = 1
+			basic_battery = 1
+			early_ship_hull_light = 1
+			basic_torpedo = 1
+			basic_depth_charges = 1
+		}
+		if = {
+			limit = {
+				has_dlc = "Man the Guns"
+			}
+			set_technology = {
+				mtg_transport = 1
+				mtg_landing_craft = 1
+			}
+		}
+		create_equipment_variant = {
+			name = "JRT Coastal Escort"
+			type = modern_corvette_1
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery_1
+				fixed_ship_anti_air_slot = empty
+				fixed_ship_fire_control_system_slot = empty
+				fixed_ship_radar_slot = empty
+				fixed_ship_torpedo_slot = ship_torpedo_1
+				fixed_ship_engine_slot = light_ship_engine_1
+				mid_1_custom_slot = empty
+				rear_1_custom_slot = ship_depth_charge_1
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = convoy_1
+			amount = 72
+			producer = JRT
+		}
+		load_oob = "PC_fleet_JRT"
+		add_equipment_production = {
+			equipment = {
+				type = modern_corvette_1
+				creator = JRT
+				version_name = "JRT Coastal Escort"
+			}
+			requested_factories = 3
+			amount = 100
+			progress = 0.65
+		}
+		set_country_flag = PC_shipyard_review
+		log = "[GetDateText] LHL_NAVY JRT fleet and escort construction"
+		add_dynamic_modifier = {
+			modifier = PC_landings
+		}
+		add_dynamic_modifier = {
+			modifier = PC_escort_range
+		}
+		if = {
+			limit = {
+				num_divisions < 1
+				owns_state = 455
+				owns_state = 456
+				owns_state = 465
+				owns_state = 468
+				owns_state = 469
+				owns_state = 470
+				owns_state = 474
+				owns_state = 476
+				owns_state = 479
+				owns_state = 480
+				owns_state = 482
+				owns_state = 484
+				owns_state = 486
+			}
+			load_oob = "PC_JRT"
+		}
+	}
+}
+
+PC_ready_PKL = {
+	if = {
+		limit = {
+			owns_state = 442
+			NOT = {
+				has_country_flag = PC_fleet
+			}
+		}
+		set_country_flag = PC_fleet
+		set_technology = {
+			transport = 1
+			landing_craft = 1
+			outdated_modern_corvette = 1
+			marines = 1
+			basic_battery = 1
+			early_ship_hull_light = 1
+			basic_torpedo = 1
+			basic_depth_charges = 1
+		}
+		if = {
+			limit = {
+				has_dlc = "Man the Guns"
+			}
+			set_technology = {
+				mtg_transport = 1
+				mtg_landing_craft = 1
+			}
+		}
+		create_equipment_variant = {
+			name = "PKL Coastal Escort"
+			type = modern_corvette_1
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery_1
+				fixed_ship_anti_air_slot = empty
+				fixed_ship_fire_control_system_slot = empty
+				fixed_ship_radar_slot = empty
+				fixed_ship_torpedo_slot = ship_torpedo_1
+				fixed_ship_engine_slot = light_ship_engine_1
+				mid_1_custom_slot = empty
+				rear_1_custom_slot = ship_depth_charge_1
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = convoy_1
+			amount = 35
+			producer = PKL
+		}
+		load_oob = "PC_fleet_PKL"
+		add_equipment_production = {
+			equipment = {
+				type = modern_corvette_1
+				creator = PKL
+				version_name = "PKL Coastal Escort"
+			}
+			requested_factories = 1
+			amount = 100
+			progress = 0.65
+		}
+		log = "[GetDateText] LHL_NAVY PKL fleet and escort construction"
+		add_dynamic_modifier = {
+			modifier = PC_landings
+		}
+		if = {
+			limit = {
+				num_divisions < 1
+				owns_state = 442
+			}
+			load_oob = "PC_PKL"
+		}
+	}
+}
+
+PC_ready_OKI = {
+	if = {
+		limit = {
+			owns_state = 487
+			NOT = {
+				has_country_flag = PC_fleet
+			}
+		}
+		set_country_flag = PC_fleet
+		set_technology = {
+			transport = 1
+			landing_craft = 1
+			outdated_modern_corvette = 1
+			marines = 1
+			basic_battery = 1
+			early_ship_hull_light = 1
+			basic_torpedo = 1
+			basic_depth_charges = 1
+		}
+		if = {
+			limit = {
+				has_dlc = "Man the Guns"
+			}
+			set_technology = {
+				mtg_transport = 1
+				mtg_landing_craft = 1
+			}
+		}
+		create_equipment_variant = {
+			name = "OKI Coastal Escort"
+			type = modern_corvette_1
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery_1
+				fixed_ship_anti_air_slot = empty
+				fixed_ship_fire_control_system_slot = empty
+				fixed_ship_radar_slot = empty
+				fixed_ship_torpedo_slot = ship_torpedo_1
+				fixed_ship_engine_slot = light_ship_engine_1
+				mid_1_custom_slot = empty
+				rear_1_custom_slot = ship_depth_charge_1
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = convoy_1
+			amount = 35
+			producer = OKI
+		}
+		load_oob = "PC_fleet_OKI"
+		add_equipment_production = {
+			equipment = {
+				type = modern_corvette_1
+				creator = OKI
+				version_name = "OKI Coastal Escort"
+			}
+			requested_factories = 1
+			amount = 100
+			progress = 0.65
+		}
+		log = "[GetDateText] LHL_NAVY OKI fleet and escort construction"
+		add_dynamic_modifier = {
+			modifier = PC_landings
+		}
+		if = {
+			limit = {
+				num_divisions < 1
+				owns_state = 487
+			}
+			load_oob = "PC_OKI"
+		}
+	}
+}
+
+PC_ready_RIS = {
+	if = {
+		limit = {
+			owns_state = 74
+			NOT = {
+				has_country_flag = PC_fleet
+			}
+		}
+		set_country_flag = PC_fleet
+		set_variable = {
+			PC_fleet_last = 8
+		}
+		set_technology = {
+			transport = 1
+			landing_craft = 1
+			outdated_modern_corvette = 1
+			marines = 1
+			basic_battery = 1
+			early_ship_hull_light = 1
+			basic_torpedo = 1
+			basic_depth_charges = 1
+		}
+		if = {
+			limit = {
+				has_dlc = "Man the Guns"
+			}
+			set_technology = {
+				mtg_transport = 1
+				mtg_landing_craft = 1
+			}
+		}
+		create_equipment_variant = {
+			name = "RIS Coastal Escort"
+			type = modern_corvette_1
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery_1
+				fixed_ship_anti_air_slot = empty
+				fixed_ship_fire_control_system_slot = empty
+				fixed_ship_radar_slot = empty
+				fixed_ship_torpedo_slot = ship_torpedo_1
+				fixed_ship_engine_slot = light_ship_engine_1
+				mid_1_custom_slot = empty
+				rear_1_custom_slot = ship_depth_charge_1
+			}
+		}
+		if = {
+			limit = {
+				controls_state = 74
+				num_of_naval_factories < 3
+			}
+			74 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = convoy_1
+			amount = 65
+			producer = RIS
+		}
+		load_oob = "PC_fleet_RIS"
+		add_equipment_production = {
+			equipment = {
+				type = modern_corvette_1
+				creator = RIS
+				version_name = "RIS Coastal Escort"
+			}
+			requested_factories = 2
+			amount = 100
+			progress = 0.65
+		}
+		set_country_flag = PC_shipyard_review
+		log = "[GetDateText] LHL_NAVY RIS fleet and escort construction"
+		add_dynamic_modifier = {
+			modifier = PC_landings
+		}
+		add_dynamic_modifier = {
+			modifier = PC_escort_range
+		}
+	}
+}

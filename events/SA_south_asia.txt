@@ -1,0 +1,137 @@
+add_namespace = LHL_SA
+
+country_event = {
+	id = LHL_SA.1
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = {
+				tag = PAK
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 573
+					owns_state = 574
+					owns_state = 576
+					owns_state = 1547
+				}
+				load_oob = "SA_PAK"
+			}
+		}
+		if = {
+			limit = {
+				tag = PNJ
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 575
+					owns_state = 1427
+					owns_state = 1548
+					owns_state = 1549
+					owns_state = 1550
+					owns_state = 1551
+				}
+				load_oob = "SA_PNJ"
+			}
+		}
+		if = {
+			limit = {
+				tag = SIN
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 572
+					owns_state = 1426
+					owns_state = 1545
+					owns_state = 1546
+				}
+				load_oob = "SA_SIN"
+			}
+		}
+		if = {
+			limit = {
+				tag = BLC
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 571
+					owns_state = 1423
+					owns_state = 1424
+					owns_state = 1425
+				}
+				load_oob = "SA_BLC"
+			}
+		}
+		if = {
+			limit = {
+				tag = IND
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 579
+					owns_state = 583
+					owns_state = 584
+					owns_state = 588
+					owns_state = 592
+					owns_state = 593
+					owns_state = 594
+					owns_state = 595
+					owns_state = 597
+					owns_state = 1402
+					owns_state = 1405
+					owns_state = 1406
+					owns_state = 1407
+					owns_state = 1408
+					owns_state = 1410
+					owns_state = 1412
+					owns_state = 1414
+					owns_state = 1415
+					owns_state = 1417
+					owns_state = 1418
+					owns_state = 1420
+					owns_state = 1525
+					owns_state = 1534
+					owns_state = 1536
+					owns_state = 1540
+					owns_state = 1541
+				}
+				load_oob = "SA_IND"
+			}
+		}
+		if = {
+			limit = {
+				tag = NPL
+			}
+			if = {
+				limit = {
+					num_divisions < 1
+					owns_state = 607
+					owns_state = 611
+					owns_state = 614
+					owns_state = 616
+					owns_state = 617
+					owns_state = 618
+				}
+				load_oob = "SA_NPL"
+			}
+		}
+	}
+}
+
+news_event = {
+	id = LHL_SA.10
+	title = LHL_SA.10.t
+	desc = LHL_SA.10.d
+	picture = GFX_news_event_generic_sign_treaty
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = LHL_SA.10.a
+	}
+}

@@ -1,0 +1,95 @@
+division_template = {
+	name = "EMI Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "EMI Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "EMI Motorized 01"
+		location = 13685
+		division_template = "EMI Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "EMI Infantry 02"
+		location = 9745
+		division_template = "EMI Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "EMI Infantry 03"
+		location = 743
+		division_template = "EMI Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "EMI Infantry 04"
+		location = 7034
+		division_template = "EMI Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "EMI Motorized 05"
+		location = 13756
+		division_template = "EMI Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "EMI Infantry 06"
+		location = 14010
+		division_template = "EMI Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "EMI Infantry 07"
+		location = 7883
+		division_template = "EMI Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

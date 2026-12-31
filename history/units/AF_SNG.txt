@@ -1,0 +1,81 @@
+division_template = {
+	name = "SNG Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "SNG Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "SNG Motorized 01"
+		location = 3947
+		division_template = "SNG Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SNG Infantry 02"
+		location = 845
+		division_template = "SNG Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SNG Infantry 03"
+		location = 3073
+		division_template = "SNG Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SNG Infantry 04"
+		location = 4689
+		division_template = "SNG Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "SNG Motorized 05"
+		location = 14511
+		division_template = "SNG Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

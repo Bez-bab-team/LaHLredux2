@@ -1,0 +1,224 @@
+LHL_name_region = {
+	if = {
+		limit = {
+			has_country_flag = RUS_putin_drunk
+		}
+		set_cosmetic_tag = LHL_REGION_KADYROV
+	}
+	else_if = {
+		limit = {
+			has_country_flag = RUS_bojko
+		}
+		set_cosmetic_tag = LHL_REGION_RNE_REPUBLIC
+	}
+	else_if = {
+		limit = {
+			has_country_flag = RUS_eurasian_socialist
+		}
+		set_cosmetic_tag = LHL_REGION_RWR_EURASIA
+	}
+	else_if = {
+		limit = {
+			tag = LEN
+		}
+		set_cosmetic_tag = LHL_REGION_LEN
+	}
+	else_if = {
+		limit = {
+			tag = NSU
+		}
+		set_cosmetic_tag = LHL_REGION_NSU
+	}
+	else_if = {
+		limit = {
+			tag = NRU
+		}
+		set_cosmetic_tag = LHL_REGION_NRU
+	}
+	else_if = {
+		limit = {
+			tag = MSC
+		}
+		set_cosmetic_tag = LHL_REGION_MSC
+	}
+	else_if = {
+		limit = {
+			tag = STM
+		}
+		set_cosmetic_tag = LHL_REGION_STM
+	}
+	else_if = {
+		limit = {
+			tag = FRS
+		}
+		set_cosmetic_tag = LHL_REGION_FRS
+	}
+	else_if = {
+		limit = {
+			tag = RTS
+		}
+		set_cosmetic_tag = LHL_REGION_RTS
+	}
+	else_if = {
+		limit = {
+			tag = RNE
+		}
+		set_cosmetic_tag = LHL_REGION_RNE
+	}
+	else_if = {
+		limit = {
+			tag = UST
+		}
+		set_cosmetic_tag = LHL_REGION_UST
+	}
+	else_if = {
+		limit = {
+			tag = BAL
+		}
+		set_cosmetic_tag = LHL_REGION_BAL
+	}
+	else_if = {
+		limit = {
+			tag = ACH
+		}
+		set_cosmetic_tag = LHL_REGION_ACH
+	}
+	else_if = {
+		limit = {
+			tag = COU
+		}
+		set_cosmetic_tag = LHL_REGION_COU
+	}
+	else_if = {
+		limit = {
+			tag = STR
+		}
+		set_cosmetic_tag = LHL_REGION_STR
+	}
+	else_if = {
+		limit = {
+			tag = RGD
+		}
+		set_cosmetic_tag = LHL_REGION_RGD
+	}
+	else_if = {
+		limit = {
+			tag = KAL
+		}
+		set_cosmetic_tag = LHL_REGION_KAL
+	}
+	else_if = {
+		limit = {
+			tag = UFC
+		}
+		set_cosmetic_tag = LHL_REGION_UFC
+	}
+	else_if = {
+		limit = {
+			tag = RWR
+		}
+		set_cosmetic_tag = LHL_REGION_RWR
+	}
+	else_if = {
+		limit = {
+			tag = EKB
+		}
+		set_cosmetic_tag = LHL_REGION_EKB
+	}
+	else_if = {
+		limit = {
+			tag = GOR
+		}
+		set_cosmetic_tag = LHL_REGION_GOR
+	}
+	else_if = {
+		limit = {
+			tag = VER
+		}
+		set_cosmetic_tag = LHL_REGION_VER
+	}
+	else_if = {
+		limit = {
+			tag = NZZ
+		}
+		set_cosmetic_tag = LHL_REGION_NZZ
+	}
+	else_if = {
+		limit = {
+			tag = KAZ
+		}
+		set_cosmetic_tag = LHL_REGION_KAZ_EMPIRE
+	}
+	else_if = {
+		limit = {
+			tag = RNG
+		}
+		set_cosmetic_tag = LHL_REGION_RNG
+	}
+	else_if = {
+		limit = {
+			tag = RLF
+		}
+		set_cosmetic_tag = LHL_REGION_RLF
+	}
+	else_if = {
+		limit = {
+			tag = TVA
+		}
+		set_cosmetic_tag = LHL_REGION_TVA
+	}
+	else_if = {
+		limit = {
+			tag = NVS
+		}
+		set_cosmetic_tag = LHL_REGION_NVS
+	}
+	else_if = {
+		limit = {
+			tag = KRS
+		}
+		set_cosmetic_tag = LHL_REGION_KRS
+	}
+	else_if = {
+		limit = {
+			tag = IRK
+		}
+		set_cosmetic_tag = LHL_REGION_IRK
+	}
+	else_if = {
+		limit = {
+			tag = NOD
+		}
+		set_cosmetic_tag = LHL_REGION_NOD
+	}
+	else_if = {
+		limit = {
+			tag = RZD
+		}
+		set_cosmetic_tag = LHL_REGION_RZD
+	}
+	else_if = {
+		limit = {
+			tag = CPU
+		}
+		set_cosmetic_tag = LHL_REGION_CPU
+	}
+	else_if = {
+		limit = {
+			tag = GUL
+		}
+		set_cosmetic_tag = LHL_REGION_GUL
+	}
+	else_if = {
+		limit = {
+			tag = RIS
+		}
+		set_cosmetic_tag = LHL_REGION_RIS
+	}
+	else_if = {
+		limit = {
+			tag = SAH
+		}
+		set_cosmetic_tag = LHL_REGION_SAH
+	}
+}

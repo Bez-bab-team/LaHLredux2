@@ -1,0 +1,843 @@
+WE_white_march = {
+	set_global_flag = WE_white_march
+	set_global_flag = WE_blackout
+	set_cosmetic_tag = WE_blackout
+	add_dynamic_modifier = {
+		modifier = WE_white_march
+	}
+	annex_country = {
+		target = HOL
+		transfer_troops = no
+	}
+	annex_country = {
+		target = LUX
+		transfer_troops = no
+	}
+	country_event = {
+		id = LHL_WE.30
+		days = 90
+	}
+	log = "[GetDateText] LHL_LOWLANDS blackout"
+}
+
+WE_lowlands_open = {
+	set_global_flag = WE_lowlands_war
+	set_global_flag = WE_lowlands_time
+	set_global_flag = WE_lowlands_calm
+	every_country = {
+		limit = {
+			OR = {
+				tag = HOL
+				tag = FSP
+				tag = JST
+				tag = BEL
+				tag = AJG
+				tag = LUX
+			}
+		}
+		set_country_flag = WE_lowlands_side
+		if = {
+			limit = {
+				is_major = no
+			}
+			set_country_flag = WE_clique_major
+			set_major = yes
+		}
+	}
+	WE_clique_fronts = yes
+}
+
+WE_lowlands_win = {
+	clr_global_flag = WE_lowlands_war
+	clr_global_flag = WE_lowlands_time
+	clr_global_flag = WE_lowlands_calm
+	set_global_flag = WE_lowlands_finished
+	every_country = {
+		limit = {
+			has_country_flag = WE_lowlands_side
+		}
+		clr_country_flag = WE_lowlands_side
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = WE_campaign_fatigue
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = WE_campaign_fatigue
+			}
+		}
+		clear_variable = WE_points
+		if = {
+			limit = {
+				has_country_flag = WE_clique_major
+			}
+			clr_country_flag = WE_clique_major
+			set_major = no
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				tag = HOL
+			}
+			country_exists = HOL
+		}
+		annex_country = {
+			target = HOL
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				tag = BEL
+			}
+			country_exists = BEL
+		}
+		annex_country = {
+			target = BEL
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				tag = LUX
+			}
+			country_exists = LUX
+		}
+		annex_country = {
+			target = LUX
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				tag = FSP
+			}
+			country_exists = FSP
+		}
+		annex_country = {
+			target = FSP
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				tag = JST
+			}
+			country_exists = JST
+		}
+		annex_country = {
+			target = JST
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				tag = AJG
+			}
+			country_exists = AJG
+		}
+		annex_country = {
+			target = AJG
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = {
+			tag = FSP
+		}
+		HOL = {
+			add_state_core = 298
+			transfer_state = 298
+		}
+		HOL = {
+			annex_country = {
+				target = FSP
+				transfer_troops = yes
+			}
+			clr_country_flag = WE_mabel
+			clr_country_flag = WE_michel
+			set_country_flag = WE_florens
+			set_politics = {
+				ruling_party = millenarism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = millenarism
+				popularity = 1.0
+			}
+			create_country_leader = {
+				name = "Florens van der Spek"
+				picture = "gfx/leaders/HOL/Portrait_HOL_Florens_Van_Der_Spek.dds"
+				ideology = religious_millennialism
+				traits = {
+				}
+			}
+			WE_lowlands_government = yes
+		}
+	}
+	else_if = {
+		limit = {
+			tag = JST
+		}
+		HOL = {
+			add_state_core = 298
+			transfer_state = 298
+		}
+		HOL = {
+			annex_country = {
+				target = JST
+				transfer_troops = yes
+			}
+			clr_country_flag = WE_mabel
+			clr_country_flag = WE_michel
+			set_country_flag = WE_joost
+			set_politics = {
+				ruling_party = right_populism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = right_populism
+				popularity = 1.0
+			}
+			create_country_leader = {
+				name = "Joost Klein"
+				picture = "gfx/leaders/HOL/Portrait_HOL_Joost_Klein.dds"
+				ideology = social_conservatism
+				traits = {
+				}
+			}
+			WE_lowlands_government = yes
+		}
+	}
+	else_if = {
+		limit = {
+			tag = AJG
+		}
+		BEL = {
+			add_state_core = 290
+			transfer_state = 290
+		}
+		BEL = {
+			annex_country = {
+				target = AJG
+				transfer_troops = yes
+			}
+			clr_country_flag = WE_mabel
+			clr_country_flag = WE_michel
+			set_country_flag = WE_jager
+			set_politics = {
+				ruling_party = socialism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = socialism
+				popularity = 1.0
+			}
+			create_country_leader = {
+				name = "Anton Jager"
+				picture = "gfx/leaders/BEL/Portrait_BEL_Anton_Jager.dds"
+				ideology = labor_socialism
+				traits = {
+				}
+			}
+			WE_lowlands_government = yes
+		}
+	}
+	else = {
+		WE_lowlands_government = yes
+	}
+}
+
+WE_lowlands_arbitration = {
+	set_variable = {
+		global.WE_high = -1
+	}
+	every_country = {
+		limit = {
+			has_country_flag = WE_lowlands_side
+			has_capitulated = no
+			is_subject = no
+		}
+		set_variable = {
+			WE_points = 0
+		}
+		every_controlled_state = {
+			limit = {
+				has_state_flag = WE_lowlands
+			}
+			PREV = {
+				add_to_variable = {
+					WE_points = 1
+				}
+			}
+			if = {
+				limit = {
+					has_state_flag = WE_objective
+				}
+				PREV = {
+					add_to_variable = {
+						WE_points = 4
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					WE_points > global.WE_high
+				}
+			}
+			set_variable = {
+				global.WE_high = WE_points
+			}
+		}
+	}
+	random_country = {
+		limit = {
+			has_country_flag = WE_lowlands_side
+			has_capitulated = no
+			is_subject = no
+			check_variable = {
+				WE_points = global.WE_high
+			}
+		}
+		WE_lowlands_win = yes
+	}
+	clear_variable = global.WE_high
+}
+
+WE_raise_cliques = {
+	clr_global_flag = WE_blackout
+	remove_dynamic_modifier = {
+		modifier = WE_white_march
+	}
+	set_global_flag = WE_belgium_ready
+	log = "[GetDateText] LHL_LOWLANDS six cliques"
+	HOL = {
+		add_state_core = 298
+		transfer_state = 298
+		add_state_core = 297
+		transfer_state = 297
+		add_state_core = 300
+		transfer_state = 300
+	}
+	FSP = {
+		add_state_core = 294
+		transfer_state = 294
+		add_state_core = 295
+		transfer_state = 295
+		add_state_core = 296
+		transfer_state = 296
+		add_state_core = 299
+		transfer_state = 299
+	}
+	JST = {
+		add_state_core = 305
+		transfer_state = 305
+		add_state_core = 304
+		transfer_state = 304
+		add_state_core = 303
+		transfer_state = 303
+		add_state_core = 302
+		transfer_state = 302
+		add_state_core = 301
+		transfer_state = 301
+	}
+	AJG = {
+		add_state_core = 290
+		transfer_state = 290
+		add_state_core = 289
+		transfer_state = 289
+		add_state_core = 291
+		transfer_state = 291
+		add_state_core = 292
+		transfer_state = 292
+		add_state_core = 293
+		transfer_state = 293
+	}
+	LUX = {
+		add_state_core = 284
+		transfer_state = 284
+	}
+	HOL = {
+		set_capital = {
+			state = 298
+		}
+		set_cosmetic_tag = WE_clique_HOL
+		set_country_flag = WE_mabel
+		set_politics = {
+			ruling_party = neocameralism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = neocameralism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Mabel I van Oranje"
+			picture = "gfx/leaders/HOL/Portrait_HOL_Mabel_i.dds"
+			ideology = neo_reaction
+			traits = {
+			}
+		}
+		if = {
+			limit = {
+				num_divisions < 1
+			}
+			load_oob = "WE_guard_HOL"
+		}
+	}
+	FSP = {
+		set_capital = {
+			state = 294
+		}
+		set_cosmetic_tag = WE_clique_FSP
+		set_country_flag = WE_florens
+		if = {
+			limit = {
+				num_divisions < 1
+			}
+			load_oob = "WE_guard_FSP"
+		}
+	}
+	JST = {
+		set_capital = {
+			state = 305
+		}
+		set_cosmetic_tag = WE_clique_JST
+		set_country_flag = WE_joost
+		if = {
+			limit = {
+				num_divisions < 1
+			}
+			load_oob = "WE_guard_JST"
+		}
+	}
+	BEL = {
+		set_capital = {
+			state = 286
+		}
+		set_cosmetic_tag = WE_clique_BEL
+		set_country_flag = WE_michel
+		set_politics = {
+			ruling_party = national_bolshevism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = national_bolshevism
+			popularity = 1.0
+		}
+		promote_character = {
+			character = BEL_luc_michel
+			ideology = nazbol_gang
+		}
+		if = {
+			limit = {
+				num_divisions < 1
+			}
+			load_oob = "WE_guard_BEL"
+		}
+	}
+	AJG = {
+		set_capital = {
+			state = 290
+		}
+		set_cosmetic_tag = WE_clique_AJG
+		set_country_flag = WE_jager
+		if = {
+			limit = {
+				num_divisions < 1
+			}
+			load_oob = "WE_guard_AJG"
+		}
+	}
+	LUX = {
+		set_capital = {
+			state = 284
+		}
+		set_cosmetic_tag = WE_clique_LUX
+		set_politics = {
+			ruling_party = ur_fascism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = ur_fascism
+			popularity = 1.0
+		}
+		set_country_flag = WE_habsburg
+		if = {
+			limit = {
+				num_divisions < 1
+			}
+			load_oob = "WE_guard_LUX"
+		}
+	}
+}
+
+WE_clique_fronts = {
+	if = {
+		limit = {
+			country_exists = HOL
+			HOL = {
+				has_country_flag = WE_lowlands_side
+				has_capitulated = no
+			}
+		}
+		HOL = {
+			if = {
+				limit = {
+					country_exists = FSP
+					FSP = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = FSP
+					}
+				}
+				declare_war_on = {
+					target = FSP
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = {
+					country_exists = JST
+					JST = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = JST
+					}
+				}
+				declare_war_on = {
+					target = JST
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = {
+					country_exists = BEL
+					BEL = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = BEL
+					}
+				}
+				declare_war_on = {
+					target = BEL
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AJG
+					AJG = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = AJG
+					}
+				}
+				declare_war_on = {
+					target = AJG
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = {
+					country_exists = LUX
+					LUX = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = LUX
+					}
+				}
+				declare_war_on = {
+					target = LUX
+					type = annex_everything
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = FSP
+			FSP = {
+				has_country_flag = WE_lowlands_side
+				has_capitulated = no
+			}
+		}
+		FSP = {
+			if = {
+				limit = {
+					country_exists = JST
+					JST = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = JST
+					}
+				}
+				declare_war_on = {
+					target = JST
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = {
+					country_exists = BEL
+					BEL = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = BEL
+					}
+				}
+				declare_war_on = {
+					target = BEL
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AJG
+					AJG = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = AJG
+					}
+				}
+				declare_war_on = {
+					target = AJG
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = {
+					country_exists = LUX
+					LUX = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = LUX
+					}
+				}
+				declare_war_on = {
+					target = LUX
+					type = annex_everything
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = JST
+			JST = {
+				has_country_flag = WE_lowlands_side
+				has_capitulated = no
+			}
+		}
+		JST = {
+			if = {
+				limit = {
+					country_exists = BEL
+					BEL = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = BEL
+					}
+				}
+				declare_war_on = {
+					target = BEL
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = {
+					country_exists = AJG
+					AJG = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = AJG
+					}
+				}
+				declare_war_on = {
+					target = AJG
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = {
+					country_exists = LUX
+					LUX = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = LUX
+					}
+				}
+				declare_war_on = {
+					target = LUX
+					type = annex_everything
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = BEL
+			BEL = {
+				has_country_flag = WE_lowlands_side
+				has_capitulated = no
+			}
+		}
+		BEL = {
+			if = {
+				limit = {
+					country_exists = AJG
+					AJG = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = AJG
+					}
+				}
+				declare_war_on = {
+					target = AJG
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = {
+					country_exists = LUX
+					LUX = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = LUX
+					}
+				}
+				declare_war_on = {
+					target = LUX
+					type = annex_everything
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			country_exists = AJG
+			AJG = {
+				has_country_flag = WE_lowlands_side
+				has_capitulated = no
+			}
+		}
+		AJG = {
+			if = {
+				limit = {
+					country_exists = LUX
+					LUX = {
+						has_country_flag = WE_lowlands_side
+						has_capitulated = no
+					}
+					NOT = {
+						has_war_with = LUX
+					}
+				}
+				declare_war_on = {
+					target = LUX
+					type = annex_everything
+				}
+			}
+		}
+	}
+}
+
+WE_lowlands_government = {
+	every_owned_state = {
+		limit = {
+			has_state_flag = WE_lowlands
+		}
+		add_core_of = PREV
+	}
+	set_country_flag = WE_lowlands_victor
+	if = {
+		limit = {
+			tag = HOL
+		}
+		if = {
+			limit = {
+				owns_state = 298
+			}
+			set_capital = {
+				state = 298
+			}
+		}
+		set_cosmetic_tag = WE_lowlands
+	}
+	if = {
+		limit = {
+			tag = BEL
+		}
+		if = {
+			limit = {
+				owns_state = 290
+			}
+			set_capital = {
+				state = 290
+			}
+		}
+		set_cosmetic_tag = WE_lowlands
+	}
+	if = {
+		limit = {
+			tag = LUX
+		}
+		if = {
+			limit = {
+				owns_state = 284
+			}
+			set_capital = {
+				state = 284
+			}
+		}
+		set_cosmetic_tag = WE_empire
+	}
+	set_country_flag = WE_after_war
+	if = {
+		limit = {
+			has_dynamic_modifier = {
+				modifier = WE_capital_guard
+			}
+		}
+		remove_dynamic_modifier = {
+			modifier = WE_capital_guard
+		}
+	}
+}

@@ -1,0 +1,175 @@
+﻿units = {
+	fleet = {
+		name = "KOR Fleet"
+		naval_base = 3123
+		task_force = {
+			name = "KOR Escort Group"
+			location = 3123
+			ship = {
+				name = "KOR 01"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 02"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 03"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 04"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 05"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 06"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 07"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 08"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 09"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 10"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 11"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 12"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 13"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 14"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+			ship = {
+				name = "KOR 15"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+		}
+	}
+}

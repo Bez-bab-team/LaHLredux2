@@ -1,0 +1,74 @@
+division_template = {
+	name = "PAL Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "PAL Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "PAL Motorized 01"
+		location = 8875
+		division_template = "PAL Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "PAL Infantry 02"
+		location = 13609
+		division_template = "PAL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "PAL Infantry 03"
+		location = 4107
+		division_template = "PAL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "PAL Infantry 04"
+		location = 5554
+		division_template = "PAL Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

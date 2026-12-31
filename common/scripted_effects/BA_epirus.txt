@@ -1,0 +1,650 @@
+BA_italian_invasion = {
+	clr_global_flag = BA_epirus_ready
+	set_global_flag = BA_italian_campaign
+	set_global_flag = BA_deadline
+	set_variable = {
+		global.BA_members = 0
+	}
+	set_variable = {
+		global.BA_surrenders = 0
+	}
+	every_country = {
+		limit = {
+			OR = {
+				OR = {
+					tag = GRE
+					tag = ALB
+					tag = BUL
+					tag = MAC
+					tag = ATH
+				}
+				AND = {
+					tag = VNZ
+					has_global_flag = BA_venetian_ally
+				}
+				is_in_faction_with = GRE
+				is_in_faction_with = ALB
+			}
+		}
+		set_country_flag = BA_expedition
+		clr_country_flag = BA_surrendered
+		if = {
+			limit = {
+				is_major = no
+			}
+			set_country_flag = BA_promoted
+			set_major = yes
+		}
+		add_to_variable = {
+			global.BA_members = 1
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				any_state = {
+					has_state_flag = BA_italy
+					NOT = {
+						has_state_flag = BA_home_SIC
+					}
+					owner = {
+						BA_libyan_holder = yes
+					}
+				}
+			}
+		}
+		set_global_flag = BA_island_only
+	}
+	every_state = {
+		limit = {
+			BA_target_available = yes
+		}
+		set_state_flag = BA_target
+		set_variable = {
+			BA_origin = owner
+		}
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_target
+		}
+		owner = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = BA_expedition
+					}
+				}
+				set_country_flag = BA_opposition
+				if = {
+					limit = {
+						is_subject = yes
+					}
+					overlord = {
+						set_country_flag = BA_opposition
+					}
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			UAS = {
+				has_country_flag = BA_opposition
+			}
+		}
+		set_global_flag = BA_tripoli_involved
+		every_possible_country = {
+			limit = {
+				tag = AND
+			}
+			if = {
+				limit = {
+					has_country_flag = WE_gordillo
+				}
+				set_country_flag = BA_opposition
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_opposition
+			OR = {
+				tag = LZO
+				tag = LUM
+				tag = PAD
+				tag = TYR
+				tag = TUS
+				tag = VNZ
+				tag = SIC
+				tag = SAN
+			}
+		}
+		if = {
+			limit = {
+				is_major = no
+			}
+			set_country_flag = BA_promoted
+			set_major = yes
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_opposition
+			is_subject = no
+		}
+		ALB = {
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = PREV
+					}
+				}
+				declare_war_on = {
+					target = PREV
+					type = annex_everything
+				}
+			}
+		}
+		every_country = {
+			limit = {
+				has_country_flag = BA_expedition
+				NOT = {
+					tag = ALB
+				}
+				NOT = {
+					has_war_with = PREV
+				}
+			}
+			add_to_war = {
+				targeted_alliance = ALB
+				enemy = PREV
+				hostility_reason = asked_to_join
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_opposition
+			is_subject = yes
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_war_with = ALB
+				}
+				overlord = {
+					has_war_with = ALB
+				}
+			}
+			overlord = {
+				PREV = {
+					add_to_war = {
+						targeted_alliance = PREV
+						enemy = ALB
+						hostility_reason = asked_to_join
+					}
+				}
+			}
+		}
+	}
+	ALB = {
+		activate_mission = BA_conquest_of_italy
+	}
+	GRE = {
+		activate_mission = BA_conquest_of_italy
+	}
+}
+
+BA_exit_italy = {
+	clr_global_flag = BA_italian_campaign
+	clr_global_flag = BA_deadline
+	set_global_flag = BA_expedition_ended
+	every_country = {
+		limit = {
+			has_country_flag = BA_expedition
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = BA_opposition
+			}
+			white_peace = PREV
+		}
+	}
+	GRE = {
+		if = {
+			limit = {
+				has_active_mission = BA_conquest_of_italy
+			}
+			remove_mission = BA_conquest_of_italy
+		}
+	}
+	ALB = {
+		if = {
+			limit = {
+				has_active_mission = BA_conquest_of_italy
+			}
+			remove_mission = BA_conquest_of_italy
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				has_country_flag = BA_expedition
+				has_country_flag = BA_opposition
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = BA_promoted
+			}
+			clr_country_flag = BA_promoted
+			set_major = no
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				282 = {
+					owner = {
+						tag = ATH
+					}
+				}
+			}
+		}
+		ATH = {
+			add_state_core = 282
+			transfer_state = 282
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				ATH = {
+					controls_state = 282
+				}
+			}
+		}
+		ATH = {
+			set_state_controller = 282
+		}
+	}
+}
+
+BA_tidy_italy = {
+	every_country = {
+		limit = {
+			has_country_flag = BA_expedition
+		}
+		clr_country_flag = BA_expedition
+		clr_country_flag = BA_surrendered
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_opposition
+		}
+		clr_country_flag = BA_opposition
+		clr_country_flag = BA_out
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_target
+		}
+		clr_state_flag = BA_target
+		clr_state_flag = BA_conceded
+		clear_variable = BA_origin
+	}
+	clear_variable = global.BA_members
+	clear_variable = global.BA_surrenders
+}
+
+BA_partition_italy = {
+	BA_exit_italy = yes
+	set_global_flag = BA_italy_taken
+	every_state = {
+		limit = {
+			has_state_flag = BA_target
+			has_state_flag = BA_epirote_south
+			NOT = {
+				is_owned_by = ALB
+			}
+		}
+		add_core_of = ALB
+		transfer_state_to = ALB
+	}
+	GRE = {
+		add_state_core = 1488
+		transfer_state = 1488
+	}
+	every_state = {
+		limit = {
+			has_state_flag = BA_target
+			NOT = {
+				has_state_flag = BA_epirote_south
+			}
+			NOT = {
+				state = 1488
+			}
+			NOT = {
+				is_owned_by = PAD
+			}
+		}
+		add_core_of = PAD
+		transfer_state_to = PAD
+	}
+	PAD = {
+		if = {
+			limit = {
+				owns_state = 124
+			}
+			set_capital = {
+				state = 124
+			}
+		}
+		set_cosmetic_tag = BA_northern_italy
+	}
+	GRE = {
+		BA_make_client_PAD = yes
+	}
+	ALB = {
+		if = {
+			limit = {
+				owns_state = 253
+			}
+			set_capital = {
+				state = 253
+			}
+		}
+	}
+	BA_tidy_italy = yes
+}
+
+BA_retreat = {
+	BA_exit_italy = yes
+	set_global_flag = BA_expelled
+	every_state = {
+		limit = {
+			has_state_flag = BA_target
+			owner = {
+				has_country_flag = BA_expedition
+			}
+			NOT = {
+				is_owned_by = var:BA_origin
+			}
+		}
+		transfer_state_to = var:BA_origin
+	}
+	BA_tidy_italy = yes
+}
+
+BA_counterattack = {
+	BA_exit_italy = yes
+	set_global_flag = BA_libyan_countervictory
+	every_country = {
+		limit = {
+			has_country_flag = BA_expedition
+			NOT = {
+				tag = ATH
+			}
+		}
+		CE_leave_bloc = yes
+		CE_finish_bloc = yes
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_expedition
+			NOT = {
+				tag = ATH
+			}
+		}
+		UAS = {
+			puppet = PREV
+		}
+	}
+	BA_tidy_italy = yes
+}
+
+BA_expedition_loss = {
+	set_country_flag = BA_surrendered
+	add_to_variable = {
+		global.BA_surrenders = 1
+	}
+	if = {
+		limit = {
+			tag = ATH
+		}
+		set_global_flag = BA_athos_fell
+	}
+	if = {
+		limit = {
+			BA_libyan_counteroffensive = yes
+		}
+		BA_counterattack = yes
+	}
+}
+
+BA_monitor_italy = {
+	if = {
+		limit = {
+			UAS = {
+				has_country_flag = BA_opposition
+			}
+			UAS = {
+				NOT = {
+					has_country_flag = BA_out
+				}
+			}
+			OR = {
+				UAS = {
+					has_capitulated = yes
+				}
+				NOT = {
+					any_state = {
+						has_state_flag = BA_target
+						owner = {
+							BA_libyan_holder = yes
+						}
+						NOT = {
+							BA_secured = yes
+						}
+					}
+				}
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_target
+				owner = {
+					BA_libyan_holder = yes
+				}
+			}
+			set_state_flag = BA_conceded
+		}
+		every_country = {
+			limit = {
+				has_country_flag = BA_opposition
+				BA_libyan_holder = yes
+			}
+			every_enemy_country = {
+				limit = {
+					has_country_flag = BA_expedition
+				}
+				white_peace = PREV
+			}
+			set_country_flag = BA_out
+		}
+	}
+	if = {
+		limit = {
+			SPA = {
+				has_country_flag = BA_opposition
+			}
+			SPA = {
+				NOT = {
+					has_country_flag = BA_out
+				}
+			}
+			OR = {
+				SPA = {
+					has_capitulated = yes
+				}
+				NOT = {
+					any_state = {
+						has_state_flag = BA_target
+						owner = {
+							OR = {
+								tag = SPA
+								is_subject_of = SPA
+							}
+						}
+						NOT = {
+							BA_secured = yes
+						}
+					}
+				}
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_target
+				owner = {
+					OR = {
+						tag = SPA
+						is_subject_of = SPA
+					}
+				}
+			}
+			set_state_flag = BA_conceded
+		}
+		every_country = {
+			limit = {
+				has_country_flag = BA_opposition
+				OR = {
+					tag = SPA
+					is_subject_of = SPA
+				}
+			}
+			every_enemy_country = {
+				limit = {
+					has_country_flag = BA_expedition
+				}
+				white_peace = PREV
+			}
+			set_country_flag = BA_out
+		}
+	}
+	if = {
+		limit = {
+			POR = {
+				has_country_flag = BA_opposition
+			}
+			POR = {
+				NOT = {
+					has_country_flag = BA_out
+				}
+			}
+			OR = {
+				POR = {
+					has_capitulated = yes
+				}
+				NOT = {
+					any_state = {
+						has_state_flag = BA_target
+						owner = {
+							OR = {
+								tag = POR
+								is_subject_of = POR
+							}
+						}
+						NOT = {
+							BA_secured = yes
+						}
+					}
+				}
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = BA_target
+				owner = {
+					OR = {
+						tag = POR
+						is_subject_of = POR
+					}
+				}
+			}
+			set_state_flag = BA_conceded
+		}
+		every_country = {
+			limit = {
+				has_country_flag = BA_opposition
+				OR = {
+					tag = POR
+					is_subject_of = POR
+				}
+			}
+			every_enemy_country = {
+				limit = {
+					has_country_flag = BA_expedition
+				}
+				white_peace = PREV
+			}
+			set_country_flag = BA_out
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = BA_opposition
+			NOT = {
+				has_country_flag = BA_out
+			}
+			has_capitulated = yes
+			is_subject = no
+			OR = {
+				tag = LZO
+				tag = LUM
+				tag = PAD
+				tag = TYR
+				tag = TUS
+				tag = VNZ
+				tag = SIC
+				tag = SAN
+			}
+		}
+		every_owned_state = {
+			limit = {
+				has_state_flag = BA_target
+			}
+			set_state_flag = BA_conceded
+		}
+		every_enemy_country = {
+			limit = {
+				has_country_flag = BA_expedition
+			}
+			white_peace = PREV
+		}
+		set_country_flag = BA_out
+	}
+	if = {
+		limit = {
+			BA_all_italy = yes
+		}
+		BA_partition_italy = yes
+	}
+	else_if = {
+		limit = {
+			BA_libyan_counteroffensive = yes
+		}
+		BA_counterattack = yes
+	}
+}
+
+BA_deadline = {
+	BA_monitor_italy = yes
+	if = {
+		limit = {
+			has_global_flag = BA_italian_campaign
+		}
+		BA_retreat = yes
+	}
+}

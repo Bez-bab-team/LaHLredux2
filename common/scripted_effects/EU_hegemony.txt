@@ -1,0 +1,636 @@
+EU_review = {
+	if = {
+		limit = {
+			has_country_flag = EU_opponent
+			NOT = {
+				has_country_flag = EU_chosen
+			}
+		}
+		set_country_flag = EU_chosen
+		EU_choose = yes
+	}
+}
+
+EU_counter = {
+	if = {
+		limit = {
+			any_country = {
+				has_country_flag = EU_opponent
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+			}
+		}
+		random_country = {
+			limit = {
+				has_country_flag = EU_opponent
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+			}
+			EU_choose = yes
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = EU_opponent
+		}
+		clr_country_flag = EU_opponent
+	}
+	set_global_flag = EU_reversal
+}
+
+EU_complete = {
+	set_global_flag = EU_settled
+	set_country_flag = EU_continental_winner
+	news_event = {
+		id = LHL_EU.1
+	}
+	if = {
+		limit = {
+			has_country_flag = CE_haider_empire
+		}
+		EU_greater_germany = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = CE_wuppesahl
+			tag = GER
+		}
+		EU_districts = yes
+	}
+	else_if = {
+		limit = {
+			EU_total = yes
+		}
+		every_other_country = {
+			limit = {
+				has_country_flag = EU_acquired
+				is_subject_of = PREV
+				any_owned_state = {
+					has_state_flag = EU_europe
+				}
+			}
+			PREV = {
+				if = {
+					limit = {
+						country_exists = PREV
+						NOT = {
+							tag = PREV
+						}
+					}
+					annex_country = {
+						target = PREV
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+		every_owned_state = {
+			add_core_of = PREV
+		}
+		if = {
+			limit = {
+				has_country_flag = CE_baerbock
+			}
+			CE_federation = yes
+		}
+		else = {
+			set_cosmetic_tag = EU_continental
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = CE_command
+		}
+		set_cosmetic_tag = EU_command
+	}
+	else_if = {
+		limit = {
+			has_country_flag = WE_michel
+		}
+		set_cosmetic_tag = EU_people
+	}
+	if = {
+		limit = {
+			has_country_flag = CE_rottgen
+		}
+		if = {
+			limit = {
+				is_subject = no
+				is_in_faction = no
+			}
+			create_faction_from_template = {
+				template = faction_template_generic
+				name = EU_union
+			}
+		}
+		set_country_flag = AF_victory_roettgen
+		CE_rottgen_invites = yes
+	}
+	else_if = {
+		limit = {
+			has_country_flag = WE_joost
+		}
+		set_country_flag = AF_victory_klein
+	}
+	else_if = {
+		limit = {
+			has_country_flag = CE_eu_alignment
+		}
+		set_country_flag = AF_victory_new_eu
+	}
+	else_if = {
+		limit = {
+			has_country_flag = WE_felipe
+		}
+		set_country_flag = AF_victory_felipe
+	}
+	if = {
+		limit = {
+			EU_elective = yes
+		}
+		if = {
+			limit = {
+				is_subject = no
+				is_in_faction = no
+			}
+			create_faction_from_template = {
+				template = faction_template_generic
+				name = EU_union
+			}
+		}
+		every_other_country = {
+			limit = {
+				any_owned_state = {
+					has_state_flag = EU_europe
+				}
+				is_subject = no
+				has_capitulated = no
+				is_in_faction = no
+				NOT = {
+					EU_protected = yes
+				}
+			}
+			PREV = {
+				add_to_faction = PREV
+			}
+		}
+	}
+}
+
+EU_start_first = {
+	log = "[GetDateText] LHL_WARS opening EU_start_first"
+	set_global_flag = EU_first_open
+	every_country = {
+		limit = {
+			has_country_flag = EU_hegemon
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 112
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 1
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = EU_opponent
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 112
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 112
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+EU_end_first = {
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 112
+			}
+			OR = {
+				has_country_flag = AF_beaten
+				has_capitulated = yes
+			}
+			has_war = yes
+		}
+		LHL_complete_defeat = yes
+	}
+	clr_global_flag = EU_first_open
+	every_state = {
+		limit = {
+			has_state_flag = LHL_front_tracked
+			check_variable = {
+				LHL_front = 112
+			}
+		}
+		LHL_state_settlement = yes
+	}
+	set_global_flag = EU_first_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 112
+			}
+		}
+		AF_stand_down = yes
+	}
+}
+
+EU_resolve_first = {
+	if = {
+		limit = {
+			has_global_flag = EU_first_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 112
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 112
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 112
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			EU_end_first = yes
+			set_global_flag = EU_first_side_1
+			every_country = {
+				limit = {
+					has_country_flag = EU_hegemon
+				}
+				every_other_country = {
+					limit = {
+						has_country_flag = EU_opponent
+						NOT = {
+							tag = PREV
+						}
+					}
+					clr_country_flag = EU_opponent
+					set_country_flag = EU_acquired
+					PREV = {
+						AF_protectorate_PREV = yes
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 112
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 112
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			EU_end_first = yes
+			set_global_flag = EU_first_side_2
+			EU_counter = yes
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 112
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			EU_end_first = yes
+			set_global_flag = EU_first_draw
+			every_country = {
+				limit = {
+					has_country_flag = EU_opponent
+				}
+				clr_country_flag = EU_opponent
+			}
+		}
+	}
+}
+
+EU_start_second_wave = {
+	log = "[GetDateText] LHL_WARS opening EU_start_second_wave"
+	set_global_flag = EU_second_wave_open
+	every_country = {
+		limit = {
+			has_country_flag = EU_hegemon
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 113
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 1
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = EU_opponent
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 113
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 113
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+EU_end_second_wave = {
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 113
+			}
+			OR = {
+				has_country_flag = AF_beaten
+				has_capitulated = yes
+			}
+			has_war = yes
+		}
+		LHL_complete_defeat = yes
+	}
+	clr_global_flag = EU_second_wave_open
+	every_state = {
+		limit = {
+			has_state_flag = LHL_front_tracked
+			check_variable = {
+				LHL_front = 113
+			}
+		}
+		LHL_state_settlement = yes
+	}
+	set_global_flag = EU_second_wave_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 113
+			}
+		}
+		AF_stand_down = yes
+	}
+}
+
+EU_resolve_second_wave = {
+	if = {
+		limit = {
+			has_global_flag = EU_second_wave_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 113
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 113
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 113
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			EU_end_second_wave = yes
+			set_global_flag = EU_second_wave_side_1
+			every_country = {
+				limit = {
+					has_country_flag = EU_hegemon
+				}
+				every_other_country = {
+					limit = {
+						has_country_flag = EU_opponent
+						NOT = {
+							tag = PREV
+						}
+					}
+					clr_country_flag = EU_opponent
+					set_country_flag = EU_acquired
+					PREV = {
+						AF_protectorate_PREV = yes
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 113
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 113
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			EU_end_second_wave = yes
+			set_global_flag = EU_second_wave_side_2
+			EU_counter = yes
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 113
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			EU_end_second_wave = yes
+			set_global_flag = EU_second_wave_draw
+			every_country = {
+				limit = {
+					has_country_flag = EU_opponent
+				}
+				clr_country_flag = EU_opponent
+			}
+		}
+	}
+}

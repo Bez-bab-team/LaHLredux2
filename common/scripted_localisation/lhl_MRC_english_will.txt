@@ -1,0 +1,239 @@
+defined_text = {
+	name = MRC_helmet_01_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 0
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_02_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 1
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_03_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 2
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_04_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 3
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_05_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 4
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_06_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 5
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_07_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 6
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_08_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 7
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_09_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 8
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_10_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 9
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_11_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 10
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_12_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 11
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_13_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 12
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_14_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 13
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_helmet_15_sprite
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries > 14
+			}
+		}
+		localization_key = "GFX_MRC_helmet_ready"
+	}
+	text = {
+		localization_key = "GFX_MRC_helmet_empty"
+	}
+}
+
+defined_text = {
+	name = MRC_militia_readiness
+	text = {
+		trigger = {
+			check_variable = {
+				MRC_paramilitaries = 1
+			}
+		}
+		localization_key = MRC_one_ready_tt
+	}
+	text = {
+		localization_key = MRC_number_ready_tt
+	}
+}

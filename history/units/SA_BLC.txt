@@ -1,0 +1,74 @@
+division_template = {
+	name = "BLC Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "BLC Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "BLC Motorized 01"
+		location = 5157
+		division_template = "BLC Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BLC Infantry 02"
+		location = 8851
+		division_template = "BLC Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BLC Infantry 03"
+		location = 13323
+		division_template = "BLC Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "BLC Infantry 04"
+		location = 13567
+		division_template = "BLC Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

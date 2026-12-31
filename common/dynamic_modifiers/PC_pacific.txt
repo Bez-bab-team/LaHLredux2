@@ -1,0 +1,16 @@
+PC_landings = {
+	naval_invasion_capacity = 14
+	naval_invasion_planning_bonus_speed = 0.6
+}
+
+PC_pressure = {
+	army_org_factor = -0.07
+}
+
+PC_attrition = {
+	army_defence_factor = -0.12
+}
+
+PC_escort_range = {
+	navy_max_range_factor = 1.0
+}

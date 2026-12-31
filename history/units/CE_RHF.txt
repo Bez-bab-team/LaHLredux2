@@ -1,0 +1,109 @@
+division_template = {
+	name = "RHF Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "RHF Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "RHF Motorized 01"
+		location = 10577
+		division_template = "RHF Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "RHF Infantry 02"
+		location = 5188
+		division_template = "RHF Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "RHF Infantry 03"
+		location = 8088
+		division_template = "RHF Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "RHF Infantry 04"
+		location = 8119
+		division_template = "RHF Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "RHF Motorized 05"
+		location = 10518
+		division_template = "RHF Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "RHF Infantry 06"
+		location = 10860
+		division_template = "RHF Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "RHF Infantry 07"
+		location = 2816
+		division_template = "RHF Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "RHF Infantry 08"
+		location = 10753
+		division_template = "RHF Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "RHF Motorized 09"
+		location = 10659
+		division_template = "RHF Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

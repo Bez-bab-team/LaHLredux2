@@ -1,0 +1,1044 @@
+LHL_front_late = {
+	has_country_flag = AF_combatant
+	NOT = {
+		has_country_flag = AF_beaten
+	}
+	OR = {
+		AND = {
+			check_variable = {
+				AF_front = 1
+			}
+			has_global_flag = AF_claimants_open
+			has_global_flag = {
+				flag = AF_claimants_open
+				days > 365
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 2
+			}
+			has_global_flag = AF_tribes_open
+			has_global_flag = {
+				flag = AF_tribes_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 3
+			}
+			has_global_flag = AF_sahara_open
+			has_global_flag = {
+				flag = AF_sahara_open
+				days > 365
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 4
+			}
+			has_global_flag = AF_rematch_open
+			has_global_flag = {
+				flag = AF_rematch_open
+				days > 373
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 5
+			}
+			has_global_flag = AF_algeria_open
+			has_global_flag = {
+				flag = AF_algeria_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 6
+			}
+			has_global_flag = AF_submission_open
+			has_global_flag = {
+				flag = AF_submission_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 7
+			}
+			has_global_flag = AF_maghreb_open
+			has_global_flag = {
+				flag = AF_maghreb_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 8
+			}
+			has_global_flag = AF_horn_open
+			has_global_flag = {
+				flag = AF_horn_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 9
+			}
+			has_global_flag = AF_congress_open
+			has_global_flag = {
+				flag = AF_congress_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 10
+			}
+			has_global_flag = AF_sahel_open
+			has_global_flag = {
+				flag = AF_sahel_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 11
+			}
+			has_global_flag = AF_coast_open
+			has_global_flag = {
+				flag = AF_coast_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 12
+			}
+			has_global_flag = AF_niger_open
+			has_global_flag = {
+				flag = AF_niger_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 13
+			}
+			has_global_flag = AF_cameroon_open
+			has_global_flag = {
+				flag = AF_cameroon_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 14
+			}
+			has_global_flag = AF_rivals_open
+			has_global_flag = {
+				flag = AF_rivals_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 15
+			}
+			has_global_flag = AF_breakaway_open
+			has_global_flag = {
+				flag = AF_breakaway_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 16
+			}
+			has_global_flag = AF_against_cameroon_open
+			has_global_flag = {
+				flag = AF_against_cameroon_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 17
+			}
+			has_global_flag = AF_car_open
+			has_global_flag = {
+				flag = AF_car_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 18
+			}
+			has_global_flag = AF_intervention_open
+			has_global_flag = {
+				flag = AF_intervention_open
+				days > 913
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 19
+			}
+			has_global_flag = AF_continental_open
+			has_global_flag = {
+				flag = AF_continental_open
+				days > 1278
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 20
+			}
+			has_global_flag = AF_europe_open
+			has_global_flag = {
+				flag = AF_europe_open
+				days > 913
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 70
+			}
+			has_global_flag = SA_federal_open
+			has_global_flag = {
+				flag = SA_federal_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 71
+			}
+			has_global_flag = SA_assisted_open
+			has_global_flag = {
+				flag = SA_assisted_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 72
+			}
+			has_global_flag = SA_invasion_open
+			has_global_flag = {
+				flag = SA_invasion_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 73
+			}
+			has_global_flag = SA_revolt_open
+			has_global_flag = {
+				flag = SA_revolt_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 74
+			}
+			has_global_flag = SA_nepal_open
+			has_global_flag = {
+				flag = SA_nepal_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 80
+			}
+			has_global_flag = SE_mekong_open
+			has_global_flag = {
+				flag = SE_mekong_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 81
+			}
+			has_global_flag = SE_intervention_open
+			has_global_flag = {
+				flag = SE_intervention_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 82
+			}
+			has_global_flag = SE_vietnam_open
+			has_global_flag = {
+				flag = SE_vietnam_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 83
+			}
+			has_global_flag = SE_thailand_open
+			has_global_flag = {
+				flag = SE_thailand_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 84
+			}
+			has_global_flag = SE_strait_open
+			has_global_flag = {
+				flag = SE_strait_open
+				days > 365
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 85
+			}
+			has_global_flag = SE_left_open
+			has_global_flag = {
+				flag = SE_left_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 86
+			}
+			has_global_flag = SE_right_open
+			has_global_flag = {
+				flag = SE_right_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 87
+			}
+			has_global_flag = SE_fronts_open
+			has_global_flag = {
+				flag = SE_fronts_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 88
+			}
+			has_global_flag = SE_mongtai_open
+			has_global_flag = {
+				flag = SE_mongtai_open
+				days > 273
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 89
+			}
+			has_global_flag = SE_bout_war_open
+			has_global_flag = {
+				flag = SE_bout_war_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 90
+			}
+			has_global_flag = SE_thai_war_open
+			has_global_flag = {
+				flag = SE_thai_war_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 91
+			}
+			has_global_flag = SE_bangladesh_open
+			has_global_flag = {
+				flag = SE_bangladesh_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 92
+			}
+			has_global_flag = SE_mainland_open
+			has_global_flag = {
+				flag = SE_mainland_open
+				days > 913
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 93
+			}
+			has_global_flag = SE_india_open
+			has_global_flag = {
+				flag = SE_india_open
+				days > 913
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 100
+			}
+			has_global_flag = ME_yemen_open
+			has_global_flag = {
+				flag = ME_yemen_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 101
+			}
+			has_global_flag = ME_syria_open
+			has_global_flag = {
+				flag = ME_syria_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 102
+			}
+			has_global_flag = ME_arabia_open
+			has_global_flag = {
+				flag = ME_arabia_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 103
+			}
+			has_global_flag = ME_israel_open
+			has_global_flag = {
+				flag = ME_israel_open
+				days > 365
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 104
+			}
+			has_global_flag = ME_hotwar_open
+			has_global_flag = {
+				flag = ME_hotwar_open
+				days > 913
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 105
+			}
+			has_global_flag = ME_showdown_open
+			has_global_flag = {
+				flag = ME_showdown_open
+				days > 913
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 106
+			}
+			has_global_flag = ME_oman_open
+			has_global_flag = {
+				flag = ME_oman_open
+				days > 365
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 110
+			}
+			has_global_flag = EU_confrontation_open
+			has_global_flag = {
+				flag = EU_confrontation_open
+				days > 913
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 111
+			}
+			has_global_flag = EU_rematch_open
+			has_global_flag = {
+				flag = EU_rematch_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 112
+			}
+			has_global_flag = EU_first_open
+			has_global_flag = {
+				flag = EU_first_open
+				days > 731
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 113
+			}
+			has_global_flag = EU_second_wave_open
+			has_global_flag = {
+				flag = EU_second_wave_open
+				days > 731
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 120
+			}
+			has_global_flag = PC_civil_open
+			has_global_flag = {
+				flag = PC_civil_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 121
+			}
+			has_global_flag = PC_bush_open
+			has_global_flag = {
+				flag = PC_bush_open
+				days > 548
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 122
+			}
+			has_global_flag = PC_opening_open
+			has_global_flag = {
+				flag = PC_opening_open
+				days > 913
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 123
+			}
+			has_global_flag = PC_final_KOR_open
+			has_global_flag = {
+				flag = PC_final_KOR_open
+				days > 913
+			}
+		}
+		AND = {
+			check_variable = {
+				AF_front = 124
+			}
+			has_global_flag = PC_final_PHI_open
+			has_global_flag = {
+				flag = PC_final_PHI_open
+				days > 913
+			}
+		}
+	}
+}
+
+LHL_russian_pair = {
+	OR = {
+		AND = {
+			has_country_flag = RUS_russian_unifier
+			PREV = {
+				has_country_flag = RUS_russian_unifier
+			}
+		}
+		AND = {
+			has_country_flag = RUS_central_asia_participant
+			PREV = {
+				has_country_flag = RUS_central_asia_participant
+			}
+		}
+		AND = {
+			has_global_flag = EUR_baltic_war_active
+			OR = {
+				tag = LIT
+				tag = BAL
+				tag = EST
+			}
+			PREV = {
+				OR = {
+					tag = LIT
+					tag = BAL
+					tag = EST
+				}
+			}
+		}
+		AND = {
+			has_global_flag = RUS_kalevala_active
+			OR = {
+				tag = FIN
+				has_country_flag = RUS_kalevala
+			}
+			PREV = {
+				OR = {
+					tag = FIN
+					has_country_flag = RUS_kalevala
+				}
+			}
+		}
+		AND = {
+			has_global_flag = RUS_caucasus_active
+			OR = {
+				tag = GEO
+				tag = ARM
+				has_country_flag = RUS_in_caucasus
+			}
+			PREV = {
+				OR = {
+					tag = GEO
+					tag = ARM
+					has_country_flag = RUS_in_caucasus
+				}
+			}
+		}
+	}
+}
+
+LHL_mainland_complete = {
+	NOT = {
+		tag = SAH
+	}
+	is_subject = no
+	has_capitulated = no
+	OR = {
+		has_country_flag = RUS_unification_complete
+		AND = {
+			has_country_flag = RUS_russian_unifier
+			NOT = {
+				any_other_country = {
+					has_country_flag = RUS_russian_unifier
+					NOT = {
+						tag = SAH
+					}
+					has_capitulated = no
+					is_subject = no
+				}
+			}
+		}
+	}
+}
+
+LHL_sakhalin_last = {
+	tag = SAH
+	any_enemy_country = {
+		LHL_mainland_complete = yes
+	}
+}
+
+LHL_late_enemy = {
+	has_capitulated = no
+	OR = {
+		AND = {
+			has_country_flag = AF_combatant
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			check_variable = {
+				AF_front = PREV.AF_front
+			}
+			NOT = {
+				check_variable = {
+					AF_side = PREV.AF_side
+				}
+			}
+			PREV = {
+				LHL_front_late = yes
+			}
+		}
+		AND = {
+			PREV = {
+				has_dynamic_modifier = {
+					modifier = RUS_exhaustion_modifier
+				}
+				check_variable = {
+					LHL_russian_elapsed > 0
+				}
+			}
+			LHL_russian_pair = yes
+		}
+		AND = {
+			has_global_flag = SCA_civil_war
+			has_global_flag = {
+				flag = SCA_civil_war
+				days > 548
+			}
+			has_country_flag = SCA_civil_side
+			PREV = {
+				has_country_flag = SCA_civil_side
+			}
+		}
+		AND = {
+			has_global_flag = CE_polish_war
+			has_global_flag = {
+				flag = CE_polish_war
+				days > 548
+			}
+			has_country_flag = LHL_poland_participant
+			PREV = {
+				has_country_flag = LHL_poland_participant
+			}
+		}
+		AND = {
+			has_global_flag = CE_german_war
+			has_global_flag = {
+				flag = CE_german_war
+				days > 548
+			}
+			has_country_flag = LHL_germany_participant
+			PREV = {
+				has_country_flag = LHL_germany_participant
+			}
+		}
+		AND = {
+			has_global_flag = CE_northern_war
+			has_global_flag = {
+				flag = CE_northern_war
+				days > 273
+			}
+			OR = {
+				tag = DDR
+				tag = RHF
+				tag = AUS
+			}
+			PREV = {
+				OR = {
+					tag = DDR
+					tag = RHF
+					tag = AUS
+				}
+			}
+		}
+		AND = {
+			has_global_flag = CE_northern_intervention
+			has_global_flag = {
+				flag = CE_northern_intervention
+				days > 365
+			}
+			OR = {
+				tag = DDR
+				tag = RHF
+				tag = AUS
+			}
+			PREV = {
+				OR = {
+					tag = DDR
+					tag = RHF
+					tag = AUS
+				}
+			}
+		}
+		AND = {
+			has_global_flag = CE_slovak_war
+			has_global_flag = {
+				flag = CE_slovak_war
+				days > 393
+			}
+			OR = {
+				tag = CZE
+				tag = SLO
+				tag = HUN
+			}
+			PREV = {
+				OR = {
+					tag = CZE
+					tag = SLO
+					tag = HUN
+				}
+			}
+		}
+		AND = {
+			has_global_flag = CE_eastern_war
+			has_global_flag = {
+				flag = CE_eastern_war
+				days > 548
+			}
+			OR = {
+				has_country_flag = CE_belarus_campaign
+				has_country_flag = CE_union_target
+			}
+			PREV = {
+				OR = {
+					has_country_flag = CE_belarus_campaign
+					has_country_flag = CE_union_target
+				}
+			}
+		}
+		AND = {
+			has_global_flag = CE_baltic_push
+			has_global_flag = {
+				flag = CE_baltic_push
+				days > 548
+			}
+			OR = {
+				has_country_flag = CE_baltic_attacker
+				has_country_flag = CE_baltic_defender
+			}
+			PREV = {
+				OR = {
+					has_country_flag = CE_baltic_attacker
+					has_country_flag = CE_baltic_defender
+				}
+			}
+		}
+		AND = {
+			has_global_flag = CE_korwin_war
+			has_global_flag = {
+				flag = CE_korwin_war
+				days > 548
+			}
+			OR = {
+				tag = NLF
+				has_country_flag = CE_korwin_target
+			}
+			PREV = {
+				OR = {
+					tag = NLF
+					has_country_flag = CE_korwin_target
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_romanian_war
+			has_global_flag = {
+				flag = BA_romanian_war
+				days > 638
+			}
+			has_country_flag = BA_romanian_side
+			PREV = {
+				has_country_flag = BA_romanian_side
+			}
+		}
+		AND = {
+			has_global_flag = BA_balkan_war
+			has_global_flag = {
+				flag = BA_balkan_war
+				days > 1643
+			}
+			has_country_flag = BA_belligerent
+			NOT = {
+				has_country_flag = BA_withdrawn
+			}
+			NOT = {
+				has_country_flag = BA_fallen
+			}
+			PREV = {
+				has_country_flag = BA_belligerent
+				NOT = {
+					has_country_flag = BA_withdrawn
+				}
+				NOT = {
+					has_country_flag = BA_fallen
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_unthinkable
+			has_global_flag = {
+				flag = BA_unthinkable
+				days > 483
+			}
+			OR = {
+				tag = HUN
+				tag = BYZ
+			}
+			PREV = {
+				OR = {
+					tag = HUN
+					tag = BYZ
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_betrayal
+			has_global_flag = {
+				flag = BA_betrayal
+				days > 453
+			}
+			OR = {
+				tag = GRE
+				tag = ALB
+			}
+			PREV = {
+				OR = {
+					tag = GRE
+					tag = ALB
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_sicilian_war
+			has_global_flag = {
+				flag = BA_sicilian_war
+				days > 548
+			}
+			OR = {
+				tag = LUM
+				tag = SIC
+			}
+			PREV = {
+				OR = {
+					tag = LUM
+					tag = SIC
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_italian_campaign
+			has_global_flag = {
+				flag = BA_italian_campaign
+				days > 548
+			}
+			OR = {
+				has_country_flag = BA_expedition
+				has_country_flag = BA_opposition
+			}
+			PREV = {
+				OR = {
+					has_country_flag = BA_expedition
+					has_country_flag = BA_opposition
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_western_expedition
+			has_global_flag = {
+				flag = BA_western_expedition
+				days > 663
+			}
+			OR = {
+				has_country_flag = BA_invader
+				has_country_flag = BA_defence
+			}
+			PREV = {
+				OR = {
+					has_country_flag = BA_invader
+					has_country_flag = BA_defence
+				}
+			}
+		}
+		AND = {
+			has_global_flag = BA_liberation
+			has_global_flag = {
+				flag = BA_liberation
+				days > 608
+			}
+			OR = {
+				has_country_flag = BA_league
+				has_country_flag = BA_observer
+				has_country_flag = BA_tripoli
+			}
+			PREV = {
+				OR = {
+					has_country_flag = BA_league
+					has_country_flag = BA_observer
+					has_country_flag = BA_tripoli
+				}
+			}
+		}
+		AND = {
+			has_global_flag = WE_iberian_war
+			has_global_flag = {
+				flag = WE_iberian_war
+				days > 723
+			}
+			has_country_flag = WE_iberian_side
+			PREV = {
+				has_country_flag = WE_iberian_side
+			}
+		}
+		AND = {
+			has_global_flag = WE_lowlands_war
+			has_global_flag = {
+				flag = WE_lowlands_war
+				days > 548
+			}
+			has_country_flag = WE_lowlands_side
+			PREV = {
+				has_country_flag = WE_lowlands_side
+			}
+		}
+		AND = {
+			has_global_flag = WE_rising
+			has_global_flag = {
+				flag = WE_rising
+				days > 365
+			}
+			OR = {
+				tag = FRA
+				tag = FCR
+			}
+			PREV = {
+				OR = {
+					tag = FRA
+					tag = FCR
+				}
+			}
+		}
+		AND = {
+			has_global_flag = WE_march_active
+			has_global_flag = {
+				flag = WE_march_active
+				days > 723
+			}
+			has_country_flag = WE_western_combatant
+			PREV = {
+				has_country_flag = WE_western_combatant
+			}
+		}
+		AND = {
+			has_global_flag = PC_abroad
+			has_global_flag = {
+				flag = PC_abroad
+				days > 913
+			}
+			has_country_flag = LHL_abroad_participant
+			PREV = {
+				has_country_flag = LHL_abroad_participant
+			}
+		}
+	}
+}
+
+LHL_losing_ground = {
+	NOT = {
+		has_dynamic_modifier = {
+			modifier = LHL_overdue_defeat
+		}
+	}
+	OR = {
+		check_variable = {
+			surrender_progress < PREV.surrender_progress
+		}
+		AND = {
+			check_variable = {
+				surrender_progress = PREV.surrender_progress
+			}
+			check_variable = {
+				num_divisions > PREV.num_divisions
+			}
+		}
+	}
+}

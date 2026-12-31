@@ -1,0 +1,21 @@
+﻿units = {
+	fleet = {
+		name = "KOR Coastal Command"
+		naval_base = 3123
+		task_force = {
+			name = "KOR Patrol"
+			location = 3123
+			ship = {
+				name = "KOR Patrol Escort"
+				definition = modern_corvette
+				equipment = {
+					modern_corvette_2 = {
+						amount = 1
+						owner = KOR
+						version_name = "KOR Coastal Escort"
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,27 @@
+state = {
+	id = 1599
+	name = "STATE_1599"
+	history = {
+		owner = VIE
+		add_core_of = VIE
+		victory_points = {
+			7023 5
+		}
+		victory_points = {
+			3920 3
+		}
+		victory_points = {
+			14721 3
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = {
+		3920 7023 14721 14744
+	}
+	manpower = 1719475
+	state_category = town
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

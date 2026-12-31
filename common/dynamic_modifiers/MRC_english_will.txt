@@ -1,0 +1,13 @@
+MRC_english_will_garrison = {
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		NOT = {
+			is_controlled_by = MRC
+		}
+	}
+	icon = GFX_decision_MRC_helmet
+	compliance_growth = 0.10
+	local_manpower = 0.10
+}

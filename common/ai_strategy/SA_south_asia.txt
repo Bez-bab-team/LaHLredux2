@@ -1,0 +1,191 @@
+SA_front_IND_NPL = {
+	allowed = {
+		tag = IND
+	}
+	enable = {
+		has_global_flag = SA_nepal_open
+		has_war_with = NPL
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SA_nepal_open
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = NPL
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SA_front_NAX_IND = {
+	allowed = {
+		tag = NAX
+	}
+	enable = {
+		has_global_flag = SA_revolt_open
+		has_war_with = IND
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SA_revolt_open
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = IND
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SA_front_PNJ_PAK = {
+	allowed = {
+		tag = PNJ
+	}
+	enable = {
+		has_global_flag = SA_assisted_open
+		has_war_with = PAK
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SA_assisted_open
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = PAK
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SA_front_IND_PAK = {
+	allowed = {
+		tag = IND
+	}
+	enable = {
+		has_global_flag = SA_invasion_open
+		has_war_with = PAK
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SA_invasion_open
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = PAK
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SA_front_IND_PNJ = {
+	allowed = {
+		tag = IND
+	}
+	enable = {
+		has_global_flag = SA_invasion_open
+		has_war_with = PNJ
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SA_invasion_open
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = PNJ
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SA_front_IND_SIN = {
+	allowed = {
+		tag = IND
+	}
+	enable = {
+		has_global_flag = SA_invasion_open
+		has_war_with = SIN
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SA_invasion_open
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = SIN
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SA_front_IND_BLC = {
+	allowed = {
+		tag = IND
+	}
+	enable = {
+		has_global_flag = SA_invasion_open
+		has_war_with = BLC
+	}
+	abort = {
+		NOT = {
+			has_global_flag = SA_invasion_open
+		}
+	}
+	ai_strategy = {
+		type = front_control
+		tag = BLC
+		priority = 100
+		execution_type = rush
+		execute_order = yes
+	}
+}
+
+SA_advisers = {
+	allowed = {
+		tag = IND
+	}
+	enable = {
+		has_global_flag = SA_assisted_open
+		PAK = {
+			has_war_with = PNJ
+		}
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = support
+		id = PAK
+		value = 600
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = PAK
+		value = 600
+	}
+}
+
+SA_guard = {
+	allowed = {
+		tag = IND
+	}
+	enable = {
+		has_country_flag = SA_kashmir_guard
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = contain
+		id = PAK
+		value = 80
+	}
+}

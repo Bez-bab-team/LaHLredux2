@@ -1,0 +1,307 @@
+LHL_keep_balkans = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = LHL_balkans_participant
+			}
+		}
+		set_country_flag = LHL_balkans_participant
+		every_owned_state = {
+			limit = {
+				NOT = {
+					has_state_flag = LHL_balkans_tracked
+				}
+			}
+			set_state_flag = LHL_balkans_tracked
+			set_variable = {
+				LHL_balkans_origin = PREV
+			}
+		}
+	}
+}
+
+LHL_close_balkans = {
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = BA_balkan_war
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = LHL_balkans_tracked
+			}
+			if = {
+				limit = {
+					NOT = {
+						is_owned_by = var:LHL_balkans_origin
+					}
+					owner = {
+						has_country_flag = LHL_balkans_participant
+					}
+				}
+				transfer_state_to = var:LHL_balkans_origin
+			}
+			clr_state_flag = LHL_balkans_tracked
+			clear_variable = LHL_balkans_origin
+		}
+		every_possible_country = {
+			limit = {
+				has_country_flag = LHL_balkans_participant
+			}
+			clr_country_flag = LHL_balkans_participant
+		}
+	}
+}
+
+LHL_keep_poland = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = LHL_poland_participant
+			}
+		}
+		set_country_flag = LHL_poland_participant
+		every_owned_state = {
+			limit = {
+				NOT = {
+					has_state_flag = LHL_poland_tracked
+				}
+			}
+			set_state_flag = LHL_poland_tracked
+			set_variable = {
+				LHL_poland_origin = PREV
+			}
+		}
+	}
+}
+
+LHL_close_poland = {
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = CE_polish_war
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = LHL_poland_tracked
+			}
+			if = {
+				limit = {
+					NOT = {
+						is_owned_by = var:LHL_poland_origin
+					}
+					OR = {
+						owner = {
+							has_country_flag = LHL_poland_participant
+						}
+						AND = {
+							has_variable = LHL_poland_recipient
+							is_owned_by = var:LHL_poland_recipient
+						}
+					}
+				}
+				transfer_state_to = var:LHL_poland_origin
+			}
+			clr_state_flag = LHL_poland_tracked
+			clear_variable = LHL_poland_origin
+			clear_variable = LHL_poland_recipient
+		}
+		every_possible_country = {
+			limit = {
+				has_country_flag = LHL_poland_participant
+			}
+			clr_country_flag = LHL_poland_participant
+		}
+	}
+}
+
+LHL_keep_germany = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = LHL_germany_participant
+			}
+		}
+		set_country_flag = LHL_germany_participant
+		every_owned_state = {
+			limit = {
+				NOT = {
+					has_state_flag = LHL_germany_tracked
+				}
+			}
+			set_state_flag = LHL_germany_tracked
+			set_variable = {
+				LHL_germany_origin = PREV
+			}
+		}
+	}
+}
+
+LHL_close_germany = {
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = CE_german_war
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = LHL_germany_tracked
+			}
+			if = {
+				limit = {
+					NOT = {
+						is_owned_by = var:LHL_germany_origin
+					}
+					OR = {
+						owner = {
+							has_country_flag = LHL_germany_participant
+						}
+						AND = {
+							has_variable = LHL_germany_recipient
+							is_owned_by = var:LHL_germany_recipient
+						}
+					}
+				}
+				transfer_state_to = var:LHL_germany_origin
+			}
+			clr_state_flag = LHL_germany_tracked
+			clear_variable = LHL_germany_origin
+			clear_variable = LHL_germany_recipient
+		}
+		every_possible_country = {
+			limit = {
+				has_country_flag = LHL_germany_participant
+			}
+			clr_country_flag = LHL_germany_participant
+		}
+	}
+}
+
+LHL_keep_east = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = LHL_east_participant
+			}
+		}
+		set_country_flag = LHL_east_participant
+		every_owned_state = {
+			limit = {
+				NOT = {
+					has_state_flag = LHL_east_tracked
+				}
+			}
+			set_state_flag = LHL_east_tracked
+			set_variable = {
+				LHL_east_origin = PREV
+			}
+		}
+	}
+}
+
+LHL_close_east = {
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = CE_baltic_push
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = LHL_east_tracked
+			}
+			if = {
+				limit = {
+					NOT = {
+						is_owned_by = var:LHL_east_origin
+					}
+					OR = {
+						owner = {
+							has_country_flag = LHL_east_participant
+						}
+						AND = {
+							has_variable = LHL_east_recipient
+							is_owned_by = var:LHL_east_recipient
+						}
+					}
+				}
+				transfer_state_to = var:LHL_east_origin
+			}
+			clr_state_flag = LHL_east_tracked
+			clear_variable = LHL_east_origin
+			clear_variable = LHL_east_recipient
+		}
+		every_possible_country = {
+			limit = {
+				has_country_flag = LHL_east_participant
+			}
+			clr_country_flag = LHL_east_participant
+		}
+	}
+}
+
+LHL_keep_abroad = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = LHL_abroad_participant
+			}
+		}
+		set_country_flag = LHL_abroad_participant
+		every_owned_state = {
+			limit = {
+				NOT = {
+					has_state_flag = LHL_abroad_tracked
+				}
+			}
+			set_state_flag = LHL_abroad_tracked
+			set_variable = {
+				LHL_abroad_origin = PREV
+			}
+		}
+	}
+}
+
+LHL_close_abroad = {
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = PC_abroad
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = LHL_abroad_tracked
+			}
+			if = {
+				limit = {
+					NOT = {
+						is_owned_by = var:LHL_abroad_origin
+					}
+					OR = {
+						owner = {
+							has_country_flag = LHL_abroad_participant
+						}
+						AND = {
+							has_variable = LHL_abroad_recipient
+							is_owned_by = var:LHL_abroad_recipient
+						}
+					}
+				}
+				transfer_state_to = var:LHL_abroad_origin
+			}
+			clr_state_flag = LHL_abroad_tracked
+			clear_variable = LHL_abroad_origin
+			clear_variable = LHL_abroad_recipient
+		}
+		every_possible_country = {
+			limit = {
+				has_country_flag = LHL_abroad_participant
+			}
+			clr_country_flag = LHL_abroad_participant
+		}
+	}
+}

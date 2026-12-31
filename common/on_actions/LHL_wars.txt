@@ -1,0 +1,143 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			log = "[GetDateText] LHL_32 war and naval update loaded"
+		}
+	}
+	on_war_relation_added = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = PC_abroad
+					OR = {
+						AND = {
+							has_country_flag = PC_invader
+							FROM = {
+								has_country_flag = PC_defender
+							}
+						}
+						AND = {
+							has_country_flag = PC_defender
+							FROM = {
+								has_country_flag = PC_invader
+							}
+						}
+					}
+				}
+				LHL_keep_abroad = yes
+				FROM = {
+					LHL_keep_abroad = yes
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_baltic_push
+					OR = {
+						AND = {
+							has_country_flag = CE_baltic_attacker
+							FROM = {
+								has_country_flag = CE_baltic_defender
+							}
+						}
+						AND = {
+							has_country_flag = CE_baltic_defender
+							FROM = {
+								has_country_flag = CE_baltic_attacker
+							}
+						}
+					}
+				}
+				LHL_keep_east = yes
+				FROM = {
+					LHL_keep_east = yes
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_german_war
+					AND = {
+						OR = {
+							tag = BAV
+							tag = GER
+							tag = AUS
+							tag = GNR
+							tag = CZE
+						}
+						FROM = {
+							OR = {
+								tag = BAV
+								tag = GER
+								tag = AUS
+								tag = GNR
+								tag = CZE
+							}
+						}
+					}
+				}
+				LHL_keep_germany = yes
+				FROM = {
+					LHL_keep_germany = yes
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = CE_polish_war
+					OR = {
+						AND = {
+							tag = POL
+							FROM = {
+								OR = {
+									tag = NLF
+									tag = PLP
+									tag = PDE
+									tag = URL
+								}
+							}
+						}
+						AND = {
+							OR = {
+								tag = NLF
+								tag = PLP
+								tag = PDE
+								tag = URL
+							}
+							FROM = {
+								tag = POL
+							}
+						}
+					}
+				}
+				LHL_keep_poland = yes
+				FROM = {
+					LHL_keep_poland = yes
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = BA_balkan_war
+					AND = {
+						has_country_flag = BA_belligerent
+						FROM = {
+							has_country_flag = BA_belligerent
+						}
+					}
+				}
+				LHL_keep_balkans = yes
+				FROM = {
+					LHL_keep_balkans = yes
+				}
+			}
+			if = {
+				limit = {
+					has_war_with = FROM
+					LHL_limited_relation = no
+					NOT = {
+						civilwar_target = FROM
+					}
+				}
+				add_civil_war_target = FROM
+				log = "[GetDateText] LHL_32 civil war [Root.GetTag] against [From.GetTag]"
+			}
+		}
+	}
+}

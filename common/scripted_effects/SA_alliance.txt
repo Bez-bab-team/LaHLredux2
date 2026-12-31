@@ -1,0 +1,1091 @@
+SA_alliance = {
+	clr_global_flag = SA_selected
+	every_country = {
+		limit = {
+			has_country_flag = SA_alliance
+			is_in_faction = no
+		}
+		clr_country_flag = SA_alliance
+	}
+	every_country = {
+		limit = {
+			SA_member = yes
+			NOT = {
+				SA_eligible = yes
+			}
+			is_faction_leader = no
+		}
+		clr_country_flag = SA_alliance
+		leave_faction = yes
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			IND = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = IND
+		}
+		IND = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			PHI = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = PHI
+		}
+		PHI = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			THA = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = THA
+		}
+		THA = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			MLS = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = MLS
+		}
+		MLS = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			BNG = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = BNG
+		}
+		BNG = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			SRI = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = SRI
+		}
+		SRI = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			PGM = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = PGM
+		}
+		PGM = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			KHM = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = KHM
+		}
+		KHM = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			LAO = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = LAO
+		}
+		LAO = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			VIE = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = VIE
+		}
+		VIE = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			KOR = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = KOR
+		}
+		KOR = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			any_country = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			JAP = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = JAP
+		}
+		JAP = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = IND
+			IND = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		IND = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = PHI
+			PHI = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		PHI = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = THA
+			THA = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		THA = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = MLS
+			MLS = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		MLS = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = BNG
+			BNG = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		BNG = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = SRI
+			SRI = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		SRI = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = PGM
+			PGM = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		PGM = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = KHM
+			KHM = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		KHM = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = LAO
+			LAO = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		LAO = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = VIE
+			VIE = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		VIE = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = KOR
+			KOR = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		KOR = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = JAP
+			JAP = {
+				SA_eligible = yes
+				OR = {
+					is_in_faction = no
+					SA_member = yes
+				}
+			}
+		}
+		JAP = {
+			if = {
+				limit = {
+					is_in_faction = no
+				}
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = SA_southeast
+					}
+				}
+				set_country_flag = SA_alliance
+			}
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+			set_global_flag = SA_selected
+		}
+	}
+	every_country = {
+		limit = {
+			SA_leader = yes
+		}
+		every_other_country = {
+			limit = {
+				SA_eligible = yes
+				is_in_faction = no
+			}
+			set_country_flag = SA_alliance
+			PREV = {
+				add_to_faction = PREV
+			}
+		}
+	}
+	clr_global_flag = SA_selected
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = IND
+			IND = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		IND = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = PHI
+			PHI = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		PHI = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = THA
+			THA = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		THA = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = MLS
+			MLS = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		MLS = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = BNG
+			BNG = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		BNG = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = SRI
+			SRI = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		SRI = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = PGM
+			PGM = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		PGM = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = KHM
+			KHM = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		KHM = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = LAO
+			LAO = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		LAO = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = VIE
+			VIE = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		VIE = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = KOR
+			KOR = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		KOR = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = SA_selected
+			}
+			country_exists = JAP
+			JAP = {
+				SA_member = yes
+				SA_eligible = yes
+			}
+		}
+		set_global_flag = SA_selected
+		JAP = {
+			if = {
+				limit = {
+					is_faction_leader = no
+				}
+				set_faction_leader = yes
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			SA_member = yes
+			NOT = {
+				SA_eligible = yes
+			}
+		}
+		clr_country_flag = SA_alliance
+		CE_finish_bloc = yes
+	}
+	if = {
+		limit = {
+			has_global_flag = SA_superpower
+			IND = {
+				SA_leader = yes
+			}
+		}
+		IND = {
+			set_country_flag = AF_victory_india
+		}
+	}
+	clr_global_flag = SA_selected
+}

@@ -1,0 +1,1808 @@
+AF_protectorate_ALG = {
+	if = {
+		limit = {
+			country_exists = ALG
+			NOT = {
+				tag = ALG
+			}
+			NOT = {
+				has_war_with = ALG
+			}
+			ALG = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		ALG = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = ALG
+	}
+}
+
+AF_protectorate_ASS = {
+	if = {
+		limit = {
+			country_exists = ASS
+			NOT = {
+				tag = ASS
+			}
+			NOT = {
+				has_war_with = ASS
+			}
+			ASS = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		ASS = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = ASS
+	}
+}
+
+AF_protectorate_BAH = {
+	if = {
+		limit = {
+			country_exists = BAH
+			NOT = {
+				tag = BAH
+			}
+			NOT = {
+				has_war_with = BAH
+			}
+			BAH = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		BAH = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = BAH
+	}
+}
+
+AF_protectorate_BKF = {
+	if = {
+		limit = {
+			country_exists = BKF
+			NOT = {
+				tag = BKF
+			}
+			NOT = {
+				has_war_with = BKF
+			}
+			BKF = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		BKF = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = BKF
+	}
+}
+
+AF_protectorate_CHD = {
+	if = {
+		limit = {
+			country_exists = CHD
+			NOT = {
+				tag = CHD
+			}
+			NOT = {
+				has_war_with = CHD
+			}
+			CHD = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		CHD = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = CHD
+	}
+}
+
+AF_protectorate_CMR = {
+	if = {
+		limit = {
+			country_exists = CMR
+			NOT = {
+				tag = CMR
+			}
+			NOT = {
+				has_war_with = CMR
+			}
+			CMR = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		CMR = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = CMR
+	}
+}
+
+AF_protectorate_DRU = {
+	if = {
+		limit = {
+			country_exists = DRU
+			NOT = {
+				tag = DRU
+			}
+			NOT = {
+				has_war_with = DRU
+			}
+			DRU = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		DRU = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = DRU
+	}
+}
+
+AF_protectorate_EGY = {
+	if = {
+		limit = {
+			country_exists = EGY
+			NOT = {
+				tag = EGY
+			}
+			NOT = {
+				has_war_with = EGY
+			}
+			EGY = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		EGY = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = EGY
+	}
+}
+
+AF_protectorate_EMI = {
+	if = {
+		limit = {
+			country_exists = EMI
+			NOT = {
+				tag = EMI
+			}
+			NOT = {
+				has_war_with = EMI
+			}
+			EMI = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		EMI = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = EMI
+	}
+}
+
+AF_protectorate_HAR = {
+	if = {
+		limit = {
+			country_exists = HAR
+			NOT = {
+				tag = HAR
+			}
+			NOT = {
+				has_war_with = HAR
+			}
+			HAR = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		HAR = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = HAR
+	}
+}
+
+AF_protectorate_HOU = {
+	if = {
+		limit = {
+			country_exists = HOU
+			NOT = {
+				tag = HOU
+			}
+			NOT = {
+				has_war_with = HOU
+			}
+			HOU = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		HOU = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = HOU
+	}
+}
+
+AF_protectorate_IKD = {
+	if = {
+		limit = {
+			country_exists = IKD
+			NOT = {
+				tag = IKD
+			}
+			NOT = {
+				has_war_with = IKD
+			}
+			IKD = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		IKD = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = IKD
+	}
+}
+
+AF_protectorate_IQK = {
+	if = {
+		limit = {
+			country_exists = IQK
+			NOT = {
+				tag = IQK
+			}
+			NOT = {
+				has_war_with = IQK
+			}
+			IQK = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		IQK = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = IQK
+	}
+}
+
+AF_protectorate_IRQ = {
+	if = {
+		limit = {
+			country_exists = IRQ
+			NOT = {
+				tag = IRQ
+			}
+			NOT = {
+				has_war_with = IRQ
+			}
+			IRQ = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		IRQ = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = IRQ
+	}
+}
+
+AF_protectorate_JAP = {
+	if = {
+		limit = {
+			country_exists = JAP
+			NOT = {
+				tag = JAP
+			}
+			NOT = {
+				has_war_with = JAP
+			}
+			JAP = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		JAP = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = JAP
+	}
+}
+
+AF_protectorate_KOR = {
+	if = {
+		limit = {
+			country_exists = KOR
+			NOT = {
+				tag = KOR
+			}
+			NOT = {
+				has_war_with = KOR
+			}
+			KOR = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		KOR = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = KOR
+	}
+}
+
+AF_protectorate_LEB = {
+	if = {
+		limit = {
+			country_exists = LEB
+			NOT = {
+				tag = LEB
+			}
+			NOT = {
+				has_war_with = LEB
+			}
+			LEB = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		LEB = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = LEB
+	}
+}
+
+AF_protectorate_MLS = {
+	if = {
+		limit = {
+			country_exists = MLS
+			NOT = {
+				tag = MLS
+			}
+			NOT = {
+				has_war_with = MLS
+			}
+			MLS = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		MLS = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = MLS
+	}
+}
+
+AF_protectorate_MOR = {
+	if = {
+		limit = {
+			country_exists = MOR
+			NOT = {
+				tag = MOR
+			}
+			NOT = {
+				has_war_with = MOR
+			}
+			MOR = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		MOR = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = MOR
+	}
+}
+
+AF_protectorate_NGR = {
+	if = {
+		limit = {
+			country_exists = NGR
+			NOT = {
+				tag = NGR
+			}
+			NOT = {
+				has_war_with = NGR
+			}
+			NGR = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		NGR = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = NGR
+	}
+}
+
+AF_protectorate_NJD = {
+	if = {
+		limit = {
+			country_exists = NJD
+			NOT = {
+				tag = NJD
+			}
+			NOT = {
+				has_war_with = NJD
+			}
+			NJD = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		NJD = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = NJD
+	}
+}
+
+AF_protectorate_OMA = {
+	if = {
+		limit = {
+			country_exists = OMA
+			NOT = {
+				tag = OMA
+			}
+			NOT = {
+				has_war_with = OMA
+			}
+			OMA = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		OMA = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = OMA
+	}
+}
+
+AF_protectorate_PAK = {
+	if = {
+		limit = {
+			country_exists = PAK
+			NOT = {
+				tag = PAK
+			}
+			NOT = {
+				has_war_with = PAK
+			}
+			PAK = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		PAK = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = PAK
+	}
+}
+
+AF_protectorate_PAL = {
+	if = {
+		limit = {
+			country_exists = PAL
+			NOT = {
+				tag = PAL
+			}
+			NOT = {
+				has_war_with = PAL
+			}
+			PAL = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		PAL = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = PAL
+	}
+}
+
+AF_protectorate_PER = {
+	if = {
+		limit = {
+			country_exists = PER
+			NOT = {
+				tag = PER
+			}
+			NOT = {
+				has_war_with = PER
+			}
+			PER = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		PER = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = PER
+	}
+}
+
+AF_protectorate_PHI = {
+	if = {
+		limit = {
+			country_exists = PHI
+			NOT = {
+				tag = PHI
+			}
+			NOT = {
+				has_war_with = PHI
+			}
+			PHI = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		PHI = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = PHI
+	}
+}
+
+AF_protectorate_PREV = {
+	if = {
+		limit = {
+			country_exists = PREV
+			NOT = {
+				tag = PREV
+			}
+			NOT = {
+				has_war_with = PREV
+			}
+			PREV = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		PREV = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = PREV
+	}
+}
+
+AF_protectorate_SGP = {
+	if = {
+		limit = {
+			country_exists = SGP
+			NOT = {
+				tag = SGP
+			}
+			NOT = {
+				has_war_with = SGP
+			}
+			SGP = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		SGP = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = SGP
+	}
+}
+
+AF_protectorate_SHI = {
+	if = {
+		limit = {
+			country_exists = SHI
+			NOT = {
+				tag = SHI
+			}
+			NOT = {
+				has_war_with = SHI
+			}
+			SHI = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		SHI = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = SHI
+	}
+}
+
+AF_protectorate_SKD = {
+	if = {
+		limit = {
+			country_exists = SKD
+			NOT = {
+				tag = SKD
+			}
+			NOT = {
+				has_war_with = SKD
+			}
+			SKD = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		SKD = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = SKD
+	}
+}
+
+AF_protectorate_SOM = {
+	if = {
+		limit = {
+			country_exists = SOM
+			NOT = {
+				tag = SOM
+			}
+			NOT = {
+				has_war_with = SOM
+			}
+			SOM = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		SOM = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = SOM
+	}
+}
+
+AF_protectorate_SYR = {
+	if = {
+		limit = {
+			country_exists = SYR
+			NOT = {
+				tag = SYR
+			}
+			NOT = {
+				has_war_with = SYR
+			}
+			SYR = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		SYR = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = SYR
+	}
+}
+
+AF_protectorate_UAS = {
+	if = {
+		limit = {
+			country_exists = UAS
+			NOT = {
+				tag = UAS
+			}
+			NOT = {
+				has_war_with = UAS
+			}
+			UAS = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		UAS = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = UAS
+	}
+}
+
+AF_protectorate_YEM = {
+	if = {
+		limit = {
+			country_exists = YEM
+			NOT = {
+				tag = YEM
+			}
+			NOT = {
+				has_war_with = YEM
+			}
+			YEM = {
+				NOT = {
+					is_subject_of = PREV
+				}
+			}
+		}
+		YEM = {
+			CE_leave_bloc = yes
+			CE_finish_bloc = yes
+		}
+		puppet = YEM
+	}
+}
+
+AF_integrate_ALF = {
+	if = {
+		limit = {
+			country_exists = ALF
+			NOT = {
+				tag = ALF
+			}
+		}
+		annex_country = {
+			target = ALF
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_AMB = {
+	if = {
+		limit = {
+			country_exists = AMB
+			NOT = {
+				tag = AMB
+			}
+		}
+		annex_country = {
+			target = AMB
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_ASS = {
+	if = {
+		limit = {
+			country_exists = ASS
+			NOT = {
+				tag = ASS
+			}
+		}
+		annex_country = {
+			target = ASS
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_BAH = {
+	if = {
+		limit = {
+			country_exists = BAH
+			NOT = {
+				tag = BAH
+			}
+		}
+		annex_country = {
+			target = BAH
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_BIA = {
+	if = {
+		limit = {
+			country_exists = BIA
+			NOT = {
+				tag = BIA
+			}
+		}
+		annex_country = {
+			target = BIA
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_BLC = {
+	if = {
+		limit = {
+			country_exists = BLC
+			NOT = {
+				tag = BLC
+			}
+		}
+		annex_country = {
+			target = BLC
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_BMN = {
+	if = {
+		limit = {
+			country_exists = BMN
+			NOT = {
+				tag = BMN
+			}
+		}
+		annex_country = {
+			target = BMN
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_BNN = {
+	if = {
+		limit = {
+			country_exists = BNN
+			NOT = {
+				tag = BNN
+			}
+		}
+		annex_country = {
+			target = BNN
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_DRU = {
+	if = {
+		limit = {
+			country_exists = DRU
+			NOT = {
+				tag = DRU
+			}
+		}
+		annex_country = {
+			target = DRU
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_EGY = {
+	if = {
+		limit = {
+			country_exists = EGY
+			NOT = {
+				tag = EGY
+			}
+		}
+		annex_country = {
+			target = EGY
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_EMI = {
+	if = {
+		limit = {
+			country_exists = EMI
+			NOT = {
+				tag = EMI
+			}
+		}
+		annex_country = {
+			target = EMI
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_FRJ = {
+	if = {
+		limit = {
+			country_exists = FRJ
+			NOT = {
+				tag = FRJ
+			}
+		}
+		annex_country = {
+			target = FRJ
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_GBS = {
+	if = {
+		limit = {
+			country_exists = GBS
+			NOT = {
+				tag = GBS
+			}
+		}
+		annex_country = {
+			target = GBS
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_GHA = {
+	if = {
+		limit = {
+			country_exists = GHA
+			NOT = {
+				tag = GHA
+			}
+		}
+		annex_country = {
+			target = GHA
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_GMB = {
+	if = {
+		limit = {
+			country_exists = GMB
+			NOT = {
+				tag = GMB
+			}
+		}
+		annex_country = {
+			target = GMB
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_GUI = {
+	if = {
+		limit = {
+			country_exists = GUI
+			NOT = {
+				tag = GUI
+			}
+		}
+		annex_country = {
+			target = GUI
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_HAR = {
+	if = {
+		limit = {
+			country_exists = HAR
+			NOT = {
+				tag = HAR
+			}
+		}
+		annex_country = {
+			target = HAR
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_HFT = {
+	if = {
+		limit = {
+			country_exists = HFT
+			NOT = {
+				tag = HFT
+			}
+		}
+		annex_country = {
+			target = HFT
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_HOU = {
+	if = {
+		limit = {
+			country_exists = HOU
+			NOT = {
+				tag = HOU
+			}
+		}
+		annex_country = {
+			target = HOU
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_IKD = {
+	if = {
+		limit = {
+			country_exists = IKD
+			NOT = {
+				tag = IKD
+			}
+		}
+		annex_country = {
+			target = IKD
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_IQK = {
+	if = {
+		limit = {
+			country_exists = IQK
+			NOT = {
+				tag = IQK
+			}
+		}
+		annex_country = {
+			target = IQK
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_IRQ = {
+	if = {
+		limit = {
+			country_exists = IRQ
+			NOT = {
+				tag = IRQ
+			}
+		}
+		annex_country = {
+			target = IRQ
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_ISR = {
+	if = {
+		limit = {
+			country_exists = ISR
+			NOT = {
+				tag = ISR
+			}
+		}
+		annex_country = {
+			target = ISR
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_IVC = {
+	if = {
+		limit = {
+			country_exists = IVC
+			NOT = {
+				tag = IVC
+			}
+		}
+		annex_country = {
+			target = IVC
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_JRT = {
+	if = {
+		limit = {
+			country_exists = JRT
+			NOT = {
+				tag = JRT
+			}
+		}
+		annex_country = {
+			target = JRT
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_KHM = {
+	if = {
+		limit = {
+			country_exists = KHM
+			NOT = {
+				tag = KHM
+			}
+		}
+		annex_country = {
+			target = KHM
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_LAO = {
+	if = {
+		limit = {
+			country_exists = LAO
+			NOT = {
+				tag = LAO
+			}
+		}
+		annex_country = {
+			target = LAO
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_LEB = {
+	if = {
+		limit = {
+			country_exists = LEB
+			NOT = {
+				tag = LEB
+			}
+		}
+		annex_country = {
+			target = LEB
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_LIB = {
+	if = {
+		limit = {
+			country_exists = LIB
+			NOT = {
+				tag = LIB
+			}
+		}
+		annex_country = {
+			target = LIB
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_MGH = {
+	if = {
+		limit = {
+			country_exists = MGH
+			NOT = {
+				tag = MGH
+			}
+		}
+		annex_country = {
+			target = MGH
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_MLS = {
+	if = {
+		limit = {
+			country_exists = MLS
+			NOT = {
+				tag = MLS
+			}
+		}
+		annex_country = {
+			target = MLS
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_MNM = {
+	if = {
+		limit = {
+			country_exists = MNM
+			NOT = {
+				tag = MNM
+			}
+		}
+		annex_country = {
+			target = MNM
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_NAX = {
+	if = {
+		limit = {
+			country_exists = NAX
+			NOT = {
+				tag = NAX
+			}
+		}
+		annex_country = {
+			target = NAX
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_NIG = {
+	if = {
+		limit = {
+			country_exists = NIG
+			NOT = {
+				tag = NIG
+			}
+		}
+		annex_country = {
+			target = NIG
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_NJD = {
+	if = {
+		limit = {
+			country_exists = NJD
+			NOT = {
+				tag = NJD
+			}
+		}
+		annex_country = {
+			target = NJD
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_NWA = {
+	if = {
+		limit = {
+			country_exists = NWA
+			NOT = {
+				tag = NWA
+			}
+		}
+		annex_country = {
+			target = NWA
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_ODU = {
+	if = {
+		limit = {
+			country_exists = ODU
+			NOT = {
+				tag = ODU
+			}
+		}
+		annex_country = {
+			target = ODU
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_OKI = {
+	if = {
+		limit = {
+			country_exists = OKI
+			NOT = {
+				tag = OKI
+			}
+		}
+		annex_country = {
+			target = OKI
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_OMA = {
+	if = {
+		limit = {
+			country_exists = OMA
+			NOT = {
+				tag = OMA
+			}
+		}
+		annex_country = {
+			target = OMA
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_PAL = {
+	if = {
+		limit = {
+			country_exists = PAL
+			NOT = {
+				tag = PAL
+			}
+		}
+		annex_country = {
+			target = PAL
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_PER = {
+	if = {
+		limit = {
+			country_exists = PER
+			NOT = {
+				tag = PER
+			}
+		}
+		annex_country = {
+			target = PER
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_PGM = {
+	if = {
+		limit = {
+			country_exists = PGM
+			NOT = {
+				tag = PGM
+			}
+		}
+		annex_country = {
+			target = PGM
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_PKL = {
+	if = {
+		limit = {
+			country_exists = PKL
+			NOT = {
+				tag = PKL
+			}
+		}
+		annex_country = {
+			target = PKL
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_PNJ = {
+	if = {
+		limit = {
+			country_exists = PNJ
+			NOT = {
+				tag = PNJ
+			}
+		}
+		annex_country = {
+			target = PNJ
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_QAT = {
+	if = {
+		limit = {
+			country_exists = QAT
+			NOT = {
+				tag = QAT
+			}
+		}
+		annex_country = {
+			target = QAT
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_SAD = {
+	if = {
+		limit = {
+			country_exists = SAD
+			NOT = {
+				tag = SAD
+			}
+		}
+		annex_country = {
+			target = SAD
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_SGP = {
+	if = {
+		limit = {
+			country_exists = SGP
+			NOT = {
+				tag = SGP
+			}
+		}
+		annex_country = {
+			target = SGP
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_SHI = {
+	if = {
+		limit = {
+			country_exists = SHI
+			NOT = {
+				tag = SHI
+			}
+		}
+		annex_country = {
+			target = SHI
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_SIN = {
+	if = {
+		limit = {
+			country_exists = SIN
+			NOT = {
+				tag = SIN
+			}
+		}
+		annex_country = {
+			target = SIN
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_SKD = {
+	if = {
+		limit = {
+			country_exists = SKD
+			NOT = {
+				tag = SKD
+			}
+		}
+		annex_country = {
+			target = SKD
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_SNG = {
+	if = {
+		limit = {
+			country_exists = SNG
+			NOT = {
+				tag = SNG
+			}
+		}
+		annex_country = {
+			target = SNG
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_SRI = {
+	if = {
+		limit = {
+			country_exists = SRI
+			NOT = {
+				tag = SRI
+			}
+		}
+		annex_country = {
+			target = SRI
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_SRL = {
+	if = {
+		limit = {
+			country_exists = SRL
+			NOT = {
+				tag = SRL
+			}
+		}
+		annex_country = {
+			target = SRL
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_SYR = {
+	if = {
+		limit = {
+			country_exists = SYR
+			NOT = {
+				tag = SYR
+			}
+		}
+		annex_country = {
+			target = SYR
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_TBU = {
+	if = {
+		limit = {
+			country_exists = TBU
+			NOT = {
+				tag = TBU
+			}
+		}
+		annex_country = {
+			target = TBU
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_THA = {
+	if = {
+		limit = {
+			country_exists = THA
+			NOT = {
+				tag = THA
+			}
+		}
+		annex_country = {
+			target = THA
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_TOG = {
+	if = {
+		limit = {
+			country_exists = TOG
+			NOT = {
+				tag = TOG
+			}
+		}
+		annex_country = {
+			target = TOG
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_TRQ = {
+	if = {
+		limit = {
+			country_exists = TRQ
+			NOT = {
+				tag = TRQ
+			}
+		}
+		annex_country = {
+			target = TRQ
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_VIE = {
+	if = {
+		limit = {
+			country_exists = VIE
+			NOT = {
+				tag = VIE
+			}
+		}
+		annex_country = {
+			target = VIE
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_WRF = {
+	if = {
+		limit = {
+			country_exists = WRF
+			NOT = {
+				tag = WRF
+			}
+		}
+		annex_country = {
+			target = WRF
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_WSH = {
+	if = {
+		limit = {
+			country_exists = WSH
+			NOT = {
+				tag = WSH
+			}
+		}
+		annex_country = {
+			target = WSH
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_YEM = {
+	if = {
+		limit = {
+			country_exists = YEM
+			NOT = {
+				tag = YEM
+			}
+		}
+		annex_country = {
+			target = YEM
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_integrate_ZWY = {
+	if = {
+		limit = {
+			country_exists = ZWY
+			NOT = {
+				tag = ZWY
+			}
+		}
+		annex_country = {
+			target = ZWY
+			transfer_troops = yes
+		}
+	}
+}
+
+AF_detach = {
+	CE_leave_bloc = yes
+	CE_finish_bloc = yes
+}
+
+AF_maghreb_partner = {
+	if = {
+		limit = {
+			country_exists = UAS
+			UAS = {
+				is_subject = no
+				has_capitulated = no
+			}
+			NOT = {
+				has_global_flag = AF_fractured
+			}
+			UAS = {
+				is_faction_leader = yes
+			}
+			is_subject = no
+			has_capitulated = no
+			is_in_faction = no
+		}
+		UAS = {
+			add_to_faction = PREV
+		}
+	}
+	else_if = {
+		limit = {
+			country_exists = ALG
+			ALG = {
+				is_subject = no
+				has_capitulated = no
+			}
+			has_global_flag = AF_algerian_sphere
+			ALG = {
+				is_faction_leader = yes
+			}
+			is_subject = no
+			has_capitulated = no
+			is_in_faction = no
+		}
+		ALG = {
+			add_to_faction = PREV
+		}
+	}
+}

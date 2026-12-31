@@ -1,0 +1,116 @@
+division_template = {
+	name = "ALG Infantry"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+division_template = {
+	name = "ALG Motorized"
+	regiments = {
+		IFV = {
+			x = 0
+			y = 0
+		}
+		IFV = {
+			x = 0
+			y = 1
+		}
+		IFV = {
+			x = 0
+			y = 2
+		}
+		IFV = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "ALG Motorized 01"
+		location = 6576
+		division_template = "ALG Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ALG Infantry 02"
+		location = 7009
+		division_template = "ALG Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ALG Infantry 03"
+		location = 12380
+		division_template = "ALG Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ALG Infantry 04"
+		location = 12446
+		division_template = "ALG Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ALG Motorized 05"
+		location = 6254
+		division_template = "ALG Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ALG Infantry 06"
+		location = 2815
+		division_template = "ALG Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ALG Infantry 07"
+		location = 3447
+		division_template = "ALG Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ALG Infantry 08"
+		location = 12572
+		division_template = "ALG Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ALG Motorized 09"
+		location = 1424
+		division_template = "ALG Motorized"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	division = {
+		name = "ALG Infantry 10"
+		location = 3053
+		division_template = "ALG Infantry"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+}

@@ -1,0 +1,1372 @@
+SE_khmer = {
+	KHM = {
+		add_state_core = 768
+		transfer_state = 768
+	}
+	LAO = {
+		set_cosmetic_tag = SE_local
+		set_country_flag = SE_local
+		set_politics = {
+			ruling_party = socialism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = socialism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Lao National Assembly"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = progressivism
+			traits = {
+			}
+		}
+	}
+	set_global_flag = SE_khmer
+	KHM = {
+		set_cosmetic_tag = SE_republic
+	}
+}
+
+SE_bout = {
+	LAO = {
+		add_state_core = 771
+		transfer_state = 771
+		add_state_core = 1566
+		transfer_state = 1566
+		add_state_core = 1567
+		transfer_state = 1567
+	}
+	set_global_flag = SE_bout
+	KHM = {
+		if = {
+			limit = {
+				owns_state = 1440
+			}
+			set_capital = {
+				state = 1440
+			}
+		}
+		clr_country_flag = SE_republic
+		set_country_flag = SE_associate
+		set_cosmetic_tag = SE_kim
+		set_politics = {
+			ruling_party = neocameralism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = neocameralism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Kim Jong-nam"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = atlantic_liberalism
+			traits = {
+			}
+		}
+	}
+	LAO = {
+		if = {
+			limit = {
+				is_subject = no
+				is_in_faction = no
+			}
+			create_faction_from_template = {
+				template = faction_template_generic
+				name = SE_concessions
+			}
+		}
+		if = {
+			limit = {
+				is_faction_leader = yes
+				country_exists = KHM
+				KHM = {
+					is_subject = no
+					is_in_faction = no
+					has_capitulated = no
+				}
+				NOT = {
+					has_war_with = KHM
+				}
+			}
+			add_to_faction = KHM
+		}
+	}
+}
+
+SE_start_mekong = {
+	log = "[GetDateText] LHL_WARS opening SE_start_mekong"
+	set_global_flag = SE_mekong_open
+	every_country = {
+		limit = {
+			tag = KHM
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 80
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = LAO
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 80
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 80
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+SE_end_mekong = {
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 80
+			}
+			OR = {
+				has_country_flag = AF_beaten
+				has_capitulated = yes
+			}
+			has_war = yes
+		}
+		LHL_complete_defeat = yes
+	}
+	clr_global_flag = SE_mekong_open
+	every_state = {
+		limit = {
+			has_state_flag = LHL_front_tracked
+			check_variable = {
+				LHL_front = 80
+			}
+		}
+		LHL_state_settlement = yes
+	}
+	set_global_flag = SE_mekong_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 80
+			}
+		}
+		AF_stand_down = yes
+	}
+}
+
+SE_resolve_mekong = {
+	if = {
+		limit = {
+			has_global_flag = SE_mekong_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 80
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 80
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 80
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			SE_end_mekong = yes
+			set_global_flag = SE_mekong_side_1
+			SE_khmer = yes
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 80
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 80
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			SE_end_mekong = yes
+			set_global_flag = SE_mekong_side_2
+			SE_bout = yes
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 80
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			SE_end_mekong = yes
+			set_global_flag = SE_mekong_draw
+		}
+	}
+}
+
+SE_start_intervention = {
+	log = "[GetDateText] LHL_WARS opening SE_start_intervention"
+	set_global_flag = SE_intervention_open
+	every_country = {
+		limit = {
+			OR = {
+				tag = THA
+				tag = VIE
+				tag = MLS
+			}
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 81
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 1
+		}
+	}
+	every_country = {
+		limit = {
+			OR = {
+				tag = LAO
+				tag = KHM
+			}
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 81
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 81
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+SE_end_intervention = {
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 81
+			}
+			OR = {
+				has_country_flag = AF_beaten
+				has_capitulated = yes
+			}
+			has_war = yes
+		}
+		LHL_complete_defeat = yes
+	}
+	clr_global_flag = SE_intervention_open
+	every_state = {
+		limit = {
+			has_state_flag = LHL_front_tracked
+			check_variable = {
+				LHL_front = 81
+			}
+		}
+		LHL_state_settlement = yes
+	}
+	set_global_flag = SE_intervention_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 81
+			}
+		}
+		AF_stand_down = yes
+	}
+}
+
+SE_resolve_intervention = {
+	if = {
+		limit = {
+			has_global_flag = SE_intervention_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 81
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 81
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 81
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			SE_end_intervention = yes
+			set_global_flag = SE_intervention_side_1
+			if = {
+				limit = {
+					country_exists = LAO
+				}
+				LAO = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			if = {
+				limit = {
+					country_exists = KHM
+				}
+				KHM = {
+					CE_leave_bloc = yes
+					CE_finish_bloc = yes
+				}
+			}
+			KHM = {
+				add_state_core = 771
+				transfer_state = 771
+				add_state_core = 1566
+				transfer_state = 1566
+				add_state_core = 1567
+				transfer_state = 1567
+			}
+			KHM = {
+				clr_country_flag = SE_republic
+				clr_country_flag = SE_associate
+				set_cosmetic_tag = SE_kingdom
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Royal Council"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+			}
+			LAO = {
+				set_cosmetic_tag = SE_local
+				set_country_flag = SE_local
+				set_politics = {
+					ruling_party = socialism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = socialism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Lao National Assembly"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = progressivism
+					traits = {
+					}
+				}
+			}
+			set_global_flag = SE_restored
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 81
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 81
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			SE_end_intervention = yes
+			set_global_flag = SE_intervention_side_2
+			set_global_flag = SE_concessions
+			THA = {
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Provisional Administration"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+			}
+			LAO = {
+				if = {
+					limit = {
+						country_exists = THA
+						NOT = {
+							tag = THA
+						}
+						NOT = {
+							has_war_with = THA
+						}
+						THA = {
+							NOT = {
+								is_subject_of = PREV
+							}
+						}
+					}
+					THA = {
+						CE_leave_bloc = yes
+						CE_finish_bloc = yes
+					}
+					puppet = THA
+				}
+			}
+			VIE = {
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Provisional Administration"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+			}
+			LAO = {
+				if = {
+					limit = {
+						country_exists = VIE
+						NOT = {
+							tag = VIE
+						}
+						NOT = {
+							has_war_with = VIE
+						}
+						VIE = {
+							NOT = {
+								is_subject_of = PREV
+							}
+						}
+					}
+					VIE = {
+						CE_leave_bloc = yes
+						CE_finish_bloc = yes
+					}
+					puppet = VIE
+				}
+			}
+			MLS = {
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Provisional Administration"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+			}
+			LAO = {
+				AF_protectorate_MLS = yes
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 81
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			SE_end_intervention = yes
+			set_global_flag = SE_intervention_draw
+		}
+	}
+}
+
+SE_start_vietnam = {
+	log = "[GetDateText] LHL_WARS opening SE_start_vietnam"
+	set_global_flag = SE_vietnam_open
+	every_country = {
+		limit = {
+			tag = KHM
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 82
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = VIE
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 82
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 82
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+SE_end_vietnam = {
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 82
+			}
+			OR = {
+				has_country_flag = AF_beaten
+				has_capitulated = yes
+			}
+			has_war = yes
+		}
+		LHL_complete_defeat = yes
+	}
+	clr_global_flag = SE_vietnam_open
+	every_state = {
+		limit = {
+			has_state_flag = LHL_front_tracked
+			check_variable = {
+				LHL_front = 82
+			}
+		}
+		LHL_state_settlement = yes
+	}
+	set_global_flag = SE_vietnam_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 82
+			}
+		}
+		AF_stand_down = yes
+	}
+}
+
+SE_resolve_vietnam = {
+	if = {
+		limit = {
+			has_global_flag = SE_vietnam_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 82
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 82
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 82
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			SE_end_vietnam = yes
+			set_global_flag = SE_vietnam_side_1
+			KHM = {
+				add_state_core = 1599
+				transfer_state = 1599
+			}
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 82
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 82
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			SE_end_vietnam = yes
+			set_global_flag = SE_vietnam_side_2
+			set_global_flag = SE_coup
+			KHM = {
+				clr_country_flag = SE_republic
+				clr_country_flag = SE_associate
+				set_cosmetic_tag = SE_kingdom
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Royal Council"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+			}
+			set_global_flag = SE_zone_1569
+			1569 = {
+				set_demilitarized_zone = yes
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 82
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			SE_end_vietnam = yes
+			set_global_flag = SE_vietnam_draw
+		}
+	}
+}
+
+SE_start_thailand = {
+	log = "[GetDateText] LHL_WARS opening SE_start_thailand"
+	set_global_flag = SE_thailand_open
+	every_country = {
+		limit = {
+			tag = KHM
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 83
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = THA
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 83
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 83
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+SE_end_thailand = {
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 83
+			}
+			OR = {
+				has_country_flag = AF_beaten
+				has_capitulated = yes
+			}
+			has_war = yes
+		}
+		LHL_complete_defeat = yes
+	}
+	clr_global_flag = SE_thailand_open
+	every_state = {
+		limit = {
+			has_state_flag = LHL_front_tracked
+			check_variable = {
+				LHL_front = 83
+			}
+		}
+		LHL_state_settlement = yes
+	}
+	set_global_flag = SE_thailand_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 83
+			}
+		}
+		AF_stand_down = yes
+	}
+}
+
+SE_resolve_thailand = {
+	if = {
+		limit = {
+			has_global_flag = SE_thailand_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 83
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 83
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 83
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			SE_end_thailand = yes
+			set_global_flag = SE_thailand_side_1
+			KHM = {
+				add_state_core = 1600
+				transfer_state = 1600
+			}
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 83
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 83
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			SE_end_thailand = yes
+			set_global_flag = SE_thailand_side_2
+			set_global_flag = SE_coup
+			KHM = {
+				clr_country_flag = SE_republic
+				clr_country_flag = SE_associate
+				set_cosmetic_tag = SE_kingdom
+				set_politics = {
+					ruling_party = right_populism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = right_populism
+					popularity = 1.0
+				}
+				create_country_leader = {
+					name = "Royal Council"
+					picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+					ideology = social_conservatism
+					traits = {
+					}
+				}
+			}
+			set_global_flag = SE_zone_771
+			771 = {
+				set_demilitarized_zone = yes
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 83
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			SE_end_thailand = yes
+			set_global_flag = SE_thailand_draw
+		}
+	}
+}
+
+SE_singapore = {
+	set_global_flag = SE_island_done
+	SGP = {
+		set_politics = {
+			ruling_party = right_populism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = right_populism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Provisional Administration"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = social_conservatism
+			traits = {
+			}
+		}
+	}
+	LAO = {
+		AF_protectorate_SGP = yes
+	}
+}
+
+SE_start_strait = {
+	log = "[GetDateText] LHL_WARS opening SE_start_strait"
+	set_global_flag = SE_strait_open
+	every_country = {
+		limit = {
+			tag = LAO
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 84
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 1
+		}
+	}
+	every_country = {
+		limit = {
+			tag = SGP
+			NOT = {
+				has_country_flag = AF_combatant
+			}
+			is_subject = no
+		}
+		AF_mobilize = yes
+		set_variable = {
+			AF_front = 84
+		}
+		LHL_save_states = yes
+		set_variable = {
+			AF_side = 2
+		}
+	}
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 84
+			}
+			NOT = {
+				has_country_flag = AF_beaten
+			}
+			has_capitulated = no
+		}
+		AF_call_opponents = yes
+	}
+}
+
+SE_end_strait = {
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 84
+			}
+			OR = {
+				has_country_flag = AF_beaten
+				has_capitulated = yes
+			}
+			has_war = yes
+		}
+		LHL_complete_defeat = yes
+	}
+	clr_global_flag = SE_strait_open
+	every_state = {
+		limit = {
+			has_state_flag = LHL_front_tracked
+			check_variable = {
+				LHL_front = 84
+			}
+		}
+		LHL_state_settlement = yes
+	}
+	set_global_flag = SE_strait_done
+	every_country = {
+		limit = {
+			has_country_flag = AF_combatant
+			check_variable = {
+				AF_front = 84
+			}
+		}
+		AF_stand_down = yes
+	}
+}
+
+SE_resolve_strait = {
+	if = {
+		limit = {
+			has_global_flag = SE_strait_open
+		}
+		every_country = {
+			limit = {
+				has_country_flag = AF_combatant
+				check_variable = {
+					AF_front = 84
+				}
+				NOT = {
+					has_country_flag = AF_beaten
+				}
+				has_capitulated = no
+				has_war = yes
+			}
+			set_variable = {
+				AF_share = any_war_score
+			}
+		}
+		if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 84
+					}
+					check_variable = {
+						AF_side = 1
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 84
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 1
+							}
+						}
+					}
+				}
+			}
+			SE_end_strait = yes
+			set_global_flag = SE_strait_side_1
+			SE_singapore = yes
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					has_country_flag = AF_combatant
+					check_variable = {
+						AF_front = 84
+					}
+					check_variable = {
+						AF_side = 2
+					}
+					NOT = {
+						has_country_flag = AF_beaten
+					}
+					has_capitulated = no
+				}
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 84
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+						NOT = {
+							check_variable = {
+								AF_side = 2
+							}
+						}
+					}
+				}
+			}
+			SE_end_strait = yes
+			set_global_flag = SE_strait_side_2
+			set_global_flag = SE_island_done
+			set_global_flag = SE_singapore_free
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = AF_combatant
+						check_variable = {
+							AF_front = 84
+						}
+						NOT = {
+							has_country_flag = AF_beaten
+						}
+						has_capitulated = no
+					}
+				}
+			}
+			SE_end_strait = yes
+			set_global_flag = SE_strait_draw
+		}
+	}
+}

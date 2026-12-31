@@ -733,6 +733,18 @@ shared_focus = {
 	cost = 4.3
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_bring_in_the_night"
+		custom_effect_tooltip = MRC_establish_english_will_tt
+		custom_effect_tooltip = MRC_gain_ten_militias_tt
+		hidden_effect = {
+			add_to_variable = {
+				MRC_paramilitaries = 10
+			}
+			clamp_variable = {
+				var = MRC_paramilitaries
+				min = 0
+				max = 15
+			}
+		}
     }
 	x = 7
 	y = 10
@@ -936,6 +948,16 @@ shared_focus = {
 	cost = 4.3
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus MRC_take_care_and_control"
+		remove_trait = {
+			character = MRC_douglas_pearce
+			ideology = charismatic_dictatorship
+			trait = MRC_the_doomed_soldier
+		}
+		add_trait = {
+			character = MRC_douglas_pearce
+			ideology = charismatic_dictatorship
+			trait = MRC_supreme_leader_of_england
+		}
     }
 	x = 29
 	y = 10

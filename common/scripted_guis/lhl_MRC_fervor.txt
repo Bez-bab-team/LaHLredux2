@@ -1,0 +1,71 @@
+scripted_gui = {
+	lhl_MRC_national_fervor = {
+		window_name = "lhl_MRC_national_fervor"
+		context_type = decision_category
+		parent_window_token = decision_tab
+		visible = {
+			tag = MRC
+		}
+		properties = {
+			MRC_fervor_flag = {
+				image = "[MRC_fervor_flag_sprite]"
+			}
+		}
+	}
+
+	lhl_MRC_english_will = {
+		window_name = "lhl_MRC_english_will"
+		context_type = decision_category
+		parent_window_token = decision_tab
+		visible = {
+			tag = MRC
+		}
+		properties = {
+			MRC_helmet_01 = {
+				image = "[MRC_helmet_01_sprite]"
+			}
+			MRC_helmet_02 = {
+				image = "[MRC_helmet_02_sprite]"
+			}
+			MRC_helmet_03 = {
+				image = "[MRC_helmet_03_sprite]"
+			}
+			MRC_helmet_04 = {
+				image = "[MRC_helmet_04_sprite]"
+			}
+			MRC_helmet_05 = {
+				image = "[MRC_helmet_05_sprite]"
+			}
+			MRC_helmet_06 = {
+				image = "[MRC_helmet_06_sprite]"
+			}
+			MRC_helmet_07 = {
+				image = "[MRC_helmet_07_sprite]"
+			}
+			MRC_helmet_08 = {
+				image = "[MRC_helmet_08_sprite]"
+			}
+			MRC_helmet_09 = {
+				image = "[MRC_helmet_09_sprite]"
+			}
+			MRC_helmet_10 = {
+				image = "[MRC_helmet_10_sprite]"
+			}
+			MRC_helmet_11 = {
+				image = "[MRC_helmet_11_sprite]"
+			}
+			MRC_helmet_12 = {
+				image = "[MRC_helmet_12_sprite]"
+			}
+			MRC_helmet_13 = {
+				image = "[MRC_helmet_13_sprite]"
+			}
+			MRC_helmet_14 = {
+				image = "[MRC_helmet_14_sprite]"
+			}
+			MRC_helmet_15 = {
+				image = "[MRC_helmet_15_sprite]"
+			}
+		}
+	}
+}

@@ -1,0 +1,307 @@
+WE_italian_success = {
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = WE_italian_success
+			}
+			OR = {
+				WE_carlist_partner = yes
+				WE_fifth_invasion = yes
+			}
+		}
+		set_global_flag = WE_italian_success
+		set_country_flag = WE_italian_victor
+	}
+}
+
+WE_catholic_diplomacy = {
+	if = {
+		limit = {
+			WE_catholic_partner = yes
+			NOT = {
+				has_global_flag = WE_catholic_compact
+			}
+			has_war = no
+			is_in_faction = no
+			FCR = {
+				has_war = no
+				NOT = {
+					has_war_with = SPA
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_global_flag = WE_luxembourg_pact
+				country_exists = LUX
+				LUX = {
+					is_subject = no
+					has_capitulated = no
+				}
+				LUX = {
+					is_faction_leader = yes
+					is_in_faction_with = FCR
+				}
+			}
+			LUX = {
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SPA
+						SPA = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SPA
+						}
+					}
+					add_to_faction = SPA
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				FCR = {
+					is_in_faction = no
+				}
+			}
+			FCR = {
+				if = {
+					limit = {
+						is_subject = no
+						is_in_faction = no
+					}
+					create_faction_from_template = {
+						template = faction_template_generic
+						name = WE_catholic_eu
+					}
+				}
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SPA
+						SPA = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SPA
+						}
+					}
+					add_to_faction = SPA
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_in_faction_with = FCR
+			}
+			set_global_flag = WE_catholic_compact
+		}
+	}
+}
+
+WE_personal_union = {
+	if = {
+		limit = {
+			WE_carlist_partner = yes
+			has_global_flag = WE_germany_defeated
+			NOT = {
+				has_global_flag = WE_personal_union
+			}
+			OR = {
+				has_global_flag = WE_catholic_compact
+				has_global_flag = WE_carlist_victory_france
+			}
+		}
+		set_global_flag = WE_personal_union
+		clr_country_flag = WE_expansion
+		set_country_flag = WE_defensive
+		set_cosmetic_tag = WE_personal_union
+		if = {
+			limit = {
+				country_exists = FRA
+				FRA = {
+					is_subject = yes
+				}
+			}
+			FRA = {
+				overlord = {
+					end_puppet = PREV
+				}
+			}
+		}
+		if = {
+			limit = {
+				country_exists = FRA
+			}
+			annex_country = {
+				target = FRA
+				transfer_troops = yes
+			}
+		}
+		if = {
+			limit = {
+				country_exists = FCR
+				FCR = {
+					is_subject = yes
+				}
+			}
+			FCR = {
+				overlord = {
+					end_puppet = PREV
+				}
+			}
+		}
+		if = {
+			limit = {
+				country_exists = FCR
+			}
+			annex_country = {
+				target = FCR
+				transfer_troops = yes
+			}
+		}
+		every_owned_state = {
+			limit = {
+				has_state_flag = WE_french
+			}
+			add_core_of = PREV
+		}
+		set_country_flag = CE_french_power
+		set_global_flag = WE_west_ready
+		if = {
+			limit = {
+				country_exists = LUX
+				LUX = {
+					is_subject = no
+					has_capitulated = no
+				}
+				LUX = {
+					has_country_flag = WE_habsburg
+					is_faction_leader = yes
+				}
+				has_global_flag = WE_luxembourg_pact
+			}
+			LUX = {
+				if = {
+					limit = {
+						is_faction_leader = yes
+						country_exists = SPA
+						SPA = {
+							is_subject = no
+							is_in_faction = no
+							has_capitulated = no
+						}
+						NOT = {
+							has_war_with = SPA
+						}
+					}
+					add_to_faction = SPA
+				}
+			}
+		}
+		else = {
+			if = {
+				limit = {
+					is_subject = no
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = faction_template_generic
+					name = WE_catholic_eu
+				}
+			}
+		}
+	}
+}
+
+WE_jager_leadership = {
+	if = {
+		limit = {
+			has_global_flag = WE_joint_revolution
+			has_global_flag = WE_germany_defeated
+			NOT = {
+				has_global_flag = WE_joint_leader
+			}
+			country_exists = BEL
+			BEL = {
+				is_subject = no
+				has_capitulated = no
+			}
+			country_exists = FCR
+			FCR = {
+				is_subject = no
+				has_capitulated = no
+			}
+		}
+		set_global_flag = WE_joint_leader
+		if = {
+			limit = {
+				check_variable = {
+					BEL.any_war_score > FCR.any_war_score
+				}
+			}
+			BEL = {
+				WE_jager_leads = yes
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = {
+					FCR.any_war_score > BEL.any_war_score
+				}
+			}
+			FCR = {
+				set_country_flag = WE_western_leader
+			}
+		}
+		else_if = {
+			limit = {
+				BEL = {
+					controls_state = 189
+				}
+			}
+			BEL = {
+				WE_jager_leads = yes
+			}
+		}
+		else_if = {
+			limit = {
+				FCR = {
+					controls_state = 189
+				}
+			}
+			FCR = {
+				set_country_flag = WE_western_leader
+			}
+		}
+		else = {
+			random_list = {
+				50 = {
+					BEL = {
+						WE_jager_leads = yes
+					}
+				}
+				50 = {
+					FCR = {
+						set_country_flag = WE_western_leader
+					}
+				}
+			}
+		}
+	}
+}
+
+WE_jager_leads = {
+	FCR = {
+		clr_country_flag = CE_french_power
+	}
+	set_country_flag = CE_french_power
+	set_global_flag = WE_west_ready
+	set_country_flag = WE_western_leader
+	set_cosmetic_tag = WE_jager
+}

@@ -1,0 +1,163 @@
+WE_revolution = {
+	set_global_flag = WE_rising
+	set_global_flag = WE_french_started
+	FCR = {
+		add_state_core = 954
+		transfer_state = 954
+	}
+	FCR = {
+		if = {
+			limit = {
+				owns_state = 954
+			}
+			set_capital = {
+				state = 954
+			}
+		}
+		if = {
+			limit = {
+				num_divisions < 1
+			}
+			load_oob = "WE_FCR"
+		}
+		set_cosmetic_tag = WE_insurrection
+		load_oob = "WE_militia"
+		add_dynamic_modifier = {
+			modifier = WE_insurgents
+		}
+		country_event = {
+			id = LHL_WE.21
+			days = 30
+		}
+	}
+	add_dynamic_modifier = {
+		modifier = WE_revolt
+	}
+	if = {
+		limit = {
+			country_exists = FCR
+			NOT = {
+				has_war_with = FCR
+			}
+		}
+		declare_war_on = {
+			target = FCR
+			type = annex_everything
+		}
+	}
+	WE_rebel_wave = yes
+	WE_commune = yes
+	WE_commune = yes
+	country_event = {
+		id = LHL_WE.23
+		days = 6
+	}
+	country_event = {
+		id = LHL_WE.23
+		days = 13
+	}
+	country_event = {
+		id = LHL_WE.23
+		days = 20
+	}
+	country_event = {
+		id = LHL_WE.23
+		days = 26
+	}
+}
+
+WE_committee_takeover = {
+	clr_global_flag = WE_rising
+	set_cosmetic_tag = WE_committee
+	set_country_flag = WE_directory
+	if = {
+		limit = {
+			has_dynamic_modifier = {
+				modifier = WE_insurgents
+			}
+		}
+		remove_dynamic_modifier = {
+			modifier = WE_insurgents
+		}
+	}
+	if = {
+		limit = {
+			country_exists = FRA
+		}
+		FRA = {
+			if = {
+				limit = {
+					has_dynamic_modifier = {
+						modifier = WE_revolt
+					}
+				}
+				remove_dynamic_modifier = {
+					modifier = WE_revolt
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_war_with = FRA
+			}
+			white_peace = FRA
+		}
+		if = {
+			limit = {
+				country_exists = FRA
+			}
+			annex_country = {
+				target = FRA
+				transfer_troops = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			owns_state = 653
+		}
+		set_capital = {
+			state = 653
+		}
+	}
+	every_owned_state = {
+		limit = {
+			has_state_flag = WE_french
+		}
+		add_core_of = PREV
+	}
+	country_event = {
+		id = LHL_WE.22
+		days = 60
+	}
+}
+
+WE_commune = {
+	random_owned_state = {
+		limit = {
+			has_state_flag = WE_french
+			is_controlled_by = FRA
+			NOT = {
+				has_state_flag = WE_reserve
+			}
+		}
+		add_core_of = FCR
+		transfer_state_to = FCR
+		create_unit = {
+			division = "division_template = \"Anarchist Militia\" start_experience_factor = 0.12 start_equipment_factor = 0.82"
+			owner = FCR
+		}
+		create_unit = {
+			division = "division_template = \"Anarchist Militia\" start_experience_factor = 0.12 start_equipment_factor = 0.82"
+			owner = FCR
+		}
+	}
+}
+
+WE_rebel_wave = {
+	log = "[GetDateText] LHL_FRANCE uprising wave"
+	WE_commune = yes
+	WE_commune = yes
+	WE_commune = yes
+	WE_commune = yes
+}

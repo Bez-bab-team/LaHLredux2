@@ -1,0 +1,59 @@
+﻿division_template = {
+	name = "HOL Volunteers"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+	}
+}
+
+units = {
+	division = {
+		name = "Mabel Guard 1"
+		location = 4552
+		division_template = "HOL Volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Mabel Guard 2"
+		location = 10610
+		division_template = "HOL Volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Mabel Guard 3"
+		location = 10618
+		division_template = "HOL Volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Mabel Guard 4"
+		location = 4552
+		division_template = "HOL Volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+	division = {
+		name = "Mabel Guard 5"
+		location = 10610
+		division_template = "HOL Volunteers"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.8
+	}
+}

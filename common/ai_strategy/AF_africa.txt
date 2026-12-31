@@ -1,0 +1,102 @@
+AF_desert = {
+	allowed = {
+		OR = {
+			tag = UAS
+			tag = ALG
+		}
+	}
+	enable = {
+		has_global_flag = AF_sahara_open
+		WSH = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				has_global_flag = AF_sahara_open
+				WSH = {
+					has_war = yes
+				}
+			}
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = WSH
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = WSH
+		value = 450
+	}
+}
+
+AF_horn = {
+	allowed = {
+		OR = {
+			tag = UAS
+		}
+	}
+	enable = {
+		has_global_flag = AF_horn_open
+		SOM = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				has_global_flag = AF_horn_open
+				SOM = {
+					has_war = yes
+				}
+			}
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = SOM
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = SOM
+		value = 450
+	}
+}
+
+AF_monrovia = {
+	allowed = {
+		OR = {
+			tag = UAS
+		}
+	}
+	enable = {
+		has_global_flag = AF_coast_open
+		LIB = {
+			has_war = yes
+		}
+	}
+	abort = {
+		NOT = {
+			AND = {
+				has_global_flag = AF_coast_open
+				LIB = {
+					has_war = yes
+				}
+			}
+		}
+	}
+	ai_strategy = {
+		type = support
+		id = LIB
+		value = 450
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = LIB
+		value = 450
+	}
+}

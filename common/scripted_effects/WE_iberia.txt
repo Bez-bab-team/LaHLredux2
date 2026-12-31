@@ -1,0 +1,808 @@
+WE_regional_league = {
+	if = {
+		limit = {
+			NOT = {
+				has_global_flag = WE_regional_league
+			}
+		}
+		set_global_flag = WE_regional_league
+		GAC = {
+			add_state_core = 672
+			transfer_state = 672
+			add_state_core = 1471
+			transfer_state = 1471
+		}
+		ASI = {
+			add_state_core = 671
+			transfer_state = 671
+		}
+		CTB = {
+			add_state_core = 670
+			transfer_state = 670
+		}
+		BSQ = {
+			add_state_core = 1470
+			transfer_state = 1470
+		}
+		NAV = {
+			add_state_core = 669
+			transfer_state = 669
+		}
+		CLN = {
+			add_state_core = 673
+			transfer_state = 673
+			add_state_core = 1472
+			transfer_state = 1472
+			add_state_core = 1473
+			transfer_state = 1473
+			add_state_core = 1580
+			transfer_state = 1580
+			add_state_core = 1581
+			transfer_state = 1581
+		}
+		MAD = {
+			add_state_core = 660
+			transfer_state = 660
+		}
+		CLM = {
+			add_state_core = 661
+			transfer_state = 661
+			add_state_core = 1462
+			transfer_state = 1462
+			add_state_core = 1463
+			transfer_state = 1463
+			add_state_core = 1464
+			transfer_state = 1464
+			add_state_core = 1577
+			transfer_state = 1577
+		}
+		EXM = {
+			add_state_core = 674
+			transfer_state = 674
+			add_state_core = 1474
+			transfer_state = 1474
+		}
+		ARA = {
+			add_state_core = 667
+			transfer_state = 667
+			add_state_core = 1469
+			transfer_state = 1469
+			add_state_core = 1579
+			transfer_state = 1579
+		}
+		CAT = {
+			add_state_core = 662
+			transfer_state = 662
+			add_state_core = 1465
+			transfer_state = 1465
+			add_state_core = 1466
+			transfer_state = 1466
+			add_state_core = 1578
+			transfer_state = 1578
+		}
+		VLC = {
+			add_state_core = 663
+			transfer_state = 663
+			add_state_core = 1467
+			transfer_state = 1467
+			add_state_core = 1468
+			transfer_state = 1468
+		}
+		MUR = {
+			add_state_core = 666
+			transfer_state = 666
+		}
+		every_possible_country = {
+			limit = {
+				tag = AND
+			}
+			add_state_core = 675
+			transfer_state = 675
+			add_state_core = 687
+			transfer_state = 687
+			add_state_core = 1475
+			transfer_state = 1475
+			add_state_core = 1476
+			transfer_state = 1476
+			add_state_core = 1477
+			transfer_state = 1477
+			add_state_core = 1582
+			transfer_state = 1582
+		}
+		BLI = {
+			add_state_core = 688
+			transfer_state = 688
+		}
+		CNR = {
+			add_state_core = 1118
+			transfer_state = 1118
+		}
+		POR = {
+			add_state_core = 678
+			transfer_state = 678
+			add_state_core = 676
+			transfer_state = 676
+			add_state_core = 677
+			transfer_state = 677
+			add_state_core = 679
+			transfer_state = 679
+			add_state_core = 680
+			transfer_state = 680
+			add_state_core = 1119
+			transfer_state = 1119
+		}
+		GAC = {
+			if = {
+				limit = {
+					owns_state = 672
+				}
+				set_capital = {
+					state = 672
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		ASI = {
+			if = {
+				limit = {
+					owns_state = 671
+				}
+				set_capital = {
+					state = 671
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		CTB = {
+			if = {
+				limit = {
+					owns_state = 670
+				}
+				set_capital = {
+					state = 670
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		BSQ = {
+			if = {
+				limit = {
+					owns_state = 1470
+				}
+				set_capital = {
+					state = 1470
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		NAV = {
+			if = {
+				limit = {
+					owns_state = 669
+				}
+				set_capital = {
+					state = 669
+				}
+			}
+			set_country_flag = WE_regional
+			set_cosmetic_tag = WE_NAV
+		}
+		CLN = {
+			if = {
+				limit = {
+					owns_state = 673
+				}
+				set_capital = {
+					state = 673
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		MAD = {
+			if = {
+				limit = {
+					owns_state = 660
+				}
+				set_capital = {
+					state = 660
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		CLM = {
+			if = {
+				limit = {
+					owns_state = 661
+				}
+				set_capital = {
+					state = 661
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		EXM = {
+			if = {
+				limit = {
+					owns_state = 674
+				}
+				set_capital = {
+					state = 674
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		ARA = {
+			if = {
+				limit = {
+					owns_state = 667
+				}
+				set_capital = {
+					state = 667
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		CAT = {
+			if = {
+				limit = {
+					owns_state = 662
+				}
+				set_capital = {
+					state = 662
+				}
+			}
+			set_country_flag = WE_regional
+			set_cosmetic_tag = WE_CAT
+		}
+		VLC = {
+			if = {
+				limit = {
+					owns_state = 663
+				}
+				set_capital = {
+					state = 663
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		MUR = {
+			if = {
+				limit = {
+					owns_state = 666
+				}
+				set_capital = {
+					state = 666
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		every_possible_country = {
+			limit = {
+				tag = AND
+			}
+			if = {
+				limit = {
+					owns_state = 675
+				}
+				set_capital = {
+					state = 675
+				}
+			}
+			set_country_flag = WE_regional
+			set_cosmetic_tag = WE_AND
+		}
+		BLI = {
+			if = {
+				limit = {
+					owns_state = 688
+				}
+				set_capital = {
+					state = 688
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		CNR = {
+			if = {
+				limit = {
+					owns_state = 1118
+				}
+				set_capital = {
+					state = 1118
+				}
+			}
+			set_country_flag = WE_regional
+		}
+		POR = {
+			if = {
+				limit = {
+					owns_state = 678
+				}
+				set_capital = {
+					state = 678
+				}
+			}
+			set_country_flag = WE_regional
+			set_cosmetic_tag = WE_POR
+		}
+		CAT = {
+			set_country_flag = WE_league_leader
+			if = {
+				limit = {
+					is_subject = no
+					is_in_faction = no
+				}
+				create_faction_from_template = {
+					template = faction_template_generic
+					name = WE_iberian_league
+				}
+			}
+			every_other_country = {
+				limit = {
+					has_country_flag = WE_regional
+					is_subject = no
+					has_capitulated = no
+					is_in_faction = no
+				}
+				PREV = {
+					add_to_faction = PREV
+				}
+			}
+		}
+	}
+}
+
+WE_end_fifth_empire = {
+	if = {
+		limit = {
+			tag = POR
+			has_country_flag = WE_fifth
+			NOT = {
+				has_global_flag = WE_regional_league
+			}
+			NOT = {
+				has_global_flag = WE_italian_success
+			}
+		}
+		clr_country_flag = WE_fifth
+		clr_country_flag = WE_expansion
+		set_global_flag = WE_portugal_stopped
+		set_country_flag = WE_defeated
+		set_politics = {
+			ruling_party = right_populism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = right_populism
+			popularity = 1.0
+		}
+		create_country_leader = {
+			name = "Rui Teixeira"
+			picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+			ideology = christian_democracy
+			traits = {
+			}
+		}
+		WE_regional_league = yes
+	}
+}
+
+WE_italian_defence = {
+	if = {
+		limit = {
+			tag = SPA
+			has_country_flag = WE_carlist
+			NOT = {
+				has_global_flag = WE_italian_defence
+			}
+			NOT = {
+				has_global_flag = WE_italian_success
+			}
+		}
+		set_global_flag = WE_italian_defence
+		clr_country_flag = WE_carlist
+		clr_country_flag = WE_expansion
+		set_country_flag = WE_defeated
+		POR = {
+			add_state_core = 678
+			transfer_state = 678
+			add_state_core = 676
+			transfer_state = 676
+			add_state_core = 677
+			transfer_state = 677
+			add_state_core = 679
+			transfer_state = 679
+			add_state_core = 680
+			transfer_state = 680
+			add_state_core = 1119
+			transfer_state = 1119
+		}
+		POR = {
+			if = {
+				limit = {
+					owns_state = 678
+				}
+				set_capital = {
+					state = 678
+				}
+			}
+			set_cosmetic_tag = WE_POR
+			set_politics = {
+				ruling_party = right_populism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = right_populism
+				popularity = 1.0
+			}
+			create_country_leader = {
+				name = "Rui Teixeira"
+				picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
+				ideology = christian_democracy
+				traits = {
+				}
+			}
+		}
+		set_cosmetic_tag = WE_restored
+		set_politics = {
+			ruling_party = right_populism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = right_populism
+			popularity = 1.0
+		}
+	}
+}
+
+WE_maghreb_alignment = {
+	if = {
+		limit = {
+			tag = AND
+			has_country_flag = WE_gordillo
+			is_subject = no
+			has_capitulated = no
+			is_in_faction = no
+			country_exists = UAS
+			UAS = {
+				is_faction_leader = yes
+				is_subject = no
+				has_capitulated = no
+			}
+			NOT = {
+				has_war_with = UAS
+			}
+		}
+		UAS = {
+			add_to_faction = PREV
+		}
+		set_country_flag = WE_maghreb_member
+	}
+}
+
+WE_iberian_open = {
+	set_global_flag = WE_iberian_war
+	set_global_flag = WE_iberian_time
+	set_global_flag = WE_iberian_calm
+	SPA = {
+		set_country_flag = WE_iberian_side
+		if = {
+			limit = {
+				num_divisions < 1
+			}
+			load_oob = "WE_SPA"
+		}
+	}
+	POR = {
+		set_country_flag = WE_iberian_side
+		if = {
+			limit = {
+				num_divisions < 1
+			}
+			load_oob = "WE_POR"
+		}
+	}
+	CAT = {
+		set_country_flag = WE_iberian_side
+		if = {
+			limit = {
+				num_divisions < 1
+			}
+			load_oob = "WE_CAT"
+		}
+	}
+	every_possible_country = {
+		limit = {
+			tag = AND
+		}
+		set_country_flag = WE_iberian_side
+		if = {
+			limit = {
+				num_divisions < 1
+			}
+			load_oob = "WE_AND"
+		}
+	}
+	SPA = {
+		if = {
+			limit = {
+				country_exists = POR
+				NOT = {
+					has_war_with = POR
+				}
+			}
+			declare_war_on = {
+				target = POR
+				type = annex_everything
+			}
+		}
+	}
+	SPA = {
+		if = {
+			limit = {
+				country_exists = CAT
+				NOT = {
+					has_war_with = CAT
+				}
+			}
+			declare_war_on = {
+				target = CAT
+				type = annex_everything
+			}
+		}
+	}
+	SPA = {
+		if = {
+			limit = {
+				country_exists = AND
+				NOT = {
+					has_war_with = AND
+				}
+			}
+			declare_war_on = {
+				target = AND
+				type = annex_everything
+			}
+		}
+	}
+	POR = {
+		if = {
+			limit = {
+				country_exists = CAT
+				NOT = {
+					has_war_with = CAT
+				}
+			}
+			declare_war_on = {
+				target = CAT
+				type = annex_everything
+			}
+		}
+	}
+	POR = {
+		if = {
+			limit = {
+				country_exists = AND
+				NOT = {
+					has_war_with = AND
+				}
+			}
+			declare_war_on = {
+				target = AND
+				type = annex_everything
+			}
+		}
+	}
+	CAT = {
+		if = {
+			limit = {
+				country_exists = AND
+				NOT = {
+					has_war_with = AND
+				}
+			}
+			declare_war_on = {
+				target = AND
+				type = annex_everything
+			}
+		}
+	}
+}
+
+WE_iberian_win = {
+	clr_global_flag = WE_iberian_war
+	clr_global_flag = WE_iberian_time
+	clr_global_flag = WE_iberian_calm
+	set_global_flag = WE_iberian_finished
+	every_country = {
+		limit = {
+			has_country_flag = WE_iberian_side
+		}
+		clr_country_flag = WE_iberian_side
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = WE_campaign_fatigue
+				}
+			}
+			remove_dynamic_modifier = {
+				modifier = WE_campaign_fatigue
+			}
+		}
+		clear_variable = WE_points
+	}
+	if = {
+		limit = {
+			NOT = {
+				tag = SPA
+			}
+			country_exists = SPA
+		}
+		annex_country = {
+			target = SPA
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				tag = POR
+			}
+			country_exists = POR
+		}
+		annex_country = {
+			target = POR
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				tag = CAT
+			}
+			country_exists = CAT
+		}
+		annex_country = {
+			target = CAT
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				tag = AND
+			}
+			country_exists = AND
+		}
+		annex_country = {
+			target = AND
+			transfer_troops = yes
+		}
+	}
+	every_owned_state = {
+		limit = {
+			has_state_flag = WE_iberian
+		}
+		add_core_of = PREV
+	}
+	set_country_flag = WE_iberian_victor
+	add_dynamic_modifier = {
+		modifier = WE_reconstruction
+		days = 120
+	}
+	if = {
+		limit = {
+			tag = SPA
+		}
+		if = {
+			limit = {
+				owns_state = 660
+			}
+			set_capital = {
+				state = 660
+			}
+		}
+		country_event = {
+			id = LHL_WE.12
+		}
+	}
+	else_if = {
+		limit = {
+			tag = CAT
+		}
+		WE_regional_league = yes
+		set_global_flag = WE_iberian_ready
+	}
+	else_if = {
+		limit = {
+			tag = AND
+		}
+		if = {
+			limit = {
+				owns_state = 675
+			}
+			set_capital = {
+				state = 675
+			}
+		}
+		set_country_flag = WE_gordillo
+		set_cosmetic_tag = WE_gordillo
+		WE_maghreb_alignment = yes
+		set_global_flag = WE_iberian_ready
+	}
+	else_if = {
+		limit = {
+			tag = POR
+		}
+		if = {
+			limit = {
+				owns_state = 678
+			}
+			set_capital = {
+				state = 678
+			}
+		}
+		set_country_flag = WE_fifth
+		set_cosmetic_tag = WE_fifth
+		set_country_flag = WE_expansion
+		set_global_flag = WE_iberian_ready
+	}
+}
+
+WE_iberian_arbitration = {
+	set_variable = {
+		global.WE_high = -1
+	}
+	every_country = {
+		limit = {
+			has_country_flag = WE_iberian_side
+			has_capitulated = no
+			is_subject = no
+		}
+		set_variable = {
+			WE_points = 0
+		}
+		every_controlled_state = {
+			limit = {
+				has_state_flag = WE_iberian
+			}
+			PREV = {
+				add_to_variable = {
+					WE_points = 1
+				}
+			}
+			if = {
+				limit = {
+					has_state_flag = WE_objective
+				}
+				PREV = {
+					add_to_variable = {
+						WE_points = 4
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					WE_points > global.WE_high
+				}
+			}
+			set_variable = {
+				global.WE_high = WE_points
+			}
+		}
+	}
+	random_country = {
+		limit = {
+			has_country_flag = WE_iberian_side
+			has_capitulated = no
+			is_subject = no
+			check_variable = {
+				WE_points = global.WE_high
+			}
+		}
+		WE_iberian_win = yes
+	}
+	clear_variable = global.WE_high
+}
