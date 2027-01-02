@@ -1,4 +1,4 @@
-capital = 1053
+﻿capital = 1053
 
 oob = "GUI_2020"
 
@@ -81,8 +81,10 @@ create_country_leader = {
 	name = "Alpha Condé"
 	desc = ""
 	picture = "Portrait_GUI_Alpha_Condé.dds"
-	expire = "2050.1.1"
+	expire = "1953.3.1"
 	ideology = labor_socialism 
 	traits = {
 	}
 }
+
+

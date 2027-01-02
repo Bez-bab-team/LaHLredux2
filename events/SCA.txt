@@ -2,324 +2,136 @@ add_namespace = SCA_event
 
 country_event = {
 	id = SCA_event.1
-	hidden = yes
-	is_triggered_only = yes
-	trigger = {
-		tag = SCA
-		has_global_flag = SCA_civil_war
-		NOT = {
-			country_exists = NOR
-		}
-	}
+	title = SCA_event.1.t
+	desc = SCA_event.1.d
+    is_triggered_only = yes
+	
+    fire_only_once = yes	
 	immediate = {
-		NOR = {
-			add_state_core = 333
-			transfer_state = 333
-			add_state_core = 334
-			transfer_state = 334
-			add_state_core = 335
-			transfer_state = 335
-			add_state_core = 339
-			transfer_state = 339
-			add_state_core = 340
-			transfer_state = 340
-			add_state_core = 336
-			transfer_state = 336
-			add_state_core = 337
-			transfer_state = 337
-			add_state_core = 338
-			transfer_state = 338
+	hidden_effect = {
+		    NOR = {
+		        add_state_core = 333
+		        transfer_state = 333
+				add_state_core = 334
+		        transfer_state = 334
+				add_state_core = 335
+		        transfer_state = 335
+				add_state_core = 339
+		        transfer_state = 339
+				add_state_core = 340
+		        transfer_state = 340
+				add_state_core = 336
+		        transfer_state = 336
+				add_state_core = 337
+		        transfer_state = 337
+				add_state_core = 338
+		        transfer_state = 338
+			}			
 		}
-		NOR = {
-			every_owned_state = {
-				set_state_flag = SCA_home_NOR
-			}
-			set_country_flag = SCA_civil_side
-			set_capital = {
-				state = 338
-			}
-			if = {
-				limit = {
-					num_divisions < 1
-				}
-				load_oob = "NOR_civil_war"
-			}
-		}
+           }
+	option = {
+		name = SCA_event.1.a
+		add_stability = -0.05
+    }	
+	option = {
+	    name = SCA_event.1.b
+	    trigger = {
+	        is_ai = no
+	    }
+	    hidden_effect = {
+	        NOR = {
+	            change_tag_from = SCA
+	        }
+	    }
 	}
 }
 
 country_event = {
 	id = SCA_event.2
-	hidden = yes
-	is_triggered_only = yes
-	trigger = {
-		tag = SCA
-		has_global_flag = SCA_civil_war
-		NOT = {
-			country_exists = DEN
-		}
-	}
+	title = SCA_event.2.t
+	desc = SCA_event.2.d
+    is_triggered_only = yes
+	
+    fire_only_once = yes	
 	immediate = {
-		DEN = {
-			add_state_core = 311
-			transfer_state = 311
-			add_state_core = 310
-			transfer_state = 310
-			add_state_core = 309
-			transfer_state = 309
-			add_state_core = 308
-			transfer_state = 308
-			add_state_core = 307
-			transfer_state = 307
-			add_state_core = 1121
-			transfer_state = 1121
+	hidden_effect = {
+		    DEN = {
+		        add_state_core = 311
+		        transfer_state = 311
+		        add_state_core = 310
+		        transfer_state = 310
+		        add_state_core = 309
+		        transfer_state = 309	
+		        add_state_core = 308
+		        transfer_state = 308
+		        add_state_core = 307
+		        transfer_state = 307
+				add_state_core = 1121
+		        transfer_state = 1121					
+			}			
 		}
-		DEN = {
-			every_owned_state = {
-				set_state_flag = SCA_home_DEN
-			}
-			set_country_flag = SCA_civil_side
-			set_capital = {
-				state = 311
-			}
-			if = {
-				limit = {
-					num_divisions < 1
-				}
-				load_oob = "DEN_civil_war"
-			}
-		}
+           }
+	option = {
+		name = SCA_event.2.a
+		add_stability = -0.05
+    }	
+	option = {
+	    name = SCA_event.2.b
+	    trigger = {
+	        is_ai = no
+	    }
+	    hidden_effect = {
+	        DEN = {
+	            change_tag_from = SCA
+	        }
+	    }
 	}
 }
 
 country_event = {
 	id = SCA_event.3
-	hidden = yes
-	is_triggered_only = yes
-	trigger = {
-		tag = SCA
-		has_global_flag = SCA_civil_war
-		NOT = {
-			country_exists = SWE
-		}
-	}
+	title = SCA_event.3.t
+	desc = SCA_event.3.d
+    is_triggered_only = yes
+	
+    fire_only_once = yes	
 	immediate = {
-		SWE = {
-			add_state_core = 322
-			transfer_state = 322
-			add_state_core = 312
-			transfer_state = 312
-			add_state_core = 320
-			transfer_state = 320
-			add_state_core = 316
-			transfer_state = 316
-			add_state_core = 318
-			transfer_state = 318
-			add_state_core = 330
-			transfer_state = 330
-			add_state_core = 332
-			transfer_state = 332
-			add_state_core = 314
-			transfer_state = 314
-			add_state_core = 319
-			transfer_state = 319
+	hidden_effect = {
+		    SWE = {
+		        add_state_core = 322
+		        transfer_state = 322
+		        add_state_core = 312
+				transfer_state = 312
+		        transfer_state = 320
+		        add_state_core = 320
+		        transfer_state = 316	
+		        add_state_core = 316
+		        transfer_state = 318
+		        add_state_core = 318
+				add_state_core = 330
+		        transfer_state = 330	
+				add_state_core = 332
+		        transfer_state = 332
+				add_state_core = 314
+		        transfer_state = 314
+				add_state_core = 319
+		        transfer_state = 319
+			}			
 		}
-		SWE = {
-			every_owned_state = {
-				set_state_flag = SCA_home_SWE
-			}
-			set_country_flag = SCA_civil_side
-			set_capital = {
-				state = 322
-			}
-			if = {
-				limit = {
-					num_divisions < 1
-				}
-				load_oob = "SWE_civil_war"
-			}
-		}
-	}
-}
-
-country_event = {
-	id = SCA_event.4
-	hidden = yes
-	is_triggered_only = yes
-	trigger = {
-		tag = SCA
-		is_subject = no
-		NOT = {
-			has_global_flag = SCA_civil_war
-		}
-		NOT = {
-			has_global_flag = SCA_civil_over
-		}
-	}
-	immediate = {
-		set_global_flag = SCA_civil_war
-		set_country_flag = SCA_civil_side
-		country_event = {
-			id = SCA_event.1
-		}
-		country_event = {
-			id = SCA_event.2
-		}
-		country_event = {
-			id = SCA_event.3
-		}
-		SWE = {
-			random_list = {
-				50 = {
-					set_country_flag = SCA_sandmark
-					set_politics = {
-						ruling_party = national_bolshevism
-						elections_allowed = no
-					}
-					add_popularity = {
-						ideology = national_bolshevism
-						popularity = 1.0
-					}
-					create_country_leader = {
-						name = "Ulf Sandmark"
-						picture = "Portrait_SWE_Ulf_Sandmark.dds"
-						ideology = larouche_movement
-						traits = {
-						}
-					}
-				}
-				50 = {
-					set_country_flag = SCA_philip
-					set_politics = {
-						ruling_party = hegemonism
-						elections_allowed = no
-					}
-					add_popularity = {
-						ideology = hegemonism
-						popularity = 1.0
-					}
-					create_country_leader = {
-						name = "Prince Carl Philip"
-						picture = "Portrait_SWE_Prince_Carl_Philip.dds"
-						ideology = autocracy
-						traits = {
-						}
-					}
-				}
-			}
-		}
-		if = {
-			limit = {
-				num_divisions < 1
-			}
-			load_oob = "SCA_council_mobilization"
-		}
-		country_event = {
-			id = SCA_event.5
-			days = 2
-		}
-	}
-}
-
-country_event = {
-	id = SCA_event.5
-	hidden = yes
-	is_triggered_only = yes
-	trigger = {
-		tag = SCA
-		has_global_flag = SCA_civil_war
-	}
-	immediate = {
-		every_country = {
-			limit = {
-				exists = yes
-				has_country_flag = SCA_civil_side
-			}
-			every_other_country = {
-				limit = {
-					exists = yes
-					has_country_flag = SCA_civil_side
-					NOT = {
-						has_war_with = PREV
-					}
-				}
-				declare_war_on = {
-					target = PREV
-					type = annex_everything
-				}
-				if = {
-					limit = {
-						has_war_with = PREV
-						NOT = {
-							civilwar_target = PREV
-						}
-					}
-					add_civil_war_target = PREV
-				}
-			}
-		}
-		if = {
-			limit = {
-				country_exists = GER
-				country_exists = DEN
-			}
-			GER = {
-				set_country_flag = SCA_aid_denmark
-				DEN = {
-					add_equipment_to_stockpile = {
-						type = infantry_equipment
-						amount = 300
-						producer = PREV
-					}
-				}
-				add_dynamic_modifier = {
-					modifier = SCA_foreign_mission
-				}
-			}
-		}
-	}
-}
-
-country_event = {
-	id = SCA_event.9
-	hidden = yes
-	is_triggered_only = yes
-	trigger = {
-		has_country_flag = SCA_pending_collapse
-		has_country_flag = SCA_northern_winner
-	}
-	immediate = {
-		SCA_end_union = yes
-	}
-}
-
-country_event = {
-	id = SCA_event.10
-	hidden = yes
-	is_triggered_only = yes
-	trigger = {
-		tag = EST
-		country_exists = TRG
-		TRG = {
-			owns_state = 150
-			is_subject = no
-			has_war = no
-		}
-		NOT = {
-			has_country_flag = LHL_torgu_approached
-		}
-	}
-	immediate = {
-		set_country_flag = LHL_torgu_approached
-		random_list = {
-			50 = {
-				add_state_core = 150
-				transfer_state = 150
-				set_country_flag = LHL_torgu_returned
-			}
-			50 = {
-				set_country_flag = LHL_torgu_refused
-			}
-		}
+           }
+	option = {
+		name = SCA_event.3.a
+		add_stability = -0.05
+    }	
+	option = {
+	    name = SCA_event.3.b
+	    trigger = {
+	        is_ai = no
+	    }
+	    hidden_effect = {
+	        SWE = {
+	            change_tag_from = SCA
+	        }
+	    }
 	}
 }

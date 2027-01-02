@@ -73,12 +73,12 @@ set_technology = {
 set_convoys = 50
 
 set_politics = {
-	ruling_party = hegemonism
+	ruling_party = right_populism
 	elections_allowed = no
 }
 
 set_popularities = {
-	hegemonism = 30
+	right_populism  = 30
 	left_authoritarianism = 15
 	millenarism = 20
 	regressionism = 15
@@ -104,13 +104,5 @@ create_country_leader = {
 	picture = "Portrait_SPA_Felipe_VI.dds"
 	ideology = religious_millennialism
 	traits = { 
-	}
-}
-
-create_country_leader = {
-	name = "Alvaro Rios"
-	picture = "gfx/leaders/EST/Portrait_LHL_placeholder.dds"
-	ideology = autocracy
-	traits = {
 	}
 }

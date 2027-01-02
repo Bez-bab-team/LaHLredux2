@@ -1,6 +1,6 @@
-capital = 1042
+﻿capital = 1037
 
-oob = "MAL_2020"
+oob = "WSH_2020"
 
 set_technology = {
 	basic_machine_tools = 1
@@ -82,7 +82,7 @@ set_popularities = {
 create_country_leader = {
 	name = "Oumar Mariko"
 	picture = "Portrait_MAL_Oumar_Mariko.dds"
-	expire = "2050.1.1"
+	expire = "1960.1.1"
 	ideology = paternalism
 	traits = {
 		

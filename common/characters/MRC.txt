@@ -25,11 +25,7 @@ characters={
 			}
 	    }
 		country_leader={
-			desc = MRC_douglas_pearce_desc
 			ideology=charismatic_dictatorship
-			traits = {
-				MRC_the_doomed_soldier
-			}
 			expire="1.1.1.1"
 			id=-1
 		}

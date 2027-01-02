@@ -1,9 +1,10 @@
 capital = 1268
 oob = "SAN_2020"
+
 set_research_slots = 3
 set_stability = 0.5
 set_war_support = 0.8
-
+# Starting tech
 set_technology = {
 	basic_machine_tools = 1
 	automatization_overall = 1
@@ -76,13 +77,13 @@ set_politics = {
 }
 
 set_popularities = {
-	right_populism = 100
+	right_populism  = 100
 }
 
 create_country_leader = {
 	name = "Grand And General Council of San Marino"
 	picture = "Portrait_SAN_Grand_and_General_Council.dds"
-	expire = "2050.1.1"
+	expire = "1953.3.1"
 	ideology = social_conservatism
 	traits = {
 	}

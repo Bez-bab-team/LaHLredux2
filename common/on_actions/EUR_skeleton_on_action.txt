@@ -1,53 +1,204 @@
 on_actions = {
 	on_startup = {
 		effect = {
+			####EVENTS####
 			EST = {
-				country_event = {
+				country_event = { #Estonia Election
 					days = 160
 					id = EUR_event.1
 				}
 			}
 			BAL = {
-				country_event = {
+				country_event = { #Baltic War
 					days = 200
 					id = EUR_event.2
 				}
 			}
 		}
 	}
-	on_annex = {
+	on_capitulation = {
 		effect = {
-			if = {
+			if = {		
 				limit = {
-					tag = EST
+					ROOT = {
+						original_tag = BAL
+					}
 					FROM = {
+						OR = {
+							original_tag = LIT
+							original_tag = EST
+						}
+					}
+					EST = {
+						has_country_flag = EST_european_victory
+					}
+				}
+				LIT = {
+					white_peace = {
 						tag = BAL
 					}
-					has_country_flag = EST_european_victory
-					has_global_flag = EUR_baltic_war_active
-					NOT = {
-						has_global_flag = EUR_baltic_union_formed
+				}
+				EST = {
+					white_peace = {
+						tag = BAL
 					}
 				}
-				clr_global_flag = EUR_baltic_war_active
-				if = {
-					limit = {
-						country_exists = LIT
+				BAL = {
+					set_politics = {
+						ruling_party = neocameralism
+						elections_allowed = no
 					}
-					if = {
-						limit = {
-							NOT = {
-								country_exists = BAL
-							}
+					add_popularity = {
+						ideology = neocameralism
+						popularity = 1.0
+					}
+					promote_character = {
+						character = BAL_european_candidate
+						ideology = neo_reaction
+					}
+				}
+				LIT = {
+					add_to_faction = BAL
+				}
+				news_event = {
+					id = lhl_news.57
+					days = 1
+				}
+			}
+			if = {		
+				limit = {
+					ROOT = {
+						original_tag = BAL
+						original_tag = EST
+					}
+					FROM = {
+						original_tag = LIT
+					}
+					NOT = {
+						EST = {
+							has_country_flag = EST_european_victory
 						}
-						release = BAL
+					}
+				}
+				LIT = {
+					white_peace = {
+						tag = BAL
+					}
+				}
+				LIT = {
+					white_peace = {
+						tag = EST
+					}
+				}
+				EST = {
+					white_peace = {
+						tag = BAL
+						message = my_peace_tt
+					}
+				}
+				BAL = {
+					set_politics = {
+						ruling_party = neocameralism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = neocameralism
+						popularity = 1.0
+					}
+					promote_character = {
+						character = BAL_european_candidate
+						ideology = neo_reaction
+					}
+				}
+				EST = {
+					set_politics = {
+						ruling_party = neocameralism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = neocameralism
+						popularity = 1.0
+					}
+					promote_character = {
+						character = EST_european_candidate
+						ideology = neo_reaction
+					}
+				}
+				LIT = {
+					add_to_faction = BAL
+					add_to_faction = EST
+				}
+				news_event = {
+					id = lhl_news.57
+					days = 1
+				}
+			}
+			if = {		
+				limit = {
+					ROOT = {
+						original_tag = BAL
+					}
+					FROM = {
+						original_tag = EST
 					}
 					LIT = {
-						EUR_form_baltic_union = yes
+						has_capitulated = yes
+					}
+					EST = {
+						has_country_flag = EST_european_victory
 					}
 				}
-				else = {
-					EUR_restore_lithuania = yes
+				LIT = {
+					white_peace = {
+						tag = BAL
+					}
+				}
+				LIT = {
+					white_peace = {
+						tag = EST
+					}
+				}
+				EST = {
+					white_peace = {
+						tag = BAL
+						message = my_peace_tt
+					}
+				}
+				BAL = {
+					set_politics = {
+						ruling_party = neocameralism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = neocameralism
+						popularity = 1.0
+					}
+					promote_character = {
+						character = BAL_european_candidate
+						ideology = neo_reaction
+					}
+				}
+				EST = {
+					set_politics = {
+						ruling_party = neocameralism
+						elections_allowed = no
+					}
+					add_popularity = {
+						ideology = neocameralism
+						popularity = 1.0
+					}
+					promote_character = {
+						character = EST_european_candidate
+						ideology = neo_reaction
+					}
+				}
+				LIT = {
+					add_to_faction = BAL
+					add_to_faction = EST
+				}
+				news_event = {
+					id = lhl_news.57
+					days = 1
 				}
 			}
 		}

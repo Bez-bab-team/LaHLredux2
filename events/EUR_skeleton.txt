@@ -1,10 +1,10 @@
 add_namespace = EUR_event
-
-country_event = {
+country_event = { #Estonia choosing leader
 	id = EUR_event.1
 	title = EUR_event.1.t
-	desc = EUR_event.1.d
-	fire_only_once = yes
+	desc = EUR_event.1.d 
+	
+    fire_only_once = yes	
 	is_triggered_only = yes
 	option = {
 		name = EUR_event.1.a
@@ -18,7 +18,7 @@ country_event = {
 			id = lhl_news.49
 			days = 1
 		}
-	}
+    }
 	option = {
 		name = EUR_event.1.b
 		EST = {
@@ -44,13 +44,10 @@ country_event = {
 			base = 30
 		}
 		BAL = {
-			create_faction_from_template = {
-				template = faction_template_generic
-				name = riga_omon
-			}
+			create_faction = riga_omon
 			add_to_faction = EST
 		}
-	}
+    }
 	option = {
 		name = EUR_event.1.c
 		EST = {
@@ -73,45 +70,95 @@ country_event = {
 			ideology = neo_reaction
 		}
 		LIT = {
-			create_faction_from_template = {
-				template = faction_template_generic
-				name = european_union
-			}
+			create_faction = european_union
 			add_to_faction = EST
 		}
 		ai_chance = {
 			base = 35
 		}
-	}
+    }  	
 }
-
-country_event = {
+country_event = { #Alksnis War
 	id = EUR_event.2
 	title = EUR_event.2.t
-	desc = EUR_event.2.d
-	fire_only_once = yes
+	desc = EUR_event.2.d 
+	
+    fire_only_once = yes	
 	is_triggered_only = yes
 	option = {
 		name = EUR_event.2.a
-		set_global_flag = EUR_baltic_war_active
-		BAL = {
-			if = {
-				limit = {
-					NOT = {
-						has_war_with = LIT
-					}
+		if = {
+			limit = {
+				EST = {
+					has_country_flag = EST_german_victory
+				}
+			}
+			BAL = {
+				declare_war_on = {
+					target = EST
+					type = annex_everything
 				}
 				declare_war_on = {
 					target = LIT
 					type = annex_everything
 				}
+				add_civil_war_target = LIT
+				add_civil_war_target = EST
 			}
-			if = {
-				limit = {
-					has_war_with = LIT
-					NOT = {
-						civilwar_target = LIT
-					}
+			LIT = {
+				declare_war_on = {
+					target = EST
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = BAL
+					type = annex_everything
+				}
+				add_civil_war_target = BAL
+				add_civil_war_target = EST
+			}
+			EST = {
+				declare_war_on = {
+					target = BAL
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = LIT
+					type = annex_everything
+				}
+				add_civil_war_target = BAL
+				add_civil_war_target = LIT
+			}
+		}
+		if = {
+			limit = {
+				EST = {
+					has_country_flag = EST_russian_victory
+				}
+			}
+			BAL = {
+				declare_war_on = {
+					target = LIT
+					type = annex_everything
+				}
+				add_civil_war_target = LIT
+			}
+			LIT = {
+				declare_war_on = {
+					target = EST
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = BAL
+					type = annex_everything
+				}
+				add_civil_war_target = BAL
+				add_civil_war_target = EST
+			}
+			EST = {
+				declare_war_on = {
+					target = LIT
+					type = annex_everything
 				}
 				add_civil_war_target = LIT
 			}
@@ -119,63 +166,34 @@ country_event = {
 		if = {
 			limit = {
 				EST = {
-					NOT = {
-						has_country_flag = EST_russian_victory
-					}
+					has_country_flag = EST_european_victory
 				}
 			}
 			BAL = {
-				if = {
-					limit = {
-						NOT = {
-							has_war_with = EST
-						}
-					}
-					declare_war_on = {
-						target = EST
-						type = annex_everything
-					}
+				declare_war_on = {
+					target = LIT
+					type = annex_everything
 				}
-				if = {
-					limit = {
-						has_war_with = EST
-						NOT = {
-							civilwar_target = EST
-						}
-					}
-					add_civil_war_target = EST
+				declare_war_on = {
+					target = EST
+					type = annex_everything
 				}
-			}
-		}
-		if = {
-			limit = {
-				EST = {
-					NOT = {
-						has_country_flag = EST_european_victory
-					}
-				}
+				add_civil_war_target = EST
+				add_civil_war_target = LIT
 			}
 			LIT = {
-				if = {
-					limit = {
-						NOT = {
-							has_war_with = EST
-						}
-					}
-					declare_war_on = {
-						target = EST
-						type = annex_everything
-					}
+				declare_war_on = {
+					target = BAL
+					type = annex_everything
 				}
-				if = {
-					limit = {
-						has_war_with = EST
-						NOT = {
-							civilwar_target = EST
-						}
-					}
-					add_civil_war_target = EST
+				add_civil_war_target = BAL
+			}
+			EST = {
+				declare_war_on = {
+					target = BAL
+					type = annex_everything
 				}
+				add_civil_war_target = BAL
 			}
 		}
 		every_country = {
@@ -201,11 +219,11 @@ country_event = {
 			}
 			add_dynamic_modifier = {
 				modifier = RUS_exhaustion_modifier
-			}
+			}			
 		}
 		news_event = {
 			id = lhl_news.58
 			days = 1
 		}
-	}
+    }
 }

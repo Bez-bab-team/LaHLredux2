@@ -1,4 +1,4 @@
-capital = 926
+﻿capital = 925
 
 oob = "MOR_2020"
 
@@ -81,8 +81,10 @@ create_country_leader = {
 	name = "Moulay Hicham of Morocco"
 	desc = ""
 	picture = "Portrait_MOR_Moulay_Hicham_of_Morocco.dds"
-	expire = "2050.1.1"
+	expire = "1953.3.1"
 	ideology = labor_socialism 
 	traits = {
 	}
 }
+
+
